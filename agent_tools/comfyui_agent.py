@@ -186,7 +186,8 @@ def generate(args) -> None:
     result(
         run_cli_action(
             lambda: generate_payload(
-                config, DEFAULT_CONFIG, IMAGE_OUTPUTS, args, prompt
+                config, DEFAULT_CONFIG, IMAGE_OUTPUTS, args, prompt,
+                reference_image=resolve_image(args.nai_reference) if args.nai_reference else None,
             )
         )
     )
@@ -252,6 +253,7 @@ def main() -> None:
     p.add_argument("--seed", type=int)
     p.add_argument("--negative-prompt")
     p.add_argument("--nai-characters")
+    p.add_argument("--nai-reference", help="本次 NAI 角色参考图的已解析本地路径")
     p.add_argument("--user-id", default="")
     p.set_defaults(func=generate)
 

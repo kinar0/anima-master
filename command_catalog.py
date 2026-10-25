@@ -62,6 +62,11 @@ COMMAND_ENTRIES: tuple[CommandEntry, ...] = (
         True,
         True,
     ),
+    CommandEntry(
+        "nairef", ("nairef",),
+        "- /anm nairef <描述>：附图或引用图片，作为 NAI 角色参考生成新图（消耗 Anlas）",
+        True,
+    ),
     CommandEntry("disabled_upscale", ("upscale", "放大", "高清修复", "高清")),
     CommandEntry(
         "disabled_remove_bg", ("remove_bg", "remove-bg", "抠图", "去背景", "去除背景")
@@ -195,6 +200,7 @@ def build_help_text(img2img_enabled: bool = False) -> str:
             "生图：/anm <描述>；多人也直接描述多个角色",
             "尺寸：/anm 1216x832 <描述>；也可写“竖图/横图/方图”等，或在末尾加 --尺寸 1216x832",
             "NAI 逐角色：/anm -r <描述>；需启用 NAI API 工作流和提示词优化，不与“多人/无优化”同用",
+            "NAI 图片角色参考：/anm nairef <描述>；附图或引用图片，使用 V4.5，消耗 Anlas",
             "画师选择：/anm -s1 <描述>（按画师组序号选本次画师串）",
             "手动 tags：/anm <描述>#英文 tags（# 后原样追加，不参与优化）",
             "原样 tags：/anm 无优化 <tags>（跳过提示词优化）",

@@ -10,10 +10,12 @@ try:
     from .toolbox_vocabulary import ToolboxVocabulary
     from .llm_diagnostics import LLMDiagnostics
     from .nai_text import NaiTextRequest, extract_nai_text_request
+    from .nai_reference import nai_reference_config
 except ImportError:
     from toolbox_vocabulary import ToolboxVocabulary
     from llm_diagnostics import LLMDiagnostics
     from nai_text import NaiTextRequest, extract_nai_text_request
+    from nai_reference import nai_reference_config
 
 try:
     from .danbooru_resolver import DanbooruResolveOutcome, DanbooruResolver
@@ -6436,10 +6438,13 @@ class PromptPipeline:
         multi_person: bool = False, original_user_prompt: str = "",
         canvas_size: tuple[int, int] | None = None,
         canvas_size_explicit: bool = False,
+        nai_reference: bool = False,
     ) -> PromptPipelineResult:
         """Keep native NAI lettering outside the visual prompt pipeline."""
         diagnostic_run_id = self._llm_diagnostics.start_run()
         config = apply_config_preset(dict(self.config))
+        if nai_reference:
+            config = nai_reference_config(config)
         canvas = resolve_nai_canvas(
             config, canvas_size or (self._int("width", 1024), self._int("height", 1536)),
             explicit_size=canvas_size_explicit,
@@ -6473,6 +6478,7 @@ class PromptPipeline:
             event, visual, mode, multi_person=multi_person,
             original_user_prompt=original, canvas_size=canvas_size,
             canvas_size_explicit=canvas_size_explicit, text_request=text_request,
+            **({"nai_reference": True} if nai_reference else {}),
         )
         if diagnostic_run_id:
             result.summary["llm_diagnostics_run_id"] = diagnostic_run_id
@@ -6515,6 +6521,7 @@ class PromptPipeline:
         canvas_size: tuple[int, int] | None = None,
         canvas_size_explicit: bool = False,
         text_request: NaiTextRequest = NaiTextRequest(),
+        nai_reference: bool = False,
     ) -> PromptPipelineResult:
         """Build the final prompt and summary for one generation request.
 
@@ -6557,6 +6564,8 @@ class PromptPipeline:
             "original_prompt_head": self._shorten(original_prompt, 600),
         }
         preset_config = apply_config_preset(dict(self.config))
+        if nai_reference:
+            preset_config = nai_reference_config(preset_config)
         artist_settings = getattr(self, "artist_session_settings", None)
         if artist_settings is not None:
             session = str(getattr(event, "unified_msg_origin", "") or "").strip()

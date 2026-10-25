@@ -500,6 +500,7 @@ class ComfyUIAgentPlugin(Star):
         original_user_prompt: str = "",
         canvas_size: tuple[int, int] | None = None,
         canvas_size_explicit: bool = False,
+        nai_reference: bool = False,
     ) -> str:
         result = await self._prompt_pipeline.build(
             event,
@@ -509,6 +510,7 @@ class ComfyUIAgentPlugin(Star):
             original_user_prompt=original_user_prompt,
             canvas_size=canvas_size,
             canvas_size_explicit=canvas_size_explicit,
+            **({"nai_reference": True} if nai_reference else {}),
         )
         self._last_prompt_summary.set(dict(result.summary))
         return result.final_prompt
@@ -533,6 +535,7 @@ class ComfyUIAgentPlugin(Star):
         multi_person: bool = False,
         prepared_prompt: str | None = None,
         prepared_prompt_summary: dict[str, Any] | None = None,
+        nai_reference_image: str | None = None,
     ) -> dict[str, Any]:
         payload = await self._generation_task.generate_payload(
             event,
@@ -545,6 +548,7 @@ class ComfyUIAgentPlugin(Star):
             multi_person=multi_person,
             prepared_prompt=prepared_prompt,
             prepared_prompt_summary=prepared_prompt_summary,
+            **({"nai_reference_image": nai_reference_image} if nai_reference_image else {}),
         )
         verified = await self._services.generation_verifier.verify_and_maybe_retry(
             event,
@@ -570,6 +574,7 @@ class ComfyUIAgentPlugin(Star):
         negative_prompt: str | None = None,
         multi_person: bool = False,
         size_explicit: bool = True,
+        nai_reference_image: str | None = None,
     ) -> str:
         guard = getattr(self, "_generation_request_guard", None)
         if guard is not None and not guard.claim(event):
@@ -631,6 +636,7 @@ class ComfyUIAgentPlugin(Star):
                 cfg=cfg,
                 negative_prompt=negative_prompt,
                 multi_person=multi_person,
+                **({"nai_reference_image": nai_reference_image} if nai_reference_image else {}),
             )
             if usage_summary:
                 payload["daily_usage"] = usage_summary
@@ -1140,6 +1146,13 @@ class ComfyUIAgentPlugin(Star):
         message = await self._handle_action(
             event, "generate", str(prompt or "").strip()
         )
+        if message:
+            yield event.plain_result(message)
+
+    @comfyui_group.command("nairef")
+    async def cmd_nai_reference(self, event: AstrMessageEvent, prompt: GreedyStr):
+        event.stop_event()
+        message = await self._handle_action(event, "nairef", str(prompt or "").strip())
         if message:
             yield event.plain_result(message)
 

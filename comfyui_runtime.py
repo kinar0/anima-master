@@ -166,6 +166,10 @@ class ComfyUIRuntime:
             return "NAI 工作流的宽和高必须是 64 的倍数，请使用 832x1216 或 1024x1536 等尺寸"
         if detail == "nai_sampling_parameters_out_of_range":
             return "NAI 节点要求步数为 1–50，CFG 为 0–30"
+        if detail == "nai_reference_node_not_supported":
+            return "ComfyUI 的 NAI 节点尚不支持角色参考，请更新配套节点并重启 ComfyUI"
+        if detail in {"nai_reference_workflow_invalid", "nai_reference_requires_load_image", "nai_reference_requires_one_generator"}:
+            return "NAI 角色参考工作流配置无效，请检查 nai_reference_api.json 的 V4.5 模型和参考图连线"
         if detail == "nai_text_requires_v5_for_non_english":
             return "NAI 中文、日文或其他非 ASCII 文字请使用 V5；V4/V4.5 仅支持英文文字"
         if detail == "nai_text_requires_v4_or_newer":

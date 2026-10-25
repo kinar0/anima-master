@@ -130,6 +130,7 @@ class GenerationTaskRunner:
         multi_person: bool = False,
         prepared_prompt: str | None = None,
         prepared_prompt_summary: dict[str, Any] | None = None,
+        nai_reference_image: str | None = None,
     ) -> dict[str, Any]:
         """Run one generation request and persist a task summary.
 
@@ -154,7 +155,7 @@ class GenerationTaskRunner:
         prompt_before_suffix, manual_suffix = split_manual_prompt_suffix(
             original_prompt
         )
-        reference_requested = self._wants_reference_image(prompt_before_suffix)
+        reference_requested = bool(nai_reference_image) or self._wants_reference_image(prompt_before_suffix)
         explicit_size = width is not None or height is not None
         requested_width = width if width is not None else self._int("width", 1024)
         requested_height = height if height is not None else self._int("height", 1536)
@@ -168,9 +169,11 @@ class GenerationTaskRunner:
             explicit_size=explicit_size,
             steps=steps or self._int("steps", 30),
             cfg=cfg or self._float("cfg", 5.0),
-            workflow=self._str("workflow", "anima_t2i"),
+            workflow="nai_reference_api.json" if nai_reference_image else self._str("workflow", "anima_t2i"),
             shorten=self._shorten,
         )
+        if nai_reference_image:
+            task["nai_reference"] = {"input": nai_reference_image, "workflow": "nai_reference_api.json"}
         if not self._is_allowed(event):
             payload = {
                 "ok": False,
@@ -233,7 +236,8 @@ class GenerationTaskRunner:
             prompt_summary = dict(prepared_prompt_summary or {})
             prompt_summary["multi_person_prepared_retry"] = True
         else:
-            prompt = await self._augment_reference_image(event, prompt)
+            if not nai_reference_image:
+                prompt = await self._augment_reference_image(event, prompt)
             if prompt is None:
                 image_input_summary = dict(self._image_inputs.last_summary)
                 payload = {
@@ -245,7 +249,7 @@ class GenerationTaskRunner:
                 self._task_recorder.mark_reference_missing(task, image_input_summary)
                 self._persist_task(task)
                 return payload
-            if reference_requested:
+            if reference_requested and not nai_reference_image:
                 self._task_recorder.mark_reference_context(
                     task,
                     image_input_summary=dict(self._image_inputs.last_summary),
@@ -254,13 +258,16 @@ class GenerationTaskRunner:
                     ),
                     applied=prompt != original_prompt,
                 )
-            prompt = self._augment_quoted_spell(event, prompt)
+            if not nai_reference_image:
+                prompt = self._augment_quoted_spell(event, prompt)
             build_kwargs: dict[str, Any] = {
                 "multi_person": multi_person,
                 "original_user_prompt": prompt_before_suffix,
                 "canvas_size": (int(requested_width), int(requested_height)),
                 "canvas_size_explicit": explicit_size,
             }
+            if nai_reference_image:
+                build_kwargs["nai_reference"] = True
             prompt = await self._build_prompt(event, prompt, **build_kwargs)
             prompt_summary = dict(self._prompt_summary())
             prompt = insert_manual_prompt_suffix(prompt, manual_suffix)
@@ -318,6 +325,8 @@ class GenerationTaskRunner:
             self._persist_task(task)
             return payload
         args = ["generate", "--prompt", prompt]
+        if nai_reference_image:
+            args.extend(["--nai-reference", nai_reference_image])
         sender_id = getattr(event, "get_sender_id", lambda: "")()
         args.extend(["--user-id", str(sender_id or "")])
         if prompt_summary.get("nai_r_mode") and (prompt_summary.get("nai_characters") or prompt_summary.get("nai_text_layout_mode")):

@@ -436,7 +436,7 @@ class CommandActionHandler:
             return self.delete_artist_preset(prompt, event)
         if action == "add_fixed_character":
             return self.add_fixed_character(prompt)
-        if action == "generate":
+        if action in {"generate", "nairef"}:
             if not prompt:
                 return "请在后面写完整 prompt 或 tags。"
             _, _, preset_error = extract_artist_preset_switch(
@@ -452,11 +452,23 @@ class CommandActionHandler:
                 return size_error
             if not prompt:
                 return "请在尺寸后面写完整 prompt 或 tags。"
+            reference_kwargs = {}
+            if action == "nairef":
+                if not self._is_allowed(event):
+                    return "ComfyUI 助手已关闭，或当前用户没有使用权限。"
+                blocked_message = blocked_prompt_message(prompt, self.config)
+                if blocked_message:
+                    return blocked_message
+                image_input = await self._event_image_input(event)
+                if not image_input:
+                    return "角色参考失败：请在本次消息中附图，或引用一条包含图片的消息。"
+                reference_kwargs["nai_reference_image"] = image_input
             await self._generate(
                 event,
                 prompt,
                 width=size[0] if size else None,
                 height=size[1] if size else None,
+                **reference_kwargs,
             )
             return None
         if action == "multi_person":

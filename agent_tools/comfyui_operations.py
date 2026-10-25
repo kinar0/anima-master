@@ -22,6 +22,7 @@ from comfyui_workflows import (
     workflow,
 )
 from PIL import Image, ImageOps
+from nai_reference import nai_reference_config
 
 
 def generate_payload(
@@ -30,7 +31,11 @@ def generate_payload(
     image_outputs: Path,
     args: Any,
     prompt: str,
+    *,
+    reference_image: Path | None = None,
 ) -> dict[str, Any]:
+    if reference_image is not None:
+        config = nai_reference_config(config)
     explicit_size = bool(getattr(args, "override_size", False))
     if explicit_size and ((args.width is None) != (args.height is None)):
         return {
@@ -89,6 +94,29 @@ def generate_payload(
         and node.get("class_type") == "NovelAIGenerator"
         and isinstance(node.get("inputs"), dict)
     ]
+    if reference_image is not None:
+        if len(nai_inputs) != 1:
+            raise ValueError("nai_reference_requires_one_generator")
+        generator = nai_inputs[0]
+        reference = generator.get("reference_image")
+        if (
+            generator.get("model") not in {"NAI Diffusion V4.5 Full", "NAI Diffusion V4.5 Curated"}
+            or generator.get("limit_opus_free") is not False
+            or not isinstance(reference, list) or len(reference) != 2 or reference[1] != 0
+        ):
+            raise ValueError("nai_reference_workflow_invalid")
+        loader = prompt_body.get(str(reference[0]), {})
+        if loader.get("class_type") != "LoadImage":
+            raise ValueError("nai_reference_requires_load_image")
+        client = ComfyUIHttpClient(config)
+        schema = client.get_json("/object_info/NovelAIGenerator").get("NovelAIGenerator", {}).get("input", {})
+        inputs = {**schema.get("required", {}), **schema.get("optional", {})}
+        if (
+            inputs.get("reference_image", [None])[0] != "IMAGE"
+            or "reference_strength" not in inputs or "reference_fidelity" not in inputs
+        ):
+            raise ValueError("nai_reference_node_not_supported")
+        loader["inputs"]["image"] = client.upload_image(reference_image)
     if len(nai_inputs) == 1:
         # Report retained workflow parameters instead of unrelated Anima
         # defaults when parameter overriding is disabled.
@@ -120,6 +148,7 @@ def generate_payload(
         "cfg": cfg,
         "outputs": [str(path) for path in outputs],
         "raw_image_count": raw_image_count,
+        **({"nai_reference_image": str(reference_image)} if reference_image is not None else {}),
         "error": None if outputs else "no image found in history",
     }
 

@@ -1,0 +1,28 @@
+{
+  "1": {"class_type": "LoadImage", "inputs": {"image": ""}},
+  "2": {
+    "class_type": "NovelAIGenerator",
+    "inputs": {
+      "prompt": ["4", 0],
+      "negative_prompt": ["5", 0],
+      "model": "NAI Diffusion V4.5 Full",
+      "width": 832,
+      "height": 1216,
+      "sampler": "k_euler",
+      "steps": 28,
+      "cfg_scale": 5.0,
+      "seed": 12345,
+      "scheduler": "karras",
+      "cfg_rescale": 0.0,
+      "prefer_brownian": false,
+      "variety_boost": true,
+      "limit_opus_free": false,
+      "reference_strength": 1.0,
+      "reference_fidelity": 1.0,
+      "reference_image": ["1", 0]
+    }
+  },
+  "3": {"class_type": "SaveImage", "inputs": {"filename_prefix": "astrbot/nairef", "images": ["2", 0]}},
+  "4": {"class_type": "ComfyUIToNovelAIV4", "inputs": {"comfyui_prompt": ""}},
+  "5": {"class_type": "ComfyUIToNovelAIV4", "inputs": {"comfyui_prompt": ""}}
+}

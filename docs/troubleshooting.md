@@ -1,5 +1,16 @@
 # 故障排查
 
+## `/anm nairef` 没有使用引用图片（2026-10-25）
+
+需要重载插件以注册新命令；引用含图消息后发送 `/anm nairef <描述>`，也支持同条消息附图。
+缺图时直接提示，不回退到全局最近图片。该入口使用独立的 `nai_reference_api.json`，无需切换普通工作流或开启图生图。
+若提示节点尚不支持角色参考，检查 ComfyUI 的 `NovelAIGenerator` 是否已有 `reference_image`、
+`reference_strength`、`reference_fidelity`，更新配套节点并重启 ComfyUI；旧节点在上传/生图前会被拦截。
+若工作流无效，检查模型为 V4.5 Full/Curated、允许付费，并将 `reference_image` 接到单个 `LoadImage`。
+任务记录的 `nai_reference` 保存本次输入及工作流，helper 的上传文件名必须替换参考分支的图片名。
+此入口不反推旧提示词；验证范围包括命令、模型/画布选择、上传连线、并发隔离及重试携图，未自动发起收费出图。
+2026-10-25 用户反馈实际调用可用；功能与验证边界见 [NAI 图片角色参考](NAI图片角色参考.md)。
+
 ## 单独角色能学习，双人请求却缺少该角色档案（2026-10-24）
 
 先核对 LLM1 的 `semantic_plan_raw` 是否已列出该角色，再看 `nai_anchor_roles[].candidates` 和 `confirmed_character_bindings`。中文实体存在不代表已转成可查的英文 tag。真实回归中，旧候选任务书诱导补上作品后缀，得到不存在的 `gotoh_hitori_(bocchi_the_rock!)`；旧字符校验又不接受 `!`，唯一候选因此变为空数组，尚未进入帖子学习。修复前对照中单人三次均取得有效候选，双人三次有两次出现此失败；修正后单人、双人各五次通过真实模型与词典验证，并在独立无该角色档案的副本中分别完成真实采样建档。历史 20:22 的补查原始回复没有留存，不能断言该次必然就是同一回包；历史参数透传方式的四次复测均成功，详见 `diagnostics/hitori-learning-2026-10-24/`。

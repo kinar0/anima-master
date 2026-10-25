@@ -229,6 +229,8 @@ class GenerationVerifier:
                 }
             elif hint:
                 retry_prompt = f"{user_request}\n【上次问题，请修正】{hint}"
+            if payload.get("nai_reference_image"):
+                retry_kwargs["nai_reference_image"] = payload["nai_reference_image"]
             retry_payload = await self._generate_payload(
                 event,
                 retry_prompt,
