@@ -40,8 +40,7 @@ def broken_plan(defect):
 
 @pytest.mark.parametrize("defect,error", [
     ("json", "invalid_json"), ("position", "invalid_position"),
-    ("layout", "missing_composition_analysis"), ("relations", "missing_composition_analysis"),
-    ("reason", "missing_position_reason"), ("count", "character_count"),
+    ("count", "character_count"),
 ])
 @pytest.mark.parametrize("repair_succeeds", [True, False])
 def test_structure_uses_one_shared_repair_and_preserves_the_original_error(defect, error, repair_succeeds):
@@ -69,11 +68,21 @@ def test_structure_uses_one_shared_repair_and_preserves_the_original_error(defec
         assert task["prompt_summary"]["llm_ok"] is False
 
 
+@pytest.mark.parametrize("defect", ["layout", "relations", "reason"])
+def test_explanatory_metadata_does_not_repair_or_reject_valid_prompts(defect):
+    result, calls = run(REQUEST, SEMANTIC, broken_plan(defect))
+    assert result.final_prompt and len(calls) == 2
+    assert result.summary["nai_structure_initial_validation_errors"] == []
+    assert result.summary["nai_auxiliary_diagnostics"]
+    assert [row["x"] for row in result.summary["nai_characters"]] == [.3, .7]
+
+
 def test_structure_repair_cannot_get_another_budget_for_missing_known_identity():
     only_a = plan([("character_a", "girl, sitting", .3)])
     result, calls = run(REQUEST, SEMANTIC, broken_plan("json"), repair=only_a)
-    assert not result.final_prompt and len(calls) == 3
+    assert result.final_prompt and len(calls) == 3
     assert result.summary["nai_identity_retry_validation_errors"]
+    assert any("角色乙" in issue for issue in result.summary["nai_identity_retry_diagnostics"])
 
 
 def test_structure_only_failure_does_not_skip_first_usable_donor_semantic_review():
@@ -83,8 +92,9 @@ def test_structure_only_failure_does_not_skip_first_usable_donor_semantic_review
     output = with_identity_review(GOOD, VARIANT, "donor", source)
     result, calls = run("-r " + source, SEMANTIC, broken_plan("json"),
                         resolver=Profiles(), repair=output)
-    assert not result.final_prompt and len(calls) == 3
-    assert "Re-evaluate donor-only exclusion" in result.summary["llm_error"]
+    assert result.final_prompt and len(calls) == 3
+    assert any("Re-evaluate donor-only exclusion" in issue
+               for issue in result.summary["nai_identity_retry_diagnostics"])
 
 
 def identity_evidence(*, confirmed_b=True, source_b=False):
@@ -127,10 +137,12 @@ def test_lookup_only_identity_keeps_required_review_and_visibility_checks(kind):
                                           source_text="不存在的原文" if kind in {"bad_source", "source_promotion"} else source)]
     parsed = parse_nai_character_plan(json.dumps(output))
     issues = review_nai_identities(parsed, nai_local_identity_mentions(source, result), result, result.anchors, source)
-    # A returned confirmed target's optional visible quote can be dropped; its
-    # source-only promotion cannot. Contradictions and missing targets still fail.
+    # Invalid evidence is not accepted. An offscreen mention may coexist with
+    # an instance; identity-wide presence is not evidence of a contradiction.
     if kind == "bad_source":
         assert not issues and parsed["dropped_identity_reviews"]
+    elif kind == "contradiction":
+        assert not issues
     else:
         assert issues
 
@@ -173,14 +185,15 @@ def test_unknown_review_cannot_excuse_missing_known_identity_or_contradict_visib
                                              "陌生人", "quoted", "不存在的句子"),
                         repair=with_identity_review(plan([("character_a", "girl, standing", .3)]),
                                                     "陌生人", "quoted", "不存在的句子"))
-    assert not result.final_prompt and len(calls) == 3
+    assert result.final_prompt and len(calls) == 2
+    assert any("角色乙" in issue for issue in result.summary["nai_identity_initial_diagnostics"])
     output = with_identity_review(plan([("character_a", "girl, standing", .3),
                                        ("陌生访客", "other, standing", .7)]),
                                   "陌生访客", "offscreen", "陌生访客在旁边")
     result, calls = run("-r 角色甲站立，陌生访客在旁边", {"characters": [semantic_character("角色甲")]},
                         output, repair=output)
-    assert not result.final_prompt and len(calls) == 3
-    assert "visibility disagrees" in result.summary["llm_error"]
+    assert result.final_prompt and len(calls) == 2
+    assert result.summary["nai_dropped_identity_reviews"]
 
 
 def test_conflicting_unknown_review_rows_are_not_silently_discarded():
@@ -190,8 +203,9 @@ def test_conflicting_unknown_review_rows_are_not_silently_discarded():
     output = json.dumps(data, ensure_ascii=False)
     result, calls = run("-r 角色甲站立，陌生人只是引用。", {"characters": [semantic_character("角色甲")]},
                         output, repair=output)
-    assert not result.final_prompt and len(calls) == 3
-    assert "conflicting visibility" in result.summary["llm_error"]
+    assert result.final_prompt and len(calls) == 2
+    assert any("conflicting visibility" in issue
+               for issue in result.summary["nai_identity_initial_diagnostics"])
 
 
 def test_unnamed_writer_designed_panels_repair_to_empty_source_labels_with_distinct_owners():

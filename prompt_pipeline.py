@@ -331,6 +331,7 @@ class StructuredPromptParseResult:
     scope_warnings: tuple[str, ...] = ()
     unscoped_identity: tuple[str, ...] = ()
     unscoped_details: tuple[str, ...] = ()
+    appearance_reference_diagnostics: tuple[str, ...] = ()
 
 
 def confirmed_semantic_character_tags(
@@ -1905,7 +1906,7 @@ def validate_structured_appearance_references(
         issues.extend(reference_appearance_issues(
             ", ".join((character.identity_tags, character.detail_tags)), rows,
         ))
-    return replace(parsed, validation_errors=tuple(dict.fromkeys((*parsed.validation_errors, *issues))))
+    return replace(parsed, appearance_reference_diagnostics=tuple(dict.fromkeys(issues)))
 
 
 def bind_appearance_accessory_permissions(
@@ -4076,7 +4077,7 @@ _NAI_PANEL_HEADING = re.compile(
 
 
 def nai_cross_panel_instance_issues(plan: dict[str, Any], user_prompt: str) -> tuple[str, ...]:
-    """Reject an explicitly cross-panel box; never infer people from prose.
+    """Diagnose broad cross-panel quotations without inferring missing boxes.
 
     Only exact source excerpts with request-authored panel headings are used.
     Shared requirements without panel-local headings remain compatible evidence.
@@ -4114,7 +4115,7 @@ def review_nai_identities(
     user_prompt: str, *, scrutinize_donors: bool = True,
     appearance_changes: tuple[SemanticAppearanceChange, ...] = (),
 ) -> tuple[str, ...]:
-    """Bind exact aliases and demand grounded explanations for omitted mentions.
+    """Bind exact aliases and diagnose request-scoped identity references.
 
     Visibility remains a semantic decision. Neither a cache hit nor a source
     anchor alone establishes whether an independently present person is visible.
@@ -4156,9 +4157,9 @@ def review_nai_identities(
                for value in (anchor.source_text, *anchor.candidates)}
     expected = {_normalized_character_key(tag) for tag in confirmed_semantic_character_tags(result)}
     issues: list[str] = []
-    reviews: dict[str, dict[str, Any]] = {}
+    reviews: dict[tuple[str, str], dict[str, Any]] = {}
     dropped_reviews: list[dict[str, Any]] = []
-    review_roles: dict[str, str] = {}
+    review_roles: dict[tuple[str, tuple[str, ...]], str] = {}
     raw_reviews = plan.get("identity_review", [])
     if not isinstance(raw_reviews, list):
         issues.append("identity_review must be an array")
@@ -4182,27 +4183,23 @@ def review_nai_identities(
         key = _normalized_character_key(canonical(name))
         matching = [item for item in mentions if key in {
             _normalized_character_key(value) for value in item.candidates}]
-        if not matching and role in {"visible", "donor", "quoted", "offscreen"}:
-            if key in review_roles and review_roles[key] != role:
-                issues.append(f"identity_review has conflicting visibility for identity: {name}")
-                continue
-            review_roles[key] = role
+        context_key = (key, tuple(sorted(part.casefold() for part in evidence_parts)))
+        if role in {"visible", "depicted", "donor", "quoted", "offscreen"}:
+            if context_key in review_roles and review_roles[context_key] != role:
+                issues.append(f"identity_review has conflicting visibility for the same context: {name}")
+            review_roles[context_key] = role
         if (name and not matching and key not in expected and key not in sources
             and not aliases.get(_normalized_character_key(name))
-            and role in {"visible", "donor", "quoted", "offscreen"}):
+            and role in {"visible", "depicted", "donor", "quoted", "offscreen"}):
             # This optional row is outside confirmed identity authority. It
             # neither excuses a missing known person nor grants new authority.
-            # Still reject a direct contradiction with a returned unknown box.
-            if key in actual and role != "visible":
-                issues.append(f"identity_review visibility disagrees with characters: {name}")
-                continue
             dropped_reviews.append({"name": name, "source_text": raw_evidence,
                                     "reason": "unconfirmed_identity_review"})
             continue
         spellings = {item.source_text for item in matching}
         spellings.update(spelling for spelling in identity_spellings.get(canonical(name), ())
                          if aliases.get(_normalized_character_key(spelling)) == {canonical(name)})
-        invalid_evidence = (not matching or role not in {"visible", "donor", "quoted", "offscreen"}
+        invalid_evidence = (not matching or role not in {"visible", "depicted", "donor", "quoted", "offscreen"}
             or not 1 <= len(evidence_parts) <= 12
             or any(not part or part.casefold() not in user_prompt.casefold() for part in evidence_parts)
             or not any(DanbooruResolver._alias_match_spans(part, spelling)
@@ -4217,21 +4214,20 @@ def review_nai_identities(
                                         "reason": "invalid_optional_visible_review"})
                 continue
             issues.append(f"identity_review needs unambiguous known identity and exact contextual evidence: {name}")
+            dropped_reviews.append({"name": name, "source_text": raw_evidence,
+                                    "reason": "invalid_identity_review"})
             continue
-        previous = reviews.get(key)
+        previous = reviews.get((key, role))
         if previous:
-            if previous["visibility"] != role:
-                issues.append(f"identity_review has conflicting visibility for identity: {name}")
-                continue
             previous_parts = previous["source_text"]
             if isinstance(previous_parts, str):
                 previous_parts = [previous_parts]
             evidence_parts = list(dict.fromkeys((*previous_parts, *evidence_parts)))
         evidence = evidence_parts[0] if len(evidence_parts) == 1 else evidence_parts
-        reviews[key] = {"name": canonical(name), "visibility": role, "source_text": evidence}
-        if (role == "visible") != (key in actual):
+        reviews[key, role] = {"name": canonical(name), "visibility": role, "source_text": evidence}
+        if role == "visible" and key not in actual:
             issues.append(f"identity_review visibility disagrees with characters: {name}")
-        if role == "donor" and scrutinize_donors:
+        if role == "donor" and key not in actual and scrutinize_donors:
             # A preliminary source row plus a copied scene clause is not proof
             # of borrowing. Known direct relationships need no extra call; an
             # unfamiliar relationship gets one semantic recheck, not a guessed
@@ -4268,7 +4264,7 @@ def review_nai_identities(
                 )
     for mention in mentions:
         key = _normalized_character_key(mention.candidates[0])
-        if key not in reviews and (key not in actual or (key in sources and key not in expected)):
+        if not any(review_key == key for review_key, _role in reviews) and (key not in actual or (key in sources and key not in expected)):
             issues.append(f"Review omitted/source-classified identity {mention.source_text}: "
                           "return its visible instance or identity_review with visibility "
                           "visible/donor/quoted/offscreen and exact contextual source_text. "
@@ -4278,7 +4274,7 @@ def review_nai_identities(
             issues.append(f"Missing confirmed visible identity: {tag}")
     plan["validated_identity_review"] = list(reviews.values())
     plan["dropped_identity_reviews"] = dropped_reviews
-    return (*issues, *nai_cross_panel_instance_issues(plan, user_prompt))
+    return tuple(issues)
 
 
 def _nai_instance_evidence(
@@ -4286,7 +4282,7 @@ def _nai_instance_evidence(
     changes: tuple[SemanticAppearanceChange, ...], user_prompt: str, *, repeated: bool,
     dropped_sources: list[dict[str, Any]] | None = None,
 ) -> tuple[CharacterEffectiveOutfit | None, tuple[SemanticAppearanceChange, ...]]:
-    """Bind a repeated instance to source-grounded authority, never list order."""
+    """Apply only unambiguous instance authority; otherwise keep writer content."""
     source = character.get("source_text", "")
     sources = (source,) if isinstance(source, str) and source else tuple(source or ())
     source_keys = tuple(" ".join(value.split()).casefold() for value in sources)
@@ -4296,25 +4292,39 @@ def _nai_instance_evidence(
     def applies(value: str) -> bool:
         key = " ".join(value.split()).casefold()
         return bool(key) and any(key in clause for clause in source_keys)
+
+    def unbound(reason: str) -> tuple[None, tuple[SemanticAppearanceChange, ...]]:
+        # Failure to associate auxiliary data is not a layout failure. In
+        # particular, do not fall back to the first same-name wardrobe/profile.
+        if dropped_sources is not None:
+            dropped_sources.append({"name": character["name"], "source_text": source,
+                                    "anchor_id": character.get("anchor_id", ""),
+                                    "reason": reason, "authority_applied": False})
+        character.pop("anchor_id", None)
+        if ungrounded:
+            character.pop("source_text", None)
+        return None, ()
     anchor_id = character.get("anchor_id", "")
+    if character.pop("invalid_instance_evidence", False):
+        return unbound("nai_character_plan_invalid_instance_evidence")
     if anchor_id:
         candidates = tuple(item for item in outfits if item.target_anchor_id == anchor_id)
         if not candidates or any(item.target_candidates and not _character_outfit_matches(character["name"], item)
                                  for item in candidates):
-            raise ValueError("nai_character_plan_invalid_instance_anchor")
+            return unbound("nai_character_plan_invalid_instance_anchor")
     else:
         candidates = tuple(item for item in outfits if _character_outfit_matches(character["name"], item))
     # Identical inherited plans are harmless; different wardrobes/patches need
     # a declared anchor rather than the first occurrence of the canonical name.
     if len({(item.wardrobe_kind, item.wardrobe_tag, item.appearance_tags,
              replace(item.effective, subject="")) for item in candidates}) > 1:
-        raise ValueError("nai_character_plan_missing_instance_anchor")
+        return unbound("nai_character_plan_missing_instance_anchor")
     wearer = candidates[0] if candidates else None
     scoped_changes = _semantic_appearance_changes_for_character(changes, wearer) if wearer else ()
     needs_source = bool(repeated and wearer and (wearer.effective.patches or scoped_changes))
     if ungrounded:
         if needs_source:
-            raise ValueError("nai_character_plan_ungrounded_instance_source")
+            return unbound("nai_character_plan_ungrounded_instance_source")
         # An optional quote does not select authority. Discard it rather than
         # rejecting an otherwise usable unique instance or unchanged baseline.
         character.pop("source_text", None)
@@ -4323,7 +4333,7 @@ def _nai_instance_evidence(
                                     "reason": "ungrounded_optional_source"})
     if needs_source:
         if not source_keys:
-            raise ValueError("nai_character_plan_missing_instance_source")
+            return unbound("nai_character_plan_missing_instance_source")
         scoped_changes = tuple(change for change in scoped_changes if applies(change.source_text))
         patches = tuple(patch for patch in wearer.effective.patches if applies(patch.evidence))
         effective = build_effective_outfit_plan(
@@ -6048,16 +6058,24 @@ class PromptPipeline:
                     "Use the exact canonical identity for every returned instance. "
                     "For each absent identity, or any preliminary source returned as visible, add "
                     "a top-level identity_review array entry: "
-                    '{"name":"canonical identity","visibility":"visible|donor|quoted|offscreen",'
+                    '{"name":"canonical identity","visibility":"visible|depicted|donor|quoted|offscreen",'
                     '"source_text":"exact contextual phrase from the request"}. '
                     "source_text may instead be an array of exact excerpts for separate clauses; "
                     "do not paraphrase or join excerpts with ellipses. "
-                    "identity_review summarizes UNIQUE IDENTITIES, not panel instances: "
-                    "combine one identity's contextual excerpts in one entry. It does not "
+                    "identity_review records contextual uses of identities, not one global status: "
+                    "combine excerpts only for the same identity and use. A person may be visible "
+                    "beside their own photo/poster/pattern (depicted), and may also supply clothing "
+                    "or appearance reference (donor) in another context. Return separate review "
+                    "entries for these uses; do not classify a printed depiction as a donor. "
+                    "A review does not create or forbid an instance and does not "
                     "replace the separate characters entries for that person's panel appearances. "
                     "The phrase must include the name and the surrounding visibility evidence; "
                     "a bare name is insufficient. Donors, quoted names and off-screen people stay "
                     "absent unless independently visible. Do not invent evidence or extra people.\n"
+                    "Identity reviews and local anchor links are advisory metadata, not layout "
+                    "acceptance conditions. Still check omissions and preserve every requested "
+                    "appearance; never invent an identity or bind an uncertain profile to satisfy "
+                    "metadata. Anonymous people and separately described objects need no local identity.\n"
                 )
                 plan_prompt += "\n".join(
                     f"- {item.source_text} => {', '.join(item.candidates)}" for item in identity_mentions
@@ -6173,8 +6191,7 @@ class PromptPipeline:
                     summary[f"nai_structure_{attempt}_validation_errors"] = list(errors)
                     return None, errors
                 interaction_errors = downgrade_nai_interaction_tags(parsed)
-                # A syntax-only initial failure has not reviewed donor meaning.
-                # The first usable allocation must still receive that review.
+                # Auxiliary and semantic diagnostics do not consume repair.
                 identity_errors = review_nai_identities(
                     parsed, identity_mentions, semantic_result, anchors, prompt,
                     scrutinize_donors=attempt == "initial" or bool(
@@ -6182,9 +6199,10 @@ class PromptPipeline:
                     appearance_changes=appearance_changes,
                 )
                 text_errors = tuple(parsed.get("text_validation_errors", ()))
+                panel_errors = nai_cross_panel_instance_issues(parsed, prompt)
                 appearance_errors: list[str] = []
-                # Reuse instance binding only for this new check. Do not change
-                # existing optional-source diagnostics or non-reference paths.
+                # Unbound references grant no appearance authority. Their
+                # diagnostics are collected by final per-instance processing.
                 reference_instances = parsed["characters"] if appearance_reference_evidence(
                     appearance_changes, semantic_result,
                 ) else ()
@@ -6206,30 +6224,36 @@ class PromptPipeline:
                 summary[f"nai_interaction_{attempt}_validation_errors"] = list(interaction_errors)
                 summary[f"nai_text_{attempt}_validation_errors"] = list(text_errors)
                 summary[f"nai_identity_{attempt}_validation_errors"] = list(identity_errors)
+                summary[f"nai_identity_{attempt}_diagnostics"] = list(identity_errors)
+                summary["nai_identity_advisory"] = True
+                summary[f"nai_auxiliary_{attempt}_diagnostics"] = list(parsed.get("auxiliary_diagnostics", ()))
+                summary[f"nai_panel_{attempt}_diagnostics"] = list(panel_errors)
                 summary[f"nai_appearance_{attempt}_validation_errors"] = appearance_errors
-                return parsed, (*text_errors, *identity_errors, *appearance_errors)
+                summary[f"nai_appearance_{attempt}_diagnostics"] = appearance_errors
+                return parsed, text_errors
 
             nai_plan, issues = validate_plan(plan_raw, "initial")
             if issues:
-                repair_prompt = (plan_prompt + "\nThe previous allocation failed structure/identity/text/appearance ownership review:\n"
+                repair_prompt = (plan_prompt + "\nThe previous allocation failed structure/text ownership review:\n"
                                  + "\n".join(issues) + "\nPrevious JSON:\n" + plan_raw
                                  + "\nRecheck the original request and both participants. Repair the "
                                  "complete JSON once, preserving valid identities, wardrobe and layout. "
-                                 "Return valid JSON with the exact schema keys: composition_analysis "
-                                 "requires nonempty viewpoint, layout and relations strings; each "
-                                 "character requires name, prompt, position_reason and numeric x/y "
+                                 "Return valid JSON with the exact schema keys. Retain composition_analysis "
+                                 "and position_reason explanations when available; their omission is "
+                                 "diagnostic and must not make you invent explanations. Each "
+                                 "character requires name, prompt and numeric x/y "
                                  "in [0,1]. Do not translate or rename keys, close character objects "
                                  "before their remaining fields, or guess coordinates on the host. "
                                  "Use matching action tags for directed pairs; remove invented roles "
                                  "instead of inventing an extra participant. Repair missing/duplicate lettering "
                                  "ids, panel/instance ownership and placement tokens. Literal source spans "
                                  "already belong to immutable registry ids; do not reconstruct text-registry source_text. "
-                                 "This lettering rule does not waive identity evidence: an absent "
-                                 "known identity still requires a top-level identity_review entry "
-                                 "with canonical name, visibility=donor/quoted/offscreen and exact "
-                                 "contextual source_text. When the error reports an omitted clothing "
-                                 "source and it is not independently visible, keep it out of characters "
-                                 "and add its donor review quoting the original borrowing phrase. "
+                                 "Keep identity_review evidence separate from the lettering registry: "
+                                 "use exact contextual source_text for visible/depicted/donor/quoted/offscreen "
+                                 "uses, allowing different uses of the same identity. Review missing "
+                                 "people against the original request; do not add a donor unless independently "
+                                 "visible. Uncertain identity/profile links are advisory and must not be "
+                                 "invented to pass repair. "
                                  "For cross-panel-instance errors, SPLIT that character object into "
                                  "separate panel instances with their own prompts/centres, then update "
                                  "all affected zero-based character_index values. The unique-identity "
@@ -6263,12 +6287,15 @@ class PromptPipeline:
                 if issues:
                     if summary["nai_structure_retry_validation_errors"]:
                         raise ValueError(issues[0])
-                    raise ValueError(("nai_identity_plan_invalid: " if summary["nai_identity_retry_validation_errors"]
-                                      else "nai_appearance_plan_invalid: " if summary["nai_appearance_retry_validation_errors"]
-                                      else "nai_text_plan_invalid: ") + "; ".join(issues))
+                    raise ValueError("nai_text_plan_invalid: " + "; ".join(issues))
             assert nai_plan is not None  # Invalid structure always has issues.
             summary["nai_identity_review"] = nai_plan["validated_identity_review"]
             summary["nai_dropped_identity_reviews"] = nai_plan["dropped_identity_reviews"]
+            summary["nai_auxiliary_diagnostics"] = nai_plan.get("auxiliary_diagnostics", [])
+            summary["nai_recovered_text_placements"] = [
+                row["id"] for row in nai_plan.get("text_regions", [])
+                if row.get("placement_token_recovered")
+            ]
             bound_references = tuple(
                 item for item in local_references
                 if any(_character_outfit_matches(character["name"], item)
@@ -6276,17 +6303,23 @@ class PromptPipeline:
                        for character in nai_plan["characters"])
             )
             outfits = (*target_outfits, *bound_references)
-            for character in nai_plan["characters"]:
+            applied_reference_ids: set[str] = set()
+            for instance_index, character in enumerate(nai_plan["characters"]):
                 repeated = sum(
                     _normalized_character_key(item["name"]) == _normalized_character_key(character["name"])
                     or bool(character.get("anchor_id") and item.get("anchor_id") == character["anchor_id"])
                     for item in nai_plan["characters"]
                 ) > 1
+                binding_diagnostics: list[dict[str, Any]] = []
                 wearer, changes = _nai_instance_evidence(
                     character, outfits, appearance_changes, original_prompt, repeated=repeated,
-                    dropped_sources=summary["nai_dropped_instance_sources"],
+                    dropped_sources=binding_diagnostics,
+                )
+                summary["nai_dropped_instance_sources"].extend(
+                    dict(item, character_index=instance_index) for item in binding_diagnostics
                 )
                 if wearer is not None:
+                    applied_reference_ids.add(wearer.target_anchor_id)
                     # The direct writer selects its final crop after local
                     # profile evidence was assembled. Apply the existing crop
                     # boundary per instance as well as on the seven-field path;
@@ -6373,10 +6406,11 @@ class PromptPipeline:
             } - {_normalized_character_key(tag) for tag in expected}
             reviewed_visible = {_normalized_character_key(item["name"])
                                 for item in nai_plan["validated_identity_review"] if item["visibility"] == "visible"}
-            if (donor_only & actual) - reviewed_visible:
-                raise ValueError("nai_character_plan_visible_outfit_source")
-            if missing:
-                raise ValueError("nai_character_plan_missing_confirmed_identity: " + ", ".join(sorted(missing)))
+            summary["nai_identity_coverage"] = {
+                "missing_confirmed_identities": sorted(missing),
+                "unreviewed_source_instances": sorted((donor_only & actual) - reviewed_visible),
+                "advisory": True,
+            }
             summary["nai_population_correction"] = reconcile_nai_instance_population(nai_plan)
             global_prompt, removed = _strip_unrequested_sexual_trait_text(
                 nai_plan["global_prompt"], allow_futa=allow_futa,
@@ -6409,6 +6443,7 @@ class PromptPipeline:
                 nai_missing_noun_tags=list(missing_nai_noun_tags(nai_plan, noun_tags)),
                 nai_bound_local_profile_references=[
                     item.target_anchor_id for item in bound_references
+                    if item.target_anchor_id in applied_reference_ids
                 ],
                 background_mode=marker, background_mode_source="writer",
                 prompt_llm_accepted_attempt=("retry" if summary["nai_character_plan_attempt_count"] == 2 else "initial"),
@@ -6487,6 +6522,14 @@ class PromptPipeline:
             summary = result.summary
             if raw:
                 final = text_request.finish(result.final_prompt, raw=True)
+            elif not summary.get("nai_r_mode"):
+                # Lettering preserves the ordinary seven-field writer. Only an
+                # explicit -r request has per-instance text-region ownership.
+                try:
+                    text_request.validate(canvas["model"])
+                except ValueError as exc:
+                    return PromptPipelineResult("", {**summary, "skipped_reason": str(exc).split(":")[0], "llm_error": str(exc)})
+                final = text_request.finish(result.final_prompt)
             else:
                 if "nai_text_regions" not in summary:
                     return PromptPipelineResult("", {**summary, "skipped_reason": "nai_text_plan_failed", "llm_error": "nai_text_missing_regions"})
@@ -6605,13 +6648,10 @@ class PromptPipeline:
             )
             return PromptPipelineResult(raw_prompt, summary)
 
-        # Lettering needs instance ownership even without an explicit -r switch.
-        # Reuse the existing second-stage writer; no third semantic call.
+        # Lettering must not silently change the user-selected output format.
         if text_request.texts:
-            summary["nai_text_layout_mode"] = True
-            summary["nai_text_auto_mode"] = not nai_r_mode
-            nai_r_mode = True
-            summary["nai_r_mode"] = True
+            summary["nai_text_layout_mode"] = nai_r_mode
+            summary["nai_text_auto_mode"] = False
 
         prompt_config = preset_config
         if preset_index is not None:
@@ -7712,6 +7752,7 @@ class PromptPipeline:
                 text_request=text_request,
                 vocabulary_context=vocabulary_context,
             )
+        summary["prompt_output_mode"] = "seven_fields"
         llm_prompt = build_llm_prompt(
             prompt,
             search_context=search_context,
@@ -7765,7 +7806,7 @@ class PromptPipeline:
                 "归属和可见性决定是否采用；可以不采用或用自然语言表达，"
                 "没有必须输出的 tag 清单。不要把一人的条件分给另一人。"
             )
-        llm_prompt += text_request.writer_rule()
+        llm_prompt += text_request.base_writer_rule()
         allow_futa = has_positive_futa_request(prompt)
         if self._bool("debug_prompt_enabled", False):
             self.logger.info(
@@ -7897,6 +7938,9 @@ class PromptPipeline:
                 "structured_initial_validation_errors": list(
                     structured_parse.validation_errors
                 ),
+                "structured_appearance_initial_diagnostics": list(
+                    structured_parse.appearance_reference_diagnostics
+                ),
                 "structured_scope_warnings": list(
                     structured_parse.scope_warnings
                 ),
@@ -7975,6 +8019,9 @@ class PromptPipeline:
                 retry_structured_prompt_mode = not retry_parse.validation_errors
                 summary["structured_retry_validation_errors"] = list(
                     retry_parse.validation_errors
+                )
+                summary["structured_appearance_retry_diagnostics"] = list(
+                    retry_parse.appearance_reference_diagnostics
                 )
                 if retry_structured_prompt_mode:
                     structured_parse = retry_parse

@@ -225,8 +225,12 @@ def test_interaction_downgrade_does_not_bypass_required_structure_or_identity(de
     output = "{invalid" if defect == "json" else json.dumps(layout)
     result, calls = run("-r 角色甲站立", {"characters": [semantic_character("角色甲")]}, output,
                         resolver=ConfirmedIdentity(), repair=output)
+    if defect == "identity":
+        assert result.final_prompt and len(calls) == 2
+        assert result.summary["nai_identity_coverage"]["missing_confirmed_identities"] == ["character_a"]
+        return
     assert not result.final_prompt
-    assert len(calls) == 3  # Structure and identity share the same bounded repair.
+    assert len(calls) == 3  # Structure still uses one bounded repair.
     assert result.summary["skipped_reason"] == "nai_character_plan_failed"
     assert "invalid_interaction_pairs" not in result.summary["llm_error"]
 
@@ -692,9 +696,12 @@ def test_repeated_identity_omission_applies_to_quoted_instance_only(source_mode)
     result, calls = run(f"-r {left}，{right}", semantic, json.dumps(output))
     assert len(calls) == 2
     if source_mode != "valid":
-        assert result.final_prompt == ""
-        assert result.summary["llm_error"] == ("nai_character_plan_missing_instance_source"
-                                              if source_mode == "missing" else "nai_character_plan_ungrounded_instance_source")
+        assert result.final_prompt
+        diagnostic = result.summary["nai_dropped_instance_sources"][0]
+        assert diagnostic["reason"] == ("nai_character_plan_missing_instance_source"
+                                         if source_mode == "missing" else "nai_character_plan_ungrounded_instance_source")
+        assert diagnostic["authority_applied"] is False
+        assert "grey eyes" in result.summary["nai_characters"][0]["prompt"]
         return
     assert result.final_prompt, result.summary
     first, second = result.summary["nai_characters"]
@@ -800,10 +807,11 @@ def test_clothing_donor_is_not_a_visible_character_or_target_appearance(donor_vi
     if donor_visible is False:
         output = with_identity_review(output, "donor_character", "donor", "角色甲cosplay来源角色")
     result, calls = run(request, semantic, output, resolver=DonorResolver())
-    assert len(calls) == (3 if donor_visible is True else 2)
+    assert len(calls) == 2
     if donor_visible is True:
-        assert result.final_prompt == ""
+        assert result.final_prompt
         assert result.summary["nai_identity_initial_validation_errors"]
+        assert result.summary["nai_identity_coverage"]["unreviewed_source_instances"]
     else:
         assert result.final_prompt, result.summary
         prompt = result.summary["nai_characters"][0]["prompt"]
@@ -901,8 +909,9 @@ def test_one_wearer_removing_shared_profile_component_does_not_remove_it_from_an
                         resolver=SharedProfileResolver())
     assert len(calls) == 2
     if repeat and invented_source:
-        assert not result.final_prompt
-        assert result.summary["llm_error"] == "nai_character_plan_ungrounded_instance_source"
+        assert result.final_prompt
+        assert result.summary["nai_dropped_instance_sources"][0]["reason"] == "nai_character_plan_ungrounded_instance_source"
+        assert all("masquerade_mask" in row["prompt"] for row in result.summary["nai_characters"])
         return
     assert result.final_prompt, result.summary
     if invented_source:

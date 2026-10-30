@@ -34,15 +34,17 @@ def test_live_native_text(live_pipeline, tmp_path, case, prompt, texts):
     ), encoding='utf-8')
     assert result.final_prompt, result.summary
     visual, payload = split_nai_text_tail(result.final_prompt)
-    assert payload is None  # these examples bind all positive text to visible owners
+    assert payload == (texts[0] if case == 'sign' else None)
     assert 'NAILITERAL' not in result.final_prompt
     if texts:
         writer = next(call for call in calls if 'NAI native lettering contract' in call['prompt'])
         # Exact quoted originals are also protected before visual filtering.
         for index, text in enumerate(texts):
             assert f'NAILITERAL{index:04d}TOKEN' in writer['response'] or text in writer['response']
-        assert len(result.summary['nai_text_regions']) == len(texts)
-        for region in result.summary['nai_text_regions']:
+        if case == 'sign':
+            assert result.summary['nai_r_mode'] is False
+            assert result.summary['prompt_output_mode'] == 'seven_fields'
+        for region in result.summary.get('nai_text_regions', []):
             owner = result.summary['nai_characters'][region['character_index']]
             assert texts[region['id']] in split_nai_text_tail(owner['prompt'])[1]
     if case == 'dialogue':
@@ -72,7 +74,13 @@ def test_live_comic_text_scopes(live_pipeline, tmp_path, explicit_r):
         ensure_ascii=False, indent=2,
     ), encoding='utf-8')
     assert result.final_prompt, result.summary.get('llm_error')
-    assert result.summary['nai_text_auto_mode'] is not explicit_r
+    assert result.summary['nai_text_auto_mode'] is False
+    if not explicit_r:
+        assert result.summary['prompt_output_mode'] == 'seven_fields'
+        assert result.summary['nai_r_mode'] is False
+        assert 'nai_characters' not in result.summary
+        assert split_nai_text_tail(result.final_prompt)[1] == '你好，祥子！\n\n等等！\n\n放学后。\n\n再见！\n\n第二天。'
+        return
     assert split_nai_text_tail(result.final_prompt)[1] == '放学后。\n\n第二天。'
     regions = result.summary['nai_text_regions']
     assert len(regions) == 5

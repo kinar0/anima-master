@@ -419,28 +419,22 @@ def test_exchange_reaches_writer_and_final_prompt_without_spurious_planner_repai
         assert "blue hair" in result.final_prompt and "pink hair" in result.final_prompt
 
 
-@pytest.mark.parametrize("repair_succeeds", [True, False])
-def test_known_source_fact_missing_in_own_field_uses_only_existing_writer_repair(repair_succeeds):
+def test_known_source_fact_coverage_is_diagnostic_on_seven_field_path():
     change = dict(dimension="hair_style", operation="replace", source_text="采用角色乙的发型", reference_character="角色乙")
     # A global tag alone does not specify who wears the known source shape.
     writer = ("{Count: 1girl}{Characters: character_a}{Copyright:}"
               "{Identity: character_a has pink hair in buns and grey eyes}"
               "{Details: character_a wears a black choker}"
               "{Tags: two_side_up, headshot, white background}{Nltags:}")
-    repair = writer.replace("in buns", "in two side up") if repair_succeeds else writer
     result, calls = run("角色甲大头照，采用角色乙的发型", dict(characters=[semantic_character("角色甲", changes=[change])]),
-                        writer, resolver=ReferenceResolver(), repair=repair)
-    assert len(calls) == 3
-    assert any("OWN" in issue for issue in result.summary["structured_initial_validation_errors"])
-    assert bool(result.final_prompt) == repair_succeeds
-    if repair_succeeds:
-        assert result.summary["prompt_llm_accepted_attempt"] == "retry"
-        assert "two side up" in result.final_prompt
-    else:
-        assert result.summary["structured_retry_validation_errors"]
+                        writer, resolver=ReferenceResolver())
+    assert len(calls) == 2 and result.final_prompt
+    assert result.summary["structured_initial_validation_errors"] == []
+    assert any("OWN" in issue for issue in result.summary["structured_appearance_initial_diagnostics"])
+    assert result.summary["prompt_llm_accepted_attempt"] == "initial"
 
 
-def test_nai_known_source_fact_repair_is_instance_scoped():
+def test_nai_known_source_fact_diagnostics_are_instance_scoped():
     change = dict(dimension="hair_style", operation="replace", source_text="左格角色甲采用角色乙的发型", reference_character="角色乙")
     original = "-r 左格角色甲采用角色乙的发型。右格角色甲维持原样。"
     data = dict(
@@ -456,7 +450,8 @@ def test_nai_known_source_fact_repair_is_instance_scoped():
     data["characters"][0]["prompt"] = data["characters"][0]["prompt"].replace("buns", "two_side_up")
     result, calls = run(original, dict(characters=[semantic_character("角色甲", changes=[change])]),
                         initial, resolver=ReferenceResolver(), repair=json.dumps(data, ensure_ascii=False))
-    assert len(calls) == 3 and result.final_prompt, result.summary
-    assert result.summary["nai_appearance_initial_validation_errors"]
-    assert not result.summary["nai_appearance_retry_validation_errors"]
+    assert len(calls) == 2 and result.final_prompt, result.summary
+    assert result.summary["nai_appearance_initial_diagnostics"]
+    assert "nai_appearance_retry_diagnostics" not in result.summary
+    assert result.summary["nai_character_plan_accepted_attempt"] == "initial"
     assert "straight_hair" in result.summary["nai_characters"][1]["prompt"]

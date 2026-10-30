@@ -47,7 +47,7 @@ def test_repeated_visible_review_rows_merge_without_merging_panel_instances():
         name="character_a", visibility="visible", source_text=[first, second])]
 
 
-def test_collapsed_panel_evidence_uses_existing_single_repair_budget():
+def test_broad_panel_evidence_is_diagnostic_and_does_not_rewrite_instances():
     first, second = "第一格：角色甲坐下", "第二格：小甲挥手"
     reviews = [("character_a", "visible", first), ("character_a", "visible", second)]
     initial = reviewed([("character_a", "girl, sitting, waving", .5)], reviews, [[first, second]])
@@ -57,12 +57,12 @@ def test_collapsed_panel_evidence_uses_existing_single_repair_budget():
                         {"characters": [semantic_character("角色甲")]}, initial,
                         resolver=Aliases(), repair=repair)
     assert result.final_prompt, result.summary
-    assert len(calls) == 3
+    assert len(calls) == 2
     assert any("nai_character_cross_panel_instance" in issue
-               for issue in result.summary["nai_identity_initial_validation_errors"])
-    assert result.summary["nai_identity_retry_validation_errors"] == []
-    assert len(result.summary["nai_characters"]) == 2
-    assert "Split each visible appearance" in calls[-1]["prompt"]
+               for issue in result.summary["nai_panel_initial_diagnostics"])
+    assert result.summary["nai_structure_initial_validation_errors"] == []
+    assert len(result.summary["nai_characters"]) == 1
+    assert result.summary["nai_characters"][0]["x"] == .5
 
 
 def test_duplicate_context_in_single_scene_does_not_invent_another_person():
@@ -79,15 +79,20 @@ def test_duplicate_context_in_single_scene_does_not_invent_another_person():
     ("offscreen", "第二格：小甲挥手", "conflicting visibility"),
     ("donor", "第二格：小甲根本不存在的动作", "exact contextual evidence"),
 ])
-def test_duplicate_reviews_do_not_relax_visibility_or_grounding(second_role, second_context, error):
+def test_contextual_reviews_do_not_make_one_global_visibility(second_role, second_context, error):
     first, second = "第一格：角色甲坐下", "第二格：小甲挥手"
     output = reviewed([("character_a", "girl, sitting", .25), ("character_a", "girl, waving", .75)],
                       [("character_a", "visible", first), ("character_a", second_role, second_context)],
                       [first, second])
     result, calls = run(f"-r 两格漫画。{first}。{second}。", {"characters": [semantic_character("角色甲")]},
                         output, resolver=Aliases(), repair=output)
-    assert not result.final_prompt and len(calls) == 3
-    assert error in result.summary["llm_error"]
+    assert result.final_prompt and len(calls) == 2
+    if second_role == "donor":
+        assert any(error in issue for issue in result.summary["nai_identity_initial_diagnostics"])
+        assert len(result.summary["nai_identity_review"]) == 1
+    else:
+        assert len(result.summary["nai_identity_review"]) == 2
+        assert not result.summary["nai_identity_initial_diagnostics"]
 
 
 def test_invalid_optional_visible_review_does_not_veto_known_returned_instances():
@@ -109,14 +114,16 @@ def test_invalid_optional_visible_review_does_not_veto_known_returned_instances(
     assert result.summary["nai_dropped_identity_reviews"][0]["reason"] == "invalid_optional_visible_review"
 
 
-def test_ungrounded_required_visible_review_cannot_promote_a_clothing_donor():
+def test_ungrounded_review_is_discarded_without_vetoing_returned_instances():
     request = "-r 角色甲穿角色乙的衣服，角色乙站在旁边。"
     semantic = {"characters": [dict(semantic_character("角色甲", "角色乙的衣服"), clothing_source="角色乙")]}
     output = reviewed([("character_a", "girl, standing", .25), ("character_b", "girl, standing", .75)],
                       [("character_b", "visible", "角色乙出现在不存在的原文")])
     result, calls = run(request, semantic, output, resolver=Aliases(), repair=output)
-    assert not result.final_prompt and len(calls) == 3
-    assert "exact contextual evidence" in result.summary["llm_error"]
+    assert result.final_prompt and len(calls) == 2
+    assert any("exact contextual evidence" in issue
+               for issue in result.summary["nai_identity_initial_diagnostics"])
+    assert result.summary["nai_identity_review"] == []
 
 
 @pytest.mark.parametrize("headings", [
@@ -155,7 +162,7 @@ def test_population_uses_instances_and_keeps_panel_counts(genders, initial, expe
     assert reconcile_nai_instance_population(data) is None
 
 
-def test_exact_failed_comic_response_repairs_to_seven_independent_instances():
+def test_recorded_seven_instance_response_reaches_workflow_without_semantic_repair():
     root = Path(__file__).resolve().parents[1]
     evidence = json.loads((root / "diagnostics/nai-comic-identity-review/original-failure.json").read_text(encoding="utf-8-sig"))
     summary = evidence["summary"]
@@ -172,14 +179,12 @@ def test_exact_failed_comic_response_repairs_to_seven_independent_instances():
             )
 
     result, calls = run(evidence["original_prompt"], json.loads(summary["semantic_plan_raw"]),
-                        summary["nai_character_plan_initial_raw"], {"debug_prompt_enabled": True},
-                        resolver=RecordedProfiles(), repair=summary["nai_character_plan_retry_raw"])
+                        summary["nai_character_plan_retry_raw"], {"debug_prompt_enabled": True},
+                        resolver=RecordedProfiles())
     assert result.final_prompt, result.summary
-    assert len(calls) == 3
-    assert result.summary["nai_character_plan_accepted_attempt"] == "retry"
-    assert any("nai_character_cross_panel_instance" in error
-               for error in result.summary["nai_identity_initial_validation_errors"])
-    assert result.summary["nai_identity_retry_validation_errors"] == []
+    assert len(calls) == 2
+    assert result.summary["nai_character_plan_accepted_attempt"] == "initial"
+    assert result.summary["nai_structure_initial_validation_errors"] == []
     characters = result.summary["nai_characters"]
     assert len(characters) == 7
     assert [row["name"] for row in characters].count("togawa_sakiko") == 4

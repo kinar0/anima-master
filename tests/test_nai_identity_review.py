@@ -27,7 +27,7 @@ THREE = [TWO[0], (VARIANT, "girl, brown_hair, sitting, 变体甲坐在沙发上�
 
 
 @pytest.mark.parametrize("source_misclassified", [False, True])
-def test_omitted_identity_repairs_once_then_binds_its_own_profile(source_misclassified):
+def test_omitted_identity_is_diagnosed_without_rewriting_layout(source_misclassified):
     first = semantic_character("角色甲", "变体甲衣服" if source_misclassified else None)
     if source_misclassified:
         first["clothing_source"] = "变体甲"
@@ -37,13 +37,11 @@ def test_omitted_identity_repairs_once_then_binds_its_own_profile(source_misclas
         repaired = with_identity_review(repaired, VARIANT, "visible", "角色甲和变体甲衣服略显凌乱地坐在沙发上")
     result, calls = run(REQUEST, semantic, plan(TWO), resolver=Profiles(), repair=repaired)
     assert result.final_prompt, result.summary
-    assert len(calls) == 3
-    assert result.summary["nai_identity_initial_validation_errors"]
-    assert result.summary["nai_identity_retry_validation_errors"] == []
+    assert len(calls) == 2
+    assert result.summary["nai_identity_initial_diagnostics"]
     rows = result.summary["nai_characters"]
-    assert len(rows) == 3 and rows[1]["name"] == VARIANT
-    assert "blue_hair" in rows[1]["prompt"] and "brown_hair" not in rows[1]["prompt"]
-    assert "horns" not in rows[1]["prompt"]  # Unexpressed traits remain omitted.
+    assert [row["name"] for row in rows] == [row[0] for row in TWO]
+    assert result.summary["nai_bound_local_profile_references"] == []
     assert result.summary["nai_anchor_roles"]
 
 
@@ -62,15 +60,15 @@ def test_known_alias_in_returned_box_canonicalizes_without_extra_call():
 @pytest.mark.parametrize("review", [None, ("offscreen", "变体甲"),
                                    ("offscreen", "变体甲在画外"),
                                    ("visible", "角色甲和变体甲衣服略显凌乱地坐在沙发上")])
-def test_missing_or_ungrounded_or_inconsistent_review_cannot_silently_succeed(review):
+def test_missing_or_ungrounded_review_is_advisory_without_profile_permission(review):
     output = plan(TWO)
     if review:
         output = with_identity_review(output, VARIANT, *review)
     result, calls = run(REQUEST, {"characters": [semantic_character("角色甲"), semantic_character("角色乙")]},
                         output, resolver=Profiles(), repair=output)
-    assert not result.final_prompt
-    assert len(calls) == 3
-    assert "nai_identity_plan_invalid" in result.summary["llm_error"]
+    assert result.final_prompt and len(calls) == 2
+    assert result.summary["nai_identity_initial_diagnostics"]
+    assert result.summary["nai_bound_local_profile_references"] == []
 
 
 @pytest.mark.parametrize("suffix,visibility", [
@@ -97,18 +95,20 @@ def test_shared_scene_quote_does_not_silently_prove_donor_exclusion():
     result, calls = run(REQUEST, {"characters": [first, semantic_character("角色乙")]},
                         initial, resolver=Profiles(), repair=repaired)
     assert result.final_prompt, result.summary
-    assert len(calls) == 3 and len(result.summary["nai_characters"]) == 3
-    assert "No direct wearer-to-source relationship" in calls[2]["prompt"]
+    assert len(calls) == 2 and len(result.summary["nai_characters"]) == 2
+    assert any("No direct wearer-to-source relationship" in issue
+               for issue in result.summary["nai_identity_initial_diagnostics"])
 
 
-def test_unfamiliar_borrowing_is_rechecked_without_host_grammar_becoming_a_veto():
+def test_unfamiliar_borrowing_is_diagnosed_without_host_grammar_becoming_a_veto():
     phrase = "角色甲的装束沿用变体甲的设计，变体甲仅供衣装参考"
     request = "-r " + phrase + "，角色乙站在旁边"
     initial = with_identity_review(plan(TWO), VARIANT, "donor", phrase)
     result, calls = run(request, {"characters": [semantic_character("角色甲"), semantic_character("角色乙")]},
                         initial, resolver=Profiles(), repair=initial)
     assert result.final_prompt, result.summary
-    assert len(calls) == 3 and len(result.summary["nai_characters"]) == 2
+    assert len(calls) == 2 and len(result.summary["nai_characters"]) == 2
+    assert result.summary["nai_identity_initial_diagnostics"]
     assert result.summary["nai_identity_review"][0]["visibility"] == "donor"
 
 
@@ -123,7 +123,9 @@ def test_discontinuous_donor_evidence_preserves_only_independently_exact_excerpt
     result, calls = run(request, {"characters": [semantic_character("角色甲"), semantic_character("角色乙")]},
                         output, resolver=Profiles(), repair=output)
     if form == "invalid_fragment":
-        assert not result.final_prompt and len(calls) == 3
+        assert result.final_prompt and len(calls) == 2
+        assert result.summary["nai_identity_review"] == []
+        assert result.summary["nai_dropped_identity_reviews"]
     else:
         assert result.final_prompt, result.summary
         assert len(calls) == 2

@@ -219,6 +219,10 @@ def build_nai_character_plan_prompt(
         '"source_text":"exact request clause or clause array, or empty",'
         '"prompt":"girl / boy / other, identity, English visible-detail tags, complete instance prose in the user language",'
         '"interaction_tags":[],"position_reason":"...","x":0.5,"y":0.5}]}\n'
+        "Still perform the full composition and position review and provide its "
+        "analysis/reasons when available. These explanatory fields are diagnostic "
+        "metadata; do not invent missing explanations merely to pass validation. "
+        "The actual global/instance prompts and numeric positions carry the image.\n"
         "Two complementary language layers inside the existing prompt strings:\n"
         "Both global_prompt and every instance prompt MUST contain English visual "
         "tags AND coherent descriptive sentences in the user's language. The user's "
@@ -254,15 +258,21 @@ def build_nai_character_plan_prompt(
         "visible people from viewer, quoted names or off-screen clothing sources. "
         "Use the same confirmed canonical spelling in name and prompt; anonymous "
         "people use a short identity, not an invented canonical tag. "
-        "Different local wardrobe plans for one identity require the matching "
-        "anchor_id; never choose by array order. For repeated identities with "
+        "To apply different local wardrobe plans for one identity, supply the matching "
+        "anchor_id; never choose by array order. An uncertain link stays empty and "
+        "does not prevent a valid instance; the host then abstains from applying "
+        "ambiguous profile data. For repeated identities with "
         "locally recorded clothing edits or appearance changes, source_text must "
         "quote the exact applicable request clause, or an array of exact clauses "
         "for shared and local requirements. Otherwise it may be empty unless used "
         "to identify the instance's panel as above. Quote in "
         "the original language, without translation, paraphrase or joining "
         "non-contiguous text. User-specified instance differences override "
-        "identity-level baselines.\n"
+        "identity-level baselines. Distinguish the actual person from a photo, poster "
+        "or pattern depicting that person; the same identity may occur in both. "
+        "Describe each visible use and its medium/position, without turning a mere "
+        "reference into an extra person. Separate object boxes use a descriptive "
+        "name and need no canonical person or local anchor.\n"
         "Scope and population:\n"
         "global_prompt contains total population, confirmed copyright, shared "
         "scene/environment objects, whole-image camera/framing, requested lighting, "
@@ -616,11 +626,14 @@ def parse_nai_character_plan(
     global_prompt = data.get("global_prompt")
     characters = data.get("characters")
     analysis = data.get("composition_analysis")
-    if not isinstance(analysis, dict) or any(
+    auxiliary_diagnostics = []
+    if not isinstance(analysis, dict):
+        analysis = {}
+    missing_analysis = [key for key in ("viewpoint", "layout", "relations") if
         not isinstance(analysis.get(key), str) or not analysis[key].strip()
-        for key in ("viewpoint", "layout", "relations")
-    ):
-        raise ValueError("nai_character_plan_missing_composition_analysis")
+    ]
+    if missing_analysis:
+        auxiliary_diagnostics.append("missing_composition_analysis: " + ", ".join(missing_analysis))
     if not isinstance(global_prompt, str) or not global_prompt.strip():
         raise ValueError("nai_character_plan_missing_global_prompt")
     global_prompt = text_request.protect(global_prompt)
@@ -681,16 +694,18 @@ def parse_nai_character_plan(
             character_prompt += ", " + ", ".join(interaction_tags)
         position_reason = item.get("position_reason")
         if not isinstance(position_reason, str) or not position_reason.strip():
-            raise ValueError("nai_character_plan_missing_position_reason")
+            auxiliary_diagnostics.append(f"missing_position_reason: characters[{len(cleaned)}]")
+            position_reason = ""
         evidence = {}
         for field in ("anchor_id", "source_text"):
             value = item.get(field, "")
             if field == "source_text" and isinstance(value, list):
                 if not 1 <= len(value) <= 12 or any(not isinstance(clause, str) or not clause.strip() for clause in value):
-                    raise ValueError("nai_character_plan_invalid_instance_evidence")
+                    evidence["invalid_instance_evidence"] = True
+                    continue
                 evidence[field] = [clause.strip() for clause in value]
             elif not isinstance(value, str):
-                raise ValueError("nai_character_plan_invalid_instance_evidence")
+                evidence["invalid_instance_evidence"] = True
             elif value.strip():
                 evidence[field] = value.strip()
         cleaned.append({
@@ -722,8 +737,10 @@ def parse_nai_character_plan(
     result = {
         "identity_review": data.get("identity_review", []),
         "composition_analysis": {
-            key: analysis[key].strip() for key in ("viewpoint", "layout", "relations")
+            key: analysis[key].strip() if isinstance(analysis.get(key), str) else ""
+            for key in ("viewpoint", "layout", "relations")
         },
+        "auxiliary_diagnostics": auxiliary_diagnostics,
         "global_prompt": global_clean,
         "characters": cleaned,
         "dropped_interaction_tags": dropped_interaction_tags,

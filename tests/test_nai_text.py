@@ -94,8 +94,8 @@ def _with_regions(writer, source, assignments):
     return json.dumps(value, ensure_ascii=False)
 
 
-@pytest.mark.parametrize('regional', [False, True])
-def test_real_pipeline_preserves_text_after_all_visual_filters(regional):
+def test_regional_pipeline_preserves_text_after_all_visual_filters():
+    regional = True
     request = '角色甲举牌，牌子写着“Hello,  (x:2), C#”；角色乙说：“你好！”'
     semantic = {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]}
     writer = plan([
@@ -121,7 +121,7 @@ def test_real_pipeline_preserves_text_after_all_visual_filters(regional):
     assert split_nai_text_tail(rows[0]['prompt'])[1] == 'Hello,  (x:2), C#'
     assert split_nai_text_tail(rows[1]['prompt'])[1] == '你好！'
     assert 'Hello' not in rows[1]['prompt']
-    assert result.summary['nai_text_auto_mode'] is (not regional)
+    assert result.summary['nai_text_auto_mode'] is False
 
 
 def test_raw_and_disabled_modes_preserve_native_multiline_tail():
@@ -147,13 +147,16 @@ def test_text_from_reference_context_does_not_become_requested_lettering():
 
 def test_explicit_tail_keeps_augmented_reference_visual_context():
     original = '角色甲举着牌子 Text: 你好'
-    writer = _with_regions(plan([('character_a', 'girl, pink hair, holding sign', .5)], '1girl, simple background'),
-                           original, [(0, 'surface', 0, '', '牌子上写着NAILITERAL0000TOKEN。')])
+    writer = ('{Count: 1girl}{Characters: character_a}{Copyright: }'
+              '{Identity: character_a has pink hair}{Details: character_a holds a sign}'
+              '{Tags: white background}{Nltags: The sign displays NAILITERAL0000TOKEN.}')
     result, calls = run(original + '\n参考图服装：white shirt',
                         {'characters': [semantic_character('角色甲')]},
                         writer,
                         _nai_config(), original_prompt=original)
-    assert split_nai_text_tail(result.summary['nai_characters'][0]['prompt'])[1] == '你好'
+    assert split_nai_text_tail(result.final_prompt)[1] == '你好'
+    assert not result.summary['nai_r_mode']
+    assert 'nai_characters' not in result.summary
     assert '参考图服装：white shirt' in calls[-1]['prompt']
 
 
@@ -183,8 +186,8 @@ def _comic_fixture():
     return source, writer
 
 
-@pytest.mark.parametrize('regional', [False, True])
-def test_comic_routes_by_panel_instance_and_keeps_narration_position(regional):
+def test_comic_routes_by_panel_instance_and_keeps_narration_position():
+    regional = True
     source, writer = _comic_fixture()
     result, calls = run(('-r ' if regional else '') + source,
                         {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
@@ -204,6 +207,34 @@ def test_comic_routes_by_panel_instance_and_keeps_narration_position(regional):
         assert converter['inputs']['comfyui_prompt'] == row['prompt']
 
 
+def test_region_recovers_missing_placement_token_from_its_explicit_id():
+    source, writer = _comic_fixture()
+    _, request = extract_nai_text_request(source)
+    data = json.loads(writer)
+    placement = '右下B格角色甲头顶的气泡。'
+    data['text_regions'][3]['placement'] = placement
+    regions, errors = request.validate_regions(
+        data['text_regions'], data['characters'], data['global_prompt'],
+    )
+    assert errors == ()
+    assert regions[3]['placement'] == placement + ' NAILITERAL0003TOKEN'
+    assert regions[3]['placement_token_recovered'] is True
+    request.finish_regions(data['global_prompt'], data['characters'], regions)
+    assert split_nai_text_tail(data['characters'][2]['prompt'])[1] == '再见！'
+
+
+def test_region_cannot_recover_a_placement_containing_another_occurrence_token():
+    source, writer = _comic_fixture()
+    _, request = extract_nai_text_request(source)
+    data = json.loads(writer)
+    data['text_regions'][3]['placement'] = '右下B格的气泡写NAILITERAL0000TOKEN。'
+    regions, errors = request.validate_regions(
+        data['text_regions'], data['characters'], data['global_prompt'],
+    )
+    assert 'nai_text_placement_requires_own_token: 3' in errors
+    assert not regions[3].get('placement_token_recovered')
+
+
 @pytest.mark.parametrize('repair_text', [False, True])
 def test_direction_downgrade_does_not_consume_or_weaken_text_repair(repair_text):
     source, writer = _comic_fixture()
@@ -213,7 +244,7 @@ def test_direction_downgrade_does_not_consume_or_weaken_text_repair(repair_text)
     if repair_text:
         data['text_regions'][3]['character_index'] = 0  # wrong panel instance
     initial = json.dumps(data, ensure_ascii=False)
-    result, calls = run(source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
+    result, calls = run('-r ' + source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
                         initial, _nai_config(), repair=fixed if repair_text else None)
     assert result.final_prompt, result.summary
     assert len(calls) == (3 if repair_text else 2)
@@ -242,7 +273,7 @@ def test_invalid_comic_allocation_repairs_once_then_stops(defect):
     if defect == 'ignore_speaker': data['text_regions'][0].update(kind='ignore', character_index=None, placement='只是引用')
     data['characters'][2]['interaction_tags'] = ['source#talking']
     broken = json.dumps(data, ensure_ascii=False)
-    result, calls = run(source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
+    result, calls = run('-r ' + source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
                         broken, _nai_config(), repair=broken)
     assert not result.final_prompt
     assert len(calls) == 3
@@ -252,6 +283,7 @@ def test_invalid_comic_allocation_repairs_once_then_stops(defect):
 
 def test_model_cannot_replace_the_immutable_source_span():
     source, writer = _comic_fixture()
+    source = '-r ' + source
     data = json.loads(writer)
     data['text_regions'][0]['source_text'] = ['未在原文中的台词与分格']
     result, _ = run(source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
@@ -268,7 +300,7 @@ def test_stray_literal_copies_are_projected_using_the_validated_map():
     data = json.loads(writer)
     data['global_prompt'] += '，角色乙说NAILITERAL0001TOKEN。'
     data['characters'][2]['prompt'] += '，右下B格背景中保留一棵树，并说“NAILITERAL0001TOKEN”。'
-    result, calls = run(source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
+    result, calls = run('-r ' + source, {'characters': [semantic_character('角色甲'), semantic_character('角色乙')]},
                         json.dumps(data, ensure_ascii=False), _nai_config())
     assert result.final_prompt, result.summary
     assert len(calls) == 2
@@ -288,7 +320,7 @@ def test_identical_lines_keep_distinct_occurrence_ids():
         (0, 'speech', 0, '左上A格', '左上A格的气泡写NAILITERAL0000TOKEN。'),
         (1, 'speech', 1, '右下B格', '右下B格的气泡写NAILITERAL0001TOKEN。'),
     ])
-    result, _ = run(source, {'characters': [semantic_character('角色甲')]}, writer, _nai_config())
+    result, _ = run('-r ' + source, {'characters': [semantic_character('角色甲')]}, writer, _nai_config())
     assert result.final_prompt, result.summary
     assert [row['id'] for row in result.summary['nai_text_regions']] == [0, 1]
     assert [split_nai_text_tail(row['prompt'])[1] for row in result.summary['nai_characters']] == ['好。', '好。']
@@ -298,7 +330,7 @@ def test_no_humans_caption_does_not_invent_a_narrator_character():
     source = '无人风景画，右上角标题：“开幕”'
     writer = _with_regions(plan([], 'no humans, landscape, 无人的风景，标题位于右上角。'), source,
                            [(0, 'narration', None, '', '右上角标题框写NAILITERAL0000TOKEN。')])
-    result, _ = run(source, {'characters': []}, writer, _nai_config())
+    result, _ = run('-r ' + source, {'characters': []}, writer, _nai_config())
     assert result.final_prompt, result.summary
     assert result.summary['nai_characters'] == []
     assert split_nai_text_tail(result.final_prompt)[1] == '开幕'
@@ -331,3 +363,34 @@ def test_model_limit_applies_to_all_tails_combined(tmp_path):
     with pytest.raises(SystemExit, match='nai_text_too_long'):
         custom_t2i_workflow({'custom_workflow_path': str(path)}, '2girls', '', 1024, 1024, 28, 6, 1,
                             nai_characters=rows)
+
+
+@pytest.mark.parametrize('kind', ['dialogue', 'sign', 'plain'])
+def test_without_r_keeps_seven_fields_with_or_without_lettering(kind):
+    request = {'dialogue': '角色甲说：“你好，C#！”',
+               'sign': '角色甲举牌，牌子写着“你好，C#！”',
+               'plain': '角色甲站立'}[kind]
+    prose = ('The sign displays NAILITERAL0000TOKEN.' if kind == 'sign' else
+             'character_a says NAILITERAL0000TOKEN in a speech bubble.' if kind == 'dialogue' else '')
+    writer = ('{Count: 1girl}{Characters: character_a}{Copyright: }'
+              '{Identity: character_a has pink hair}{Details: character_a stands}'
+              '{Tags: simple background, white background}{Nltags: ' + prose + '}')
+    result, calls = run(request, {'characters': [semantic_character('角色甲')]}, writer, _nai_config())
+    assert result.final_prompt, result.summary
+    assert len(calls) == 2
+    assert result.summary['nai_r_mode'] is False
+    assert result.summary['prompt_output_mode'] == 'seven_fields'
+    assert 'nai_characters' not in result.summary and 'nai_text_regions' not in result.summary
+    assert result.summary['prompt_llm_initial_content'] == writer
+    assert 'Design a complete, coherent NAI image' not in calls[1]['prompt']
+    visual, payload = split_nai_text_tail(result.final_prompt)
+    assert payload == (None if kind == 'plain' else '你好，C#！')
+    assert 'NAILITERAL' not in result.final_prompt
+    if kind != 'plain':
+        assert 'ordinary seven-field output' in calls[1]['prompt']
+        assert 'no text' not in visual
+        assert ('sign' if kind == 'sign' else 'speech bubble') in visual
+    graph = custom_t2i_workflow({'custom_workflow_path': 'nai_api.json'}, result.final_prompt,
+                              'text, lowres', 1024, 1024, 28, 6, 1)
+    assert 'characterPrompts' not in graph['1']['inputs']
+    assert graph['3']['inputs']['text'] == result.final_prompt
