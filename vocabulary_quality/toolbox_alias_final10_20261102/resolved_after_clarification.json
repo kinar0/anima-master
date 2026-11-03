@@ -1,0 +1,90 @@
+{
+  "state": "resolved",
+  "reason": "用户指出这些是旧词库翻译问题，并非英文词汇本身生僻；撤销把8项当作未完成翻译的处理。",
+  "resolved": [
+    {
+      "tag": "sidelocks",
+      "old_expression": "边落",
+      "accepted_chinese": [
+        "鬓发",
+        "耳前侧发"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "covered_nipples",
+      "old_expression": "浮乳",
+      "accepted_chinese": [
+        "隔衣凸点",
+        "衣物下乳头轮廓"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "testicles",
+      "old_expression": "里玉",
+      "accepted_chinese": [
+        "睾丸",
+        "蛋蛋"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "head_wings",
+      "old_expression": "头羽",
+      "accepted_chinese": [
+        "头部翅膀",
+        "头翼"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "dragon_girl",
+      "old_expression": "辰娘",
+      "accepted_chinese": [
+        "龙娘",
+        "龙族少女"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "bulge",
+      "old_expression": "莫科里",
+      "accepted_chinese": [
+        "裆部凸起",
+        "裤裆隆起"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "one-hour_drawing_challenge",
+      "old_expression": "万德罗",
+      "accepted_chinese": [
+        "一小时绘画挑战",
+        "一小时作画挑战"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    },
+    {
+      "tag": "heart_hands",
+      "old_expression": "心气功砲",
+      "accepted_chinese": [
+        "双手比心",
+        "比心手势"
+      ],
+      "action": "resolved_keep_correct_translation",
+      "reason": "英文标签含义明确，现有词库已存准确中文。旧含混译法/音译不回填；无需为了旧写法词源而将目标翻译持续挂起。"
+    }
+  ],
+  "vocabulary_changed": false,
+  "overlay_sha256": "05f805c62f4df03e0cd4c4aeaabe463ae224734d943d639e2992dd255c9392b4",
+  "deferred_count": 0,
+  "work_still_stopped": true
+}

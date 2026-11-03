@@ -1,0 +1,9249 @@
+{
+  "state": "applied",
+  "directory": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb",
+  "base_revision": "108b8b2715740c03e0c78ad2f77b5a40aedf9660e6a5ebab3c7d07cb75d6d2fd",
+  "catalog_total": 36893,
+  "changes": [
+    {
+      "tag": "white_wings",
+      "before": [
+        "白色翅膀",
+        "白翼"
+      ],
+      "after": [
+        "白色翅膀",
+        "白翼",
+        "白色翼"
+      ],
+      "definition": "白色的翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "blue_bikini",
+      "before": [
+        "蓝色比基尼"
+      ],
+      "after": [
+        "蓝色比基尼",
+        "蓝比基尼"
+      ],
+      "definition": "蓝色比基尼",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "black_horns",
+      "before": [
+        "黑色角",
+        "黑角"
+      ],
+      "after": [
+        "黑色犄角",
+        "黑犄角"
+      ],
+      "definition": "黑色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "black_sleeves",
+      "before": [
+        "黑色袖子",
+        "黑袖"
+      ],
+      "after": [
+        "黑色袖子",
+        "黑袖子"
+      ],
+      "definition": "黑色袖子，需分离式或与主体服装颜色不同",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "green_dress",
+      "before": [
+        "绿色连衣裙",
+        "绿裙"
+      ],
+      "after": [
+        "绿色连衣裙",
+        "绿连衣裙"
+      ],
+      "definition": "主要为绿色的连衣裙",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "blue_pants",
+      "before": [
+        "蓝色裤子",
+        "蓝裤"
+      ],
+      "after": [
+        "蓝色长裤",
+        "蓝长裤"
+      ],
+      "definition": "任何款式的蓝色裤子",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "purple_skirt",
+      "before": [
+        "紫色裙子",
+        "紫裙"
+      ],
+      "after": [
+        "紫色半身裙",
+        "紫色半裙"
+      ],
+      "definition": "紫色裙子，从深靛蓝到亮紫罗兰",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "green_shirt",
+      "before": [
+        "绿色衬衫",
+        "绿衬衫"
+      ],
+      "after": [
+        "绿色上衣",
+        "绿上衣"
+      ],
+      "definition": "绿色衬衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "purple_shirt",
+      "before": [
+        "紫色衬衫",
+        "紫衬衫"
+      ],
+      "after": [
+        "紫色上衣",
+        "紫上衣"
+      ],
+      "definition": "紫色衬衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "white_outline",
+      "before": [
+        "白色描边",
+        "白边",
+        "白色轮廓",
+        "白縁"
+      ],
+      "after": [
+        "白色轮廓线",
+        "白轮廓线"
+      ],
+      "definition": "人物、物体或文字带白色轮廓线以凸显于背景",
+      "categories": [
+        "画面构成/画法与表现"
+      ]
+    },
+    {
+      "tag": "purple_flower",
+      "before": [
+        "紫色花朵",
+        "紫花"
+      ],
+      "after": [
+        "紫色花朵",
+        "紫色花"
+      ],
+      "definition": "紫色的花，真实或虚构皆可",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "yellow_flower",
+      "before": [
+        "黄色花朵",
+        "黄花"
+      ],
+      "after": [
+        "黄色花朵",
+        "黄色花"
+      ],
+      "definition": "黄色的花，真实或虚构皆可",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "blue_bowtie",
+      "before": [
+        "蓝色蝴蝶结领带",
+        "蓝色领结",
+        "蓝色蝶形领结"
+      ],
+      "after": [
+        "蓝色领结",
+        "蓝领结"
+      ],
+      "definition": "蓝色的蝴蝶结领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "black_bodysuit",
+      "before": [
+        "黑色紧身衣"
+      ],
+      "after": [
+        "黑色紧身连体衣",
+        "黑紧身连体衣"
+      ],
+      "definition": "黑色紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "brown_skirt",
+      "before": [
+        "棕色裙子",
+        "棕裙",
+        "茶色裙"
+      ],
+      "after": [
+        "棕色半身裙",
+        "棕色半裙"
+      ],
+      "definition": "棕色裙子或短裙",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "yellow_ribbon",
+      "before": [
+        "黄色缎带",
+        "黄丝带"
+      ],
+      "after": [
+        "黄色丝带",
+        "黄丝带"
+      ],
+      "definition": "黄色丝带",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "white_bra",
+      "before": [
+        "白色胸罩",
+        "白色内衣",
+        "白胸罩",
+        "白下着"
+      ],
+      "after": [
+        "白色文胸",
+        "白色胸罩"
+      ],
+      "definition": "白色的胸罩",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "pink_lips",
+      "before": [
+        "粉色嘴唇",
+        "粉唇",
+        "粉色口红",
+        "粉嘴唇",
+        "口粉"
+      ],
+      "after": [
+        "粉色嘴唇",
+        "粉红色嘴唇"
+      ],
+      "definition": "粉色嘴唇，常因涂粉色唇彩",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "white_leotard",
+      "before": [
+        "白色连体衣",
+        "白色紧身衣",
+        "白色莱卡衣"
+      ],
+      "after": [
+        "白色体操服",
+        "白体操服"
+      ],
+      "definition": "白色紧身连体衣（体操服式）",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "red_rose",
+      "before": [
+        "红玫瑰",
+        "红色玫瑰",
+        "赤蔷薇"
+      ],
+      "after": [
+        "红色玫瑰",
+        "红色玫瑰花"
+      ],
+      "definition": "红玫瑰，常象征爱情与浪漫",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "brown_hat",
+      "before": [
+        "棕色帽子",
+        "棕帽"
+      ],
+      "after": [
+        "棕色帽子",
+        "棕帽子"
+      ],
+      "definition": "棕色帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "pink_jacket",
+      "before": [
+        "粉色夹克",
+        "粉色外套"
+      ],
+      "after": [
+        "粉色夹克",
+        "粉红色夹克"
+      ],
+      "definition": "粉色夹克",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "blue_one-piece_swimsuit",
+      "before": [
+        "蓝色连体泳衣",
+        "蓝色连体泳装"
+      ],
+      "after": [
+        "蓝色连体泳衣",
+        "蓝连体泳衣"
+      ],
+      "definition": "蓝色连体泳衣",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "orange_background",
+      "before": [
+        "橙色背景"
+      ],
+      "after": [
+        "橙色背景",
+        "橘色背景"
+      ],
+      "definition": "橙色背景，纯色或以橙色为主",
+      "categories": [
+        "画面构成/背景"
+      ]
+    },
+    {
+      "tag": "black_collar",
+      "before": [
+        "黑色项圈",
+        "黑项圈"
+      ],
+      "after": [
+        "黑色项圈",
+        "黑色颈圈"
+      ],
+      "definition": "黑色独立项圈，非衣领的一部分",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "grey_pants",
+      "before": [
+        "灰色裤子",
+        "灰裤"
+      ],
+      "after": [
+        "灰色长裤",
+        "灰长裤"
+      ],
+      "definition": "灰色的长裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "green_hat",
+      "before": [
+        "绿色帽子",
+        "绿帽"
+      ],
+      "after": [
+        "绿色帽子",
+        "绿帽子"
+      ],
+      "definition": "绿色的帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "brown_dress",
+      "before": [
+        "棕色连衣裙",
+        "棕裙"
+      ],
+      "after": [
+        "棕色连衣裙",
+        "棕连衣裙"
+      ],
+      "definition": "主体为棕色的连衣裙",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "blue_skin",
+      "before": [
+        "蓝色皮肤",
+        "蓝肌",
+        "青肌"
+      ],
+      "after": [
+        "蓝色皮肤",
+        "蓝皮肤"
+      ],
+      "definition": "蓝色的皮肤",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "red_lips",
+      "before": [
+        "红色嘴唇",
+        "红唇",
+        "红色口红",
+        "红嘴唇",
+        "口红(色号)"
+      ],
+      "after": [
+        "红色嘴唇",
+        "红嘴唇"
+      ],
+      "definition": "红色嘴唇，涂红唇膏或天生红唇",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "brown_shirt",
+      "before": [
+        "棕色上衣",
+        "棕色衬衫"
+      ],
+      "after": [
+        "棕色上衣",
+        "棕上衣"
+      ],
+      "definition": "棕色的上衣",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "yellow_ascot",
+      "before": [
+        "黄色领巾",
+        "黄领巾"
+      ],
+      "after": [
+        "黄色阿斯科特领巾",
+        "黄色Ascot领巾"
+      ],
+      "definition": "黄色阿斯科特领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "black_sclera",
+      "before": [
+        "黑色眼白",
+        "黑眼白",
+        "黑色巩膜",
+        "黒白目",
+        "黑色的眼白",
+        "黑色的巩膜"
+      ],
+      "after": [
+        "黑色巩膜",
+        "黑色眼白"
+      ],
+      "definition": "眼白部分为黑色",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "green_ribbon",
+      "before": [
+        "绿色丝带",
+        "绿丝带",
+        "绿色缎带"
+      ],
+      "after": [
+        "绿色丝带",
+        "绿丝带"
+      ],
+      "definition": "绿色的丝带",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "brown_thighhighs",
+      "before": [
+        "棕色过膝袜",
+        "棕色大腿袜"
+      ],
+      "after": [
+        "棕色过膝袜",
+        "棕过膝袜"
+      ],
+      "definition": "棕色过膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "red_vest",
+      "before": [
+        "红色马甲",
+        "红马甲"
+      ],
+      "after": [
+        "红马甲"
+      ],
+      "definition": "红色的马甲背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "black_one-piece_swimsuit",
+      "before": [
+        "黑色连体泳衣"
+      ],
+      "after": [
+        "黑色连体泳衣",
+        "黑连体泳衣"
+      ],
+      "definition": "黑色连体泳衣",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "brown_pants",
+      "before": [
+        "棕色裤子",
+        "棕裤"
+      ],
+      "after": [
+        "棕色长裤",
+        "棕长裤"
+      ],
+      "definition": "棕色长裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "blue_panties",
+      "before": [
+        "蓝色内裤",
+        "蓝内裤"
+      ],
+      "after": [
+        "蓝色女式内裤",
+        "蓝色女款内裤"
+      ],
+      "definition": "蓝色内裤",
+      "categories": [
+        "服装/内裤"
+      ]
+    },
+    {
+      "tag": "white_fur",
+      "before": [
+        "白色体毛",
+        "白色毛发"
+      ],
+      "after": [
+        "白色皮毛",
+        "白皮毛"
+      ],
+      "definition": "白色的体毛",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "blue_shoes",
+      "before": [
+        "蓝色鞋子",
+        "蓝鞋"
+      ],
+      "after": [
+        "蓝色鞋子",
+        "蓝鞋",
+        "蓝色鞋"
+      ],
+      "definition": "蓝色鞋子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "blue_leotard",
+      "before": [
+        "蓝色紧身衣",
+        "蓝色莱卡",
+        "蓝色连体衣"
+      ],
+      "after": [
+        "蓝色体操服",
+        "蓝体操服"
+      ],
+      "definition": "蓝色紧身连体衣（体操服式）",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "white_one-piece_swimsuit",
+      "before": [
+        "白色连体泳衣",
+        "白泳衣",
+        "白泳装",
+        "白スク水",
+        "白水着"
+      ],
+      "after": [
+        "白色连体泳衣",
+        "白连体泳衣"
+      ],
+      "definition": "白色连体泳装",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "grey_dress",
+      "before": [
+        "灰色连衣裙",
+        "灰裙",
+        "灰色裙子"
+      ],
+      "after": [
+        "灰色连衣裙",
+        "灰连衣裙"
+      ],
+      "definition": "以灰色为主的连衣裙",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "green_skin",
+      "before": [
+        "绿色皮肤",
+        "绿皮",
+        "绿肌"
+      ],
+      "after": [
+        "绿色皮肤",
+        "绿皮肤"
+      ],
+      "definition": "绿色皮肤，常见于兽人",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "pink_bikini",
+      "before": [
+        "粉色比基尼",
+        "粉比基尼"
+      ],
+      "after": [
+        "粉色比基尼",
+        "粉红色比基尼"
+      ],
+      "definition": "粉色比基尼",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "orange_bow",
+      "before": [
+        "橙色蝴蝶结",
+        "橙蝴蝶结"
+      ],
+      "after": [
+        "橙色蝴蝶结",
+        "橘色蝴蝶结"
+      ],
+      "definition": "橙色蝴蝶结",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "yellow_neckerchief",
+      "before": [
+        "黄色领巾"
+      ],
+      "after": [
+        "黄色领巾",
+        "黄领巾"
+      ],
+      "definition": "黄色的领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "black_hoodie",
+      "before": [
+        "黑色连帽衫",
+        "黑帽衫",
+        "黑色卫衣"
+      ],
+      "after": [
+        "黑色连帽卫衣",
+        "黑连帽卫衣"
+      ],
+      "definition": "黑色的连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "purple_gloves",
+      "before": [
+        "紫色手套",
+        "紫手套"
+      ],
+      "after": [
+        "紫手套"
+      ],
+      "definition": "紫色的手套",
+      "categories": [
+        "服装/手部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_hat",
+      "before": [
+        "粉色帽子",
+        "粉色帽"
+      ],
+      "after": [
+        "粉色帽子",
+        "粉红色帽子"
+      ],
+      "definition": "粉色的帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "pink_bra",
+      "before": [
+        "粉色胸罩",
+        "粉色内衣"
+      ],
+      "after": [
+        "粉色文胸",
+        "粉红色文胸",
+        "粉色胸罩"
+      ],
+      "definition": "粉色的胸罩或上身内衣",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "blue_cape",
+      "before": [
+        "蓝色斗篷",
+        "蓝斗篷"
+      ],
+      "after": [
+        "蓝色披风",
+        "蓝披风"
+      ],
+      "definition": "蓝色的披风",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "white_choker",
+      "before": [
+        "白色颈圈",
+        "白颈圈"
+      ],
+      "after": [
+        "白色贴颈项链",
+        "白色Choker"
+      ],
+      "definition": "白色的颈圈（choker）",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "blue_vest",
+      "before": [
+        "蓝色马甲",
+        "蓝马甲"
+      ],
+      "after": [
+        "蓝马甲"
+      ],
+      "definition": "蓝色的马甲、背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "white_cape",
+      "before": [
+        "白色斗篷",
+        "白斗篷"
+      ],
+      "after": [
+        "白色披风",
+        "白披风"
+      ],
+      "definition": "白色斗篷",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "red_boots",
+      "before": [
+        "红色靴子",
+        "红靴"
+      ],
+      "after": [
+        "红色靴子",
+        "红靴",
+        "红色靴"
+      ],
+      "definition": "红色靴子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "white_ascot",
+      "before": [
+        "白色领巾",
+        "白领巾"
+      ],
+      "after": [
+        "白色阿斯科特领巾",
+        "白色Ascot领巾"
+      ],
+      "definition": "白色阿斯科特领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "white_eyes",
+      "before": [
+        "白色瞳孔",
+        "白眼"
+      ],
+      "after": [
+        "白色眼睛",
+        "白色眼眸"
+      ],
+      "definition": "白色眼睛",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "brown_coat",
+      "before": [
+        "棕色外套",
+        "棕外套"
+      ],
+      "after": [
+        "棕色大衣",
+        "棕大衣"
+      ],
+      "definition": "棕色外套",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "white_belt",
+      "before": [
+        "白色腰带",
+        "白腰带"
+      ],
+      "after": [
+        "白色腰带"
+      ],
+      "definition": "白色的腰带",
+      "categories": [
+        "服装/衣物-首饰-躯干与杂项"
+      ]
+    },
+    {
+      "tag": "red_choker",
+      "before": [
+        "红色颈圈",
+        "红颈圈",
+        "红色项圈"
+      ],
+      "after": [
+        "红色贴颈项链",
+        "红色Choker"
+      ],
+      "definition": "红色的颈圈（choker）",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "yellow_dress",
+      "before": [
+        "黄色连衣裙",
+        "黄裙",
+        "黄色裙子"
+      ],
+      "after": [
+        "黄色连衣裙",
+        "黄连衣裙"
+      ],
+      "definition": "以黄色为主的连衣裙",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "white_collar",
+      "before": [
+        "白色项圈",
+        "白项圈",
+        "白色颈圈"
+      ],
+      "after": [
+        "白色项圈",
+        "白色颈圈"
+      ],
+      "definition": "白色的独立颈圈，非衬衫领",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "red_horns",
+      "before": [
+        "红色角",
+        "红角"
+      ],
+      "after": [
+        "红色犄角",
+        "红犄角"
+      ],
+      "definition": "红色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "pink_bowtie",
+      "before": [
+        "粉色蝴蝶结领结",
+        "粉色领结",
+        "粉蝴蝶结领带"
+      ],
+      "after": [
+        "粉色领结",
+        "粉红色领结"
+      ],
+      "definition": "粉色的领结",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "blue_rose",
+      "before": [
+        "蓝色玫瑰",
+        "蓝玫瑰",
+        "青蔷薇"
+      ],
+      "after": [
+        "蓝色玫瑰",
+        "蓝色玫瑰花"
+      ],
+      "definition": "蓝色玫瑰，象征追求不可能之事",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "white_hoodie",
+      "before": [
+        "白色连帽衫",
+        "白帽衫",
+        "白卫衣"
+      ],
+      "after": [
+        "白色连帽卫衣",
+        "白连帽卫衣"
+      ],
+      "definition": "白色连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "red_ascot",
+      "before": [
+        "红色领巾",
+        "红领巾"
+      ],
+      "after": [
+        "红色阿斯科特领巾",
+        "红色Ascot领巾"
+      ],
+      "definition": "红色阿斯科特领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "purple_hat",
+      "before": [
+        "紫色帽子",
+        "紫帽"
+      ],
+      "after": [
+        "紫色帽子",
+        "紫帽子"
+      ],
+      "definition": "紫色帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "pink_shoes",
+      "before": [
+        "粉色鞋子",
+        "粉鞋"
+      ],
+      "after": [
+        "粉色鞋子",
+        "粉红色鞋子",
+        "粉色鞋"
+      ],
+      "definition": "粉色的鞋子",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "purple_bikini",
+      "before": [
+        "紫色比基尼",
+        "紫比基尼",
+        "紫水着"
+      ],
+      "after": [
+        "紫色比基尼",
+        "紫比基尼"
+      ],
+      "definition": "紫色的比基尼",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "blue_boots",
+      "before": [
+        "蓝色靴子",
+        "蓝靴"
+      ],
+      "after": [
+        "蓝色靴子",
+        "蓝靴",
+        "蓝色靴"
+      ],
+      "definition": "蓝色的靴子",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_kimono",
+      "before": [
+        "粉色和服",
+        "粉和服",
+        "粉红和服"
+      ],
+      "after": [
+        "粉色和服",
+        "粉红色和服"
+      ],
+      "definition": "粉色和服，含浴衣、振袖等和式上衣",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "grey_skin",
+      "before": [
+        "灰色皮肤",
+        "灰皮"
+      ],
+      "after": [
+        "灰色皮肤",
+        "灰皮肤"
+      ],
+      "definition": "灰色的皮肤",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "red_leotard",
+      "before": [
+        "红色紧身衣",
+        "红色连体衣"
+      ],
+      "after": [
+        "红色体操服",
+        "红体操服"
+      ],
+      "definition": "红色紧身连体衣（体操服式）",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "white_bowtie",
+      "before": [
+        "白色蝴蝶结领结",
+        "白领结"
+      ],
+      "after": [
+        "白色领结",
+        "白领结"
+      ],
+      "definition": "白色的领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "brown_cardigan",
+      "before": [
+        "棕色开衫"
+      ],
+      "after": [
+        "棕色开衫",
+        "棕开衫"
+      ],
+      "definition": "棕色开襟毛衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "white_rose",
+      "before": [
+        "白玫瑰",
+        "白色玫瑰"
+      ],
+      "after": [
+        "白色玫瑰",
+        "白色玫瑰花"
+      ],
+      "definition": "白玫瑰，象征纯洁",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "purple_bowtie",
+      "before": [
+        "紫色蝴蝶结领结",
+        "紫领结"
+      ],
+      "after": [
+        "紫色领结",
+        "紫领结"
+      ],
+      "definition": "紫色蝴蝶结领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "orange_shirt",
+      "before": [
+        "橙色上衣"
+      ],
+      "after": [
+        "橙色上衣",
+        "橘色上衣"
+      ],
+      "definition": "橙色的衬衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "red_panties",
+      "before": [
+        "红色内裤"
+      ],
+      "after": [
+        "红色女式内裤",
+        "红色女款内裤"
+      ],
+      "definition": "红色的内裤",
+      "categories": [
+        "服装/内裤"
+      ]
+    },
+    {
+      "tag": "yellow_skirt",
+      "before": [
+        "黄色裙子",
+        "黄裙"
+      ],
+      "after": [
+        "黄色半身裙",
+        "黄色半裙"
+      ],
+      "definition": "黄色裙子或迷你裙",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "pink_thighhighs",
+      "before": [
+        "粉色过膝袜",
+        "粉过膝袜"
+      ],
+      "after": [
+        "粉色过膝袜",
+        "粉红色过膝袜"
+      ],
+      "definition": "粉色过膝袜或高筒袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "red_skin",
+      "before": [
+        "红色皮肤",
+        "红肌",
+        "赤肌"
+      ],
+      "after": [
+        "红色皮肤",
+        "红皮肤"
+      ],
+      "definition": "红色的皮肤，常见于恶魔娘或红鬼",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "pink_rose",
+      "before": [
+        "粉色玫瑰",
+        "粉玫瑰"
+      ],
+      "after": [
+        "粉色玫瑰",
+        "粉红色玫瑰",
+        "粉色玫瑰花"
+      ],
+      "definition": "粉色玫瑰，象征温柔、精致与女性气质",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "purple_panties",
+      "before": [
+        "紫色内裤",
+        "紫内裤",
+        "紫色小内裤",
+        "紫下着"
+      ],
+      "after": [
+        "紫色女式内裤",
+        "紫色女款内裤"
+      ],
+      "definition": "紫色的内裤",
+      "categories": [
+        "服装/内裤"
+      ]
+    },
+    {
+      "tag": "black_tail",
+      "before": [
+        "黑色尾巴",
+        "黑尾"
+      ],
+      "after": [
+        "黑色尾巴",
+        "黑尾巴"
+      ],
+      "definition": "黑色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "white_bodysuit",
+      "before": [
+        "白色紧身衣",
+        "白紧身衣"
+      ],
+      "after": [
+        "白色紧身连体衣",
+        "白紧身连体衣"
+      ],
+      "definition": "白色紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "green_pants",
+      "before": [
+        "绿色裤子",
+        "绿裤"
+      ],
+      "after": [
+        "绿色长裤",
+        "绿长裤"
+      ],
+      "definition": "任何款式的绿色长裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "yellow_bowtie",
+      "before": [
+        "黄色蝴蝶结领结",
+        "黄色领结"
+      ],
+      "after": [
+        "黄色领结",
+        "黄领结"
+      ],
+      "definition": "黄色蝴蝶结领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "purple_skin",
+      "before": [
+        "紫色皮肤",
+        "紫肤",
+        "紫肌"
+      ],
+      "after": [
+        "紫色皮肤",
+        "紫皮肤"
+      ],
+      "definition": "紫色的皮肤",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "green_vest",
+      "before": [
+        "绿色背心",
+        "绿背心"
+      ],
+      "after": [
+        "绿马甲"
+      ],
+      "definition": "绿色的马甲背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "blue_bra",
+      "before": [
+        "蓝色胸罩",
+        "蓝胸罩"
+      ],
+      "after": [
+        "蓝色文胸",
+        "蓝色胸罩"
+      ],
+      "definition": "蓝色的胸罩或上身内衣",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "blue_choker",
+      "before": [
+        "蓝色颈圈",
+        "蓝颈圈"
+      ],
+      "after": [
+        "蓝色贴颈项链",
+        "蓝色Choker"
+      ],
+      "definition": "蓝色的颈链",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "red_collar",
+      "before": [
+        "红色项圈",
+        "红项圈"
+      ],
+      "after": [
+        "红色项圈",
+        "红色颈圈"
+      ],
+      "definition": "红色的独立项圈，不含衬衫领",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "blue_hoodie",
+      "before": [
+        "蓝色连帽衫",
+        "蓝卫衣",
+        "蓝色帽衫"
+      ],
+      "after": [
+        "蓝色连帽卫衣",
+        "蓝连帽卫衣"
+      ],
+      "definition": "蓝色连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_gloves",
+      "before": [
+        "粉色手套",
+        "粉手套"
+      ],
+      "after": [
+        "粉红色手套"
+      ],
+      "definition": "粉色手套",
+      "categories": [
+        "服装/手部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_sweater",
+      "before": [
+        "粉色毛衣",
+        "粉毛衣"
+      ],
+      "after": [
+        "粉色毛衣",
+        "粉红色毛衣"
+      ],
+      "definition": "粉色毛衣",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_hairband",
+      "before": [
+        "粉色发带",
+        "粉发带"
+      ],
+      "after": [
+        "粉红色发箍"
+      ],
+      "definition": "粉色的发箍",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "green_bowtie",
+      "before": [
+        "绿色蝴蝶结领结",
+        "绿领结"
+      ],
+      "after": [
+        "绿色领结",
+        "绿领结"
+      ],
+      "definition": "绿色的领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "blue_sleeves",
+      "before": [
+        "蓝色袖子",
+        "蓝袖"
+      ],
+      "after": [
+        "蓝色袖子",
+        "蓝袖子"
+      ],
+      "definition": "蓝色袖子，需为分离式或与主体异色",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "brown_vest",
+      "before": [
+        "棕色马甲",
+        "棕色背心"
+      ],
+      "after": [
+        "棕色马甲",
+        "棕马甲"
+      ],
+      "definition": "棕色马甲背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "grey_hat",
+      "before": [
+        "灰色帽子",
+        "灰帽"
+      ],
+      "after": [
+        "灰色帽子",
+        "灰帽子"
+      ],
+      "definition": "灰色帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "brown_fur",
+      "before": [
+        "棕色毛发",
+        "棕毛"
+      ],
+      "after": [
+        "棕色皮毛",
+        "棕皮毛"
+      ],
+      "definition": "棕色的体毛",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "red_bodysuit",
+      "before": [
+        "红色紧身衣",
+        "红紧身衣"
+      ],
+      "after": [
+        "红色紧身连体衣",
+        "红紧身连体衣"
+      ],
+      "definition": "红色的紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "orange_skirt",
+      "before": [
+        "橙色裙子",
+        "橙裙"
+      ],
+      "after": [
+        "橙色半身裙",
+        "橘色半身裙",
+        "橙色半裙"
+      ],
+      "definition": "橙色的裙子或短裙",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "yellow_gloves",
+      "before": [
+        "黄色手套",
+        "黄手套"
+      ],
+      "after": [
+        "黄手套"
+      ],
+      "definition": "黄色手套",
+      "categories": [
+        "服装/手部穿戴"
+      ]
+    },
+    {
+      "tag": "orange_flower",
+      "before": [
+        "橙色花朵",
+        "橙花"
+      ],
+      "after": [
+        "橙色花朵",
+        "橘色花朵",
+        "橙色花"
+      ],
+      "definition": "橙色的花",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "black_fur",
+      "before": [
+        "黑色毛发（体毛）",
+        "黑色皮毛"
+      ],
+      "after": [
+        "黑色皮毛",
+        "黑皮毛"
+      ],
+      "definition": "黑色的体毛",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "grey_pantyhose",
+      "before": [
+        "灰色连裤袜",
+        "灰丝袜",
+        "灰色丝袜"
+      ],
+      "after": [
+        "灰色连裤袜",
+        "灰色裤袜"
+      ],
+      "definition": "灰色的连裤袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "blue_socks",
+      "before": [
+        "蓝色袜子",
+        "蓝袜",
+        "蓝色短袜"
+      ],
+      "after": [
+        "蓝色袜子",
+        "蓝袜",
+        "蓝色袜"
+      ],
+      "definition": "蓝色的袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "black_skin",
+      "before": [
+        "纯黑皮肤",
+        "黑肌",
+        "黑皮肤",
+        "黒肌"
+      ],
+      "after": [
+        "黑色皮肤",
+        "黑皮肤"
+      ],
+      "definition": "纯黑色皮肤，如煤炭乌木，无任何棕黄红底色",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "pink_boots",
+      "before": [
+        "粉色靴子",
+        "粉靴"
+      ],
+      "after": [
+        "粉色靴子",
+        "粉红色靴子",
+        "粉色靴"
+      ],
+      "definition": "粉色靴子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "black_flower",
+      "before": [
+        "黑色花朵",
+        "黑花",
+        "黒花"
+      ],
+      "after": [
+        "黑色花朵",
+        "黑色花"
+      ],
+      "definition": "黑色的花",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "black_mask",
+      "before": [
+        "黑色口罩",
+        "黑口罩"
+      ],
+      "after": [
+        "黑色面具",
+        "黑色面罩"
+      ],
+      "definition": "黑色的面具或口罩",
+      "categories": [
+        "服装/面具与口罩"
+      ]
+    },
+    {
+      "tag": "blue_bodysuit",
+      "before": [
+        "蓝色紧身衣",
+        "蓝紧身衣"
+      ],
+      "after": [
+        "蓝色紧身连体衣",
+        "蓝紧身连体衣"
+      ],
+      "definition": "蓝色紧身连体衣，覆盖躯干和四肢",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "pink_cardigan",
+      "before": [
+        "粉色开衫",
+        "粉色针织衫"
+      ],
+      "after": [
+        "粉色开衫",
+        "粉红色开衫"
+      ],
+      "definition": "粉色开衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_choker",
+      "before": [
+        "粉色颈圈"
+      ],
+      "after": [
+        "粉色贴颈项链",
+        "粉红色贴颈项链",
+        "粉色Choker"
+      ],
+      "definition": "粉色的颈圈",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "grey_coat",
+      "before": [
+        "灰色大衣"
+      ],
+      "after": [
+        "灰色大衣",
+        "灰大衣"
+      ],
+      "definition": "灰色的外套",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "yellow_fur",
+      "before": [
+        "黄色体毛",
+        "黄色毛"
+      ],
+      "after": [
+        "黄色皮毛",
+        "黄皮毛"
+      ],
+      "definition": "黄色的身体毛发",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "orange_jacket",
+      "before": [
+        "橙色夹克"
+      ],
+      "after": [
+        "橙色夹克",
+        "橘色夹克"
+      ],
+      "definition": "橙色的夹克外套",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "purple_shoes",
+      "before": [
+        "紫色鞋子",
+        "紫鞋"
+      ],
+      "after": [
+        "紫色鞋子",
+        "紫鞋",
+        "紫色鞋"
+      ],
+      "definition": "紫色的鞋子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "pink_skin",
+      "before": [
+        "粉色皮肤",
+        "粉肤"
+      ],
+      "after": [
+        "粉色皮肤",
+        "粉红色皮肤"
+      ],
+      "definition": "粉色的皮肤",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "grey_vest",
+      "before": [
+        "灰色马甲",
+        "灰马甲",
+        "灰色背心"
+      ],
+      "after": [
+        "灰马甲"
+      ],
+      "definition": "灰色的马甲/背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "red_sleeves",
+      "before": [
+        "红色袖子",
+        "红袖"
+      ],
+      "after": [
+        "红色袖子",
+        "红袖子"
+      ],
+      "definition": "红色袖子，须为分离式或与衣身异色",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "purple_pantyhose",
+      "before": [
+        "紫色连裤袜",
+        "紫丝袜",
+        "紫色裤袜"
+      ],
+      "after": [
+        "紫色连裤袜",
+        "紫色裤袜"
+      ],
+      "definition": "紫色连裤袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_pupils",
+      "before": [
+        "粉色瞳孔",
+        "粉瞳"
+      ],
+      "after": [
+        "粉色瞳孔",
+        "粉红色瞳孔"
+      ],
+      "definition": "角色瞳孔为粉色而非标准黑色",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "yellow_hat",
+      "before": [
+        "黄色帽子",
+        "黄帽"
+      ],
+      "after": [
+        "黄色帽子",
+        "黄帽子"
+      ],
+      "definition": "黄色的帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "brown_bow",
+      "before": [
+        "棕色蝴蝶结"
+      ],
+      "after": [
+        "棕色蝴蝶结",
+        "棕蝴蝶结"
+      ],
+      "definition": "棕色的蝴蝶结",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "black_ascot",
+      "before": [
+        "黑色领巾",
+        "黑色阿斯科特领巾"
+      ],
+      "after": [
+        "黑色阿斯科特领巾",
+        "黑色Ascot领巾"
+      ],
+      "definition": "黑色阿斯科特领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "grey_hoodie",
+      "before": [
+        "灰色连帽衫",
+        "灰色卫衣",
+        "灰色帽衫"
+      ],
+      "after": [
+        "灰色连帽卫衣",
+        "灰连帽卫衣"
+      ],
+      "definition": "灰色连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "purple_lips",
+      "before": [
+        "紫色嘴唇",
+        "紫唇",
+        "紫色口红",
+        "紫嘴唇",
+        "口紫"
+      ],
+      "after": [
+        "紫色嘴唇",
+        "紫嘴唇"
+      ],
+      "definition": "紫色唇膏，涂于唇上或为唇膏本体",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "orange_dress",
+      "before": [
+        "橙色连衣裙",
+        "橙裙"
+      ],
+      "after": [
+        "橙色连衣裙",
+        "橘色连衣裙"
+      ],
+      "definition": "以橙色为主的连衣裙",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "red_wings",
+      "before": [
+        "红色翅膀",
+        "红翼"
+      ],
+      "after": [
+        "红色翅膀",
+        "红翼",
+        "红色翼"
+      ],
+      "definition": "红色的翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "pink_necktie",
+      "before": [
+        "粉色领带",
+        "粉领带"
+      ],
+      "after": [
+        "粉色领带",
+        "粉红色领带"
+      ],
+      "definition": "粉色领带",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "green_panties",
+      "before": [
+        "绿色内裤",
+        "绿内裤"
+      ],
+      "after": [
+        "绿色女式内裤",
+        "绿色女款内裤"
+      ],
+      "definition": "绿色内裤",
+      "categories": [
+        "服装/内裤"
+      ]
+    },
+    {
+      "tag": "white_vest",
+      "before": [
+        "白色马甲",
+        "白马甲",
+        "白色背心"
+      ],
+      "after": [
+        "白色马甲",
+        "白马甲"
+      ],
+      "definition": "白色马甲/背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_neckerchief",
+      "before": [
+        "粉色领巾",
+        "粉领巾"
+      ],
+      "after": [
+        "粉红色领巾"
+      ],
+      "definition": "粉色领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "red_bra",
+      "before": [
+        "红色胸罩",
+        "红色bra"
+      ],
+      "after": [
+        "红色文胸",
+        "红色胸罩"
+      ],
+      "definition": "红色胸罩",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "grey_shoes",
+      "before": [
+        "灰色鞋子",
+        "灰鞋"
+      ],
+      "after": [
+        "灰色鞋子",
+        "灰鞋",
+        "灰色鞋"
+      ],
+      "definition": "灰色鞋子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "red_headband",
+      "before": [
+        "红色发带",
+        "红发带"
+      ],
+      "after": [
+        "红色头带",
+        "红头带"
+      ],
+      "definition": "红色发带（束在头上的带状物）",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "purple_leotard",
+      "before": [
+        "紫色连体紧身衣",
+        "紫色连体衣"
+      ],
+      "after": [
+        "紫色体操服",
+        "紫体操服"
+      ],
+      "definition": "紫色的紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "blue_belt",
+      "before": [
+        "蓝色腰带",
+        "蓝腰带"
+      ],
+      "after": [
+        "蓝腰带"
+      ],
+      "definition": "蓝色的腰带",
+      "categories": [
+        "服装/衣物-首饰-躯干与杂项"
+      ]
+    },
+    {
+      "tag": "grey_cardigan",
+      "before": [
+        "灰色开衫",
+        "灰开衫",
+        "灰色针织外套"
+      ],
+      "after": [
+        "灰色开衫",
+        "灰开衫"
+      ],
+      "definition": "灰色的开衫毛衣",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "blue_ascot",
+      "before": [
+        "蓝色领巾",
+        "蓝领巾",
+        "蓝色阿斯科特领巾"
+      ],
+      "after": [
+        "蓝色阿斯科特领巾",
+        "蓝色Ascot领巾"
+      ],
+      "definition": "蓝色阿斯科特领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "purple_bra",
+      "before": [
+        "紫色胸罩",
+        "紫胸罩",
+        "紫色内衣",
+        "紫下着"
+      ],
+      "after": [
+        "紫色文胸",
+        "紫色胸罩"
+      ],
+      "definition": "紫色胸罩",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "purple_sleeves",
+      "before": [
+        "紫色袖子",
+        "紫袖"
+      ],
+      "after": [
+        "紫色袖子",
+        "紫袖子"
+      ],
+      "definition": "紫色袖子，需为分离式或与主体衣服颜色不同",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "grey_socks",
+      "before": [
+        "灰色袜子",
+        "灰袜"
+      ],
+      "after": [
+        "灰色袜子",
+        "灰袜",
+        "灰色袜"
+      ],
+      "definition": "灰色的袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "blue_wings",
+      "before": [
+        "蓝色翅膀",
+        "蓝翅"
+      ],
+      "after": [
+        "蓝色翅膀",
+        "蓝翼",
+        "蓝色翼"
+      ],
+      "definition": "蓝色的翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "white_headband",
+      "before": [
+        "白色发箍"
+      ],
+      "after": [
+        "白色头带",
+        "白头带"
+      ],
+      "definition": "白色的束发带（额带式）",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "white_horns",
+      "before": [
+        "白色兽角",
+        "白角"
+      ],
+      "after": [
+        "白色犄角",
+        "白犄角"
+      ],
+      "definition": "白色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "yellow_shorts",
+      "before": [
+        "黄色短裤"
+      ],
+      "after": [
+        "黄色短裤",
+        "黄短裤"
+      ],
+      "definition": "黄色的短裤，任意款式",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "green_cape",
+      "before": [
+        "绿色斗篷",
+        "绿斗篷"
+      ],
+      "after": [
+        "绿色披风",
+        "绿披风"
+      ],
+      "definition": "绿色的披风",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "pink_shorts",
+      "before": [
+        "粉色短裤",
+        "粉短裤"
+      ],
+      "after": [
+        "粉色短裤",
+        "粉红色短裤"
+      ],
+      "definition": "粉色的短裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "yellow_cardigan",
+      "before": [
+        "黄色开衫"
+      ],
+      "after": [
+        "黄色开衫",
+        "黄开衫"
+      ],
+      "definition": "黄色的开衫毛衣",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "green_shoes",
+      "before": [
+        "绿色鞋子",
+        "绿鞋"
+      ],
+      "after": [
+        "绿色鞋子",
+        "绿鞋",
+        "绿色鞋"
+      ],
+      "definition": "绿色的鞋子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "brown_tail",
+      "before": [
+        "棕色尾巴",
+        "棕尾"
+      ],
+      "after": [
+        "棕色尾巴",
+        "棕尾巴"
+      ],
+      "definition": "棕色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "yellow_shoes",
+      "before": [
+        "黄色鞋子",
+        "黄鞋"
+      ],
+      "after": [
+        "黄色鞋子",
+        "黄鞋",
+        "黄色鞋"
+      ],
+      "definition": "黄色的鞋子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "grey_boots",
+      "before": [
+        "灰色靴子",
+        "灰靴"
+      ],
+      "after": [
+        "灰色靴子",
+        "灰靴",
+        "灰色靴"
+      ],
+      "definition": "灰色的靴子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "orange_bikini",
+      "before": [
+        "橙色比基尼"
+      ],
+      "after": [
+        "橙色比基尼",
+        "橘色比基尼"
+      ],
+      "definition": "橙色比基尼",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "red_sclera",
+      "before": [
+        "红色巩膜",
+        "红巩膜",
+        "红色眼白"
+      ],
+      "after": [
+        "红色巩膜",
+        "红色眼白"
+      ],
+      "definition": "眼白部分为红色",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "purple_rose",
+      "before": [
+        "紫色玫瑰",
+        "紫玫瑰"
+      ],
+      "after": [
+        "紫色玫瑰",
+        "紫色玫瑰花"
+      ],
+      "definition": "紫色玫瑰，象征魅惑、欲望与警惕",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "pink_scarf",
+      "before": [
+        "粉色围巾",
+        "粉围巾"
+      ],
+      "after": [
+        "粉色围巾",
+        "粉红色围巾"
+      ],
+      "definition": "粉色围巾",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "purple_pants",
+      "before": [
+        "紫色裤子",
+        "紫裤"
+      ],
+      "after": [
+        "紫色长裤",
+        "紫长裤"
+      ],
+      "definition": "紫色的裤子",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "red_socks",
+      "before": [
+        "红色袜子",
+        "红袜"
+      ],
+      "after": [
+        "红色袜子",
+        "红袜",
+        "红色袜"
+      ],
+      "definition": "红色的袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "purple_vest",
+      "before": [
+        "紫色马甲",
+        "紫马甲",
+        "紫色背心"
+      ],
+      "after": [
+        "紫色马甲",
+        "紫马甲"
+      ],
+      "definition": "紫色的马甲、背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "black_lips",
+      "before": [
+        "黑色口红",
+        "黑色嘴唇",
+        "黑唇",
+        "黑色唇彩",
+        "黑嘴唇",
+        "口黑"
+      ],
+      "after": [
+        "黑色嘴唇",
+        "黑嘴唇"
+      ],
+      "definition": "涂黑色唇膏的嘴唇",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "blue_fur",
+      "before": [
+        "蓝色体毛",
+        "蓝色毛"
+      ],
+      "after": [
+        "蓝色皮毛",
+        "蓝皮毛"
+      ],
+      "definition": "蓝色的体毛",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "yellow_pupils",
+      "before": [
+        "黄色瞳孔"
+      ],
+      "after": [
+        "黄色瞳孔",
+        "黄瞳孔"
+      ],
+      "definition": "角色的瞳孔为黄色",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "brown_scarf",
+      "before": [
+        "棕色围巾"
+      ],
+      "after": [
+        "棕色围巾",
+        "棕围巾"
+      ],
+      "definition": "棕色围巾",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "black_headband",
+      "before": [
+        "黑色发带"
+      ],
+      "after": [
+        "黑色头带",
+        "黑头带"
+      ],
+      "definition": "黑色发带（束发或额饰）",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "red_pantyhose",
+      "before": [
+        "红色连裤袜",
+        "红丝袜"
+      ],
+      "after": [
+        "红色连裤袜",
+        "红色裤袜"
+      ],
+      "definition": "红色连裤袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "black_leggings",
+      "before": [
+        "黑色打底裤",
+        "黑打底裤",
+        "黑色leggings"
+      ],
+      "after": [
+        "黑色打底裤",
+        "黑打底裤"
+      ],
+      "definition": "黑色紧身裤",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "orange_ribbon",
+      "before": [
+        "橙色丝带",
+        "橙丝带",
+        "橙色缎带"
+      ],
+      "after": [
+        "橙色丝带",
+        "橘色丝带"
+      ],
+      "definition": "橙色丝带",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "brown_horns",
+      "before": [
+        "棕色角",
+        "棕角"
+      ],
+      "after": [
+        "棕色犄角",
+        "棕犄角"
+      ],
+      "definition": "棕色犄角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "orange_necktie",
+      "before": [
+        "橙色领带",
+        "橙领带"
+      ],
+      "after": [
+        "橙色领带",
+        "橘色领带"
+      ],
+      "definition": "橙色领带",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "blue_pantyhose",
+      "before": [
+        "蓝色连裤袜",
+        "蓝连裤袜",
+        "蓝色丝袜"
+      ],
+      "after": [
+        "蓝色连裤袜",
+        "蓝色裤袜"
+      ],
+      "definition": "蓝色连裤袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_leotard",
+      "before": [
+        "粉色紧身衣",
+        "粉紧身衣",
+        "粉色莱卡服"
+      ],
+      "after": [
+        "粉色体操服",
+        "粉红色体操服"
+      ],
+      "definition": "粉色紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "purple_choker",
+      "before": [
+        "紫色颈圈",
+        "紫颈圈",
+        "紫色项圈"
+      ],
+      "after": [
+        "紫色贴颈项链",
+        "紫色Choker"
+      ],
+      "definition": "紫色颈圈",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "blue_pupils",
+      "before": [
+        "蓝色瞳孔",
+        "蓝瞳"
+      ],
+      "after": [
+        "蓝色瞳孔",
+        "蓝瞳孔"
+      ],
+      "definition": "角色瞳孔为蓝色",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "orange_bowtie",
+      "before": [
+        "橙色蝴蝶结领结",
+        "橙领结"
+      ],
+      "after": [
+        "橙色领结",
+        "橘色领结"
+      ],
+      "definition": "橙色蝴蝶结领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "purple_wings",
+      "before": [
+        "紫色翅膀",
+        "紫翅膀"
+      ],
+      "after": [
+        "紫色翅膀",
+        "紫翼",
+        "紫色翼"
+      ],
+      "definition": "一对紫色翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "orange_nails",
+      "before": [
+        "橙色指甲",
+        "橙色甲"
+      ],
+      "after": [
+        "橙色指甲",
+        "橘色指甲"
+      ],
+      "definition": "涂成橙色的手指甲或脚指甲",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "purple_boots",
+      "before": [
+        "紫色靴子",
+        "紫靴"
+      ],
+      "after": [
+        "紫色靴子",
+        "紫靴",
+        "紫色靴"
+      ],
+      "definition": "紫色的靴子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "yellow_rose",
+      "before": [
+        "黄玫瑰",
+        "黄色玫瑰"
+      ],
+      "after": [
+        "黄色玫瑰",
+        "黄色玫瑰花"
+      ],
+      "definition": "黄玫瑰，象征喜悦与友谊",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "brown_sweater_vest",
+      "before": [
+        "棕色针织马甲",
+        "棕色马甲"
+      ],
+      "after": [
+        "棕色针织背心",
+        "棕色毛衣背心"
+      ],
+      "definition": "棕色毛衣背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "green_sleeves",
+      "before": [
+        "绿色袖子",
+        "绿袖"
+      ],
+      "after": [
+        "绿色袖子",
+        "绿袖子"
+      ],
+      "definition": "绿色袖子（分离式或与主衣不同色）",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "grey_fur",
+      "before": [
+        "灰色毛发",
+        "灰毛"
+      ],
+      "after": [
+        "灰色皮毛",
+        "灰皮毛"
+      ],
+      "definition": "灰色的身体毛发",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "yellow_kimono",
+      "before": [
+        "黄色和服",
+        "黄色浴衣"
+      ],
+      "after": [
+        "黄色和服",
+        "黄和服"
+      ],
+      "definition": "黄色的和服（含浴衣、振袖）",
+      "categories": [
+        "服装/衣物-民族服饰"
+      ]
+    },
+    {
+      "tag": "black_cardigan",
+      "before": [
+        "黑色开衫",
+        "黑开衫",
+        "黑色针织开衫"
+      ],
+      "after": [
+        "黑色开衫",
+        "黑开衫"
+      ],
+      "definition": "黑色开衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "yellow_panties",
+      "before": [
+        "黄色内裤",
+        "黄内裤"
+      ],
+      "after": [
+        "黄色女式内裤",
+        "黄色女款内裤"
+      ],
+      "definition": "黄色内裤",
+      "categories": [
+        "服装/内裤"
+      ]
+    },
+    {
+      "tag": "blue_cardigan",
+      "before": [
+        "蓝色开衫",
+        "蓝开衫",
+        "蓝色针织开衫"
+      ],
+      "after": [
+        "蓝色开衫",
+        "蓝开衫"
+      ],
+      "definition": "蓝色开衫毛衣",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "orange_hat",
+      "before": [
+        "橙色帽子",
+        "橙帽"
+      ],
+      "after": [
+        "橙色帽子",
+        "橘色帽子"
+      ],
+      "definition": "橙色帽子",
+      "categories": [
+        "服装/头饰-颜色"
+      ]
+    },
+    {
+      "tag": "blue_lips",
+      "before": [
+        "蓝色嘴唇",
+        "蓝唇",
+        "蓝色口红",
+        "蓝嘴唇",
+        "口蓝"
+      ],
+      "after": [
+        "蓝色嘴唇",
+        "蓝嘴唇"
+      ],
+      "definition": "角色嘴唇呈蓝色",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "grey_panties",
+      "before": [
+        "灰色内裤"
+      ],
+      "after": [
+        "灰色女式内裤",
+        "灰色女款内裤"
+      ],
+      "definition": "灰色内裤",
+      "categories": [
+        "服装/内裤"
+      ]
+    },
+    {
+      "tag": "orange_gloves",
+      "before": [
+        "橙色手套",
+        "橙手套"
+      ],
+      "after": [
+        "橙色手套",
+        "橘色手套"
+      ],
+      "definition": "橙色手套",
+      "categories": [
+        "服装/手部穿戴"
+      ]
+    },
+    {
+      "tag": "yellow_skin",
+      "before": [
+        "黄色皮肤",
+        "黄肌"
+      ],
+      "after": [
+        "黄色皮肤",
+        "黄皮肤"
+      ],
+      "definition": "被涂成黄色的皮肤",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "purple_tail",
+      "before": [
+        "紫色尾巴",
+        "紫尾"
+      ],
+      "after": [
+        "紫色尾巴",
+        "紫尾巴"
+      ],
+      "definition": "紫色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "pink_sleeves",
+      "before": [
+        "粉色袖子",
+        "粉色袖"
+      ],
+      "after": [
+        "粉色袖子",
+        "粉红色袖子"
+      ],
+      "definition": "粉色袖子，需为分离式或与主体衣物异色",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "green_boots",
+      "before": [
+        "绿色靴子",
+        "绿靴"
+      ],
+      "after": [
+        "绿色靴子",
+        "绿靴",
+        "绿色靴"
+      ],
+      "definition": "绿色靴子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "yellow_horns",
+      "before": [
+        "黄色角",
+        "黄角"
+      ],
+      "after": [
+        "黄色犄角",
+        "黄犄角"
+      ],
+      "definition": "黄色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "pink_apron",
+      "before": [
+        "粉色围裙",
+        "粉围裙"
+      ],
+      "after": [
+        "粉色围裙",
+        "粉红色围裙"
+      ],
+      "definition": "粉色的围裙",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "pink_hoodie",
+      "before": [
+        "粉色连帽衫",
+        "粉色卫衣",
+        "粉hoodie"
+      ],
+      "after": [
+        "粉色连帽卫衣",
+        "粉红色连帽卫衣"
+      ],
+      "definition": "粉色的连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "white_tail",
+      "before": [
+        "白色尾巴",
+        "白尾"
+      ],
+      "after": [
+        "白色尾巴",
+        "白尾巴"
+      ],
+      "definition": "白色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "yellow_boots",
+      "before": [
+        "黄色靴子",
+        "黄靴"
+      ],
+      "after": [
+        "黄色靴子",
+        "黄靴",
+        "黄色靴"
+      ],
+      "definition": "黄色靴子",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "white_cardigan",
+      "before": [
+        "白色开衫",
+        "白开衫",
+        "白色针织外套"
+      ],
+      "after": [
+        "白色开衫",
+        "白开衫"
+      ],
+      "definition": "白色的开襟毛衣",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "orange_shorts",
+      "before": [
+        "橙色短裤"
+      ],
+      "after": [
+        "橙色短裤",
+        "橘色短裤"
+      ],
+      "definition": "橙色的短裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "pink_pants",
+      "before": [
+        "粉色裤子",
+        "粉裤"
+      ],
+      "after": [
+        "粉色长裤",
+        "粉红色长裤"
+      ],
+      "definition": "粉色长裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "green_hoodie",
+      "before": [
+        "绿色连帽衫",
+        "绿帽衫",
+        "绿色卫衣"
+      ],
+      "after": [
+        "绿色连帽卫衣",
+        "绿连帽卫衣"
+      ],
+      "definition": "绿色连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_socks",
+      "before": [
+        "粉色袜子",
+        "粉袜"
+      ],
+      "after": [
+        "粉色袜子",
+        "粉红色袜子",
+        "粉色袜"
+      ],
+      "definition": "粉色的袜子或过膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_fur",
+      "before": [
+        "粉色体毛",
+        "粉色毛"
+      ],
+      "after": [
+        "粉色皮毛",
+        "粉红色皮毛"
+      ],
+      "definition": "粉色的体毛",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "green_leotard",
+      "before": [
+        "绿色紧身衣"
+      ],
+      "after": [
+        "绿色体操服",
+        "绿体操服"
+      ],
+      "definition": "绿色的紧身连衣操服",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "red_hoodie",
+      "before": [
+        "红色连帽衫",
+        "红色卫衣"
+      ],
+      "after": [
+        "红色连帽卫衣",
+        "红连帽卫衣"
+      ],
+      "definition": "红色的连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "purple_bodysuit",
+      "before": [
+        "紫色紧身衣"
+      ],
+      "after": [
+        "紫色紧身连体衣",
+        "紫紧身连体衣"
+      ],
+      "definition": "紫色的紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "brown_ribbon",
+      "before": [
+        "棕色丝带"
+      ],
+      "after": [
+        "棕色丝带",
+        "棕丝带"
+      ],
+      "definition": "棕色缎带、丝带",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "orange_hairband",
+      "before": [
+        "橙色发带"
+      ],
+      "after": [
+        "橙色发箍",
+        "橘色发箍"
+      ],
+      "definition": "橙色发箍、发带",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "white_mask",
+      "before": [
+        "白色面具",
+        "白面具"
+      ],
+      "after": [
+        "白色面具",
+        "白色面罩"
+      ],
+      "definition": "白色面具或口罩",
+      "categories": [
+        "服装/面具与口罩"
+      ]
+    },
+    {
+      "tag": "white_nails",
+      "before": [
+        "白色指甲",
+        "白指甲",
+        "白甲"
+      ],
+      "after": [
+        "白色指甲",
+        "白指甲"
+      ],
+      "definition": "白色指甲或趾甲",
+      "categories": [
+        "身体/手"
+      ]
+    },
+    {
+      "tag": "black_sweater_vest",
+      "before": [
+        "黑色毛线背心",
+        "黑色针织背心"
+      ],
+      "after": [
+        "黑色针织背心",
+        "黑色毛衣背心"
+      ],
+      "definition": "黑色毛线背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "red_umbrella",
+      "before": [
+        "红色雨伞",
+        "红伞"
+      ],
+      "after": [
+        "红色雨伞",
+        "红色伞"
+      ],
+      "definition": "红色的伞",
+      "categories": [
+        "物件/日用杂物"
+      ]
+    },
+    {
+      "tag": "brown_sailor_collar",
+      "before": [
+        "棕色水手领"
+      ],
+      "after": [
+        "棕色水手领",
+        "棕水手领"
+      ],
+      "definition": "棕色水手领",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "orange_fur",
+      "before": [
+        "橙色体毛",
+        "橙色毛"
+      ],
+      "after": [
+        "橙色皮毛",
+        "橘色皮毛"
+      ],
+      "definition": "橙色的身体毛发",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "yellow_vest",
+      "before": [
+        "黄色背心",
+        "黄背心"
+      ],
+      "after": [
+        "黄色马甲",
+        "黄马甲"
+      ],
+      "definition": "黄色的马甲背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_belt",
+      "before": [
+        "粉色腰带",
+        "粉腰带"
+      ],
+      "after": [
+        "粉红色腰带"
+      ],
+      "definition": "粉色腰带",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "orange_neckerchief",
+      "before": [
+        "橙色领巾",
+        "橙领巾"
+      ],
+      "after": [
+        "橘色领巾"
+      ],
+      "definition": "橙色领巾",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "green_bra",
+      "before": [
+        "绿色胸罩",
+        "绿色内衣",
+        "绿色bra"
+      ],
+      "after": [
+        "绿色文胸",
+        "绿色胸罩"
+      ],
+      "definition": "绿色胸罩或上身内衣",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "red_fur",
+      "before": [
+        "红色毛发",
+        "红毛"
+      ],
+      "after": [
+        "红色皮毛",
+        "红皮毛"
+      ],
+      "definition": "红色的体毛",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "grey_horns",
+      "before": [
+        "灰色角",
+        "灰角"
+      ],
+      "after": [
+        "灰色犄角",
+        "灰犄角"
+      ],
+      "definition": "灰色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "grey_kimono",
+      "before": [
+        "灰色和服"
+      ],
+      "after": [
+        "灰色和服",
+        "灰和服"
+      ],
+      "definition": "灰色和服（含浴衣、振袖）",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "brown_socks",
+      "before": [
+        "棕色袜子",
+        "棕袜"
+      ],
+      "after": [
+        "棕色袜子",
+        "棕袜",
+        "棕色袜"
+      ],
+      "definition": "棕色袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "yellow_hoodie",
+      "before": [
+        "黄色连帽衫",
+        "黄色卫衣"
+      ],
+      "after": [
+        "黄色连帽卫衣",
+        "黄连帽卫衣"
+      ],
+      "definition": "黄色连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "blue_horns",
+      "before": [
+        "蓝色角",
+        "蓝角"
+      ],
+      "after": [
+        "蓝色犄角",
+        "蓝犄角"
+      ],
+      "definition": "蓝色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "orange_kimono",
+      "before": [
+        "橙色和服"
+      ],
+      "after": [
+        "橙色和服",
+        "橘色和服"
+      ],
+      "definition": "橙色和服，也含浴衣、振袖等和风上衣",
+      "categories": [
+        "服装/衣物-民族服饰"
+      ]
+    },
+    {
+      "tag": "grey_neckerchief",
+      "before": [
+        "灰色领巾",
+        "灰领巾"
+      ],
+      "after": [
+        "灰领巾"
+      ],
+      "definition": "灰色的领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "grey_sleeves",
+      "before": [
+        "灰色袖子",
+        "灰袖"
+      ],
+      "after": [
+        "灰色袖子",
+        "灰袖子"
+      ],
+      "definition": "灰色的袖子，需分离式或与主体异色",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "purple_umbrella",
+      "before": [
+        "紫色雨伞",
+        "紫伞"
+      ],
+      "after": [
+        "紫色雨伞",
+        "紫色伞"
+      ],
+      "definition": "紫色的雨伞",
+      "categories": [
+        "物件/日用杂物"
+      ]
+    },
+    {
+      "tag": "pink_coat",
+      "before": [
+        "粉色外套",
+        "粉外套"
+      ],
+      "after": [
+        "粉色大衣",
+        "粉红色大衣"
+      ],
+      "definition": "粉色的外套",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "yellow_coat",
+      "before": [
+        "黄色外套",
+        "黄外套"
+      ],
+      "after": [
+        "黄色大衣",
+        "黄大衣"
+      ],
+      "definition": "黄色的外套",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "orange_shoes",
+      "before": [
+        "橙色鞋"
+      ],
+      "after": [
+        "橙色鞋子",
+        "橘色鞋子",
+        "橙色鞋"
+      ],
+      "definition": "橙色的鞋子",
+      "categories": [
+        "服装/衣物-鞋履"
+      ]
+    },
+    {
+      "tag": "brown_hairband",
+      "before": [
+        "棕色发带"
+      ],
+      "after": [
+        "棕发箍"
+      ],
+      "definition": "棕色的发箍",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "orange_pants",
+      "before": [
+        "橙色裤子",
+        "橙色裤"
+      ],
+      "after": [
+        "橙色长裤",
+        "橘色长裤"
+      ],
+      "definition": "橙色的长裤",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "green_choker",
+      "before": [
+        "绿色颈圈"
+      ],
+      "after": [
+        "绿色贴颈项链",
+        "绿色Choker"
+      ],
+      "definition": "绿色的颈圈/项圈",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "pink_tail",
+      "before": [
+        "粉色尾巴",
+        "粉尾巴"
+      ],
+      "after": [
+        "粉色尾巴",
+        "粉红色尾巴"
+      ],
+      "definition": "角色有粉色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "black_rose",
+      "before": [
+        "黑玫瑰",
+        "黑色玫瑰"
+      ],
+      "after": [
+        "黑色玫瑰",
+        "黑色玫瑰花"
+      ],
+      "definition": "黑玫瑰，自然不存在，虚构中象征死亡、悲剧或诀别",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "green_socks",
+      "before": [
+        "绿色袜子",
+        "绿袜",
+        "绿色短袜",
+        "绿色及膝袜"
+      ],
+      "after": [
+        "绿色袜子",
+        "绿袜",
+        "绿色袜"
+      ],
+      "definition": "绿色的袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_bodysuit",
+      "before": [
+        "粉色紧身衣",
+        "粉色连体衣"
+      ],
+      "after": [
+        "粉色紧身连体衣",
+        "粉红色紧身连体衣"
+      ],
+      "definition": "粉色紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "purple_horns",
+      "before": [
+        "紫色角",
+        "紫角"
+      ],
+      "after": [
+        "紫色犄角",
+        "紫犄角"
+      ],
+      "definition": "紫色的角",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "orange_bodysuit",
+      "before": [
+        "橙色紧身衣",
+        "橙色连体衣"
+      ],
+      "after": [
+        "橙色紧身连体衣",
+        "橘色紧身连体衣"
+      ],
+      "definition": "橙色的紧身连体衣，注意勿与白人肤色混淆",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "brown_kimono",
+      "before": [
+        "棕色和服",
+        "茶色和服"
+      ],
+      "after": [
+        "棕色和服",
+        "棕和服"
+      ],
+      "definition": "棕色和服，含浴衣、振袖等和服式上衣",
+      "categories": [
+        "服装/裙装"
+      ]
+    },
+    {
+      "tag": "green_lips",
+      "before": [
+        "绿色嘴唇",
+        "绿唇",
+        "绿色口红",
+        "绿嘴唇",
+        "口绿"
+      ],
+      "after": [
+        "绿色嘴唇",
+        "绿嘴唇"
+      ],
+      "definition": "绿色的嘴唇",
+      "categories": [
+        "服装/妆容"
+      ]
+    },
+    {
+      "tag": "grey_scarf",
+      "before": [
+        "灰色围巾"
+      ],
+      "after": [
+        "灰色围巾",
+        "灰围巾"
+      ],
+      "definition": "灰色围巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "pink_pantyhose",
+      "before": [
+        "粉色连裤袜",
+        "粉丝袜",
+        "粉色肉丝"
+      ],
+      "after": [
+        "粉色连裤袜",
+        "粉红色连裤袜",
+        "粉色裤袜"
+      ],
+      "definition": "粉色连裤袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "blue_collar",
+      "before": [
+        "蓝色项圈",
+        "蓝项圈"
+      ],
+      "after": [
+        "蓝色项圈",
+        "蓝色颈圈"
+      ],
+      "definition": "蓝色的独立颈圈，不含衬衫领",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "red_one-piece_swimsuit",
+      "before": [
+        "红色连体泳衣"
+      ],
+      "after": [
+        "红色连体泳衣",
+        "红连体泳衣"
+      ],
+      "definition": "红色连体泳衣",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "orange_scarf",
+      "before": [
+        "橙色围巾"
+      ],
+      "after": [
+        "橙色围巾",
+        "橘色围巾"
+      ],
+      "definition": "橙色围巾",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "pink_vest",
+      "before": [
+        "粉色马甲",
+        "粉马甲",
+        "粉红马甲"
+      ],
+      "after": [
+        "粉红色马甲"
+      ],
+      "definition": "粉色马甲、背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "yellow_sweater_vest",
+      "before": [
+        "黄色针织马甲",
+        "黄色马甲"
+      ],
+      "after": [
+        "黄色针织背心",
+        "黄色毛衣背心"
+      ],
+      "definition": "黄色针织背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "pink_border",
+      "before": [
+        "粉色边框",
+        "粉框"
+      ],
+      "after": [
+        "粉色边框",
+        "粉红色边框"
+      ],
+      "definition": "图像边缘带有粉色边框",
+      "categories": [
+        "画面构成/构图与视角"
+      ]
+    },
+    {
+      "tag": "yellow_pants",
+      "before": [
+        "黄色裤子",
+        "黄裤"
+      ],
+      "after": [
+        "黄色长裤",
+        "黄长裤"
+      ],
+      "definition": "黄色的裤子",
+      "categories": [
+        "服装/衣物-下装"
+      ]
+    },
+    {
+      "tag": "blue_headband",
+      "before": [
+        "蓝色发带",
+        "蓝发带"
+      ],
+      "after": [
+        "蓝色头带",
+        "蓝头带"
+      ],
+      "definition": "蓝色发带（束额式）",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "pink_collar",
+      "before": [
+        "粉色项圈",
+        "粉项圈"
+      ],
+      "after": [
+        "粉色项圈",
+        "粉红色项圈",
+        "粉色颈圈"
+      ],
+      "definition": "粉色的独立颈圈，不含衬衫领",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "orange_thighhighs",
+      "before": [
+        "橙色过膝袜",
+        "橙色长袜"
+      ],
+      "after": [
+        "橙色过膝袜",
+        "橘色过膝袜"
+      ],
+      "definition": "橙色的过膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "purple_fur",
+      "before": [
+        "紫色皮毛",
+        "紫毛"
+      ],
+      "after": [
+        "紫色皮毛",
+        "紫皮毛"
+      ],
+      "definition": "紫色的身体毛发",
+      "categories": [
+        "身体/身体部位"
+      ]
+    },
+    {
+      "tag": "yellow_choker",
+      "before": [
+        "黄色颈圈",
+        "黄颈圈"
+      ],
+      "after": [
+        "黄色贴颈项链",
+        "黄色Choker"
+      ],
+      "definition": "黄色的颈圈",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "purple_hoodie",
+      "before": [
+        "紫色连帽衫",
+        "紫色卫衣",
+        "紫色帽衫"
+      ],
+      "after": [
+        "紫色连帽卫衣",
+        "紫连帽卫衣"
+      ],
+      "definition": "紫色的连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "yellow_wings",
+      "before": [
+        "黄色翅膀",
+        "黄翅"
+      ],
+      "after": [
+        "黄色翅膀",
+        "黄翼",
+        "黄色翼"
+      ],
+      "definition": "黄色的翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "grey_tail",
+      "before": [
+        "灰色尾巴",
+        "灰尾"
+      ],
+      "after": [
+        "灰色尾巴",
+        "灰尾巴"
+      ],
+      "definition": "角色有灰色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "yellow_sleeves",
+      "before": [
+        "黄色袖子",
+        "黄袖"
+      ],
+      "after": [
+        "黄色袖子",
+        "黄袖子"
+      ],
+      "definition": "黄色袖子，须为分离式或与衣服其余部分不同色",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "blue_tail",
+      "before": [
+        "蓝色尾巴",
+        "蓝尾"
+      ],
+      "after": [
+        "蓝色尾巴",
+        "蓝尾巴"
+      ],
+      "definition": "蓝色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "yellow_socks",
+      "before": [
+        "黄色袜子",
+        "黄袜"
+      ],
+      "after": [
+        "黄色袜子",
+        "黄袜",
+        "黄色袜"
+      ],
+      "definition": "黄色的袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "pink_wings",
+      "before": [
+        "粉色翅膀"
+      ],
+      "after": [
+        "粉色翅膀",
+        "粉红色翅膀",
+        "粉色翼"
+      ],
+      "definition": "粉色翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "pink_sailor_collar",
+      "before": [
+        "粉色水手领",
+        "粉水手领"
+      ],
+      "after": [
+        "粉色水手领",
+        "粉红色水手领"
+      ],
+      "definition": "粉色水手领",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "green_flower",
+      "before": [
+        "绿色花朵",
+        "绿花"
+      ],
+      "after": [
+        "绿色花朵",
+        "绿色花"
+      ],
+      "definition": "绿色的花",
+      "categories": [
+        "物件/花卉"
+      ]
+    },
+    {
+      "tag": "purple_socks",
+      "before": [
+        "紫色袜子",
+        "紫袜",
+        "紫色及膝袜"
+      ],
+      "after": [
+        "紫色袜子",
+        "紫袜",
+        "紫色袜"
+      ],
+      "definition": "紫色袜子或及膝袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "brown_bowtie",
+      "before": [
+        "棕色蝴蝶结领结",
+        "棕色领结"
+      ],
+      "after": [
+        "棕色领结",
+        "棕领结"
+      ],
+      "definition": "棕色蝴蝶结领结",
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ]
+    },
+    {
+      "tag": "grey_bodysuit",
+      "before": [
+        "灰色紧身衣"
+      ],
+      "after": [
+        "灰紧身连体衣"
+      ],
+      "definition": "灰色的紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "brown_apron",
+      "before": [
+        "棕色围裙"
+      ],
+      "after": [
+        "棕色围裙",
+        "棕围裙"
+      ],
+      "definition": "棕色的围裙",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "orange_choker",
+      "before": [
+        "橙色颈圈"
+      ],
+      "after": [
+        "橙色贴颈项链",
+        "橘色贴颈项链",
+        "橙色Choker"
+      ],
+      "definition": "橙色的颈圈",
+      "categories": [
+        "服装/配饰"
+      ]
+    },
+    {
+      "tag": "orange_hoodie",
+      "before": [
+        "橙色连帽衫",
+        "橙色卫衣"
+      ],
+      "after": [
+        "橙色连帽卫衣",
+        "橘色连帽卫衣"
+      ],
+      "definition": "橙色连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "green_bodysuit",
+      "before": [
+        "绿色紧身衣",
+        "绿紧身衣"
+      ],
+      "after": [
+        "绿色紧身连体衣",
+        "绿紧身连体衣"
+      ],
+      "definition": "绿色紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "yellow_bra",
+      "before": [
+        "黄色胸罩",
+        "黄色内衣"
+      ],
+      "after": [
+        "黄色文胸",
+        "黄色胸罩"
+      ],
+      "definition": "黄色胸罩",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "orange_skin",
+      "before": [
+        "橙色皮肤",
+        "橙皮"
+      ],
+      "after": [
+        "橙色皮肤",
+        "橘色皮肤"
+      ],
+      "definition": "橙色的皮肤",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "green_fur",
+      "before": [
+        "绿色毛发",
+        "绿毛"
+      ],
+      "after": [
+        "绿色皮毛",
+        "绿皮毛"
+      ],
+      "definition": "绿色的体毛",
+      "categories": [
+        "身体/肤色"
+      ]
+    },
+    {
+      "tag": "red_tail",
+      "before": [
+        "红色尾巴",
+        "红尾"
+      ],
+      "after": [
+        "红色尾巴",
+        "红尾巴"
+      ],
+      "definition": "红色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "white_umbrella",
+      "before": [
+        "白色雨伞",
+        "白伞"
+      ],
+      "after": [
+        "白色雨伞",
+        "白色伞"
+      ],
+      "definition": "白色的伞",
+      "categories": [
+        "物件/日用杂物"
+      ]
+    },
+    {
+      "tag": "brown_wings",
+      "before": [
+        "棕色翅膀",
+        "棕翅"
+      ],
+      "after": [
+        "棕色翅膀",
+        "棕翼",
+        "棕色翼"
+      ],
+      "definition": "棕色的翅膀",
+      "categories": [
+        "身体/翅膀"
+      ]
+    },
+    {
+      "tag": "purple_ascot",
+      "before": [
+        "紫色领巾",
+        "紫领巾"
+      ],
+      "after": [
+        "紫色阿斯科特领巾",
+        "紫色Ascot领巾"
+      ],
+      "definition": "紫色阿斯科特领巾",
+      "categories": [
+        "身体/颈部与颈饰"
+      ]
+    },
+    {
+      "tag": "grey_bra",
+      "before": [
+        "灰色胸罩",
+        "灰色内衣",
+        "灰色bra"
+      ],
+      "after": [
+        "灰色文胸",
+        "灰色胸罩"
+      ],
+      "definition": "灰色的胸罩",
+      "categories": [
+        "服装/胸罩与内衣"
+      ]
+    },
+    {
+      "tag": "pink_one-piece_swimsuit",
+      "before": [
+        "粉色连体泳衣"
+      ],
+      "after": [
+        "粉色连体泳衣",
+        "粉红色连体泳衣"
+      ],
+      "definition": "粉色连体泳衣",
+      "categories": [
+        "服装/泳装"
+      ]
+    },
+    {
+      "tag": "yellow_bodysuit",
+      "before": [
+        "黄色紧身衣"
+      ],
+      "after": [
+        "黄色紧身连体衣",
+        "黄紧身连体衣"
+      ],
+      "definition": "黄色紧身连体衣",
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ]
+    },
+    {
+      "tag": "green_tail",
+      "before": [
+        "绿色尾巴",
+        "绿尾"
+      ],
+      "after": [
+        "绿色尾巴",
+        "绿尾巴"
+      ],
+      "definition": "绿色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "pink_cape",
+      "before": [
+        "粉色斗篷",
+        "粉斗篷"
+      ],
+      "after": [
+        "粉色披风",
+        "粉红色披风"
+      ],
+      "definition": "粉色的披风",
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ]
+    },
+    {
+      "tag": "orange_vest",
+      "before": [
+        "橙色马甲",
+        "橙色背心"
+      ],
+      "after": [
+        "橘色马甲"
+      ],
+      "definition": "橙色马甲/背心",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    },
+    {
+      "tag": "grey_hairband",
+      "before": [
+        "灰色发箍"
+      ],
+      "after": [
+        "灰色发箍",
+        "灰发箍"
+      ],
+      "definition": "灰色发箍",
+      "categories": [
+        "服装/头饰"
+      ]
+    },
+    {
+      "tag": "brown_sleeves",
+      "before": [
+        "棕色袖子",
+        "棕色袖"
+      ],
+      "after": [
+        "棕色袖子",
+        "棕袖子"
+      ],
+      "definition": "棕色袖子，需为可拆卸或与主体异色",
+      "categories": [
+        "服装/袖子"
+      ]
+    },
+    {
+      "tag": "yellow_tail",
+      "before": [
+        "黄色尾巴",
+        "黄尾"
+      ],
+      "after": [
+        "黄色尾巴",
+        "黄尾巴"
+      ],
+      "definition": "黄色的尾巴",
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ]
+    },
+    {
+      "tag": "white_leggings",
+      "before": [
+        "白色打底裤",
+        "白色leggings",
+        "白色紧身裤"
+      ],
+      "after": [
+        "白色打底裤",
+        "白打底裤"
+      ],
+      "definition": "白色紧身裤袜",
+      "categories": [
+        "服装/腿部穿戴"
+      ]
+    },
+    {
+      "tag": "green_pupils",
+      "before": [
+        "绿色瞳孔",
+        "绿瞳"
+      ],
+      "after": [
+        "绿色瞳孔",
+        "绿瞳孔"
+      ],
+      "definition": "绿色瞳孔",
+      "categories": [
+        "身体/眼睛"
+      ]
+    },
+    {
+      "tag": "brown_hoodie",
+      "before": [
+        "棕色连帽衫",
+        "棕色卫衣"
+      ],
+      "after": [
+        "棕色连帽卫衣",
+        "棕连帽卫衣"
+      ],
+      "definition": "棕色的连帽衫",
+      "categories": [
+        "服装/衣物-上衣"
+      ]
+    }
+  ],
+  "skipped": [
+    {
+      "tag": "white_hairband",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "white_kimono",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "white_shorts",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_bikini",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "brown_belt",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "red_cape",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_nails",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_hairband",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_gloves",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "white_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_cape",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_kimono",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_jacket",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_ribbon",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "white_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_kimono",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_jacket",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_hairband",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_thighhighs",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_thighhighs",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_kimono",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_neckerchief",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_thighhighs",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_border",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_coat",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_shorts",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_pants",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_necktie",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_nails",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_bikini",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_necktie",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_kimono",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_coat",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_pupils",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_shorts",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "brown_shorts",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "brown_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_bikini",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_neckerchief",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_shorts",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_gloves",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_sclera",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_thighhighs",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_hairband",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "red_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_kimono",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_necktie",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_nails",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_gloves",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "white_necktie",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "white_neckerchief",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_belt",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "purple_hairband",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "grey_sailor_collar",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_sailor_collar",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_sailor_collar",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_coat",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_coat",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_cape",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_thighhighs",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_shorts",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_hairband",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "black_apron",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_sailor_collar",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_scarf",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_bow",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_sweater",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_apron",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "brown_cape",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_belt",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "grey_border",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "green_neckerchief",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "white_leg_warmers",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_thighhighs",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_belt",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "grey_necktie",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "brown_necktie",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_belt",
+      "reason": "all_aliases_ambiguous"
+    },
+    {
+      "tag": "green_apron",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_border",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "blue_sclera",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_mask",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_cape",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "purple_neckerchief",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_apron",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_ribbon",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "yellow_apron",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_nails",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "grey_bikini",
+      "reason": "already_matches"
+    },
+    {
+      "tag": "red_border",
+      "reason": "already_matches"
+    }
+  ],
+  "conflicts": [
+    {
+      "tag": "brown_belt",
+      "alias": "棕色腰带",
+      "other_tags": [
+        "brown_sash"
+      ]
+    },
+    {
+      "tag": "brown_belt",
+      "alias": "棕腰带",
+      "other_tags": [
+        "brown_sash"
+      ]
+    },
+    {
+      "tag": "red_vest",
+      "alias": "红色马甲",
+      "other_tags": [
+        "red_corset"
+      ]
+    },
+    {
+      "tag": "purple_gloves",
+      "alias": "紫色手套",
+      "other_tags": [
+        "purple_mittens"
+      ]
+    },
+    {
+      "tag": "blue_vest",
+      "alias": "蓝色马甲",
+      "other_tags": [
+        "blue_corset"
+      ]
+    },
+    {
+      "tag": "white_belt",
+      "alias": "白腰带",
+      "other_tags": [
+        "white_sash"
+      ]
+    },
+    {
+      "tag": "green_vest",
+      "alias": "绿色马甲",
+      "other_tags": [
+        "green_corset"
+      ]
+    },
+    {
+      "tag": "pink_gloves",
+      "alias": "粉色手套",
+      "other_tags": [
+        "pink_mittens"
+      ]
+    },
+    {
+      "tag": "yellow_hairband",
+      "alias": "黄色发箍",
+      "other_tags": [
+        "yellow_headband"
+      ]
+    },
+    {
+      "tag": "yellow_hairband",
+      "alias": "黄发箍",
+      "other_tags": [
+        "yellow_headband"
+      ]
+    },
+    {
+      "tag": "pink_hairband",
+      "alias": "粉色发箍",
+      "other_tags": [
+        "pink_headband"
+      ]
+    },
+    {
+      "tag": "yellow_gloves",
+      "alias": "黄色手套",
+      "other_tags": [
+        "yellow_mittens"
+      ]
+    },
+    {
+      "tag": "grey_vest",
+      "alias": "灰色马甲",
+      "other_tags": [
+        "grey_corset"
+      ]
+    },
+    {
+      "tag": "pink_neckerchief",
+      "alias": "粉色领巾",
+      "other_tags": [
+        "pink_ascot"
+      ]
+    },
+    {
+      "tag": "red_belt",
+      "alias": "红色腰带",
+      "other_tags": [
+        "red_sash"
+      ]
+    },
+    {
+      "tag": "red_belt",
+      "alias": "红腰带",
+      "other_tags": [
+        "red_sash"
+      ]
+    },
+    {
+      "tag": "blue_belt",
+      "alias": "蓝色腰带",
+      "other_tags": [
+        "blue_sash"
+      ]
+    },
+    {
+      "tag": "purple_hairband",
+      "alias": "紫色发箍",
+      "other_tags": [
+        "purple_headband"
+      ]
+    },
+    {
+      "tag": "purple_hairband",
+      "alias": "紫发箍",
+      "other_tags": [
+        "purple_headband"
+      ]
+    },
+    {
+      "tag": "yellow_belt",
+      "alias": "黄色腰带",
+      "other_tags": [
+        "yellow_sash"
+      ]
+    },
+    {
+      "tag": "yellow_belt",
+      "alias": "黄腰带",
+      "other_tags": [
+        "yellow_sash"
+      ]
+    },
+    {
+      "tag": "pink_belt",
+      "alias": "粉色腰带",
+      "other_tags": [
+        "pink_sash"
+      ]
+    },
+    {
+      "tag": "orange_neckerchief",
+      "alias": "橙色领巾",
+      "other_tags": [
+        "orange_ascot"
+      ]
+    },
+    {
+      "tag": "green_neckerchief",
+      "alias": "绿色领巾",
+      "other_tags": [
+        "green_ascot"
+      ]
+    },
+    {
+      "tag": "green_neckerchief",
+      "alias": "绿领巾",
+      "other_tags": [
+        "green_ascot"
+      ]
+    },
+    {
+      "tag": "grey_neckerchief",
+      "alias": "灰色领巾",
+      "other_tags": [
+        "grey_ascot"
+      ]
+    },
+    {
+      "tag": "purple_belt",
+      "alias": "紫色腰带",
+      "other_tags": [
+        "purple_sash"
+      ]
+    },
+    {
+      "tag": "purple_belt",
+      "alias": "紫腰带",
+      "other_tags": [
+        "purple_sash"
+      ]
+    },
+    {
+      "tag": "brown_hairband",
+      "alias": "棕色发箍",
+      "other_tags": [
+        "brown_headband"
+      ]
+    },
+    {
+      "tag": "grey_belt",
+      "alias": "灰色腰带",
+      "other_tags": [
+        "grey_sash"
+      ]
+    },
+    {
+      "tag": "grey_belt",
+      "alias": "灰腰带",
+      "other_tags": [
+        "grey_sash"
+      ]
+    },
+    {
+      "tag": "pink_vest",
+      "alias": "粉色马甲",
+      "other_tags": [
+        "pink_corset"
+      ]
+    },
+    {
+      "tag": "grey_bodysuit",
+      "alias": "灰色紧身连体衣",
+      "other_tags": [
+        "grey_leotard"
+      ]
+    },
+    {
+      "tag": "red_mask",
+      "alias": "红色面罩",
+      "other_tags": [
+        "red_visor"
+      ]
+    },
+    {
+      "tag": "orange_vest",
+      "alias": "橙色马甲",
+      "other_tags": [
+        "orange_sweater_vest"
+      ]
+    }
+  ],
+  "manual_edits_preserved": 1269,
+  "revision": "eac9138eb10bd86fc292a58d787a664ae9e37f678f8a28b8aaa40d570196d431",
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1793558447972009200-0a594efaabc3.json",
+  "overlay_sha256": "7575d6413a9968846c3cb5d9e67d87f7ed457fe0785602098df1982cf4beef5a",
+  "original_files_sha256": {
+    "tags_index_v2.json": "9f65b55527f4e219d8e41f41dc3f9c717774539d7c473552ffcc15250d35466f",
+    "tag_browse.json": "4f90a3608afa494025cc783510d4752c5ead52da5eb7360b1c210dfa379a46ca",
+    "tag_deprecated.json": "0a500e1f4f3e7fbb286f5851483d2c963898b2be12167aef4335664963e5578b",
+    "tag_gloss.json": "77ad49e97fe04241b7d930a77c2319350a0ff278d4751331b2a793c6ac73cf87"
+  },
+  "applied_entries": {
+    "white_wings": {
+      "aliases": [
+        "白色翅膀",
+        "白翼",
+        "白色翼"
+      ],
+      "definition": "白色的翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "blue_bikini": {
+      "aliases": [
+        "蓝色比基尼",
+        "蓝比基尼"
+      ],
+      "definition": "蓝色比基尼",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "black_horns": {
+      "aliases": [
+        "黑色犄角",
+        "黑犄角"
+      ],
+      "definition": "黑色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "black_sleeves": {
+      "aliases": [
+        "黑色袖子",
+        "黑袖子"
+      ],
+      "definition": "黑色袖子，需分离式或与主体服装颜色不同",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "green_dress": {
+      "aliases": [
+        "绿色连衣裙",
+        "绿连衣裙"
+      ],
+      "definition": "主要为绿色的连衣裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "blue_pants": {
+      "aliases": [
+        "蓝色长裤",
+        "蓝长裤"
+      ],
+      "definition": "任何款式的蓝色裤子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "purple_skirt": {
+      "aliases": [
+        "紫色半身裙",
+        "紫色半裙"
+      ],
+      "definition": "紫色裙子，从深靛蓝到亮紫罗兰",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "green_shirt": {
+      "aliases": [
+        "绿色上衣",
+        "绿上衣"
+      ],
+      "definition": "绿色衬衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "purple_shirt": {
+      "aliases": [
+        "紫色上衣",
+        "紫上衣"
+      ],
+      "definition": "紫色衬衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "white_outline": {
+      "aliases": [
+        "白色轮廓线",
+        "白轮廓线"
+      ],
+      "definition": "人物、物体或文字带白色轮廓线以凸显于背景",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/画法与表现"
+      ],
+      "disabled": false
+    },
+    "purple_flower": {
+      "aliases": [
+        "紫色花朵",
+        "紫色花"
+      ],
+      "definition": "紫色的花，真实或虚构皆可",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "yellow_flower": {
+      "aliases": [
+        "黄色花朵",
+        "黄色花"
+      ],
+      "definition": "黄色的花，真实或虚构皆可",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "blue_bowtie": {
+      "aliases": [
+        "蓝色领结",
+        "蓝领结"
+      ],
+      "definition": "蓝色的蝴蝶结领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "black_bodysuit": {
+      "aliases": [
+        "黑色紧身连体衣",
+        "黑紧身连体衣"
+      ],
+      "definition": "黑色紧身连体衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "brown_skirt": {
+      "aliases": [
+        "棕色半身裙",
+        "棕色半裙"
+      ],
+      "definition": "棕色裙子或短裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "yellow_ribbon": {
+      "aliases": [
+        "黄色丝带",
+        "黄丝带"
+      ],
+      "definition": "黄色丝带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "white_bra": {
+      "aliases": [
+        "白色文胸",
+        "白色胸罩"
+      ],
+      "definition": "白色的胸罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "pink_lips": {
+      "aliases": [
+        "粉色嘴唇",
+        "粉红色嘴唇"
+      ],
+      "definition": "粉色嘴唇，常因涂粉色唇彩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "white_leotard": {
+      "aliases": [
+        "白色体操服",
+        "白体操服"
+      ],
+      "definition": "白色紧身连体衣（体操服式）",
+      "trap": "",
+      "contrasts": [
+        [
+          "white bodysuit",
+          "仅覆盖躯干无腿部；bodysuit为全身紧身衣"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "red_rose": {
+      "aliases": [
+        "红色玫瑰",
+        "红色玫瑰花"
+      ],
+      "definition": "红玫瑰，常象征爱情与浪漫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "brown_hat": {
+      "aliases": [
+        "棕色帽子",
+        "棕帽子"
+      ],
+      "definition": "棕色帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "pink_jacket": {
+      "aliases": [
+        "粉色夹克",
+        "粉红色夹克"
+      ],
+      "definition": "粉色夹克",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "blue_one-piece_swimsuit": {
+      "aliases": [
+        "蓝色连体泳衣",
+        "蓝连体泳衣"
+      ],
+      "definition": "蓝色连体泳衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "orange_background": {
+      "aliases": [
+        "橙色背景",
+        "橘色背景"
+      ],
+      "definition": "橙色背景，纯色或以橙色为主",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/背景"
+      ],
+      "disabled": false
+    },
+    "black_collar": {
+      "aliases": [
+        "黑色项圈",
+        "黑色颈圈"
+      ],
+      "definition": "黑色独立项圈，非衣领的一部分",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "grey_pants": {
+      "aliases": [
+        "灰色长裤",
+        "灰长裤"
+      ],
+      "definition": "灰色的长裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "green_hat": {
+      "aliases": [
+        "绿色帽子",
+        "绿帽子"
+      ],
+      "definition": "绿色的帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "brown_dress": {
+      "aliases": [
+        "棕色连衣裙",
+        "棕连衣裙"
+      ],
+      "definition": "主体为棕色的连衣裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "blue_skin": {
+      "aliases": [
+        "蓝色皮肤",
+        "蓝皮肤"
+      ],
+      "definition": "蓝色的皮肤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "red_lips": {
+      "aliases": [
+        "红色嘴唇",
+        "红嘴唇"
+      ],
+      "definition": "红色嘴唇，涂红唇膏或天生红唇",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "brown_shirt": {
+      "aliases": [
+        "棕色上衣",
+        "棕上衣"
+      ],
+      "definition": "棕色的上衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "yellow_ascot": {
+      "aliases": [
+        "黄色阿斯科特领巾",
+        "黄色Ascot领巾"
+      ],
+      "definition": "黄色阿斯科特领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "black_sclera": {
+      "aliases": [
+        "黑色巩膜",
+        "黑色眼白"
+      ],
+      "definition": "眼白部分为黑色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "green_ribbon": {
+      "aliases": [
+        "绿色丝带",
+        "绿丝带"
+      ],
+      "definition": "绿色的丝带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "brown_thighhighs": {
+      "aliases": [
+        "棕色过膝袜",
+        "棕过膝袜"
+      ],
+      "definition": "棕色过膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "red_vest": {
+      "aliases": [
+        "红马甲"
+      ],
+      "definition": "红色的马甲背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "black_one-piece_swimsuit": {
+      "aliases": [
+        "黑色连体泳衣",
+        "黑连体泳衣"
+      ],
+      "definition": "黑色连体泳衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "brown_pants": {
+      "aliases": [
+        "棕色长裤",
+        "棕长裤"
+      ],
+      "definition": "棕色长裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "blue_panties": {
+      "aliases": [
+        "蓝色女式内裤",
+        "蓝色女款内裤"
+      ],
+      "definition": "蓝色内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "disabled": false
+    },
+    "white_fur": {
+      "aliases": [
+        "白色皮毛",
+        "白皮毛"
+      ],
+      "definition": "白色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "blue_shoes": {
+      "aliases": [
+        "蓝色鞋子",
+        "蓝鞋",
+        "蓝色鞋"
+      ],
+      "definition": "蓝色鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "blue_leotard": {
+      "aliases": [
+        "蓝色体操服",
+        "蓝体操服"
+      ],
+      "definition": "蓝色紧身连体衣（体操服式）",
+      "trap": "",
+      "contrasts": [
+        [
+          "blue bodysuit",
+          "leotard露腿，bodysuit包裹全身"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "white_one-piece_swimsuit": {
+      "aliases": [
+        "白色连体泳衣",
+        "白连体泳衣"
+      ],
+      "definition": "白色连体泳装",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "grey_dress": {
+      "aliases": [
+        "灰色连衣裙",
+        "灰连衣裙"
+      ],
+      "definition": "以灰色为主的连衣裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "green_skin": {
+      "aliases": [
+        "绿色皮肤",
+        "绿皮肤"
+      ],
+      "definition": "绿色皮肤，常见于兽人",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "pink_bikini": {
+      "aliases": [
+        "粉色比基尼",
+        "粉红色比基尼"
+      ],
+      "definition": "粉色比基尼",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "orange_bow": {
+      "aliases": [
+        "橙色蝴蝶结",
+        "橘色蝴蝶结"
+      ],
+      "definition": "橙色蝴蝶结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "yellow_neckerchief": {
+      "aliases": [
+        "黄色领巾",
+        "黄领巾"
+      ],
+      "definition": "黄色的领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "black_hoodie": {
+      "aliases": [
+        "黑色连帽卫衣",
+        "黑连帽卫衣"
+      ],
+      "definition": "黑色的连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "purple_gloves": {
+      "aliases": [
+        "紫手套"
+      ],
+      "definition": "紫色的手套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/手部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_hat": {
+      "aliases": [
+        "粉色帽子",
+        "粉红色帽子"
+      ],
+      "definition": "粉色的帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "pink_bra": {
+      "aliases": [
+        "粉色文胸",
+        "粉红色文胸",
+        "粉色胸罩"
+      ],
+      "definition": "粉色的胸罩或上身内衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "blue_cape": {
+      "aliases": [
+        "蓝色披风",
+        "蓝披风"
+      ],
+      "definition": "蓝色的披风",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "white_choker": {
+      "aliases": [
+        "白色贴颈项链",
+        "白色Choker"
+      ],
+      "definition": "白色的颈圈（choker）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "blue_vest": {
+      "aliases": [
+        "蓝马甲"
+      ],
+      "definition": "蓝色的马甲、背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "white_cape": {
+      "aliases": [
+        "白色披风",
+        "白披风"
+      ],
+      "definition": "白色斗篷",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "red_boots": {
+      "aliases": [
+        "红色靴子",
+        "红靴",
+        "红色靴"
+      ],
+      "definition": "红色靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "white_ascot": {
+      "aliases": [
+        "白色阿斯科特领巾",
+        "白色Ascot领巾"
+      ],
+      "definition": "白色阿斯科特领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "white_eyes": {
+      "aliases": [
+        "白色眼睛",
+        "白色眼眸"
+      ],
+      "definition": "白色眼睛",
+      "trap": "",
+      "contrasts": [
+        [
+          "blank eyes",
+          "眼睛纯白无细节为blank_eyes"
+        ]
+      ],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "brown_coat": {
+      "aliases": [
+        "棕色大衣",
+        "棕大衣"
+      ],
+      "definition": "棕色外套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "white_belt": {
+      "aliases": [
+        "白色腰带"
+      ],
+      "definition": "白色的腰带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-躯干与杂项"
+      ],
+      "disabled": false
+    },
+    "red_choker": {
+      "aliases": [
+        "红色贴颈项链",
+        "红色Choker"
+      ],
+      "definition": "红色的颈圈（choker）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "yellow_dress": {
+      "aliases": [
+        "黄色连衣裙",
+        "黄连衣裙"
+      ],
+      "definition": "以黄色为主的连衣裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "white_collar": {
+      "aliases": [
+        "白色项圈",
+        "白色颈圈"
+      ],
+      "definition": "白色的独立颈圈，非衬衫领",
+      "trap": "非「白领阶层」",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "red_horns": {
+      "aliases": [
+        "红色犄角",
+        "红犄角"
+      ],
+      "definition": "红色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "pink_bowtie": {
+      "aliases": [
+        "粉色领结",
+        "粉红色领结"
+      ],
+      "definition": "粉色的领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "blue_rose": {
+      "aliases": [
+        "蓝色玫瑰",
+        "蓝色玫瑰花"
+      ],
+      "definition": "蓝色玫瑰，象征追求不可能之事",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "white_hoodie": {
+      "aliases": [
+        "白色连帽卫衣",
+        "白连帽卫衣"
+      ],
+      "definition": "白色连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "red_ascot": {
+      "aliases": [
+        "红色阿斯科特领巾",
+        "红色Ascot领巾"
+      ],
+      "definition": "红色阿斯科特领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "purple_hat": {
+      "aliases": [
+        "紫色帽子",
+        "紫帽子"
+      ],
+      "definition": "紫色帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "pink_shoes": {
+      "aliases": [
+        "粉色鞋子",
+        "粉红色鞋子",
+        "粉色鞋"
+      ],
+      "definition": "粉色的鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "purple_bikini": {
+      "aliases": [
+        "紫色比基尼",
+        "紫比基尼"
+      ],
+      "definition": "紫色的比基尼",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "blue_boots": {
+      "aliases": [
+        "蓝色靴子",
+        "蓝靴",
+        "蓝色靴"
+      ],
+      "definition": "蓝色的靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_kimono": {
+      "aliases": [
+        "粉色和服",
+        "粉红色和服"
+      ],
+      "definition": "粉色和服，含浴衣、振袖等和式上衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "grey_skin": {
+      "aliases": [
+        "灰色皮肤",
+        "灰皮肤"
+      ],
+      "definition": "灰色的皮肤",
+      "trap": "",
+      "contrasts": [
+        [
+          "pale skin",
+          "灰色皮肤，非苍白肤色"
+        ]
+      ],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "red_leotard": {
+      "aliases": [
+        "红色体操服",
+        "红体操服"
+      ],
+      "definition": "红色紧身连体衣（体操服式）",
+      "trap": "",
+      "contrasts": [
+        [
+          "red bodysuit",
+          "连体衣式，非全身包裹的紧身衣"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "white_bowtie": {
+      "aliases": [
+        "白色领结",
+        "白领结"
+      ],
+      "definition": "白色的领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "brown_cardigan": {
+      "aliases": [
+        "棕色开衫",
+        "棕开衫"
+      ],
+      "definition": "棕色开襟毛衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "white_rose": {
+      "aliases": [
+        "白色玫瑰",
+        "白色玫瑰花"
+      ],
+      "definition": "白玫瑰，象征纯洁",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "purple_bowtie": {
+      "aliases": [
+        "紫色领结",
+        "紫领结"
+      ],
+      "definition": "紫色蝴蝶结领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "orange_shirt": {
+      "aliases": [
+        "橙色上衣",
+        "橘色上衣"
+      ],
+      "definition": "橙色的衬衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "red_panties": {
+      "aliases": [
+        "红色女式内裤",
+        "红色女款内裤"
+      ],
+      "definition": "红色的内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "disabled": false
+    },
+    "yellow_skirt": {
+      "aliases": [
+        "黄色半身裙",
+        "黄色半裙"
+      ],
+      "definition": "黄色裙子或迷你裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "pink_thighhighs": {
+      "aliases": [
+        "粉色过膝袜",
+        "粉红色过膝袜"
+      ],
+      "definition": "粉色过膝袜或高筒袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "red_skin": {
+      "aliases": [
+        "红色皮肤",
+        "红皮肤"
+      ],
+      "definition": "红色的皮肤，常见于恶魔娘或红鬼",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "pink_rose": {
+      "aliases": [
+        "粉色玫瑰",
+        "粉红色玫瑰",
+        "粉色玫瑰花"
+      ],
+      "definition": "粉色玫瑰，象征温柔、精致与女性气质",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "purple_panties": {
+      "aliases": [
+        "紫色女式内裤",
+        "紫色女款内裤"
+      ],
+      "definition": "紫色的内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "disabled": false
+    },
+    "black_tail": {
+      "aliases": [
+        "黑色尾巴",
+        "黑尾巴"
+      ],
+      "definition": "黑色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "white_bodysuit": {
+      "aliases": [
+        "白色紧身连体衣",
+        "白紧身连体衣"
+      ],
+      "definition": "白色紧身连体衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "green_pants": {
+      "aliases": [
+        "绿色长裤",
+        "绿长裤"
+      ],
+      "definition": "任何款式的绿色长裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "yellow_bowtie": {
+      "aliases": [
+        "黄色领结",
+        "黄领结"
+      ],
+      "definition": "黄色蝴蝶结领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "purple_skin": {
+      "aliases": [
+        "紫色皮肤",
+        "紫皮肤"
+      ],
+      "definition": "紫色的皮肤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "green_vest": {
+      "aliases": [
+        "绿马甲"
+      ],
+      "definition": "绿色的马甲背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "blue_bra": {
+      "aliases": [
+        "蓝色文胸",
+        "蓝色胸罩"
+      ],
+      "definition": "蓝色的胸罩或上身内衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "blue_choker": {
+      "aliases": [
+        "蓝色贴颈项链",
+        "蓝色Choker"
+      ],
+      "definition": "蓝色的颈链",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "red_collar": {
+      "aliases": [
+        "红色项圈",
+        "红色颈圈"
+      ],
+      "definition": "红色的独立项圈，不含衬衫领",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "blue_hoodie": {
+      "aliases": [
+        "蓝色连帽卫衣",
+        "蓝连帽卫衣"
+      ],
+      "definition": "蓝色连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_gloves": {
+      "aliases": [
+        "粉红色手套"
+      ],
+      "definition": "粉色手套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/手部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_sweater": {
+      "aliases": [
+        "粉色毛衣",
+        "粉红色毛衣"
+      ],
+      "definition": "粉色毛衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_hairband": {
+      "aliases": [
+        "粉红色发箍"
+      ],
+      "definition": "粉色的发箍",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "green_bowtie": {
+      "aliases": [
+        "绿色领结",
+        "绿领结"
+      ],
+      "definition": "绿色的领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "blue_sleeves": {
+      "aliases": [
+        "蓝色袖子",
+        "蓝袖子"
+      ],
+      "definition": "蓝色袖子，需为分离式或与主体异色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "brown_vest": {
+      "aliases": [
+        "棕色马甲",
+        "棕马甲"
+      ],
+      "definition": "棕色马甲背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "grey_hat": {
+      "aliases": [
+        "灰色帽子",
+        "灰帽子"
+      ],
+      "definition": "灰色帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "brown_fur": {
+      "aliases": [
+        "棕色皮毛",
+        "棕皮毛"
+      ],
+      "definition": "棕色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "red_bodysuit": {
+      "aliases": [
+        "红色紧身连体衣",
+        "红紧身连体衣"
+      ],
+      "definition": "红色的紧身连体衣",
+      "trap": "",
+      "contrasts": [
+        [
+          "a red leotard",
+          "连体衣，非红色紧身连衣"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "orange_skirt": {
+      "aliases": [
+        "橙色半身裙",
+        "橘色半身裙",
+        "橙色半裙"
+      ],
+      "definition": "橙色的裙子或短裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "yellow_gloves": {
+      "aliases": [
+        "黄手套"
+      ],
+      "definition": "黄色手套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/手部穿戴"
+      ],
+      "disabled": false
+    },
+    "orange_flower": {
+      "aliases": [
+        "橙色花朵",
+        "橘色花朵",
+        "橙色花"
+      ],
+      "definition": "橙色的花",
+      "trap": "",
+      "contrasts": [
+        [
+          "orange blossoms",
+          "指橙色花，非橘树白色的花"
+        ]
+      ],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "black_fur": {
+      "aliases": [
+        "黑色皮毛",
+        "黑皮毛"
+      ],
+      "definition": "黑色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "grey_pantyhose": {
+      "aliases": [
+        "灰色连裤袜",
+        "灰色裤袜"
+      ],
+      "definition": "灰色的连裤袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "blue_socks": {
+      "aliases": [
+        "蓝色袜子",
+        "蓝袜",
+        "蓝色袜"
+      ],
+      "definition": "蓝色的袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "black_skin": {
+      "aliases": [
+        "黑色皮肤",
+        "黑皮肤"
+      ],
+      "definition": "纯黑色皮肤，如煤炭乌木，无任何棕黄红底色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "pink_boots": {
+      "aliases": [
+        "粉色靴子",
+        "粉红色靴子",
+        "粉色靴"
+      ],
+      "definition": "粉色靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "black_flower": {
+      "aliases": [
+        "黑色花朵",
+        "黑色花"
+      ],
+      "definition": "黑色的花",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "black_mask": {
+      "aliases": [
+        "黑色面具",
+        "黑色面罩"
+      ],
+      "definition": "黑色的面具或口罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/面具与口罩"
+      ],
+      "disabled": false
+    },
+    "blue_bodysuit": {
+      "aliases": [
+        "蓝色紧身连体衣",
+        "蓝紧身连体衣"
+      ],
+      "definition": "蓝色紧身连体衣，覆盖躯干和四肢",
+      "trap": "",
+      "contrasts": [
+        [
+          "blue leotard",
+          "连体衣包住腿脚，紧身衣露腿"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "pink_cardigan": {
+      "aliases": [
+        "粉色开衫",
+        "粉红色开衫"
+      ],
+      "definition": "粉色开衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_choker": {
+      "aliases": [
+        "粉色贴颈项链",
+        "粉红色贴颈项链",
+        "粉色Choker"
+      ],
+      "definition": "粉色的颈圈",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "grey_coat": {
+      "aliases": [
+        "灰色大衣",
+        "灰大衣"
+      ],
+      "definition": "灰色的外套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "yellow_fur": {
+      "aliases": [
+        "黄色皮毛",
+        "黄皮毛"
+      ],
+      "definition": "黄色的身体毛发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "orange_jacket": {
+      "aliases": [
+        "橙色夹克",
+        "橘色夹克"
+      ],
+      "definition": "橙色的夹克外套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "purple_shoes": {
+      "aliases": [
+        "紫色鞋子",
+        "紫鞋",
+        "紫色鞋"
+      ],
+      "definition": "紫色的鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "pink_skin": {
+      "aliases": [
+        "粉色皮肤",
+        "粉红色皮肤"
+      ],
+      "definition": "粉色的皮肤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "grey_vest": {
+      "aliases": [
+        "灰马甲"
+      ],
+      "definition": "灰色的马甲/背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "red_sleeves": {
+      "aliases": [
+        "红色袖子",
+        "红袖子"
+      ],
+      "definition": "红色袖子，须为分离式或与衣身异色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "purple_pantyhose": {
+      "aliases": [
+        "紫色连裤袜",
+        "紫色裤袜"
+      ],
+      "definition": "紫色连裤袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_pupils": {
+      "aliases": [
+        "粉色瞳孔",
+        "粉红色瞳孔"
+      ],
+      "definition": "角色瞳孔为粉色而非标准黑色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "yellow_hat": {
+      "aliases": [
+        "黄色帽子",
+        "黄帽子"
+      ],
+      "definition": "黄色的帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "brown_bow": {
+      "aliases": [
+        "棕色蝴蝶结",
+        "棕蝴蝶结"
+      ],
+      "definition": "棕色的蝴蝶结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "black_ascot": {
+      "aliases": [
+        "黑色阿斯科特领巾",
+        "黑色Ascot领巾"
+      ],
+      "definition": "黑色阿斯科特领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "grey_hoodie": {
+      "aliases": [
+        "灰色连帽卫衣",
+        "灰连帽卫衣"
+      ],
+      "definition": "灰色连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "purple_lips": {
+      "aliases": [
+        "紫色嘴唇",
+        "紫嘴唇"
+      ],
+      "definition": "紫色唇膏，涂于唇上或为唇膏本体",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "orange_dress": {
+      "aliases": [
+        "橙色连衣裙",
+        "橘色连衣裙"
+      ],
+      "definition": "以橙色为主的连衣裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "red_wings": {
+      "aliases": [
+        "红色翅膀",
+        "红翼",
+        "红色翼"
+      ],
+      "definition": "红色的翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "pink_necktie": {
+      "aliases": [
+        "粉色领带",
+        "粉红色领带"
+      ],
+      "definition": "粉色领带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "green_panties": {
+      "aliases": [
+        "绿色女式内裤",
+        "绿色女款内裤"
+      ],
+      "definition": "绿色内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "disabled": false
+    },
+    "white_vest": {
+      "aliases": [
+        "白色马甲",
+        "白马甲"
+      ],
+      "definition": "白色马甲/背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_neckerchief": {
+      "aliases": [
+        "粉红色领巾"
+      ],
+      "definition": "粉色领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "red_bra": {
+      "aliases": [
+        "红色文胸",
+        "红色胸罩"
+      ],
+      "definition": "红色胸罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "grey_shoes": {
+      "aliases": [
+        "灰色鞋子",
+        "灰鞋",
+        "灰色鞋"
+      ],
+      "definition": "灰色鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "red_headband": {
+      "aliases": [
+        "红色头带",
+        "红头带"
+      ],
+      "definition": "红色发带（束在头上的带状物）",
+      "trap": "",
+      "contrasts": [
+        [
+          "a red hairband",
+          "束在头上的带子，非环状发箍"
+        ]
+      ],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "purple_leotard": {
+      "aliases": [
+        "紫色体操服",
+        "紫体操服"
+      ],
+      "definition": "紫色的紧身连体衣",
+      "trap": "",
+      "contrasts": [
+        [
+          "purple bodysuit",
+          "连体衣非包裹全身的紧身衣"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "blue_belt": {
+      "aliases": [
+        "蓝腰带"
+      ],
+      "definition": "蓝色的腰带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-躯干与杂项"
+      ],
+      "disabled": false
+    },
+    "grey_cardigan": {
+      "aliases": [
+        "灰色开衫",
+        "灰开衫"
+      ],
+      "definition": "灰色的开衫毛衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "blue_ascot": {
+      "aliases": [
+        "蓝色阿斯科特领巾",
+        "蓝色Ascot领巾"
+      ],
+      "definition": "蓝色阿斯科特领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "purple_bra": {
+      "aliases": [
+        "紫色文胸",
+        "紫色胸罩"
+      ],
+      "definition": "紫色胸罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "purple_sleeves": {
+      "aliases": [
+        "紫色袖子",
+        "紫袖子"
+      ],
+      "definition": "紫色袖子，需为分离式或与主体衣服颜色不同",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "grey_socks": {
+      "aliases": [
+        "灰色袜子",
+        "灰袜",
+        "灰色袜"
+      ],
+      "definition": "灰色的袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "blue_wings": {
+      "aliases": [
+        "蓝色翅膀",
+        "蓝翼",
+        "蓝色翼"
+      ],
+      "definition": "蓝色的翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "white_headband": {
+      "aliases": [
+        "白色头带",
+        "白头带"
+      ],
+      "definition": "白色的束发带（额带式）",
+      "trap": "",
+      "contrasts": [
+        [
+          "a white hairband",
+          "headband是包额发带，hairband是发箍"
+        ]
+      ],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "white_horns": {
+      "aliases": [
+        "白色犄角",
+        "白犄角"
+      ],
+      "definition": "白色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "yellow_shorts": {
+      "aliases": [
+        "黄色短裤",
+        "黄短裤"
+      ],
+      "definition": "黄色的短裤，任意款式",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "green_cape": {
+      "aliases": [
+        "绿色披风",
+        "绿披风"
+      ],
+      "definition": "绿色的披风",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "pink_shorts": {
+      "aliases": [
+        "粉色短裤",
+        "粉红色短裤"
+      ],
+      "definition": "粉色的短裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "yellow_cardigan": {
+      "aliases": [
+        "黄色开衫",
+        "黄开衫"
+      ],
+      "definition": "黄色的开衫毛衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "green_shoes": {
+      "aliases": [
+        "绿色鞋子",
+        "绿鞋",
+        "绿色鞋"
+      ],
+      "definition": "绿色的鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "brown_tail": {
+      "aliases": [
+        "棕色尾巴",
+        "棕尾巴"
+      ],
+      "definition": "棕色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "yellow_shoes": {
+      "aliases": [
+        "黄色鞋子",
+        "黄鞋",
+        "黄色鞋"
+      ],
+      "definition": "黄色的鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "grey_boots": {
+      "aliases": [
+        "灰色靴子",
+        "灰靴",
+        "灰色靴"
+      ],
+      "definition": "灰色的靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "orange_bikini": {
+      "aliases": [
+        "橙色比基尼",
+        "橘色比基尼"
+      ],
+      "definition": "橙色比基尼",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "red_sclera": {
+      "aliases": [
+        "红色巩膜",
+        "红色眼白"
+      ],
+      "definition": "眼白部分为红色",
+      "trap": "",
+      "contrasts": [
+        [
+          "red eyes which should be used when the i",
+          "指眼白发红，非虹膜或瞳孔红"
+        ]
+      ],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "purple_rose": {
+      "aliases": [
+        "紫色玫瑰",
+        "紫色玫瑰花"
+      ],
+      "definition": "紫色玫瑰，象征魅惑、欲望与警惕",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "pink_scarf": {
+      "aliases": [
+        "粉色围巾",
+        "粉红色围巾"
+      ],
+      "definition": "粉色围巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "purple_pants": {
+      "aliases": [
+        "紫色长裤",
+        "紫长裤"
+      ],
+      "definition": "紫色的裤子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "red_socks": {
+      "aliases": [
+        "红色袜子",
+        "红袜",
+        "红色袜"
+      ],
+      "definition": "红色的袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "purple_vest": {
+      "aliases": [
+        "紫色马甲",
+        "紫马甲"
+      ],
+      "definition": "紫色的马甲、背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "black_lips": {
+      "aliases": [
+        "黑色嘴唇",
+        "黑嘴唇"
+      ],
+      "definition": "涂黑色唇膏的嘴唇",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "blue_fur": {
+      "aliases": [
+        "蓝色皮毛",
+        "蓝皮毛"
+      ],
+      "definition": "蓝色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "yellow_pupils": {
+      "aliases": [
+        "黄色瞳孔",
+        "黄瞳孔"
+      ],
+      "definition": "角色的瞳孔为黄色",
+      "trap": "",
+      "contrasts": [
+        [
+          "yellow eyes",
+          "仅瞳孔黄，非虹膜或眼白黄"
+        ]
+      ],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "brown_scarf": {
+      "aliases": [
+        "棕色围巾",
+        "棕围巾"
+      ],
+      "definition": "棕色围巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "black_headband": {
+      "aliases": [
+        "黑色头带",
+        "黑头带"
+      ],
+      "definition": "黑色发带（束发或额饰）",
+      "trap": "",
+      "contrasts": [
+        [
+          "a black hairband",
+          "headband环绕头部，hairband多为发箍"
+        ]
+      ],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "red_pantyhose": {
+      "aliases": [
+        "红色连裤袜",
+        "红色裤袜"
+      ],
+      "definition": "红色连裤袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "black_leggings": {
+      "aliases": [
+        "黑色打底裤",
+        "黑打底裤"
+      ],
+      "definition": "黑色紧身裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "orange_ribbon": {
+      "aliases": [
+        "橙色丝带",
+        "橘色丝带"
+      ],
+      "definition": "橙色丝带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "brown_horns": {
+      "aliases": [
+        "棕色犄角",
+        "棕犄角"
+      ],
+      "definition": "棕色犄角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "orange_necktie": {
+      "aliases": [
+        "橙色领带",
+        "橘色领带"
+      ],
+      "definition": "橙色领带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "blue_pantyhose": {
+      "aliases": [
+        "蓝色连裤袜",
+        "蓝色裤袜"
+      ],
+      "definition": "蓝色连裤袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_leotard": {
+      "aliases": [
+        "粉色体操服",
+        "粉红色体操服"
+      ],
+      "definition": "粉色紧身连体衣",
+      "trap": "",
+      "contrasts": [
+        [
+          "a pink bodysuit",
+          "leotard露腿，bodysuit覆盖全身"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "purple_choker": {
+      "aliases": [
+        "紫色贴颈项链",
+        "紫色Choker"
+      ],
+      "definition": "紫色颈圈",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "blue_pupils": {
+      "aliases": [
+        "蓝色瞳孔",
+        "蓝瞳孔"
+      ],
+      "definition": "角色瞳孔为蓝色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "orange_bowtie": {
+      "aliases": [
+        "橙色领结",
+        "橘色领结"
+      ],
+      "definition": "橙色蝴蝶结领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "purple_wings": {
+      "aliases": [
+        "紫色翅膀",
+        "紫翼",
+        "紫色翼"
+      ],
+      "definition": "一对紫色翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "orange_nails": {
+      "aliases": [
+        "橙色指甲",
+        "橘色指甲"
+      ],
+      "definition": "涂成橙色的手指甲或脚指甲",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "purple_boots": {
+      "aliases": [
+        "紫色靴子",
+        "紫靴",
+        "紫色靴"
+      ],
+      "definition": "紫色的靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "yellow_rose": {
+      "aliases": [
+        "黄色玫瑰",
+        "黄色玫瑰花"
+      ],
+      "definition": "黄玫瑰，象征喜悦与友谊",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "brown_sweater_vest": {
+      "aliases": [
+        "棕色针织背心",
+        "棕色毛衣背心"
+      ],
+      "definition": "棕色毛衣背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "green_sleeves": {
+      "aliases": [
+        "绿色袖子",
+        "绿袖子"
+      ],
+      "definition": "绿色袖子（分离式或与主衣不同色）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "grey_fur": {
+      "aliases": [
+        "灰色皮毛",
+        "灰皮毛"
+      ],
+      "definition": "灰色的身体毛发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "yellow_kimono": {
+      "aliases": [
+        "黄色和服",
+        "黄和服"
+      ],
+      "definition": "黄色的和服（含浴衣、振袖）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-民族服饰"
+      ],
+      "disabled": false
+    },
+    "black_cardigan": {
+      "aliases": [
+        "黑色开衫",
+        "黑开衫"
+      ],
+      "definition": "黑色开衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "yellow_panties": {
+      "aliases": [
+        "黄色女式内裤",
+        "黄色女款内裤"
+      ],
+      "definition": "黄色内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "disabled": false
+    },
+    "blue_cardigan": {
+      "aliases": [
+        "蓝色开衫",
+        "蓝开衫"
+      ],
+      "definition": "蓝色开衫毛衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "orange_hat": {
+      "aliases": [
+        "橙色帽子",
+        "橘色帽子"
+      ],
+      "definition": "橙色帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰-颜色"
+      ],
+      "disabled": false
+    },
+    "blue_lips": {
+      "aliases": [
+        "蓝色嘴唇",
+        "蓝嘴唇"
+      ],
+      "definition": "角色嘴唇呈蓝色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "grey_panties": {
+      "aliases": [
+        "灰色女式内裤",
+        "灰色女款内裤"
+      ],
+      "definition": "灰色内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "disabled": false
+    },
+    "orange_gloves": {
+      "aliases": [
+        "橙色手套",
+        "橘色手套"
+      ],
+      "definition": "橙色手套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/手部穿戴"
+      ],
+      "disabled": false
+    },
+    "yellow_skin": {
+      "aliases": [
+        "黄色皮肤",
+        "黄皮肤"
+      ],
+      "definition": "被涂成黄色的皮肤",
+      "trap": "",
+      "contrasts": [
+        [
+          "pale skin",
+          "明确黄色，非苍白肤色"
+        ]
+      ],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "purple_tail": {
+      "aliases": [
+        "紫色尾巴",
+        "紫尾巴"
+      ],
+      "definition": "紫色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "pink_sleeves": {
+      "aliases": [
+        "粉色袖子",
+        "粉红色袖子"
+      ],
+      "definition": "粉色袖子，需为分离式或与主体衣物异色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "green_boots": {
+      "aliases": [
+        "绿色靴子",
+        "绿靴",
+        "绿色靴"
+      ],
+      "definition": "绿色靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "yellow_horns": {
+      "aliases": [
+        "黄色犄角",
+        "黄犄角"
+      ],
+      "definition": "黄色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "pink_apron": {
+      "aliases": [
+        "粉色围裙",
+        "粉红色围裙"
+      ],
+      "definition": "粉色的围裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "pink_hoodie": {
+      "aliases": [
+        "粉色连帽卫衣",
+        "粉红色连帽卫衣"
+      ],
+      "definition": "粉色的连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "white_tail": {
+      "aliases": [
+        "白色尾巴",
+        "白尾巴"
+      ],
+      "definition": "白色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "yellow_boots": {
+      "aliases": [
+        "黄色靴子",
+        "黄靴",
+        "黄色靴"
+      ],
+      "definition": "黄色靴子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "white_cardigan": {
+      "aliases": [
+        "白色开衫",
+        "白开衫"
+      ],
+      "definition": "白色的开襟毛衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "orange_shorts": {
+      "aliases": [
+        "橙色短裤",
+        "橘色短裤"
+      ],
+      "definition": "橙色的短裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "pink_pants": {
+      "aliases": [
+        "粉色长裤",
+        "粉红色长裤"
+      ],
+      "definition": "粉色长裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "green_hoodie": {
+      "aliases": [
+        "绿色连帽卫衣",
+        "绿连帽卫衣"
+      ],
+      "definition": "绿色连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_socks": {
+      "aliases": [
+        "粉色袜子",
+        "粉红色袜子",
+        "粉色袜"
+      ],
+      "definition": "粉色的袜子或过膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_fur": {
+      "aliases": [
+        "粉色皮毛",
+        "粉红色皮毛"
+      ],
+      "definition": "粉色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "green_leotard": {
+      "aliases": [
+        "绿色体操服",
+        "绿体操服"
+      ],
+      "definition": "绿色的紧身连衣操服",
+      "trap": "",
+      "contrasts": [
+        [
+          "green bodysuit",
+          "露腿的操服，非全身包裹的bodysuit"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "red_hoodie": {
+      "aliases": [
+        "红色连帽卫衣",
+        "红连帽卫衣"
+      ],
+      "definition": "红色的连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "purple_bodysuit": {
+      "aliases": [
+        "紫色紧身连体衣",
+        "紫紧身连体衣"
+      ],
+      "definition": "紫色的紧身连体衣",
+      "trap": "",
+      "contrasts": [
+        [
+          "a purple leotard",
+          "连体衣包裹全身，紧身衣露腿"
+        ]
+      ],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "brown_ribbon": {
+      "aliases": [
+        "棕色丝带",
+        "棕丝带"
+      ],
+      "definition": "棕色缎带、丝带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "orange_hairband": {
+      "aliases": [
+        "橙色发箍",
+        "橘色发箍"
+      ],
+      "definition": "橙色发箍、发带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "white_mask": {
+      "aliases": [
+        "白色面具",
+        "白色面罩"
+      ],
+      "definition": "白色面具或口罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/面具与口罩"
+      ],
+      "disabled": false
+    },
+    "white_nails": {
+      "aliases": [
+        "白色指甲",
+        "白指甲"
+      ],
+      "definition": "白色指甲或趾甲",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手"
+      ],
+      "disabled": false
+    },
+    "black_sweater_vest": {
+      "aliases": [
+        "黑色针织背心",
+        "黑色毛衣背心"
+      ],
+      "definition": "黑色毛线背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "red_umbrella": {
+      "aliases": [
+        "红色雨伞",
+        "红色伞"
+      ],
+      "definition": "红色的伞",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/日用杂物"
+      ],
+      "disabled": false
+    },
+    "brown_sailor_collar": {
+      "aliases": [
+        "棕色水手领",
+        "棕水手领"
+      ],
+      "definition": "棕色水手领",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "orange_fur": {
+      "aliases": [
+        "橙色皮毛",
+        "橘色皮毛"
+      ],
+      "definition": "橙色的身体毛发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "yellow_vest": {
+      "aliases": [
+        "黄色马甲",
+        "黄马甲"
+      ],
+      "definition": "黄色的马甲背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_belt": {
+      "aliases": [
+        "粉红色腰带"
+      ],
+      "definition": "粉色腰带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "orange_neckerchief": {
+      "aliases": [
+        "橘色领巾"
+      ],
+      "definition": "橙色领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "green_bra": {
+      "aliases": [
+        "绿色文胸",
+        "绿色胸罩"
+      ],
+      "definition": "绿色胸罩或上身内衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "red_fur": {
+      "aliases": [
+        "红色皮毛",
+        "红皮毛"
+      ],
+      "definition": "红色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "grey_horns": {
+      "aliases": [
+        "灰色犄角",
+        "灰犄角"
+      ],
+      "definition": "灰色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "grey_kimono": {
+      "aliases": [
+        "灰色和服",
+        "灰和服"
+      ],
+      "definition": "灰色和服（含浴衣、振袖）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "brown_socks": {
+      "aliases": [
+        "棕色袜子",
+        "棕袜",
+        "棕色袜"
+      ],
+      "definition": "棕色袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "yellow_hoodie": {
+      "aliases": [
+        "黄色连帽卫衣",
+        "黄连帽卫衣"
+      ],
+      "definition": "黄色连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "blue_horns": {
+      "aliases": [
+        "蓝色犄角",
+        "蓝犄角"
+      ],
+      "definition": "蓝色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "orange_kimono": {
+      "aliases": [
+        "橙色和服",
+        "橘色和服"
+      ],
+      "definition": "橙色和服，也含浴衣、振袖等和风上衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-民族服饰"
+      ],
+      "disabled": false
+    },
+    "grey_neckerchief": {
+      "aliases": [
+        "灰领巾"
+      ],
+      "definition": "灰色的领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "grey_sleeves": {
+      "aliases": [
+        "灰色袖子",
+        "灰袖子"
+      ],
+      "definition": "灰色的袖子，需分离式或与主体异色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "purple_umbrella": {
+      "aliases": [
+        "紫色雨伞",
+        "紫色伞"
+      ],
+      "definition": "紫色的雨伞",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/日用杂物"
+      ],
+      "disabled": false
+    },
+    "pink_coat": {
+      "aliases": [
+        "粉色大衣",
+        "粉红色大衣"
+      ],
+      "definition": "粉色的外套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "yellow_coat": {
+      "aliases": [
+        "黄色大衣",
+        "黄大衣"
+      ],
+      "definition": "黄色的外套",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "orange_shoes": {
+      "aliases": [
+        "橙色鞋子",
+        "橘色鞋子",
+        "橙色鞋"
+      ],
+      "definition": "橙色的鞋子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "brown_hairband": {
+      "aliases": [
+        "棕发箍"
+      ],
+      "definition": "棕色的发箍",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "orange_pants": {
+      "aliases": [
+        "橙色长裤",
+        "橘色长裤"
+      ],
+      "definition": "橙色的长裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "green_choker": {
+      "aliases": [
+        "绿色贴颈项链",
+        "绿色Choker"
+      ],
+      "definition": "绿色的颈圈/项圈",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "pink_tail": {
+      "aliases": [
+        "粉色尾巴",
+        "粉红色尾巴"
+      ],
+      "definition": "角色有粉色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "black_rose": {
+      "aliases": [
+        "黑色玫瑰",
+        "黑色玫瑰花"
+      ],
+      "definition": "黑玫瑰，自然不存在，虚构中象征死亡、悲剧或诀别",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "green_socks": {
+      "aliases": [
+        "绿色袜子",
+        "绿袜",
+        "绿色袜"
+      ],
+      "definition": "绿色的袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_bodysuit": {
+      "aliases": [
+        "粉色紧身连体衣",
+        "粉红色紧身连体衣"
+      ],
+      "definition": "粉色紧身连体衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "purple_horns": {
+      "aliases": [
+        "紫色犄角",
+        "紫犄角"
+      ],
+      "definition": "紫色的角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "orange_bodysuit": {
+      "aliases": [
+        "橙色紧身连体衣",
+        "橘色紧身连体衣"
+      ],
+      "definition": "橙色的紧身连体衣，注意勿与白人肤色混淆",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "brown_kimono": {
+      "aliases": [
+        "棕色和服",
+        "棕和服"
+      ],
+      "definition": "棕色和服，含浴衣、振袖等和服式上衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/裙装"
+      ],
+      "disabled": false
+    },
+    "green_lips": {
+      "aliases": [
+        "绿色嘴唇",
+        "绿嘴唇"
+      ],
+      "definition": "绿色的嘴唇",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/妆容"
+      ],
+      "disabled": false
+    },
+    "grey_scarf": {
+      "aliases": [
+        "灰色围巾",
+        "灰围巾"
+      ],
+      "definition": "灰色围巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "pink_pantyhose": {
+      "aliases": [
+        "粉色连裤袜",
+        "粉红色连裤袜",
+        "粉色裤袜"
+      ],
+      "definition": "粉色连裤袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "blue_collar": {
+      "aliases": [
+        "蓝色项圈",
+        "蓝色颈圈"
+      ],
+      "definition": "蓝色的独立颈圈，不含衬衫领",
+      "trap": "非「蓝领工人」",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "red_one-piece_swimsuit": {
+      "aliases": [
+        "红色连体泳衣",
+        "红连体泳衣"
+      ],
+      "definition": "红色连体泳衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "orange_scarf": {
+      "aliases": [
+        "橙色围巾",
+        "橘色围巾"
+      ],
+      "definition": "橙色围巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "pink_vest": {
+      "aliases": [
+        "粉红色马甲"
+      ],
+      "definition": "粉色马甲、背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "yellow_sweater_vest": {
+      "aliases": [
+        "黄色针织背心",
+        "黄色毛衣背心"
+      ],
+      "definition": "黄色针织背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "pink_border": {
+      "aliases": [
+        "粉色边框",
+        "粉红色边框"
+      ],
+      "definition": "图像边缘带有粉色边框",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/构图与视角"
+      ],
+      "disabled": false
+    },
+    "yellow_pants": {
+      "aliases": [
+        "黄色长裤",
+        "黄长裤"
+      ],
+      "definition": "黄色的裤子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-下装"
+      ],
+      "disabled": false
+    },
+    "blue_headband": {
+      "aliases": [
+        "蓝色头带",
+        "蓝头带"
+      ],
+      "definition": "蓝色发带（束额式）",
+      "trap": "",
+      "contrasts": [
+        [
+          "a blue hairband",
+          "环绕头部束发，非窄发箍"
+        ]
+      ],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "pink_collar": {
+      "aliases": [
+        "粉色项圈",
+        "粉红色项圈",
+        "粉色颈圈"
+      ],
+      "definition": "粉色的独立颈圈，不含衬衫领",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "orange_thighhighs": {
+      "aliases": [
+        "橙色过膝袜",
+        "橘色过膝袜"
+      ],
+      "definition": "橙色的过膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "purple_fur": {
+      "aliases": [
+        "紫色皮毛",
+        "紫皮毛"
+      ],
+      "definition": "紫色的身体毛发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位"
+      ],
+      "disabled": false
+    },
+    "yellow_choker": {
+      "aliases": [
+        "黄色贴颈项链",
+        "黄色Choker"
+      ],
+      "definition": "黄色的颈圈",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "purple_hoodie": {
+      "aliases": [
+        "紫色连帽卫衣",
+        "紫连帽卫衣"
+      ],
+      "definition": "紫色的连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "yellow_wings": {
+      "aliases": [
+        "黄色翅膀",
+        "黄翼",
+        "黄色翼"
+      ],
+      "definition": "黄色的翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "grey_tail": {
+      "aliases": [
+        "灰色尾巴",
+        "灰尾巴"
+      ],
+      "definition": "角色有灰色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "yellow_sleeves": {
+      "aliases": [
+        "黄色袖子",
+        "黄袖子"
+      ],
+      "definition": "黄色袖子，须为分离式或与衣服其余部分不同色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "blue_tail": {
+      "aliases": [
+        "蓝色尾巴",
+        "蓝尾巴"
+      ],
+      "definition": "蓝色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "yellow_socks": {
+      "aliases": [
+        "黄色袜子",
+        "黄袜",
+        "黄色袜"
+      ],
+      "definition": "黄色的袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "pink_wings": {
+      "aliases": [
+        "粉色翅膀",
+        "粉红色翅膀",
+        "粉色翼"
+      ],
+      "definition": "粉色翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "pink_sailor_collar": {
+      "aliases": [
+        "粉色水手领",
+        "粉红色水手领"
+      ],
+      "definition": "粉色水手领",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "green_flower": {
+      "aliases": [
+        "绿色花朵",
+        "绿色花"
+      ],
+      "definition": "绿色的花",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "purple_socks": {
+      "aliases": [
+        "紫色袜子",
+        "紫袜",
+        "紫色袜"
+      ],
+      "definition": "紫色袜子或及膝袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "brown_bowtie": {
+      "aliases": [
+        "棕色领结",
+        "棕领结"
+      ],
+      "definition": "棕色蝴蝶结领结",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-首饰-颈肩"
+      ],
+      "disabled": false
+    },
+    "grey_bodysuit": {
+      "aliases": [
+        "灰紧身连体衣"
+      ],
+      "definition": "灰色的紧身连体衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "brown_apron": {
+      "aliases": [
+        "棕色围裙",
+        "棕围裙"
+      ],
+      "definition": "棕色的围裙",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "orange_choker": {
+      "aliases": [
+        "橙色贴颈项链",
+        "橘色贴颈项链",
+        "橙色Choker"
+      ],
+      "definition": "橙色的颈圈",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false
+    },
+    "orange_hoodie": {
+      "aliases": [
+        "橙色连帽卫衣",
+        "橘色连帽卫衣"
+      ],
+      "definition": "橙色连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "green_bodysuit": {
+      "aliases": [
+        "绿色紧身连体衣",
+        "绿紧身连体衣"
+      ],
+      "definition": "绿色紧身连体衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "yellow_bra": {
+      "aliases": [
+        "黄色文胸",
+        "黄色胸罩"
+      ],
+      "definition": "黄色胸罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "orange_skin": {
+      "aliases": [
+        "橙色皮肤",
+        "橘色皮肤"
+      ],
+      "definition": "橙色的皮肤",
+      "trap": "非「晒黑或深色皮肤」",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "green_fur": {
+      "aliases": [
+        "绿色皮毛",
+        "绿皮毛"
+      ],
+      "definition": "绿色的体毛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肤色"
+      ],
+      "disabled": false
+    },
+    "red_tail": {
+      "aliases": [
+        "红色尾巴",
+        "红尾巴"
+      ],
+      "definition": "红色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "white_umbrella": {
+      "aliases": [
+        "白色雨伞",
+        "白色伞"
+      ],
+      "definition": "白色的伞",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/日用杂物"
+      ],
+      "disabled": false
+    },
+    "brown_wings": {
+      "aliases": [
+        "棕色翅膀",
+        "棕翼",
+        "棕色翼"
+      ],
+      "definition": "棕色的翅膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/翅膀"
+      ],
+      "disabled": false
+    },
+    "purple_ascot": {
+      "aliases": [
+        "紫色阿斯科特领巾",
+        "紫色Ascot领巾"
+      ],
+      "definition": "紫色阿斯科特领巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/颈部与颈饰"
+      ],
+      "disabled": false
+    },
+    "grey_bra": {
+      "aliases": [
+        "灰色文胸",
+        "灰色胸罩"
+      ],
+      "definition": "灰色的胸罩",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/胸罩与内衣"
+      ],
+      "disabled": false
+    },
+    "pink_one-piece_swimsuit": {
+      "aliases": [
+        "粉色连体泳衣",
+        "粉红色连体泳衣"
+      ],
+      "definition": "粉色连体泳衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/泳装"
+      ],
+      "disabled": false
+    },
+    "yellow_bodysuit": {
+      "aliases": [
+        "黄色紧身连体衣",
+        "黄紧身连体衣"
+      ],
+      "definition": "黄色紧身连体衣",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-泳装与紧身衣"
+      ],
+      "disabled": false
+    },
+    "green_tail": {
+      "aliases": [
+        "绿色尾巴",
+        "绿尾巴"
+      ],
+      "definition": "绿色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "pink_cape": {
+      "aliases": [
+        "粉色披风",
+        "粉红色披风"
+      ],
+      "definition": "粉色的披风",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "orange_vest": {
+      "aliases": [
+        "橘色马甲"
+      ],
+      "definition": "橙色马甲/背心",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    },
+    "grey_hairband": {
+      "aliases": [
+        "灰色发箍",
+        "灰发箍"
+      ],
+      "definition": "灰色发箍",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "brown_sleeves": {
+      "aliases": [
+        "棕色袖子",
+        "棕袖子"
+      ],
+      "definition": "棕色袖子，需为可拆卸或与主体异色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "disabled": false
+    },
+    "yellow_tail": {
+      "aliases": [
+        "黄色尾巴",
+        "黄尾巴"
+      ],
+      "definition": "黄色的尾巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "disabled": false
+    },
+    "white_leggings": {
+      "aliases": [
+        "白色打底裤",
+        "白打底裤"
+      ],
+      "definition": "白色紧身裤袜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/腿部穿戴"
+      ],
+      "disabled": false
+    },
+    "green_pupils": {
+      "aliases": [
+        "绿色瞳孔",
+        "绿瞳孔"
+      ],
+      "definition": "绿色瞳孔",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "disabled": false
+    },
+    "brown_hoodie": {
+      "aliases": [
+        "棕色连帽卫衣",
+        "棕连帽卫衣"
+      ],
+      "definition": "棕色的连帽衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "disabled": false
+    }
+  }
+}

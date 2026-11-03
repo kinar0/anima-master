@@ -1,0 +1,162 @@
+{
+  "changes": [
+    {
+      "tag": "sleeves_rolled_up",
+      "entry": {
+        "aliases": [
+          "卷起袖子",
+          "卷袖",
+          "挽袖",
+          "挽起袖子",
+          "袖子已卷起"
+        ],
+        "definition": "衣袖卷起、翻折起来",
+        "trap": "表示衣袖已经卷折的状态；卷袖、挽袖等说法也可能指动作，须结合上下文区分。",
+        "contrasts": [
+          [
+            "sleeves pushed up",
+            "卷折而非仅向上推(pushed up)"
+          ],
+          [
+            "rolling sleeves up",
+            "正在卷袖的动作过程；本词描述衣袖卷起的结果状态。"
+          ]
+        ],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "rolling_sleeves_up",
+      "entry": {
+        "aliases": [
+          "卷起袖子",
+          "卷袖",
+          "挽袖子",
+          "正在卷袖子",
+          "正在挽袖子",
+          "卷袖动作"
+        ],
+        "definition": "人物正在把衣袖向上卷折、挽起的动作。",
+        "trap": "强调正在卷袖的过程；只有袖子已卷好的状态时，使用 sleeves_rolled_up。",
+        "contrasts": [
+          [
+            "sleeves rolled up",
+            "衣袖已经卷好的状态，不要求人物正在卷袖。"
+          ]
+        ],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ],
+  "preserved_other_local_entries": 1700,
+  "intentional_shared_aliases": [
+    "卷起袖子",
+    "卷袖",
+    "挽袖"
+  ],
+  "reason": "动作与状态不同，保留准确旧别名，利用释义及辨析标注中文多义，而不以全局唯一性删除正确表达。",
+  "revision": "9066398bc560fe9b8ab989a4ce3a3fa01d847de6db341b3a1135306d23e42312",
+  "entries": [
+    {
+      "tag": "sleeves_rolled_up",
+      "count": 52350,
+      "aliases": [
+        "卷起袖子",
+        "卷袖",
+        "挽袖",
+        "挽起袖子",
+        "袖子已卷起"
+      ],
+      "definition": "衣袖卷起、翻折起来",
+      "trap": "表示衣袖已经卷折的状态；卷袖、挽袖等说法也可能指动作，须结合上下文区分。",
+      "contrasts": [
+        [
+          "sleeves pushed up",
+          "卷折而非仅向上推(pushed up)"
+        ],
+        [
+          "rolling sleeves up",
+          "正在卷袖的动作过程；本词描述衣袖卷起的结果状态。"
+        ]
+      ],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "sleeves_rolled_up",
+        "count": 52350,
+        "aliases": [
+          "卷起袖子",
+          "卷袖",
+          "挽袖"
+        ],
+        "definition": "衣袖卷起、翻折起来",
+        "trap": "",
+        "contrasts": [
+          [
+            "sleeves pushed up",
+            "卷折而非仅向上推(pushed up)"
+          ]
+        ],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "rolling_sleeves_up",
+      "count": 209,
+      "aliases": [
+        "卷起袖子",
+        "卷袖",
+        "挽袖子",
+        "正在卷袖子",
+        "正在挽袖子",
+        "卷袖动作"
+      ],
+      "definition": "人物正在把衣袖向上卷折、挽起的动作。",
+      "trap": "强调正在卷袖的过程；只有袖子已卷好的状态时，使用 sleeves_rolled_up。",
+      "contrasts": [
+        [
+          "sleeves rolled up",
+          "衣袖已经卷好的状态，不要求人物正在卷袖。"
+        ]
+      ],
+      "categories": [],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "rolling_sleeves_up",
+        "count": 209,
+        "aliases": [
+          "卷起袖子",
+          "卷袖",
+          "挽袖子"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1793561431684846600-8dca6014d7db.json"
+}

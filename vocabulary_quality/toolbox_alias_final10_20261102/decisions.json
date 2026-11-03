@@ -1,0 +1,72 @@
+[
+  {
+    "tag": "sidelocks",
+    "alias": "边落",
+    "reason": "尚未确认是可用发型术语还是机翻残片，缺少可信中文用例。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "浮乳",
+    "reason": "尚未确认指隔衣乳头轮廓还是其他胸部效果，不猜测对应含义。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "testicles",
+    "alias": "里玉",
+    "reason": "尚未确认是部位名称、视角/题材限定还是机翻，不按字面猜测。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "head_wings",
+    "alias": "头羽",
+    "reason": "需要确认指头部翅膀还是头顶羽毛，原站正文尚未取得。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "faceless",
+    "alias": "脸部遮挡",
+    "reason": "原站明确包含因遮挡、阴影或未绘制而没有显出面部特征的情形，旧别名符合该范围。",
+    "action": "restore",
+    "source": "https://safebooru.donmai.us/posts?tags=faceless&z=2"
+  },
+  {
+    "tag": "dragon_girl",
+    "alias": "辰娘",
+    "reason": "检索有相同题材标签线索，但尚无充分中文通用范围证据，不以第三方同义词列表自证。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "bulge",
+    "alias": "莫科里",
+    "reason": "看似音译用语，尚无可靠中文使用例证，不因生僻或没有普通汉语释义就判错。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "one-hour_drawing_challenge",
+    "alias": "万德罗",
+    "reason": "疑似ワンドロ音译，尚未取得可靠中文使用例证，不仅因音译就判错。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  },
+  {
+    "tag": "sound_effects",
+    "alias": "拟态语",
+    "reason": "原站定义为表现声音的文字；拟态语也可表示无声状态/动作，不能将整个语言学类别无条件等同于该标签。保留已确认的拟声词、象声词等；不判所有拟态语用例为错误。",
+    "action": "related_not_full_synonym",
+    "source": "https://safebooru.donmai.us/posts?tags=sound_effects"
+  },
+  {
+    "tag": "heart_hands",
+    "alias": "心气功砲",
+    "reason": "疑似手势梗名，尚未证实是爱心手势还是其他手势，不凭联想采用。",
+    "action": "defer",
+    "followup": "保留当前准确中文名；本轮没有得到足以证明该旧别名通用范围的独立证据，不因生僻/音译直接判错。"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "sleeves_rolled_up": {
+    "tag": "sleeves_rolled_up",
+    "count": 52350,
+    "aliases": [
+      "挽起袖子"
+    ],
+    "definition": "衣袖卷起、翻折起来",
+    "trap": "",
+    "contrasts": [
+      [
+        "sleeves pushed up",
+        "卷折而非仅向上推(pushed up)"
+      ]
+    ],
+    "categories": [
+      "服装状态/掀拉移位"
+    ],
+    "disabled": false,
+    "modified": true,
+    "custom": false,
+    "deprecated": ""
+  },
+  "rolling_sleeves_up": {
+    "tag": "rolling_sleeves_up",
+    "count": 209,
+    "aliases": [
+      "卷起袖子",
+      "卷袖",
+      "挽袖子"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  }
+}

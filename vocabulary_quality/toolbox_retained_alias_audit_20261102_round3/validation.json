@@ -1,0 +1,30 @@
+{
+  "state": "verified",
+  "cold_lookups": {
+    "女仆装": "maid",
+    "包臀裙": "pencil_skirt",
+    "进气口": "hair_intakes",
+    "枕靠": "head_rest",
+    "湿润": "wet",
+    "象声词": "sound_effects"
+  },
+  "changed_tags": 142,
+  "added_aliases": 192,
+  "removed_current_aliases": [
+    [
+      "covered_navel",
+      "被遮盖的肚脐"
+    ]
+  ],
+  "unchanged_entries": 1560,
+  "corrected_definitions": 2,
+  "original_files_unchanged": true,
+  "models_called": 0,
+  "cumulative_old_alias_dispositions": {
+    "restore": 3220,
+    "keep_removed": 863,
+    "already_equivalent": 6,
+    "split": 15,
+    "defer": 10
+  }
+}

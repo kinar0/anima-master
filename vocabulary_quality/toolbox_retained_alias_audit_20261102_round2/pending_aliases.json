@@ -1,0 +1,1718 @@
+[
+  {
+    "tag": "leg_warmers",
+    "alias": "腿部暖套"
+  },
+  {
+    "tag": "dress",
+    "alias": "裙装"
+  },
+  {
+    "tag": "pencil_skirt",
+    "alias": "包臀裙"
+  },
+  {
+    "tag": "pencil_skirt",
+    "alias": "直筒裙"
+  },
+  {
+    "tag": "jacket",
+    "alias": "上着"
+  },
+  {
+    "tag": "trench_coat",
+    "alias": "堑壕大衣"
+  },
+  {
+    "tag": "trench_coat",
+    "alias": "雨衣外套"
+  },
+  {
+    "tag": "trench_coat",
+    "alias": "堑壕风衣"
+  },
+  {
+    "tag": "raincoat",
+    "alias": "雨合羽"
+  },
+  {
+    "tag": "raincoat",
+    "alias": "合羽"
+  },
+  {
+    "tag": "denim_shorts",
+    "alias": "热裤"
+  },
+  {
+    "tag": "denim_shorts",
+    "alias": "daisy dukes"
+  },
+  {
+    "tag": "short_shorts",
+    "alias": "短短裤"
+  },
+  {
+    "tag": "kimono",
+    "alias": "着物"
+  },
+  {
+    "tag": "hanfu",
+    "alias": "古风服饰"
+  },
+  {
+    "tag": "hanfu",
+    "alias": "古风"
+  },
+  {
+    "tag": "hakama",
+    "alias": "裤裙"
+  },
+  {
+    "tag": "hakama",
+    "alias": "巫女裙"
+  },
+  {
+    "tag": "hakama",
+    "alias": "神道裙"
+  },
+  {
+    "tag": "maid",
+    "alias": "女仆装"
+  },
+  {
+    "tag": "pajamas",
+    "alias": "家居服"
+  },
+  {
+    "tag": "boots",
+    "alias": "长靴"
+  },
+  {
+    "tag": "thigh_boots",
+    "alias": "腿靴"
+  },
+  {
+    "tag": "sneakers",
+    "alias": "跑鞋"
+  },
+  {
+    "tag": "barefoot",
+    "alias": "裸足里"
+  },
+  {
+    "tag": "hat",
+    "alias": "头饰"
+  },
+  {
+    "tag": "sun_hat",
+    "alias": "锷広帽子"
+  },
+  {
+    "tag": "sun_hat",
+    "alias": "锷広帽"
+  },
+  {
+    "tag": "glasses",
+    "alias": "眼镜娘"
+  },
+  {
+    "tag": "glasses",
+    "alias": "伊达眼镜"
+  },
+  {
+    "tag": "round_eyewear",
+    "alias": "丸眼镜"
+  },
+  {
+    "tag": "red-framed_eyewear",
+    "alias": "赤眼镜"
+  },
+  {
+    "tag": "curly_hair",
+    "alias": "波浪卷"
+  },
+  {
+    "tag": "messy_hair",
+    "alias": "床头发"
+  },
+  {
+    "tag": "messy_hair",
+    "alias": "寝癖"
+  },
+  {
+    "tag": "parted_bangs",
+    "alias": "中分刘海"
+  },
+  {
+    "tag": "parted_bangs",
+    "alias": "中分"
+  },
+  {
+    "tag": "forehead",
+    "alias": "大额头"
+  },
+  {
+    "tag": "forehead",
+    "alias": "露额"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "进气口"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "排气孔发型"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "内卷刘海"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "排气孔"
+  },
+  {
+    "tag": "grin",
+    "alias": "大笑"
+  },
+  {
+    "tag": "blush",
+    "alias": "害羞红晕"
+  },
+  {
+    "tag": "expressionless",
+    "alias": "平静表情"
+  },
+  {
+    "tag": "expressionless",
+    "alias": "平然"
+  },
+  {
+    "tag": "closed_eyes",
+    "alias": "糸目"
+  },
+  {
+    "tag": "wide-eyed",
+    "alias": "圆眼"
+  },
+  {
+    "tag": "kneeling",
+    "alias": "单膝跪"
+  },
+  {
+    "tag": "hand_on_own_cheek",
+    "alias": "頬杖"
+  },
+  {
+    "tag": "hand_on_another's_head",
+    "alias": "头顶手"
+  },
+  {
+    "tag": "eating",
+    "alias": "食事"
+  },
+  {
+    "tag": "drinking",
+    "alias": "喝水"
+  },
+  {
+    "tag": "drinking",
+    "alias": "饮酒"
+  },
+  {
+    "tag": "book",
+    "alias": "本"
+  },
+  {
+    "tag": "teacup",
+    "alias": "茶碗"
+  },
+  {
+    "tag": "school_bag",
+    "alias": "学生鞄"
+  },
+  {
+    "tag": "backpack",
+    "alias": "登山包"
+  },
+  {
+    "tag": "desk",
+    "alias": "机"
+  },
+  {
+    "tag": "mirror",
+    "alias": "姿见"
+  },
+  {
+    "tag": "transparent_background",
+    "alias": "透明PNG"
+  },
+  {
+    "tag": "transparent_background",
+    "alias": "透过背景"
+  },
+  {
+    "tag": "indoors",
+    "alias": "部屋"
+  },
+  {
+    "tag": "kitchen",
+    "alias": "台所"
+  },
+  {
+    "tag": "bathroom",
+    "alias": "洗面所"
+  },
+  {
+    "tag": "beach",
+    "alias": "砂浜"
+  },
+  {
+    "tag": "beach",
+    "alias": "海水浴"
+  },
+  {
+    "tag": "sunset",
+    "alias": "日没"
+  },
+  {
+    "tag": "sunset",
+    "alias": "夕日"
+  },
+  {
+    "tag": "ringlets",
+    "alias": "卷发"
+  },
+  {
+    "tag": "open_clothes",
+    "alias": "开衫"
+  },
+  {
+    "tag": "cutoff_jeans",
+    "alias": "牛仔短裤"
+  },
+  {
+    "tag": "japanese_clothes",
+    "alias": "和服"
+  },
+  {
+    "tag": "bow",
+    "alias": "领结"
+  },
+  {
+    "tag": "sleepwear",
+    "alias": "寝间着"
+  },
+  {
+    "tag": "negligee",
+    "alias": "蕾丝睡袍"
+  },
+  {
+    "tag": "gym_uniform",
+    "alias": "运动服"
+  },
+  {
+    "tag": "gym_uniform",
+    "alias": "体操着"
+  },
+  {
+    "tag": "gym_uniform",
+    "alias": "体育着"
+  },
+  {
+    "tag": "circlet",
+    "alias": "头箍"
+  },
+  {
+    "tag": "circlet",
+    "alias": "圆箍"
+  },
+  {
+    "tag": "hair_tie",
+    "alias": "发带"
+  },
+  {
+    "tag": "tinted_eyewear",
+    "alias": "墨镜"
+  },
+  {
+    "tag": "leaning",
+    "alias": "身体前倾"
+  },
+  {
+    "tag": "carry_me",
+    "alias": "举高高"
+  },
+  {
+    "tag": "cuddling",
+    "alias": "相互爱抚"
+  },
+  {
+    "tag": "carrying",
+    "alias": "抱持/背负"
+  },
+  {
+    "tag": "head_rest",
+    "alias": "托腮/枕靠"
+  },
+  {
+    "tag": "head_rest",
+    "alias": "頬杖"
+  },
+  {
+    "tag": "short_dress",
+    "alias": "短裙"
+  },
+  {
+    "tag": "short_dress",
+    "alias": "迷你裙"
+  },
+  {
+    "tag": "pleated_dress",
+    "alias": "褶裙"
+  },
+  {
+    "tag": "pencil_dress",
+    "alias": "铅笔裙"
+  },
+  {
+    "tag": "pencil_dress",
+    "alias": "紧身连衣裙"
+  },
+  {
+    "tag": "male_focus",
+    "alias": "男子"
+  },
+  {
+    "tag": "male_focus",
+    "alias": "男性"
+  },
+  {
+    "tag": "male_focus",
+    "alias": "创作男子"
+  },
+  {
+    "tag": "multicolored_hair",
+    "alias": "渐变发色"
+  },
+  {
+    "tag": "monochrome",
+    "alias": "单调色"
+  },
+  {
+    "tag": "jewelry",
+    "alias": "宝饰品"
+  },
+  {
+    "tag": "sidelocks",
+    "alias": "边落"
+  },
+  {
+    "tag": "underwear",
+    "alias": "下着"
+  },
+  {
+    "tag": "underwear",
+    "alias": "胖次"
+  },
+  {
+    "tag": "yellow_eyes",
+    "alias": "黄色目"
+  },
+  {
+    "tag": "hetero",
+    "alias": "直"
+  },
+  {
+    "tag": "teeth",
+    "alias": "露齿"
+  },
+  {
+    "tag": "teeth",
+    "alias": "歯"
+  },
+  {
+    "tag": "greyscale",
+    "alias": "单色"
+  },
+  {
+    "tag": "censored",
+    "alias": "审查"
+  },
+  {
+    "tag": "censored",
+    "alias": "马赛克"
+  },
+  {
+    "tag": "alternate_costume",
+    "alias": "异装"
+  },
+  {
+    "tag": "sleeveless",
+    "alias": "背心式"
+  },
+  {
+    "tag": "wings",
+    "alias": "有翼人"
+  },
+  {
+    "tag": "official_alternate_costume",
+    "alias": "新衣装公开"
+  },
+  {
+    "tag": "pussy",
+    "alias": "私处"
+  },
+  {
+    "tag": "pussy",
+    "alias": "膣"
+  },
+  {
+    "tag": "solo_focus",
+    "alias": "单人焦点"
+  },
+  {
+    "tag": "fang",
+    "alias": "八重歯"
+  },
+  {
+    "tag": "white_dress",
+    "alias": "白色裙装"
+  },
+  {
+    "tag": "open_jacket",
+    "alias": "开衫夹克"
+  },
+  {
+    "tag": "black_dress",
+    "alias": "黑色礼裙"
+  },
+  {
+    "tag": "nail_polish",
+    "alias": "涂指甲"
+  },
+  {
+    "tag": "armpits",
+    "alias": "脇"
+  },
+  {
+    "tag": "sweatdrop",
+    "alias": "冷汗"
+  },
+  {
+    "tag": "rabbit_ears",
+    "alias": "兎耳"
+  },
+  {
+    "tag": "bag",
+    "alias": "鞄"
+  },
+  {
+    "tag": "vaginal",
+    "alias": "插入"
+  },
+  {
+    "tag": "dated",
+    "alias": "日付"
+  },
+  {
+    "tag": "red_ribbon",
+    "alias": "红蝴蝶结带"
+  },
+  {
+    "tag": "white_panties",
+    "alias": "白下着"
+  },
+  {
+    "tag": "symbol-shaped_pupils",
+    "alias": "柄目"
+  },
+  {
+    "tag": "sleeves_past_wrists",
+    "alias": "萌袖"
+  },
+  {
+    "tag": "sleeves_past_wrists",
+    "alias": "长袖遮手"
+  },
+  {
+    "tag": "pokemon_(creature)",
+    "alias": "精灵宝可梦"
+  },
+  {
+    "tag": "pokemon_(creature)",
+    "alias": "神奇宝贝"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "黑条"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "海苔"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "墨条"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "黑条(打码)"
+  },
+  {
+    "tag": "white_socks",
+    "alias": "白短袜"
+  },
+  {
+    "tag": "white_socks",
+    "alias": "白靴下"
+  },
+  {
+    "tag": "wrist_cuffs",
+    "alias": "腕饰"
+  },
+  {
+    "tag": "wrist_cuffs",
+    "alias": "护腕"
+  },
+  {
+    "tag": "loli",
+    "alias": "幼女"
+  },
+  {
+    "tag": "torn_clothes",
+    "alias": "撕裂衣服"
+  },
+  {
+    "tag": "torn_clothes",
+    "alias": "中破"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "乳头凸起"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "浮乳"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "勃起乳首"
+  },
+  {
+    "tag": "neck_ribbon",
+    "alias": "缎带领结"
+  },
+  {
+    "tag": "sash",
+    "alias": "肩带"
+  },
+  {
+    "tag": "sash",
+    "alias": "条带"
+  },
+  {
+    "tag": "horse_girl",
+    "alias": "马耳娘/马尾娘"
+  },
+  {
+    "tag": "sketch",
+    "alias": "草稿/素描"
+  },
+  {
+    "tag": "sketch",
+    "alias": "涂鸦"
+  },
+  {
+    "tag": "wet",
+    "alias": "湿润/浸湿"
+  },
+  {
+    "tag": "muscular",
+    "alias": "大腿筋"
+  },
+  {
+    "tag": "covered_navel",
+    "alias": "隐约可见肚脐"
+  },
+  {
+    "tag": "covered_navel",
+    "alias": "透视肚脐"
+  },
+  {
+    "tag": "covered_navel",
+    "alias": "布料勒肚脐"
+  },
+  {
+    "tag": "legs",
+    "alias": "足"
+  },
+  {
+    "tag": "legs",
+    "alias": "脚"
+  },
+  {
+    "tag": "pov",
+    "alias": "一人称视点"
+  },
+  {
+    "tag": "pov",
+    "alias": "自分视点"
+  },
+  {
+    "tag": "floating_hair",
+    "alias": "随风飘发"
+  },
+  {
+    "tag": "floating_hair",
+    "alias": "头发随风飘动"
+  },
+  {
+    "tag": "blood",
+    "alias": "流血"
+  },
+  {
+    "tag": "blood",
+    "alias": "流血注意"
+  },
+  {
+    "tag": "blood",
+    "alias": "血腥"
+  },
+  {
+    "tag": "makeup",
+    "alias": "化粧"
+  },
+  {
+    "tag": "copyright_name",
+    "alias": "官方标题(版权)"
+  },
+  {
+    "tag": "petals",
+    "alias": "花弁"
+  },
+  {
+    "tag": "aqua_hair",
+    "alias": "青发"
+  },
+  {
+    "tag": "highleg",
+    "alias": "高开叉"
+  },
+  {
+    "tag": "scar",
+    "alias": "伤"
+  },
+  {
+    "tag": "thick_thighs",
+    "alias": "大根腿"
+  },
+  {
+    "tag": "thick_thighs",
+    "alias": "大根足"
+  },
+  {
+    "tag": "fangs",
+    "alias": "八重歯"
+  },
+  {
+    "tag": "fangs",
+    "alias": "牙"
+  },
+  {
+    "tag": "fruit",
+    "alias": "果物"
+  },
+  {
+    "tag": "black_socks",
+    "alias": "黑色短袜"
+  },
+  {
+    "tag": "black_socks",
+    "alias": "黑色及膝袜"
+  },
+  {
+    "tag": "one_side_up",
+    "alias": "半扎发"
+  },
+  {
+    "tag": "one_side_up",
+    "alias": "一侧马尾"
+  },
+  {
+    "tag": "halterneck",
+    "alias": "挂脖颈"
+  },
+  {
+    "tag": "cum_in_pussy",
+    "alias": "膣内射精"
+  },
+  {
+    "tag": "ocean",
+    "alias": "海水浴"
+  },
+  {
+    "tag": "bob_cut",
+    "alias": "齐耳短发"
+  },
+  {
+    "tag": "bright_pupils",
+    "alias": "白色瞳孔"
+  },
+  {
+    "tag": "bright_pupils",
+    "alias": "白瞳"
+  },
+  {
+    "tag": "witch_hat",
+    "alias": "尖顶帽"
+  },
+  {
+    "tag": "headphones",
+    "alias": "头机"
+  },
+  {
+    "tag": "headband",
+    "alias": "钵巻"
+  },
+  {
+    "tag": "testicles",
+    "alias": "里玉"
+  },
+  {
+    "tag": "demon_horns",
+    "alias": "角"
+  },
+  {
+    "tag": "furry",
+    "alias": "毛茸茸"
+  },
+  {
+    "tag": "furry",
+    "alias": "猫人"
+  },
+  {
+    "tag": "furry",
+    "alias": "兽太"
+  },
+  {
+    "tag": "furry",
+    "alias": "兽"
+  },
+  {
+    "tag": "large_breasts",
+    "alias": "圧倒的胸囲"
+  },
+  {
+    "tag": "large_breasts",
+    "alias": "巨乳美女"
+  },
+  {
+    "tag": "large_breasts",
+    "alias": "巨乳长"
+  },
+  {
+    "tag": "stomach",
+    "alias": "下腹"
+  },
+  {
+    "tag": "depth_of_field",
+    "alias": "被写界深度"
+  },
+  {
+    "tag": "bandages",
+    "alias": "包带"
+  },
+  {
+    "tag": "portrait",
+    "alias": "肖像/头部特写"
+  },
+  {
+    "tag": "portrait",
+    "alias": "颜"
+  },
+  {
+    "tag": "portrait",
+    "alias": "近特写镜头"
+  },
+  {
+    "tag": "no_bra",
+    "alias": "无内衣"
+  },
+  {
+    "tag": "cameltoe",
+    "alias": "裆部凸显"
+  },
+  {
+    "tag": "floral_print",
+    "alias": "花柄"
+  },
+  {
+    "tag": "no_shoes",
+    "alias": "生靴下"
+  },
+  {
+    "tag": "ring",
+    "alias": "指轮"
+  },
+  {
+    "tag": "back",
+    "alias": "背中"
+  },
+  {
+    "tag": "antenna_hair",
+    "alias": "阿呆毛"
+  },
+  {
+    "tag": "antenna_hair",
+    "alias": "触角娘"
+  },
+  {
+    "tag": "antenna_hair",
+    "alias": "触角"
+  },
+  {
+    "tag": "parody",
+    "alias": "同人梗"
+  },
+  {
+    "tag": "feathers",
+    "alias": "羽根"
+  },
+  {
+    "tag": "feathers",
+    "alias": "正羽"
+  },
+  {
+    "tag": "feathers",
+    "alias": "绵羽"
+  },
+  {
+    "tag": "cloudy_sky",
+    "alias": "昙天"
+  },
+  {
+    "tag": "scar_on_face",
+    "alias": "刀疤脸"
+  },
+  {
+    "tag": "clenched_teeth",
+    "alias": "磨牙"
+  },
+  {
+    "tag": "feathered_wings",
+    "alias": "天使翅膀"
+  },
+  {
+    "tag": "bottle",
+    "alias": "水瓶"
+  },
+  {
+    "tag": "bottle",
+    "alias": "瓶罐"
+  },
+  {
+    "tag": "suspenders",
+    "alias": "肩带"
+  },
+  {
+    "tag": "topless_female",
+    "alias": "侧面全裸"
+  },
+  {
+    "tag": "brooch",
+    "alias": "宝石扣"
+  },
+  {
+    "tag": "strapless_leotard",
+    "alias": "无肩带紧身衣"
+  },
+  {
+    "tag": "head_wings",
+    "alias": "头羽"
+  },
+  {
+    "tag": "fishnets",
+    "alias": "渔网袜"
+  },
+  {
+    "tag": "rabbit_tail",
+    "alias": "兎尾"
+  },
+  {
+    "tag": "demon_tail",
+    "alias": "箭头尾"
+  },
+  {
+    "tag": "crossover",
+    "alias": "乱入"
+  },
+  {
+    "tag": "building",
+    "alias": "建物"
+  },
+  {
+    "tag": "bent_over",
+    "alias": "鞠躬"
+  },
+  {
+    "tag": "underwear_only",
+    "alias": "下着姿"
+  },
+  {
+    "tag": "meme",
+    "alias": "沙雕"
+  },
+  {
+    "tag": "tan",
+    "alias": "褐色"
+  },
+  {
+    "tag": "child",
+    "alias": "子供"
+  },
+  {
+    "tag": "butterfly",
+    "alias": "蝶々"
+  },
+  {
+    "tag": "strapless_dress",
+    "alias": "一字裙"
+  },
+  {
+    "tag": "open_coat",
+    "alias": "开外套"
+  },
+  {
+    "tag": "candy",
+    "alias": "饴玉"
+  },
+  {
+    "tag": "candy",
+    "alias": "饴"
+  },
+  {
+    "tag": "pelvic_curtain",
+    "alias": "开衩布"
+  },
+  {
+    "tag": "pale_skin",
+    "alias": "色白"
+  },
+  {
+    "tag": "cherry_blossoms",
+    "alias": "樱花瓣"
+  },
+  {
+    "tag": "cherry_blossoms",
+    "alias": "桜"
+  },
+  {
+    "tag": "cherry_blossoms",
+    "alias": "桜吹雪"
+  },
+  {
+    "tag": "revealing_clothes",
+    "alias": "性感服装"
+  },
+  {
+    "tag": "revealing_clothes",
+    "alias": "情色服装"
+  },
+  {
+    "tag": "revealing_clothes",
+    "alias": "情趣服"
+  },
+  {
+    "tag": "letterboxed",
+    "alias": "字幕框"
+  },
+  {
+    "tag": "rope",
+    "alias": "麻绳"
+  },
+  {
+    "tag": "rope",
+    "alias": "縄"
+  },
+  {
+    "tag": "cropped_torso",
+    "alias": "身体被截断（腰部以上）"
+  },
+  {
+    "tag": "cropped_torso",
+    "alias": "上半身截图"
+  },
+  {
+    "tag": "faceless",
+    "alias": "脸部遮挡"
+  },
+  {
+    "tag": "string_bikini",
+    "alias": "纽水着"
+  },
+  {
+    "tag": "breath",
+    "alias": "呼气"
+  },
+  {
+    "tag": "breath",
+    "alias": "吐息"
+  },
+  {
+    "tag": "breath",
+    "alias": "呼吸"
+  },
+  {
+    "tag": "breath",
+    "alias": "息"
+  },
+  {
+    "tag": "bike_shorts",
+    "alias": "运动紧身裤"
+  },
+  {
+    "tag": "casual",
+    "alias": "私服舰娘"
+  },
+  {
+    "tag": "casual",
+    "alias": "普段着"
+  },
+  {
+    "tag": "neck_bell",
+    "alias": "铃首轮"
+  },
+  {
+    "tag": "between_breasts",
+    "alias": "乳夹"
+  },
+  {
+    "tag": "hair_rings",
+    "alias": "丸子环发"
+  },
+  {
+    "tag": "chibi_only",
+    "alias": "Q版"
+  },
+  {
+    "tag": "chibi_only",
+    "alias": "Q版造型"
+  },
+  {
+    "tag": "chibi_only",
+    "alias": "qq人"
+  },
+  {
+    "tag": "wet_clothes",
+    "alias": "湿身"
+  },
+  {
+    "tag": "wet_clothes",
+    "alias": "淋湿"
+  },
+  {
+    "tag": "wet_clothes",
+    "alias": "湿透"
+  },
+  {
+    "tag": "happy_birthday",
+    "alias": "诞生日"
+  },
+  {
+    "tag": "happy_birthday",
+    "alias": "生诞祭"
+  },
+  {
+    "tag": "peaked_cap",
+    "alias": "鸭舌帽"
+  },
+  {
+    "tag": "peaked_cap",
+    "alias": "官帽"
+  },
+  {
+    "tag": "motor_vehicle",
+    "alias": "车辆"
+  },
+  {
+    "tag": "groping",
+    "alias": "揉捏/爱抚"
+  },
+  {
+    "tag": "yaoi",
+    "alias": "腐魂"
+  },
+  {
+    "tag": "sex_from_behind",
+    "alias": "背面侧位"
+  },
+  {
+    "tag": "aged_down",
+    "alias": "幼少期"
+  },
+  {
+    "tag": "aged_down",
+    "alias": "子供化"
+  },
+  {
+    "tag": "aged_down",
+    "alias": "幼少时代"
+  },
+  {
+    "tag": "anal",
+    "alias": "后穴"
+  },
+  {
+    "tag": "anal",
+    "alias": "肛门的"
+  },
+  {
+    "tag": "ejaculation",
+    "alias": "精通"
+  },
+  {
+    "tag": "hand_fan",
+    "alias": "团扇"
+  },
+  {
+    "tag": "hand_fan",
+    "alias": "折扇"
+  },
+  {
+    "tag": "spot_color",
+    "alias": "专色"
+  },
+  {
+    "tag": "spot_color",
+    "alias": "单色基调"
+  },
+  {
+    "tag": "dual_persona",
+    "alias": "同一人物两面"
+  },
+  {
+    "tag": "dual_persona",
+    "alias": "另一个自我"
+  },
+  {
+    "tag": "dual_persona",
+    "alias": "同一人物"
+  },
+  {
+    "tag": "cowgirl_position",
+    "alias": "骑乗位"
+  },
+  {
+    "tag": "cowgirl_position",
+    "alias": "密着骑乗位"
+  },
+  {
+    "tag": "paizuri",
+    "alias": "挟射"
+  },
+  {
+    "tag": "dragon_girl",
+    "alias": "辰娘"
+  },
+  {
+    "tag": "half_updo",
+    "alias": "半丸子头"
+  },
+  {
+    "tag": "topless_male",
+    "alias": "侧面全裸"
+  },
+  {
+    "tag": "gift",
+    "alias": "赠答品"
+  },
+  {
+    "tag": "gift",
+    "alias": "进物"
+  },
+  {
+    "tag": "mecha",
+    "alias": "机甲/巨型机器人"
+  },
+  {
+    "tag": "mecha",
+    "alias": "机器人"
+  },
+  {
+    "tag": "wide_hips",
+    "alias": "大臀"
+  },
+  {
+    "tag": "wide_hips",
+    "alias": "巨臀"
+  },
+  {
+    "tag": "wide_hips",
+    "alias": "巨尻"
+  },
+  {
+    "tag": "track_jacket",
+    "alias": "田径服"
+  },
+  {
+    "tag": "crossdressing",
+    "alias": "cosplay异装"
+  },
+  {
+    "tag": "cum_on_breasts",
+    "alias": "射胸"
+  },
+  {
+    "tag": "rabbit_girl",
+    "alias": "兎娘"
+  },
+  {
+    "tag": "striped_panties",
+    "alias": "缟下着"
+  },
+  {
+    "tag": "tray",
+    "alias": "餐盘"
+  },
+  {
+    "tag": "tray",
+    "alias": "盘子"
+  },
+  {
+    "tag": "side-tie_panties",
+    "alias": "绳裤"
+  },
+  {
+    "tag": "pouch",
+    "alias": "小袋/小包"
+  },
+  {
+    "tag": "pouch",
+    "alias": "腰包"
+  },
+  {
+    "tag": "striped_shirt",
+    "alias": "条纹衬衫"
+  },
+  {
+    "tag": "fish",
+    "alias": "鱼奸"
+  },
+  {
+    "tag": "fish",
+    "alias": "海生物奸"
+  },
+  {
+    "tag": "fish",
+    "alias": "淡水鱼"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "老少配"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "姐弟恋"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "大人×子供"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "青年少女"
+  },
+  {
+    "tag": "oni",
+    "alias": "鬼嫁"
+  },
+  {
+    "tag": "missing_headwear",
+    "alias": "无头饰"
+  },
+  {
+    "tag": "missing_headwear",
+    "alias": "没有帽子"
+  },
+  {
+    "tag": "copyright_notice",
+    "alias": "版权符号"
+  },
+  {
+    "tag": "mature_female",
+    "alias": "年増"
+  },
+  {
+    "tag": "mature_female",
+    "alias": "経产妇"
+  },
+  {
+    "tag": "chinese_text",
+    "alias": "中国语"
+  },
+  {
+    "tag": "chinese_text",
+    "alias": "普通话"
+  },
+  {
+    "tag": "ribbon-trimmed_sleeves",
+    "alias": "巫女袖"
+  },
+  {
+    "tag": "ribbon-trimmed_sleeves",
+    "alias": "巫女袖子"
+  },
+  {
+    "tag": "bulge",
+    "alias": "隆起"
+  },
+  {
+    "tag": "bulge",
+    "alias": "莫科里"
+  },
+  {
+    "tag": "one-hour_drawing_challenge",
+    "alias": "万德罗"
+  },
+  {
+    "tag": "sound_effects",
+    "alias": "拟声词/象声词"
+  },
+  {
+    "tag": "sound_effects",
+    "alias": "拟态语"
+  },
+  {
+    "tag": "dog_girl",
+    "alias": "犬系女子"
+  },
+  {
+    "tag": "bikini_top_only",
+    "alias": "裸下比基尼"
+  },
+  {
+    "tag": "height_difference",
+    "alias": "身长差"
+  },
+  {
+    "tag": "rape",
+    "alias": "凌辱"
+  },
+  {
+    "tag": "rape",
+    "alias": "非自愿性行为"
+  },
+  {
+    "tag": "rape",
+    "alias": "陵辱"
+  },
+  {
+    "tag": "cuffs",
+    "alias": "束缚枷"
+  },
+  {
+    "tag": "cuffs",
+    "alias": "手枷"
+  },
+  {
+    "tag": "cuffs",
+    "alias": "脚镣"
+  },
+  {
+    "tag": "sideways_glance",
+    "alias": "流目"
+  },
+  {
+    "tag": "sideways_glance",
+    "alias": "横目"
+  },
+  {
+    "tag": "sideways_glance",
+    "alias": "流眼神"
+  },
+  {
+    "tag": "plump",
+    "alias": "软乎"
+  },
+  {
+    "tag": "bowl",
+    "alias": "饭碗"
+  },
+  {
+    "tag": "bowl",
+    "alias": "汤碗"
+  },
+  {
+    "tag": "bowl",
+    "alias": "椀"
+  },
+  {
+    "tag": "bowl",
+    "alias": "丼"
+  },
+  {
+    "tag": "animal_focus",
+    "alias": "动物"
+  },
+  {
+    "tag": "pov_hands",
+    "alias": "视角手"
+  },
+  {
+    "tag": "dog",
+    "alias": "犬奸"
+  },
+  {
+    "tag": "stubble",
+    "alias": "络腮胡茬"
+  },
+  {
+    "tag": "bags_under_eyes",
+    "alias": "隈"
+  },
+  {
+    "tag": "tanlines",
+    "alias": "泳衣晒痕"
+  },
+  {
+    "tag": "shrug_(clothing)",
+    "alias": "无胸领衫"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "二刀流"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "二挺拳铳"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "二丁拳铳"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "双铳"
+  },
+  {
+    "tag": "falling_petals",
+    "alias": "樱花吹雪"
+  },
+  {
+    "tag": "falling_petals",
+    "alias": "桜吹雪"
+  },
+  {
+    "tag": "low_wings",
+    "alias": "腰羽"
+  },
+  {
+    "tag": "brother_and_sister",
+    "alias": "兄弟与姐妹"
+  },
+  {
+    "tag": "buruma",
+    "alias": "运动短裤"
+  },
+  {
+    "tag": "cum_in_mouth",
+    "alias": "咥内射精"
+  },
+  {
+    "tag": "injury",
+    "alias": "怪我"
+  },
+  {
+    "tag": "steaming_body",
+    "alias": "蒸汽体"
+  },
+  {
+    "tag": "rabbit",
+    "alias": "兎"
+  },
+  {
+    "tag": "rabbit",
+    "alias": "菟"
+  },
+  {
+    "tag": "drawstring",
+    "alias": "松紧带绳子"
+  },
+  {
+    "tag": "can",
+    "alias": "缶"
+  },
+  {
+    "tag": "shawl",
+    "alias": "披肩/围巾"
+  },
+  {
+    "tag": "shawl",
+    "alias": "领巾"
+  },
+  {
+    "tag": "glint",
+    "alias": "光晕/反光"
+  },
+  {
+    "tag": "glint",
+    "alias": "光晕"
+  },
+  {
+    "tag": "arrow_(symbol)",
+    "alias": "矢印"
+  },
+  {
+    "tag": "heart_hands",
+    "alias": "心气功砲"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "连裤袜内可见内裤"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "袜下透内裤"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "透过连裤袜看内裤"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "透见内裤"
+  },
+  {
+    "tag": "breasts_squeezed_together",
+    "alias": "乳沟夹紧"
+  },
+  {
+    "tag": "tiles",
+    "alias": "砖块"
+  },
+  {
+    "tag": "ice",
+    "alias": "氷"
+  },
+  {
+    "tag": "water_drop",
+    "alias": "雫"
+  },
+  {
+    "tag": "strawberry",
+    "alias": "莓"
+  },
+  {
+    "tag": "on_ground",
+    "alias": "坐/躺在地面上"
+  },
+  {
+    "tag": "light_rays",
+    "alias": "光线/光束"
+  },
+  {
+    "tag": "smoking",
+    "alias": "叼烟"
+  },
+  {
+    "tag": "alternate_color",
+    "alias": "异色服装"
+  },
+  {
+    "tag": "front-tie_bikini_top",
+    "alias": "前系比基尼"
+  },
+  {
+    "tag": "ofuda",
+    "alias": "御札/符咒"
+  },
+  {
+    "tag": "white_bra",
+    "alias": "白下着"
+  },
+  {
+    "tag": "red_rose",
+    "alias": "赤蔷薇"
+  },
+  {
+    "tag": "blue_skin",
+    "alias": "青肌"
+  },
+  {
+    "tag": "blue_rose",
+    "alias": "青蔷薇"
+  },
+  {
+    "tag": "purple_bikini",
+    "alias": "紫水着"
+  },
+  {
+    "tag": "purple_panties",
+    "alias": "紫下着"
+  },
+  {
+    "tag": "blue_socks",
+    "alias": "蓝色短袜"
+  },
+  {
+    "tag": "purple_bra",
+    "alias": "紫下着"
+  },
+  {
+    "tag": "white_headband",
+    "alias": "白色发箍"
+  },
+  {
+    "tag": "green_socks",
+    "alias": "绿色短袜"
+  },
+  {
+    "tag": "green_socks",
+    "alias": "绿色及膝袜"
+  },
+  {
+    "tag": "orange_thighhighs",
+    "alias": "橙色长袜"
+  },
+  {
+    "tag": "purple_socks",
+    "alias": "紫色及膝袜"
+  },
+  {
+    "tag": "yellow_headband",
+    "alias": "黄色发箍"
+  },
+  {
+    "tag": "yellow_headband",
+    "alias": "黄发箍"
+  },
+  {
+    "tag": "pink_headband",
+    "alias": "粉色发箍"
+  },
+  {
+    "tag": "pink_headband",
+    "alias": "粉发箍"
+  },
+  {
+    "tag": "purple_headband",
+    "alias": "紫色发箍"
+  },
+  {
+    "tag": "purple_headband",
+    "alias": "紫发箍"
+  },
+  {
+    "tag": "grey_rose",
+    "alias": "灰色蔷薇"
+  },
+  {
+    "tag": "brown_headband",
+    "alias": "棕色发箍"
+  },
+  {
+    "tag": "pink_mask",
+    "alias": "粉色口罩/面具"
+  }
+]

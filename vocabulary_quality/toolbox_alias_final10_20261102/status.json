@@ -1,0 +1,11 @@
+{
+  "state": "stopped_as_requested",
+  "scope": "仅最后10项",
+  "new_batch_applied": false,
+  "models_called": 0,
+  "resume_requires_user_request": true,
+  "deferred_count": 0,
+  "resolution_file": "resolved_after_clarification.json",
+  "historical_deferred_file": "deferred.json",
+  "vocabulary_changed_by_clarification": false
+}

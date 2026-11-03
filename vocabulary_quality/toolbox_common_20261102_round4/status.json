@@ -1,0 +1,5 @@
+{
+  "state": "read_only_inventory_not_reviewed",
+  "applied": false,
+  "reason": "用户要求本次只收尾最后10项后停止；此前取得的候选快照未用于任何新词写入。恢复工作须重新读取最新词库及revision。"
+}

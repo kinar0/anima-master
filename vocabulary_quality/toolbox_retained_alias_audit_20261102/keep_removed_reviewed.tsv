@@ -1,0 +1,56 @@
+tag	alias	reason
+floor	床	中文“床”是家具，不能作为 floor（地板）的别名。
+sweater	卫衣	卫衣与毛衣不是同一种服装；连帽毛衣、针织衫等另行区分。
+ponytail	丸子尾	丸子发髻不能等同于马尾辫。
+jeans	牛崽裤	“牛仔裤”的错字，不保留为推荐词。
+pumps	泵鞋	把 pump 的机器含义直译成“泵”，不是自然鞋类名称。
+scarf	马夫	马夫指职业，与围巾无关。
+school_uniform	女子高生	人物身份不是校服本身。
+school_uniform	女子高校生	人物身份不是校服本身。
+school_uniform	女子校生	人物身份不是校服本身。
+school_uniform	中学生	人物身份不是校服本身。
+school_uniform	制服裸足	额外要求赤脚，不能作为一般校服的同义词。
+glasses	眼镜巨乳	额外要求胸部特征，不能作为眼镜的同义词。
+glasses	眼镜男子	额外要求人物性别，不能作为眼镜的同义词。
+long_hair	长髪男子	额外要求男性，且混用日语字形。
+male_focus	男性向	作品目标受众不同于画面主体。
+blonde_hair	金发碧眼	额外指定眼睛颜色，不是金发的等价别名。
+black_hair	黑发红眼	额外指定眼睛颜色，不是黑发的等价别名。
+red_eyes	白发红眼	额外指定头发颜色，不是红眼的等价别名。
+blue_eyes	金发碧眼	额外指定头发颜色，不是蓝眼的等价别名。
+handbag	钱包	钱包与手提包是不同物件。
+window	窗边	描述位置，不是窗户本身。
+simple_background	纯色背景	简单背景可含简单图案，不必为单一纯色。
+outdoors	野外紧缚	额外引入束缚行为，不是室外场景的同义词。
+rain	梅雨	梅雨是特定季节天气，不能代指任意下雨。
+snow	雪原	雪原是积雪地形，不是雪的等价别名。
+space	星空	星空可从地面看见，不等同于身处宇宙空间。
+barding	马甲	中文常用“马甲”指服装，不等同于马匹铠甲。
+hair_between_eyes	中分刘海	刘海分缝位置不等同于发丝垂在双眼之间。
+underwear	内衬	衣服内衬不是贴身内衣的同义词。
+animal_ears	獣娘	人物类别不等同于耳朵这一身体特征。
+breasts	大舰巨乳主义	带有额外主题，不是胸部的等价别名。
+full_body	全景镜头	景别不保证人物从头到脚完整入画。
+frills	蕾丝边	蕾丝是材料/花纹，荷叶边是褶边结构，不能强行互换。
+virtual_youtuber	香港vtuber	额外限定地区，不是一般 VTuber 的同义词。
+virtual_youtuber	台湾vtuber	额外限定地区，不是一般 VTuber 的同义词。
+virtual_youtuber	Vtuber准备中	额外限定活动阶段，不是一般 VTuber 的同义词。
+fingernails	爪	动物爪与人的手指甲不是同一部位。
+no_shoes	只穿袜子	无鞋也可以赤脚，不能强加必须穿袜子的条件。
+plant	植物奸	额外引入性行为，不是植物的同义词。
+bug	虫奸	额外引入性行为，不是虫子的同义词。
+bird	观鸟	行为不同于鸟这一对象。
+tree	木本	木本也包括灌木、藤本，不等同于一棵树。
+chain	锁	锁和链条是不同物件。
+child	幼女	额外限定性别和更窄年龄段，不等同于所有儿童。
+furry	竜人	额外限定物种，不能代指所有 furry。
+testicles	阴囊	阴囊与睾丸是不同解剖结构。
+freckles	痣	雀斑与痣是不同皮肤特征。
+faceless_male	面无表情男	面无表情仍有五官，不等同于没有画出面部。
+long_bangs	遮眼刘海	长刘海不一定遮住眼睛。
+animal_hands	肉球	只有肉垫不能等同于整只兽手。
+eyeliner	眼线笔	化妆工具与已经画出的眼线不同。
+short_eyebrows	豆眉	豆眉额外要求形状，短眉不一定是豆状。
+unworn_hat	帽子在手	帽子未被佩戴不必由手拿着。
+foot_focus	足控	受众偏好不等同于图像的脚部构图重点。
+yellow_kimono	黄色浴衣	浴衣是特定服装，不能当作任意黄色和服的等价别名。

@@ -1,0 +1,685 @@
+{
+  "reviewed": 968,
+  "written": 809,
+  "aliases": 1603,
+  "new_aliases": 1002,
+  "conflicting_aliases": 141,
+  "previous_overrides_preserved": 890,
+  "overrides_after": 890,
+  "deepseek_calls": 0,
+  "protected_files_unchanged": true,
+  "batches": [
+    {
+      "state": "preview",
+      "changed_tags": 379,
+      "aliases": 709,
+      "new_aliases": 440,
+      "removed_aliases": 1094,
+      "conflicts": 96,
+      "skipped": [
+        {
+          "tag": "girl_on_top",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "china_dress",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "tentacles",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "beads",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "smoke",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "zipper",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "cake",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "ball",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "strap_slip",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "frilled_bikini",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "handjob",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "star_hair_ornament",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "belt_buckle",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "empty_eyes",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "personification",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "striped_bow",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "condom",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "bubble",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "asymmetrical_bangs",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "hairpin",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "epaulettes",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "thong",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "drinking_straw",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "watch",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "stud_earrings",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "breastplate",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "heart_hair_ornament",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "sideburns",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "lollipop",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "cum_overflow",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "lantern",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "shield",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "weibo_watermark",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "rock",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "striped_bikini",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "spoon",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "sharp_fingernails",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "beanie",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "nurse_cap",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "military_hat",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "on_couch",
+          "reason": "already_matches"
+        }
+      ],
+      "manual_edits_preserved": 890,
+      "batch": "toolbox_direct_20261102_01"
+    },
+    {
+      "state": "preview",
+      "changed_tags": 300,
+      "aliases": 619,
+      "new_aliases": 384,
+      "removed_aliases": 412,
+      "conflicts": 35,
+      "skipped": [
+        {
+          "tag": "white_hairband",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "white_kimono",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "white_shorts",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_bikini",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_belt",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "red_cape",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_nails",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_hairband",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_gloves",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "white_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_cape",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_kimono",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_jacket",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_ribbon",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "white_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_kimono",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_jacket",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_hairband",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_thighhighs",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_thighhighs",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_kimono",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_neckerchief",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_thighhighs",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_border",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_coat",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_shorts",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_pants",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_necktie",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_nails",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_bikini",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_necktie",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_kimono",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_coat",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_pupils",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_shorts",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_shorts",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_bikini",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_neckerchief",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_shorts",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_gloves",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_sclera",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_thighhighs",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_hairband",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "red_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_kimono",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_necktie",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_nails",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_gloves",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "white_necktie",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "white_neckerchief",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_belt",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "purple_hairband",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "grey_sailor_collar",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_sailor_collar",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_sailor_collar",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_coat",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_coat",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_cape",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_thighhighs",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_shorts",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_hairband",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "black_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_sailor_collar",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_scarf",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_bow",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_sweater",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_cape",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_belt",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "grey_border",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_neckerchief",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "white_leg_warmers",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_thighhighs",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_belt",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "grey_necktie",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_necktie",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_belt",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "green_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_border",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_sclera",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_mask",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_cape",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_neckerchief",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_ribbon",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_nails",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_bikini",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_border",
+          "reason": "already_matches"
+        }
+      ],
+      "manual_edits_preserved": 890,
+      "batch": "toolbox_direct_20261102_color01"
+    },
+    {
+      "state": "preview",
+      "changed_tags": 130,
+      "aliases": 275,
+      "new_aliases": 178,
+      "removed_aliases": 139,
+      "conflicts": 10,
+      "skipped": [
+        {
+          "tag": "green_belt",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "green_headband",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_border",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_cardigan",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_cardigan",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "green_sclera",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_collar",
+          "reason": "all_aliases_ambiguous"
+        },
+        {
+          "tag": "green_border",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_border",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "grey_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_sailor_collar",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_apron",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "purple_sclera",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "yellow_collar",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "blue_leg_warmers",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_goggles",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "brown_sclera",
+          "reason": "already_matches"
+        },
+        {
+          "tag": "red_leg_warmers",
+          "reason": "already_matches"
+        }
+      ],
+      "manual_edits_preserved": 890,
+      "batch": "toolbox_direct_20261102_color02"
+    }
+  ]
+}

@@ -1,0 +1,2633 @@
+[
+  {
+    "tag": "leg_warmers",
+    "alias": "腿部暖套",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "dress",
+    "alias": "裙装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pencil_skirt",
+    "alias": "包臀裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pencil_skirt",
+    "alias": "直筒裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "short_shorts",
+    "alias": "短短裤",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "maid",
+    "alias": "女仆装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "boots",
+    "alias": "长靴",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sneakers",
+    "alias": "跑鞋",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "forehead",
+    "alias": "大额头",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "forehead",
+    "alias": "露额",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "进气口",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "排气孔发型",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "排气孔",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "blush",
+    "alias": "害羞红晕",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "drinking",
+    "alias": "喝水",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "drinking",
+    "alias": "饮酒",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "teacup",
+    "alias": "茶碗",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "backpack",
+    "alias": "登山包",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "transparent_background",
+    "alias": "透明PNG",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sunset",
+    "alias": "日没",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sunset",
+    "alias": "夕日",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "ringlets",
+    "alias": "卷发",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "cutoff_jeans",
+    "alias": "牛仔短裤",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "japanese_clothes",
+    "alias": "和服",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bow",
+    "alias": "领结",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "negligee",
+    "alias": "蕾丝睡袍",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "gym_uniform",
+    "alias": "运动服",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "circlet",
+    "alias": "头箍",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "circlet",
+    "alias": "圆箍",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hair_tie",
+    "alias": "发带",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "tinted_eyewear",
+    "alias": "墨镜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "leaning",
+    "alias": "身体前倾",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "short_dress",
+    "alias": "短裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "short_dress",
+    "alias": "迷你裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pleated_dress",
+    "alias": "褶裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pencil_dress",
+    "alias": "铅笔裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pencil_dress",
+    "alias": "紧身连衣裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "jewelry",
+    "alias": "宝饰品",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "underwear",
+    "alias": "胖次",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "greyscale",
+    "alias": "单色",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "censored",
+    "alias": "马赛克",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "alternate_costume",
+    "alias": "异装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sleeveless",
+    "alias": "背心式",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pussy",
+    "alias": "私处",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "white_dress",
+    "alias": "白色裙装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "open_jacket",
+    "alias": "开衫夹克",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sweatdrop",
+    "alias": "冷汗",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sleeves_past_wrists",
+    "alias": "萌袖",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "sleeves_past_wrists",
+    "alias": "长袖遮手",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pokemon_(creature)",
+    "alias": "精灵宝可梦",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pokemon_(creature)",
+    "alias": "神奇宝贝",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "黑条",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "海苔",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "墨条",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bar_censor",
+    "alias": "黑条(打码)",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "wrist_cuffs",
+    "alias": "腕饰",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "wrist_cuffs",
+    "alias": "护腕",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "loli",
+    "alias": "幼女",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "neck_ribbon",
+    "alias": "缎带领结",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "covered_navel",
+    "alias": "隐约可见肚脐",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "covered_navel",
+    "alias": "布料勒肚脐",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "blood",
+    "alias": "流血",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "blood",
+    "alias": "血腥",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "makeup",
+    "alias": "化粧",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "aqua_hair",
+    "alias": "青发",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "highleg",
+    "alias": "高开叉",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "thick_thighs",
+    "alias": "大根腿",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "thick_thighs",
+    "alias": "大根足",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "one_side_up",
+    "alias": "半扎发",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "one_side_up",
+    "alias": "一侧马尾",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "headphones",
+    "alias": "头机",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "stomach",
+    "alias": "下腹",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bandages",
+    "alias": "包带",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "portrait",
+    "alias": "颜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "portrait",
+    "alias": "近特写镜头",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "cameltoe",
+    "alias": "裆部凸显",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "floral_print",
+    "alias": "花柄",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "parody",
+    "alias": "同人梗",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "feathers",
+    "alias": "羽根",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "feathers",
+    "alias": "正羽",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "feathers",
+    "alias": "绵羽",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "scar_on_face",
+    "alias": "刀疤脸",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bottle",
+    "alias": "水瓶",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bottle",
+    "alias": "瓶罐",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "brooch",
+    "alias": "宝石扣",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "strapless_leotard",
+    "alias": "无肩带紧身衣",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "fishnets",
+    "alias": "渔网袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "demon_tail",
+    "alias": "箭头尾",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "crossover",
+    "alias": "乱入",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bent_over",
+    "alias": "鞠躬",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "meme",
+    "alias": "沙雕",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "tan",
+    "alias": "褐色",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "strapless_dress",
+    "alias": "一字裙",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "candy",
+    "alias": "饴玉",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "candy",
+    "alias": "饴",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pelvic_curtain",
+    "alias": "开衩布",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "revealing_clothes",
+    "alias": "性感服装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "revealing_clothes",
+    "alias": "情色服装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "revealing_clothes",
+    "alias": "情趣服",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "rope",
+    "alias": "麻绳",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "string_bikini",
+    "alias": "纽水着",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hair_rings",
+    "alias": "丸子环发",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "wet_clothes",
+    "alias": "湿身",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "wet_clothes",
+    "alias": "淋湿",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "wet_clothes",
+    "alias": "湿透",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "happy_birthday",
+    "alias": "诞生日",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "happy_birthday",
+    "alias": "生诞祭",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "peaked_cap",
+    "alias": "鸭舌帽",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "peaked_cap",
+    "alias": "官帽",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "motor_vehicle",
+    "alias": "车辆",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "yaoi",
+    "alias": "腐魂",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "anal",
+    "alias": "后穴",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hand_fan",
+    "alias": "团扇",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "hand_fan",
+    "alias": "折扇",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "gift",
+    "alias": "赠答品",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "gift",
+    "alias": "进物",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "track_jacket",
+    "alias": "田径服",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "crossdressing",
+    "alias": "cosplay异装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "striped_panties",
+    "alias": "缟下着",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "tray",
+    "alias": "餐盘",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "tray",
+    "alias": "盘子",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "side-tie_panties",
+    "alias": "绳裤",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pouch",
+    "alias": "腰包",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "striped_shirt",
+    "alias": "条纹衬衫",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "copyright_notice",
+    "alias": "版权符号",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "chinese_text",
+    "alias": "中国语",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "ribbon-trimmed_sleeves",
+    "alias": "巫女袖",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "ribbon-trimmed_sleeves",
+    "alias": "巫女袖子",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bulge",
+    "alias": "隆起",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bikini_top_only",
+    "alias": "裸下比基尼",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "height_difference",
+    "alias": "身长差",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "rape",
+    "alias": "非自愿性行为",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "cuffs",
+    "alias": "束缚枷",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "cuffs",
+    "alias": "手枷",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "cuffs",
+    "alias": "脚镣",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "plump",
+    "alias": "软乎",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bowl",
+    "alias": "饭碗",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bowl",
+    "alias": "汤碗",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bowl",
+    "alias": "椀",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "bowl",
+    "alias": "丼",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "animal_focus",
+    "alias": "动物",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "pov_hands",
+    "alias": "视角手",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "stubble",
+    "alias": "络腮胡茬",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "tanlines",
+    "alias": "泳衣晒痕",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "shrug_(clothing)",
+    "alias": "无胸领衫",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "二刀流",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "双铳",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "falling_petals",
+    "alias": "樱花吹雪",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "falling_petals",
+    "alias": "桜吹雪",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "low_wings",
+    "alias": "腰羽",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "steaming_body",
+    "alias": "蒸汽体",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "shawl",
+    "alias": "领巾",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "连裤袜内可见内裤",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "袜下透内裤",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "透过连裤袜看内裤",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "breasts_squeezed_together",
+    "alias": "乳沟夹紧",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "tiles",
+    "alias": "砖块",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "strawberry",
+    "alias": "莓",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "smoking",
+    "alias": "叼烟",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "alternate_color",
+    "alias": "异色服装",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "front-tie_bikini_top",
+    "alias": "前系比基尼",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "red_rose",
+    "alias": "赤蔷薇",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "blue_skin",
+    "alias": "青肌",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "blue_rose",
+    "alias": "青蔷薇",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "purple_bikini",
+    "alias": "紫水着",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "blue_socks",
+    "alias": "蓝色短袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "green_socks",
+    "alias": "绿色短袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "green_socks",
+    "alias": "绿色及膝袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "orange_thighhighs",
+    "alias": "橙色长袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "purple_socks",
+    "alias": "紫色及膝袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "grey_rose",
+    "alias": "灰色蔷薇",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "kimono",
+    "alias": "着物",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "red-framed_eyewear",
+    "alias": "赤眼镜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "white_socks",
+    "alias": "白短袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "black_socks",
+    "alias": "黑色短袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "black_socks",
+    "alias": "黑色及膝袜",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "dual_persona",
+    "alias": "同一人物两面",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "dual_persona",
+    "alias": "另一个自我",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "cum_on_breasts",
+    "alias": "射胸",
+    "action": "restore",
+    "reason": "逐词复核后保留的既有自然中文/服饰专称；不因其他 tag 同名而删除。"
+  },
+  {
+    "tag": "jacket",
+    "alias": "上着",
+    "action": "keep_removed",
+    "reason": "日语衣物词，现有中文“夹克、外套”保留。"
+  },
+  {
+    "tag": "trench_coat",
+    "alias": "堑壕大衣",
+    "action": "keep_removed",
+    "reason": "将 trench 的字面含义直接堆入中文，现有“风衣、战壕风衣”等名称更自然明确。"
+  },
+  {
+    "tag": "trench_coat",
+    "alias": "堑壕风衣",
+    "action": "keep_removed",
+    "reason": "将 trench 的字面含义直接堆入中文，现有“风衣、战壕风衣”等名称更自然明确。"
+  },
+  {
+    "tag": "trench_coat",
+    "alias": "雨衣外套",
+    "action": "keep_removed",
+    "reason": "风衣并不等同于雨衣，不能因为历史用途就互换服装类型。"
+  },
+  {
+    "tag": "raincoat",
+    "alias": "雨合羽",
+    "action": "keep_removed",
+    "reason": "日语衣物名称，不作为中文口语回填；现有“雨衣”保留。"
+  },
+  {
+    "tag": "raincoat",
+    "alias": "合羽",
+    "action": "keep_removed",
+    "reason": "日语衣物名称，不作为中文口语回填；现有“雨衣”保留。"
+  },
+  {
+    "tag": "hanfu",
+    "alias": "古风服饰",
+    "action": "keep_removed",
+    "reason": "古风是更广的审美/服饰范围，不唯一表示汉服。"
+  },
+  {
+    "tag": "hanfu",
+    "alias": "古风",
+    "action": "keep_removed",
+    "reason": "古风是更广的审美/服饰范围，不唯一表示汉服。"
+  },
+  {
+    "tag": "hakama",
+    "alias": "裤裙",
+    "action": "keep_removed",
+    "reason": "裤裙未说明袴结构，巫女/神道裙又额外限定身份或场合。"
+  },
+  {
+    "tag": "hakama",
+    "alias": "巫女裙",
+    "action": "keep_removed",
+    "reason": "裤裙未说明袴结构，巫女/神道裙又额外限定身份或场合。"
+  },
+  {
+    "tag": "hakama",
+    "alias": "神道裙",
+    "action": "keep_removed",
+    "reason": "裤裙未说明袴结构，巫女/神道裙又额外限定身份或场合。"
+  },
+  {
+    "tag": "pajamas",
+    "alias": "家居服",
+    "action": "keep_removed",
+    "reason": "家居服不限于睡衣，二者用途范围不同。"
+  },
+  {
+    "tag": "barefoot",
+    "alias": "裸足里",
+    "action": "keep_removed",
+    "reason": "描述脚底而不是没穿鞋袜的状态，且含日语式词义。"
+  },
+  {
+    "tag": "hat",
+    "alias": "头饰",
+    "action": "keep_removed",
+    "reason": "头饰还包括发夹、发带等，不能等同于帽子。"
+  },
+  {
+    "tag": "sun_hat",
+    "alias": "锷広帽子",
+    "action": "keep_removed",
+    "reason": "混用日语“つば広”的宽帽檐表达，不是自然中文名称。"
+  },
+  {
+    "tag": "sun_hat",
+    "alias": "锷広帽",
+    "action": "keep_removed",
+    "reason": "混用日语“つば広”的宽帽檐表达，不是自然中文名称。"
+  },
+  {
+    "tag": "glasses",
+    "alias": "眼镜娘",
+    "action": "keep_removed",
+    "reason": "佩戴者身份不是眼镜这一物件。"
+  },
+  {
+    "tag": "glasses",
+    "alias": "伊达眼镜",
+    "action": "keep_removed",
+    "reason": "额外限定装饰用、无度数用途，不是所有眼镜。"
+  },
+  {
+    "tag": "round_eyewear",
+    "alias": "丸眼镜",
+    "action": "keep_removed",
+    "reason": "直接沿用日语“丸”的圆形修饰方式，已有自然中文“圆框眼镜”。"
+  },
+  {
+    "tag": "curly_hair",
+    "alias": "波浪卷",
+    "action": "keep_removed",
+    "reason": "波浪卷是特定卷曲形式，不代表所有卷发。"
+  },
+  {
+    "tag": "messy_hair",
+    "alias": "床头发",
+    "action": "keep_removed",
+    "reason": "前者是把床上睡乱的头发直译成不自然名词，后者为日语睡乱发型词；“睡乱发、乱发”等已保留。"
+  },
+  {
+    "tag": "messy_hair",
+    "alias": "寝癖",
+    "action": "keep_removed",
+    "reason": "前者是把床上睡乱的头发直译成不自然名词，后者为日语睡乱发型词；“睡乱发、乱发”等已保留。"
+  },
+  {
+    "tag": "parted_bangs",
+    "alias": "中分刘海",
+    "action": "keep_removed",
+    "reason": "原站包括中分或侧分，不能将整个分刘海类别限定为中分。"
+  },
+  {
+    "tag": "parted_bangs",
+    "alias": "中分",
+    "action": "keep_removed",
+    "reason": "原站包括中分或侧分，不能将整个分刘海类别限定为中分。"
+  },
+  {
+    "tag": "hair_intakes",
+    "alias": "内卷刘海",
+    "action": "keep_removed",
+    "reason": "原站特征是头顶上拱的双撮发束，不是任意向内卷的刘海。"
+  },
+  {
+    "tag": "grin",
+    "alias": "大笑",
+    "action": "keep_removed",
+    "reason": "原站要求咧嘴露齿，不要求笑得很大或发声，不能直接等同于大笑。"
+  },
+  {
+    "tag": "expressionless",
+    "alias": "平静表情",
+    "action": "keep_removed",
+    "reason": "平静仍可有微笑等具体表情，不等于没有明显表情。"
+  },
+  {
+    "tag": "expressionless",
+    "alias": "平然",
+    "action": "keep_removed",
+    "reason": "平静仍可有微笑等具体表情，不等于没有明显表情。"
+  },
+  {
+    "tag": "closed_eyes",
+    "alias": "糸目",
+    "action": "keep_removed",
+    "reason": "日语线状眯眼称呼，未自然表达中文的双眼闭合状态。"
+  },
+  {
+    "tag": "wide-eyed",
+    "alias": "圆眼",
+    "action": "keep_removed",
+    "reason": "圆眼可以是固有眼型，不等于睁大眼睛这一状态。"
+  },
+  {
+    "tag": "kneeling",
+    "alias": "单膝跪",
+    "action": "keep_removed",
+    "reason": "额外限定只用一只膝盖，不能作为任意跪姿的完整译名。"
+  },
+  {
+    "tag": "hand_on_own_cheek",
+    "alias": "頬杖",
+    "action": "keep_removed",
+    "reason": "日语托腮词形，中文“托腮、手托脸颊”已保留。"
+  },
+  {
+    "tag": "hand_on_another's_head",
+    "alias": "头顶手",
+    "action": "keep_removed",
+    "reason": "语序不明，未表达手放在另一个人的头上。"
+  },
+  {
+    "tag": "eating",
+    "alias": "食事",
+    "action": "keep_removed",
+    "reason": "日语用语；中文日常“吃饭、进食”已保留。"
+  },
+  {
+    "tag": "book",
+    "alias": "本",
+    "action": "keep_removed",
+    "reason": "日语可作书的名词，现代中文通常是量词或词素，不单独当书名回填。"
+  },
+  {
+    "tag": "school_bag",
+    "alias": "学生鞄",
+    "action": "keep_removed",
+    "reason": "日语包袋用字直接搬入中文，已有“学生书包、校包”等表达。"
+  },
+  {
+    "tag": "desk",
+    "alias": "机",
+    "action": "keep_removed",
+    "reason": "日语可指书桌，现代中文通常指机器，不作为书桌别名。"
+  },
+  {
+    "tag": "mirror",
+    "alias": "姿见",
+    "action": "keep_removed",
+    "reason": "日语式落地镜名称，未自然表达一般中文镜子。"
+  },
+  {
+    "tag": "transparent_background",
+    "alias": "透过背景",
+    "action": "keep_removed",
+    "reason": "日语“透過”式写法，不是自然中文透明背景名称。"
+  },
+  {
+    "tag": "indoors",
+    "alias": "部屋",
+    "action": "keep_removed",
+    "reason": "日语房间词，与中文“室内”不同。"
+  },
+  {
+    "tag": "kitchen",
+    "alias": "台所",
+    "action": "keep_removed",
+    "reason": "日语厨房词；中文“厨房、灶房”已保留。"
+  },
+  {
+    "tag": "bathroom",
+    "alias": "洗面所",
+    "action": "keep_removed",
+    "reason": "洗漱区与浴室/卫生间的范围不同，又是日语式地点名。"
+  },
+  {
+    "tag": "beach",
+    "alias": "砂浜",
+    "action": "keep_removed",
+    "reason": "日语沙滩写法，中文沙滩已保留。"
+  },
+  {
+    "tag": "beach",
+    "alias": "海水浴",
+    "action": "keep_removed",
+    "reason": "下海游泳/海滨浴的活动不等同于海滩地点。"
+  },
+  {
+    "tag": "open_clothes",
+    "alias": "开衫",
+    "action": "keep_removed",
+    "reason": "中文开衫也是一种上衣类别，不能自动表示任意衣物已敞开。"
+  },
+  {
+    "tag": "sleepwear",
+    "alias": "寝间着",
+    "action": "keep_removed",
+    "reason": "日语睡衣词形，中文睡衣/寝衣已保留。"
+  },
+  {
+    "tag": "gym_uniform",
+    "alias": "体操着",
+    "action": "keep_removed",
+    "reason": "日语式衣着词，已有体操服/体育服等中文。"
+  },
+  {
+    "tag": "gym_uniform",
+    "alias": "体育着",
+    "action": "keep_removed",
+    "reason": "日语式衣着词，已有体操服/体育服等中文。"
+  },
+  {
+    "tag": "carry_me",
+    "alias": "举高高",
+    "action": "keep_removed",
+    "reason": "要求被抱起和要求高高举起不是同一动作。"
+  },
+  {
+    "tag": "cuddling",
+    "alias": "相互爱抚",
+    "action": "keep_removed",
+    "reason": "爱抚未必相拥依偎，缺少姿势关系。"
+  },
+  {
+    "tag": "male_focus",
+    "alias": "男子",
+    "action": "keep_removed",
+    "reason": "男性这一角色类别不等于画面以男性为主体。"
+  },
+  {
+    "tag": "male_focus",
+    "alias": "男性",
+    "action": "keep_removed",
+    "reason": "男性这一角色类别不等于画面以男性为主体。"
+  },
+  {
+    "tag": "male_focus",
+    "alias": "创作男子",
+    "action": "keep_removed",
+    "reason": "额外含原创属性，仍未表达画面主体关系。"
+  },
+  {
+    "tag": "multicolored_hair",
+    "alias": "渐变发色",
+    "action": "keep_removed",
+    "reason": "多色可为分块或挑染，不必为渐变。"
+  },
+  {
+    "tag": "monochrome",
+    "alias": "单调色",
+    "action": "keep_removed",
+    "reason": "“单调”是评价，不等于单色画面。"
+  },
+  {
+    "tag": "underwear",
+    "alias": "下着",
+    "action": "keep_removed",
+    "reason": "日语内衣词，现代中文日常说法已保留。"
+  },
+  {
+    "tag": "yellow_eyes",
+    "alias": "黄色目",
+    "action": "keep_removed",
+    "reason": "把日语“目”直接作眼睛名称，中文黄眼/黄瞳已保留。"
+  },
+  {
+    "tag": "hetero",
+    "alias": "直",
+    "action": "keep_removed",
+    "reason": "单字没有性取向或男女关系限定，容易与方向、形状的直混淆。"
+  },
+  {
+    "tag": "teeth",
+    "alias": "露齿",
+    "action": "keep_removed",
+    "reason": "牙齿这一部位与露出牙齿这一状态不同。"
+  },
+  {
+    "tag": "teeth",
+    "alias": "歯",
+    "action": "keep_removed",
+    "reason": "日语牙齿字形，中文“牙、牙齿”已保留。"
+  },
+  {
+    "tag": "censored",
+    "alias": "审查",
+    "action": "keep_removed",
+    "reason": "审核/审查是过程，不一定指画面已被遮蔽打码。"
+  },
+  {
+    "tag": "wings",
+    "alias": "有翼人",
+    "action": "keep_removed",
+    "reason": "额外限定人物，翅膀也可属于动物或其他对象。"
+  },
+  {
+    "tag": "official_alternate_costume",
+    "alias": "新衣装公开",
+    "action": "keep_removed",
+    "reason": "服装设定不同于新服装公开的发布事件。"
+  },
+  {
+    "tag": "pussy",
+    "alias": "膣",
+    "action": "keep_removed",
+    "reason": "日语/异体用字，不替换现有明确中文私处名称。"
+  },
+  {
+    "tag": "solo_focus",
+    "alias": "单人焦点",
+    "action": "keep_removed",
+    "reason": "focus 这里是构图主体关系，“焦点”容易误成光学对焦；现有“单人主体”保留。"
+  },
+  {
+    "tag": "fang",
+    "alias": "八重歯",
+    "action": "keep_removed",
+    "reason": "日语词形，已有“虎牙、犬齿”等中文。"
+  },
+  {
+    "tag": "black_dress",
+    "alias": "黑色礼裙",
+    "action": "keep_removed",
+    "reason": "额外限定礼服用途，黑色连衣裙也可为日常款。"
+  },
+  {
+    "tag": "nail_polish",
+    "alias": "涂指甲",
+    "action": "keep_removed",
+    "reason": "可能指涂抹动作，不作为甲油/涂有甲油状态的无条件同义名。"
+  },
+  {
+    "tag": "armpits",
+    "alias": "脇",
+    "action": "keep_removed",
+    "reason": "日语常作腋部词，中文以“腋窝、腋下”表达，不回填此日语字用法。"
+  },
+  {
+    "tag": "rabbit_ears",
+    "alias": "兎耳",
+    "action": "keep_removed",
+    "reason": "日语常见字形组合，现有中文“兔耳、兔子耳”保留。"
+  },
+  {
+    "tag": "bag",
+    "alias": "鞄",
+    "action": "keep_removed",
+    "reason": "日语包袋词，现有中文“包、包包、包袋”保留。"
+  },
+  {
+    "tag": "vaginal",
+    "alias": "插入",
+    "action": "keep_removed",
+    "reason": "未说明阴道这一对象，不能与其他部位的插入行为混用。"
+  },
+  {
+    "tag": "dated",
+    "alias": "日付",
+    "action": "keep_removed",
+    "reason": "日语日期词，不另作中文日期别名。"
+  },
+  {
+    "tag": "red_ribbon",
+    "alias": "红蝴蝶结带",
+    "action": "keep_removed",
+    "reason": "额外假定已经系成蝴蝶结，丝带也可以是其他形态。"
+  },
+  {
+    "tag": "white_panties",
+    "alias": "白下着",
+    "action": "keep_removed",
+    "reason": "日语式内衣泛称，缺少内裤这一具体种类。"
+  },
+  {
+    "tag": "symbol-shaped_pupils",
+    "alias": "柄目",
+    "action": "keep_removed",
+    "reason": "日语图案眼写法，中文“符号瞳、图案瞳孔”已保留。"
+  },
+  {
+    "tag": "torn_clothes",
+    "alias": "撕裂衣服",
+    "action": "keep_removed",
+    "reason": "表示撕衣动作，衣服已经破损不等于正在撕衣。"
+  },
+  {
+    "tag": "torn_clothes",
+    "alias": "中破",
+    "action": "keep_removed",
+    "reason": "损伤程度/题材术语，不等同于所有破损衣物。"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "乳头凸起",
+    "action": "keep_removed",
+    "reason": "缺少隔着衣物可见轮廓的条件，裸露乳头也可能凸起。"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "勃起乳首",
+    "action": "keep_removed",
+    "reason": "缺少隔着衣物可见轮廓的条件，裸露乳头也可能凸起。"
+  },
+  {
+    "tag": "sash",
+    "alias": "肩带",
+    "action": "keep_removed",
+    "reason": "泛化到一般肩带或条带，未保留装饰性宽饰带的含义。"
+  },
+  {
+    "tag": "sash",
+    "alias": "条带",
+    "action": "keep_removed",
+    "reason": "泛化到一般肩带或条带，未保留装饰性宽饰带的含义。"
+  },
+  {
+    "tag": "muscular",
+    "alias": "大腿筋",
+    "action": "keep_removed",
+    "reason": "局部大腿肌肉不是全身肌肉发达这一体型。"
+  },
+  {
+    "tag": "covered_navel",
+    "alias": "透视肚脐",
+    "action": "keep_removed",
+    "reason": "原站明确是隔着不透明贴身布料显出的轮廓，不是通过透明布料看见皮肤。"
+  },
+  {
+    "tag": "legs",
+    "alias": "足",
+    "action": "keep_removed",
+    "reason": "腿与脚不是同一身体部位，不能在中文中无条件互换。"
+  },
+  {
+    "tag": "legs",
+    "alias": "脚",
+    "action": "keep_removed",
+    "reason": "腿与脚不是同一身体部位，不能在中文中无条件互换。"
+  },
+  {
+    "tag": "pov",
+    "alias": "一人称视点",
+    "action": "keep_removed",
+    "reason": "日语第一人称视角写法，中文“第一视角”等已保留。"
+  },
+  {
+    "tag": "pov",
+    "alias": "自分视点",
+    "action": "keep_removed",
+    "reason": "日语第一人称视角写法，中文“第一视角”等已保留。"
+  },
+  {
+    "tag": "floating_hair",
+    "alias": "随风飘发",
+    "action": "keep_removed",
+    "reason": "额外限定由风造成，漂浮头发也可由水中、失重或其他原因造成。"
+  },
+  {
+    "tag": "floating_hair",
+    "alias": "头发随风飘动",
+    "action": "keep_removed",
+    "reason": "额外限定由风造成，漂浮头发也可由水中、失重或其他原因造成。"
+  },
+  {
+    "tag": "blood",
+    "alias": "流血注意",
+    "action": "keep_removed",
+    "reason": "内容提醒不是血液这一物件或可见特征。"
+  },
+  {
+    "tag": "copyright_name",
+    "alias": "官方标题(版权)",
+    "action": "keep_removed",
+    "reason": "额外引入“官方”限定和机器括注，已有“作品标题、版权名称”等表达。"
+  },
+  {
+    "tag": "petals",
+    "alias": "花弁",
+    "action": "keep_removed",
+    "reason": "日语花瓣词形，中文花瓣已保留。"
+  },
+  {
+    "tag": "scar",
+    "alias": "伤",
+    "action": "keep_removed",
+    "reason": "受伤未必留下疤痕，伤与疤不是同一状态。"
+  },
+  {
+    "tag": "fangs",
+    "alias": "八重歯",
+    "action": "keep_removed",
+    "reason": "前者为日语词形，后者未保留尖牙/獠牙的形态。"
+  },
+  {
+    "tag": "fangs",
+    "alias": "牙",
+    "action": "keep_removed",
+    "reason": "前者为日语词形，后者未保留尖牙/獠牙的形态。"
+  },
+  {
+    "tag": "fruit",
+    "alias": "果物",
+    "action": "keep_removed",
+    "reason": "日语水果词，现有中文水果/果实保留。"
+  },
+  {
+    "tag": "halterneck",
+    "alias": "挂脖颈",
+    "action": "keep_removed",
+    "reason": "词素重复堆叠，现有“挂脖式、颈挂式”已自然表达。"
+  },
+  {
+    "tag": "cum_in_pussy",
+    "alias": "膣内射精",
+    "action": "keep_removed",
+    "reason": "日语字形写法，中文“阴道内射精、内射”已恢复。"
+  },
+  {
+    "tag": "ocean",
+    "alias": "海水浴",
+    "action": "keep_removed",
+    "reason": "活动不同于海洋/海水本身。"
+  },
+  {
+    "tag": "bob_cut",
+    "alias": "齐耳短发",
+    "action": "keep_removed",
+    "reason": "齐耳只说明长度，不保证是波波头结构。"
+  },
+  {
+    "tag": "bright_pupils",
+    "alias": "白色瞳孔",
+    "action": "keep_removed",
+    "reason": "原站是比周围虹膜更亮，不必为白色；白瞳是其中一个例子。"
+  },
+  {
+    "tag": "bright_pupils",
+    "alias": "白瞳",
+    "action": "keep_removed",
+    "reason": "原站是比周围虹膜更亮，不必为白色；白瞳是其中一个例子。"
+  },
+  {
+    "tag": "witch_hat",
+    "alias": "尖顶帽",
+    "action": "keep_removed",
+    "reason": "尖顶帽并不一定是魔女/巫师帽。"
+  },
+  {
+    "tag": "headband",
+    "alias": "钵巻",
+    "action": "keep_removed",
+    "reason": "日语头带名称，额带/头带的中文已保留。"
+  },
+  {
+    "tag": "demon_horns",
+    "alias": "角",
+    "action": "keep_removed",
+    "reason": "缺少恶魔的角这一种类限定。"
+  },
+  {
+    "tag": "furry",
+    "alias": "毛茸茸",
+    "action": "keep_removed",
+    "reason": "毛茸茸或普通动物不必是拟人兽人。"
+  },
+  {
+    "tag": "furry",
+    "alias": "兽",
+    "action": "keep_removed",
+    "reason": "毛茸茸或普通动物不必是拟人兽人。"
+  },
+  {
+    "tag": "furry",
+    "alias": "猫人",
+    "action": "keep_removed",
+    "reason": "分别额外限定物种或年龄/角色类型。"
+  },
+  {
+    "tag": "furry",
+    "alias": "兽太",
+    "action": "keep_removed",
+    "reason": "分别额外限定物种或年龄/角色类型。"
+  },
+  {
+    "tag": "large_breasts",
+    "alias": "巨乳美女",
+    "action": "keep_removed",
+    "reason": "额外引入外貌评价和人物身份。"
+  },
+  {
+    "tag": "large_breasts",
+    "alias": "圧倒的胸囲",
+    "action": "keep_removed",
+    "reason": "前者为日语式评价，后者为含混词片，均不能自然命名一般大胸。"
+  },
+  {
+    "tag": "large_breasts",
+    "alias": "巨乳长",
+    "action": "keep_removed",
+    "reason": "前者为日语式评价，后者为含混词片，均不能自然命名一般大胸。"
+  },
+  {
+    "tag": "depth_of_field",
+    "alias": "被写界深度",
+    "action": "keep_removed",
+    "reason": "日语摄影术语，中文“景深、景深效果”已保留。"
+  },
+  {
+    "tag": "no_bra",
+    "alias": "无内衣",
+    "action": "keep_removed",
+    "reason": "不穿文胸不等于全部内衣都没穿。"
+  },
+  {
+    "tag": "no_shoes",
+    "alias": "生靴下",
+    "action": "keep_removed",
+    "reason": "日语式穿袜状态名称，无鞋也可能没有袜子。"
+  },
+  {
+    "tag": "ring",
+    "alias": "指轮",
+    "action": "keep_removed",
+    "reason": "日语戒指词，中文戒指/指环已保留。"
+  },
+  {
+    "tag": "back",
+    "alias": "背中",
+    "action": "keep_removed",
+    "reason": "日语背部名称，中文背/背部已保留。"
+  },
+  {
+    "tag": "antenna_hair",
+    "alias": "阿呆毛",
+    "action": "keep_removed",
+    "reason": "未保留多撮触角状头发条件，或改成了人物/真正触角。"
+  },
+  {
+    "tag": "antenna_hair",
+    "alias": "触角娘",
+    "action": "keep_removed",
+    "reason": "未保留多撮触角状头发条件，或改成了人物/真正触角。"
+  },
+  {
+    "tag": "antenna_hair",
+    "alias": "触角",
+    "action": "keep_removed",
+    "reason": "未保留多撮触角状头发条件，或改成了人物/真正触角。"
+  },
+  {
+    "tag": "cloudy_sky",
+    "alias": "昙天",
+    "action": "keep_removed",
+    "reason": "日语阴天词形，已有阴天/多云等中文。"
+  },
+  {
+    "tag": "clenched_teeth",
+    "alias": "磨牙",
+    "action": "keep_removed",
+    "reason": "上下牙紧咬与磨动牙齿不是同一动作。"
+  },
+  {
+    "tag": "feathered_wings",
+    "alias": "天使翅膀",
+    "action": "keep_removed",
+    "reason": "有羽毛的翅膀不必属于天使，也可属于鸟类等。"
+  },
+  {
+    "tag": "suspenders",
+    "alias": "肩带",
+    "action": "keep_removed",
+    "reason": "背带裤的固定背带不等于任意服装肩带。"
+  },
+  {
+    "tag": "topless_female",
+    "alias": "侧面全裸",
+    "action": "keep_removed",
+    "reason": "额外要求侧面构图和下身也裸露。"
+  },
+  {
+    "tag": "building",
+    "alias": "建物",
+    "action": "keep_removed",
+    "reason": "日语建筑词，中文“建筑、楼房”已保留。"
+  },
+  {
+    "tag": "underwear_only",
+    "alias": "下着姿",
+    "action": "keep_removed",
+    "reason": "日语内衣姿态写法，中文“仅着内衣”等已保留。"
+  },
+  {
+    "tag": "child",
+    "alias": "子供",
+    "action": "keep_removed",
+    "reason": "日语儿童词，已有“小孩、儿童、孩童”等中文。"
+  },
+  {
+    "tag": "butterfly",
+    "alias": "蝶々",
+    "action": "keep_removed",
+    "reason": "日语重复符号写法，中文蝴蝶/蝶保留。"
+  },
+  {
+    "tag": "open_coat",
+    "alias": "开外套",
+    "action": "keep_removed",
+    "reason": "可被理解为打开/脱外套的动作，未自然说明外套已敞开的状态。"
+  },
+  {
+    "tag": "pale_skin",
+    "alias": "色白",
+    "action": "keep_removed",
+    "reason": "日语形容浅肤色的词形，中文白皮/苍白肌肤已保留。"
+  },
+  {
+    "tag": "cherry_blossoms",
+    "alias": "樱花瓣",
+    "action": "keep_removed",
+    "reason": "分别额外限定花瓣、使用日语字形或限定樱花飘落景象。"
+  },
+  {
+    "tag": "cherry_blossoms",
+    "alias": "桜",
+    "action": "keep_removed",
+    "reason": "分别额外限定花瓣、使用日语字形或限定樱花飘落景象。"
+  },
+  {
+    "tag": "cherry_blossoms",
+    "alias": "桜吹雪",
+    "action": "keep_removed",
+    "reason": "分别额外限定花瓣、使用日语字形或限定樱花飘落景象。"
+  },
+  {
+    "tag": "letterboxed",
+    "alias": "字幕框",
+    "action": "keep_removed",
+    "reason": "上下黑边不一定有字幕，也不一定是字幕容器。"
+  },
+  {
+    "tag": "rope",
+    "alias": "縄",
+    "action": "keep_removed",
+    "reason": "日语绳字形，现有中文绳子/绳索已保留。"
+  },
+  {
+    "tag": "cropped_torso",
+    "alias": "身体被截断（腰部以上）",
+    "action": "keep_removed",
+    "reason": "“截图”是制作方式，身体被画框裁切不必为截图，也不直接等于腰部以上构图。"
+  },
+  {
+    "tag": "cropped_torso",
+    "alias": "上半身截图",
+    "action": "keep_removed",
+    "reason": "“截图”是制作方式，身体被画框裁切不必为截图，也不直接等于腰部以上构图。"
+  },
+  {
+    "tag": "breath",
+    "alias": "呼气",
+    "action": "keep_removed",
+    "reason": "原词条用于可见呼气白雾，普通呼吸不一定可见。"
+  },
+  {
+    "tag": "breath",
+    "alias": "吐息",
+    "action": "keep_removed",
+    "reason": "原词条用于可见呼气白雾，普通呼吸不一定可见。"
+  },
+  {
+    "tag": "breath",
+    "alias": "呼吸",
+    "action": "keep_removed",
+    "reason": "原词条用于可见呼气白雾，普通呼吸不一定可见。"
+  },
+  {
+    "tag": "breath",
+    "alias": "息",
+    "action": "keep_removed",
+    "reason": "原词条用于可见呼气白雾，普通呼吸不一定可见。"
+  },
+  {
+    "tag": "bike_shorts",
+    "alias": "运动紧身裤",
+    "action": "keep_removed",
+    "reason": "额外运动用途不足以说明自行车式紧身短裤的长度/版型。"
+  },
+  {
+    "tag": "casual",
+    "alias": "私服舰娘",
+    "action": "keep_removed",
+    "reason": "前者额外限定舰娘，后者为日语日常服词形。"
+  },
+  {
+    "tag": "casual",
+    "alias": "普段着",
+    "action": "keep_removed",
+    "reason": "前者额外限定舰娘，后者为日语日常服词形。"
+  },
+  {
+    "tag": "neck_bell",
+    "alias": "铃首轮",
+    "action": "keep_removed",
+    "reason": "日语式颈圈写法，中文“颈铃、铃铛项圈”已保留。"
+  },
+  {
+    "tag": "between_breasts",
+    "alias": "乳夹",
+    "action": "keep_removed",
+    "reason": "额外假定夹持动作，胸间位置不一定有夹住东西。"
+  },
+  {
+    "tag": "chibi_only",
+    "alias": "Q版",
+    "action": "keep_removed",
+    "reason": "没有说明画面所有人物都为 Q 版，而非仅某一个。"
+  },
+  {
+    "tag": "chibi_only",
+    "alias": "Q版造型",
+    "action": "keep_removed",
+    "reason": "没有说明画面所有人物都为 Q 版，而非仅某一个。"
+  },
+  {
+    "tag": "chibi_only",
+    "alias": "qq人",
+    "action": "keep_removed",
+    "reason": "没有说明画面所有人物都为 Q 版，而非仅某一个。"
+  },
+  {
+    "tag": "sex_from_behind",
+    "alias": "背面侧位",
+    "action": "keep_removed",
+    "reason": "额外引入侧卧等体位，不能代指所有从后方的性行为。"
+  },
+  {
+    "tag": "aged_down",
+    "alias": "幼少期",
+    "action": "keep_removed",
+    "reason": "童年时期不一定是相对原设变幼的版本；子供化又是日语词形。"
+  },
+  {
+    "tag": "aged_down",
+    "alias": "子供化",
+    "action": "keep_removed",
+    "reason": "童年时期不一定是相对原设变幼的版本；子供化又是日语词形。"
+  },
+  {
+    "tag": "aged_down",
+    "alias": "幼少时代",
+    "action": "keep_removed",
+    "reason": "童年时期不一定是相对原设变幼的版本；子供化又是日语词形。"
+  },
+  {
+    "tag": "anal",
+    "alias": "肛门的",
+    "action": "keep_removed",
+    "reason": "形容词或身体部位描述不直接等于肛交行为。"
+  },
+  {
+    "tag": "ejaculation",
+    "alias": "精通",
+    "action": "keep_removed",
+    "reason": "通常指首次射精或精熟掌握，不能等同于任意射精。"
+  },
+  {
+    "tag": "spot_color",
+    "alias": "专色",
+    "action": "keep_removed",
+    "reason": "原站强调近单色画面用少量颜色突出局部，不是印刷专色，也不能省略局部彩色。"
+  },
+  {
+    "tag": "spot_color",
+    "alias": "单色基调",
+    "action": "keep_removed",
+    "reason": "原站强调近单色画面用少量颜色突出局部，不是印刷专色，也不能省略局部彩色。"
+  },
+  {
+    "tag": "dual_persona",
+    "alias": "同一人物",
+    "action": "keep_removed",
+    "reason": "没有说明同一角色的两个不同版本。"
+  },
+  {
+    "tag": "cowgirl_position",
+    "alias": "骑乗位",
+    "action": "keep_removed",
+    "reason": "前者混用日语字形，后者额外限定紧密贴合的体位。"
+  },
+  {
+    "tag": "cowgirl_position",
+    "alias": "密着骑乗位",
+    "action": "keep_removed",
+    "reason": "前者混用日语字形，后者额外限定紧密贴合的体位。"
+  },
+  {
+    "tag": "paizuri",
+    "alias": "挟射",
+    "action": "keep_removed",
+    "reason": "额外暗示射精，原站动作不要求发生射精。"
+  },
+  {
+    "tag": "half_updo",
+    "alias": "半丸子头",
+    "action": "keep_removed",
+    "reason": "原站可扎成髻、短马尾、蝴蝶结或辫子，不一定是丸子头。"
+  },
+  {
+    "tag": "topless_male",
+    "alias": "侧面全裸",
+    "action": "keep_removed",
+    "reason": "额外要求侧面构图和下身也裸露。"
+  },
+  {
+    "tag": "mecha",
+    "alias": "机器人",
+    "action": "keep_removed",
+    "reason": "原站限定为可驾驶和/或巨型机器人，不能泛指任何机器人。"
+  },
+  {
+    "tag": "wide_hips",
+    "alias": "大臀",
+    "action": "keep_removed",
+    "reason": "胯/髋宽与臀部整体大小、向后突出程度不是同一形态条件。"
+  },
+  {
+    "tag": "wide_hips",
+    "alias": "巨臀",
+    "action": "keep_removed",
+    "reason": "胯/髋宽与臀部整体大小、向后突出程度不是同一形态条件。"
+  },
+  {
+    "tag": "wide_hips",
+    "alias": "巨尻",
+    "action": "keep_removed",
+    "reason": "胯/髋宽与臀部整体大小、向后突出程度不是同一形态条件。"
+  },
+  {
+    "tag": "fish",
+    "alias": "鱼奸",
+    "action": "keep_removed",
+    "reason": "额外引入性行为，不是鱼这一动物的同义词。"
+  },
+  {
+    "tag": "fish",
+    "alias": "海生物奸",
+    "action": "keep_removed",
+    "reason": "额外引入性行为，不是鱼这一动物的同义词。"
+  },
+  {
+    "tag": "fish",
+    "alias": "淡水鱼",
+    "action": "keep_removed",
+    "reason": "额外限定栖息水域，鱼也包括海鱼。"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "老少配",
+    "action": "keep_removed",
+    "reason": "额外引入配对、恋爱或特定年龄/性别组合，年龄差也可出现在非恋爱关系。"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "姐弟恋",
+    "action": "keep_removed",
+    "reason": "额外引入配对、恋爱或特定年龄/性别组合，年龄差也可出现在非恋爱关系。"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "大人×子供",
+    "action": "keep_removed",
+    "reason": "额外引入配对、恋爱或特定年龄/性别组合，年龄差也可出现在非恋爱关系。"
+  },
+  {
+    "tag": "age_difference",
+    "alias": "青年少女",
+    "action": "keep_removed",
+    "reason": "额外引入配对、恋爱或特定年龄/性别组合，年龄差也可出现在非恋爱关系。"
+  },
+  {
+    "tag": "oni",
+    "alias": "鬼嫁",
+    "action": "keep_removed",
+    "reason": "额外引入妻子身份或性格比喻，不是一般鬼族。"
+  },
+  {
+    "tag": "missing_headwear",
+    "alias": "无头饰",
+    "action": "keep_removed",
+    "reason": "缺少“本来惯常佩戴、这次没有”这一原设对照条件。"
+  },
+  {
+    "tag": "missing_headwear",
+    "alias": "没有帽子",
+    "action": "keep_removed",
+    "reason": "缺少“本来惯常佩戴、这次没有”这一原设对照条件。"
+  },
+  {
+    "tag": "mature_female",
+    "alias": "年増",
+    "action": "keep_removed",
+    "reason": "前者是日语年龄称呼，后者额外指定生育经历。"
+  },
+  {
+    "tag": "mature_female",
+    "alias": "経产妇",
+    "action": "keep_removed",
+    "reason": "前者是日语年龄称呼，后者额外指定生育经历。"
+  },
+  {
+    "tag": "chinese_text",
+    "alias": "普通话",
+    "action": "keep_removed",
+    "reason": "普通话是口语标准，画面中文文字不直接说明采用哪一种口音/口语。"
+  },
+  {
+    "tag": "dog_girl",
+    "alias": "犬系女子",
+    "action": "keep_removed",
+    "reason": "气质风格为犬系的人不一定有犬的身体特征。"
+  },
+  {
+    "tag": "rape",
+    "alias": "凌辱",
+    "action": "keep_removed",
+    "reason": "羞辱不一定包含非自愿插入性行为；原站另列 humiliation 与 molestation。"
+  },
+  {
+    "tag": "rape",
+    "alias": "陵辱",
+    "action": "keep_removed",
+    "reason": "羞辱不一定包含非自愿插入性行为；原站另列 humiliation 与 molestation。"
+  },
+  {
+    "tag": "dog",
+    "alias": "犬奸",
+    "action": "keep_removed",
+    "reason": "额外引入性行为，不是狗这一动物的同义词。"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "二挺拳铳",
+    "action": "keep_removed",
+    "reason": "额外限定双枪，并混用日语枪械计数表达。"
+  },
+  {
+    "tag": "dual_wielding",
+    "alias": "二丁拳铳",
+    "action": "keep_removed",
+    "reason": "额外限定双枪，并混用日语枪械计数表达。"
+  },
+  {
+    "tag": "brother_and_sister",
+    "alias": "兄弟与姐妹",
+    "action": "keep_removed",
+    "reason": "可指两组多名手足，未自然表达一对异性手足关系。"
+  },
+  {
+    "tag": "buruma",
+    "alias": "运动短裤",
+    "action": "keep_removed",
+    "reason": "泛指运动短裤，未保留日式体操短裤的版型。"
+  },
+  {
+    "tag": "cum_in_mouth",
+    "alias": "咥内射精",
+    "action": "keep_removed",
+    "reason": "日语式写法，中文“口内射精、口射”已恢复。"
+  },
+  {
+    "tag": "injury",
+    "alias": "怪我",
+    "action": "keep_removed",
+    "reason": "日语指受伤，现代中文会理解成“责怪我”，属于明显跨语言误读。"
+  },
+  {
+    "tag": "drawstring",
+    "alias": "松紧带绳子",
+    "action": "keep_removed",
+    "reason": "松紧带与用拉绳收口不同，不能将两种结构混成一个名称。"
+  },
+  {
+    "tag": "arrow_(symbol)",
+    "alias": "矢印",
+    "action": "keep_removed",
+    "reason": "日语箭头符号词，中文箭头/方向箭头已保留。"
+  },
+  {
+    "tag": "panties_under_pantyhose",
+    "alias": "透见内裤",
+    "action": "keep_removed",
+    "reason": "缺少连裤袜这一外层衣物，其他透明衣服也可能透见内裤。"
+  },
+  {
+    "tag": "ice",
+    "alias": "氷",
+    "action": "keep_removed",
+    "reason": "日语常见冰字形，中文“冰、冰块”已保留。"
+  },
+  {
+    "tag": "water_drop",
+    "alias": "雫",
+    "action": "keep_removed",
+    "reason": "日语常见水滴字用法，不作为新增日常中文同义词回填。"
+  },
+  {
+    "tag": "white_bra",
+    "alias": "白下着",
+    "action": "keep_removed",
+    "reason": "日语式泛称，没有说明文胸这一种类。"
+  },
+  {
+    "tag": "purple_panties",
+    "alias": "紫下着",
+    "action": "keep_removed",
+    "reason": "日语式泛称，没有说明内裤这一种类。"
+  },
+  {
+    "tag": "purple_bra",
+    "alias": "紫下着",
+    "action": "keep_removed",
+    "reason": "日语式泛称，没有说明文胸这一种类。"
+  },
+  {
+    "tag": "white_headband",
+    "alias": "白色发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "yellow_headband",
+    "alias": "黄色发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "yellow_headband",
+    "alias": "黄发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "pink_headband",
+    "alias": "粉色发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "pink_headband",
+    "alias": "粉发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "purple_headband",
+    "alias": "紫色发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "purple_headband",
+    "alias": "紫发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "brown_headband",
+    "alias": "棕色发箍",
+    "action": "keep_removed",
+    "reason": "原站区分额头头带与头顶发箍，此项将 headband 误作 hairband。"
+  },
+  {
+    "tag": "denim_shorts",
+    "alias": "热裤",
+    "action": "keep_removed",
+    "reason": "热裤/Daisy Dukes 特指很短的款式，牛仔短裤只说明面料和裤长类别；不因纯英文而拒绝，区别在于版型范围。"
+  },
+  {
+    "tag": "denim_shorts",
+    "alias": "daisy dukes",
+    "action": "keep_removed",
+    "reason": "热裤/Daisy Dukes 特指很短的款式，牛仔短裤只说明面料和裤长类别；不因纯英文而拒绝，区别在于版型范围。"
+  },
+  {
+    "tag": "thigh_boots",
+    "alias": "腿靴",
+    "action": "keep_removed",
+    "reason": "未明确到大腿/过膝的高度，现有“过膝靴、大腿长靴”表达更完整。"
+  },
+  {
+    "tag": "white_socks",
+    "alias": "白靴下",
+    "action": "keep_removed",
+    "reason": "日语袜子词形，白袜/白短袜的中文已保留。"
+  },
+  {
+    "tag": "sketch",
+    "alias": "涂鸦",
+    "action": "keep_removed",
+    "reason": "涂鸦可指完成的随笔或街头图形风格，不必是初步速写/草稿。"
+  },
+  {
+    "tag": "rabbit_tail",
+    "alias": "兎尾",
+    "action": "keep_removed",
+    "reason": "日语常见字形，现有中文“兔尾/兔子尾巴”保留。"
+  },
+  {
+    "tag": "rabbit_girl",
+    "alias": "兎娘",
+    "action": "keep_removed",
+    "reason": "日语常见字形，现有中文兔娘保留。"
+  },
+  {
+    "tag": "sideways_glance",
+    "alias": "流目",
+    "action": "keep_removed",
+    "reason": "日语式侧目/抛眼神表达，现有中文“侧目而视、眼角余光”保留；原站不要求有调情含义。"
+  },
+  {
+    "tag": "sideways_glance",
+    "alias": "横目",
+    "action": "keep_removed",
+    "reason": "日语式侧目/抛眼神表达，现有中文“侧目而视、眼角余光”保留；原站不要求有调情含义。"
+  },
+  {
+    "tag": "sideways_glance",
+    "alias": "流眼神",
+    "action": "keep_removed",
+    "reason": "日语式侧目/抛眼神表达，现有中文“侧目而视、眼角余光”保留；原站不要求有调情含义。"
+  },
+  {
+    "tag": "bags_under_eyes",
+    "alias": "隈",
+    "action": "keep_removed",
+    "reason": "日语常以此字表示黑眼圈，现代中文“黑眼圈、熊猫眼”等已保留。"
+  },
+  {
+    "tag": "rabbit",
+    "alias": "兎",
+    "action": "keep_removed",
+    "reason": "少用的异体/古字形式，标准中文“兔、兔子”已覆盖语义，不额外增加字形变体。"
+  },
+  {
+    "tag": "rabbit",
+    "alias": "菟",
+    "action": "keep_removed",
+    "reason": "少用的异体/古字形式，标准中文“兔、兔子”已覆盖语义，不额外增加字形变体。"
+  },
+  {
+    "tag": "can",
+    "alias": "缶",
+    "action": "keep_removed",
+    "reason": "日语常见罐字用法，现有中文“罐子、易拉罐”等保留。"
+  },
+  {
+    "tag": "glint",
+    "alias": "光晕",
+    "action": "keep_removed",
+    "reason": "反光亮点与光源周围的晕圈不同，已有“反光、闪光”保留。"
+  },
+  {
+    "tag": "on_ground",
+    "alias": "坐/躺在地面上",
+    "action": "keep_removed",
+    "reason": "额外限定坐或躺，处于地面并不限定具体姿势；不把拼接句当完整同义词。"
+  },
+  {
+    "tag": "head_rest",
+    "alias": "頬杖",
+    "action": "keep_removed",
+    "reason": "日语托腮词形，中文“托腮、枕靠”等已保留。"
+  },
+  {
+    "tag": "carrying",
+    "alias": "抱持/背负",
+    "action": "split",
+    "reason": "两种自然中文分别保留，不将斜杠拼成一个触发别名。",
+    "parts": [
+      "抱持",
+      "背负"
+    ]
+  },
+  {
+    "tag": "head_rest",
+    "alias": "托腮/枕靠",
+    "action": "split",
+    "reason": "原站包含头/下巴靠在手、人或物体上，分别保留已有托腮与枕靠。",
+    "parts": [
+      "托腮",
+      "枕靠"
+    ]
+  },
+  {
+    "tag": "wet",
+    "alias": "湿润/浸湿",
+    "action": "split",
+    "reason": "拆成两个自然中文表达，保留具体状态由上下文确定。",
+    "parts": [
+      "湿润",
+      "浸湿"
+    ]
+  },
+  {
+    "tag": "groping",
+    "alias": "揉捏/爱抚",
+    "action": "split",
+    "reason": "两个表达已各自保留，不回填组合字段。",
+    "parts": [
+      "揉捏",
+      "爱抚"
+    ]
+  },
+  {
+    "tag": "mecha",
+    "alias": "机甲/巨型机器人",
+    "action": "split",
+    "reason": "保留机甲和巨型机器人，未省略原站的可驾驶/巨型范围。",
+    "parts": [
+      "机甲",
+      "巨型机器人"
+    ]
+  },
+  {
+    "tag": "pouch",
+    "alias": "小袋/小包",
+    "action": "split",
+    "reason": "两个自然名称分别检索，不保留斜杠字段。",
+    "parts": [
+      "小袋",
+      "小包"
+    ]
+  },
+  {
+    "tag": "portrait",
+    "alias": "肖像/头部特写",
+    "action": "split",
+    "reason": "按肖像构图上下文分别保留这两个既有说法。",
+    "parts": [
+      "肖像",
+      "头部特写"
+    ]
+  },
+  {
+    "tag": "shawl",
+    "alias": "披肩/围巾",
+    "action": "split",
+    "reason": "保留披肩及可围披的围巾这一日常说法，精确穿戴结构仍看原释义。",
+    "parts": [
+      "披肩",
+      "围巾"
+    ]
+  },
+  {
+    "tag": "glint",
+    "alias": "光晕/反光",
+    "action": "split",
+    "reason": "只保留已确认的反光；光晕不是同一光学形态。",
+    "parts": [
+      "反光"
+    ]
+  },
+  {
+    "tag": "light_rays",
+    "alias": "光线/光束",
+    "action": "split",
+    "reason": "两个自然中文名称分别保留，画面中可见的束状光线仍由原释义说明。",
+    "parts": [
+      "光线",
+      "光束"
+    ]
+  },
+  {
+    "tag": "ofuda",
+    "alias": "御札/符咒",
+    "action": "split",
+    "reason": "两个名称分别保留，不增加拼接字段。",
+    "parts": [
+      "御札",
+      "符咒"
+    ]
+  },
+  {
+    "tag": "pink_mask",
+    "alias": "粉色口罩/面具",
+    "action": "split",
+    "reason": "拆分时将粉色同时作用于两个对象，避免丢失颜色或留下无颜色的面具。",
+    "parts": [
+      "粉色口罩",
+      "粉色面具"
+    ]
+  },
+  {
+    "tag": "sketch",
+    "alias": "草稿/素描",
+    "action": "split",
+    "reason": "保留草稿；素描作为绘画形式可为精细完成作，未直接当成速写/草稿的同义名。",
+    "parts": [
+      "草稿"
+    ]
+  },
+  {
+    "tag": "horse_girl",
+    "alias": "马耳娘/马尾娘",
+    "action": "split",
+    "reason": "保留马耳娘；马尾娘也可能指马尾发型的女孩，未确认是身体马尾的说法，不盲目回填。",
+    "parts": [
+      "马耳娘"
+    ]
+  },
+  {
+    "tag": "sound_effects",
+    "alias": "拟声词/象声词",
+    "action": "split",
+    "reason": "两个同义名称分别保留，斜杠不作为词语的一部分。",
+    "parts": [
+      "拟声词",
+      "象声词"
+    ]
+  },
+  {
+    "tag": "sidelocks",
+    "alias": "边落",
+    "action": "defer",
+    "reason": "尚未确认是可用发型术语还是机翻残片，缺少可信中文用例。"
+  },
+  {
+    "tag": "covered_nipples",
+    "alias": "浮乳",
+    "action": "defer",
+    "reason": "尚未确认指隔衣乳头轮廓还是其他胸部效果，不猜测对应含义。"
+  },
+  {
+    "tag": "testicles",
+    "alias": "里玉",
+    "action": "defer",
+    "reason": "尚未确认是部位名称、视角/题材限定还是机翻，不按字面猜测。"
+  },
+  {
+    "tag": "head_wings",
+    "alias": "头羽",
+    "action": "defer",
+    "reason": "需要确认指头部翅膀还是头顶羽毛，原站正文尚未取得。"
+  },
+  {
+    "tag": "faceless",
+    "alias": "脸部遮挡",
+    "action": "defer",
+    "reason": "需要确认本标签是否涵盖仅被物体遮挡而实际画有五官的情况，未取得原站正文。"
+  },
+  {
+    "tag": "dragon_girl",
+    "alias": "辰娘",
+    "action": "defer",
+    "reason": "检索有相同题材标签线索，但尚无充分中文通用范围证据，不以第三方同义词列表自证。"
+  },
+  {
+    "tag": "bulge",
+    "alias": "莫科里",
+    "action": "defer",
+    "reason": "看似音译用语，尚无可靠中文使用例证，不因生僻或没有普通汉语释义就判错。"
+  },
+  {
+    "tag": "one-hour_drawing_challenge",
+    "alias": "万德罗",
+    "action": "defer",
+    "reason": "疑似ワンドロ音译，尚未取得可靠中文使用例证，不仅因音译就判错。"
+  },
+  {
+    "tag": "sound_effects",
+    "alias": "拟态语",
+    "action": "defer",
+    "reason": "可能包含无声动作/心理状态，需要确认本标签范围，尚未取得原站正文。"
+  },
+  {
+    "tag": "heart_hands",
+    "alias": "心气功砲",
+    "action": "defer",
+    "reason": "疑似手势梗名，尚未证实是爱心手势还是其他手势，不凭联想采用。"
+  }
+]
