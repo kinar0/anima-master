@@ -1,0 +1,10 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 779,
+  "keep_current": 221,
+  "deferred": [],
+  "new_aliases": 1152,
+  "removed_aliases": 184,
+  "applied": false
+}

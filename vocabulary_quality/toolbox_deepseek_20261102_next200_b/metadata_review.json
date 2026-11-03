@@ -1,0 +1,167 @@
+{
+  "changes": [
+    {
+      "tag": "white_wrist_cuffs",
+      "entry": {
+        "aliases": [
+          "白色腕饰",
+          "白腕饰",
+          "白色袖口装饰",
+          "白色装饰袖口",
+          "白色袖口腕饰"
+        ],
+        "categories": [
+          "服装/配饰"
+        ],
+        "definition": "白色的独立袖口式腕饰，外观类似衬衫袖口；不指手铐等束缚具。",
+        "trap": "",
+        "contrasts": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "gangbang",
+      "entry": {
+        "aliases": [
+          "轮奸",
+          "多人对一",
+          "多人轮交",
+          "多人对一性交"
+        ],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "definition": "总人数至少四人的一对多性行为，不限定轮流或同时，也不单独确定是否强迫。",
+        "trap": "轮奸是圈内常见译法但带强迫含义；不能仅因原英文标签存在而补造强迫情节。",
+        "contrasts": [
+          [
+            "orgy",
+            "四人以上对一人，多组则用orgy"
+          ]
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "precum",
+      "entry": {
+        "aliases": [
+          "前列腺液",
+          "先汁",
+          "我慢汁",
+          "考伯氏腺液",
+          "欲汁",
+          "尿道球腺液",
+          "射精前液",
+          "前液"
+        ],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "definition": "性兴奋时阴茎流出的透明润滑液，常称射精前液。",
+        "trap": "",
+        "contrasts": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "interspecies",
+      "entry": {
+        "aliases": [
+          "异种交配",
+          "异种奸",
+          "异种和奸",
+          "异种间恋爱",
+          "异种",
+          "异种配对",
+          "跨物种配对",
+          "异种恋"
+        ],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "definition": "人类与类人异种或不同类人异种之间的性或恋爱配对；普通动物不适用，仅有兽耳等基本人类外形的角色不作异种计。",
+        "trap": "",
+        "contrasts": [],
+        "disabled": false
+      }
+    }
+  ],
+  "before": {
+    "white_wrist_cuffs": {
+      "aliases": [
+        "白色腕饰",
+        "白腕饰",
+        "白色袖口装饰",
+        "白色装饰袖口",
+        "白色袖口腕饰"
+      ],
+      "categories": [
+        "服装/配饰"
+      ],
+      "definition": "白色的腕部束带、手腕护环",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    },
+    "gangbang": {
+      "aliases": [
+        "轮奸",
+        "多人对一",
+        "多人轮交",
+        "多人对一性交"
+      ],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "definition": "四人及以上轮流与一人性交",
+      "trap": "",
+      "contrasts": [
+        [
+          "orgy",
+          "四人以上对一人，多组则用orgy"
+        ]
+      ],
+      "disabled": false
+    },
+    "precum": {
+      "aliases": [
+        "前列腺液",
+        "先汁",
+        "我慢汁",
+        "考伯氏腺液",
+        "欲汁",
+        "尿道球腺液",
+        "射精前液",
+        "前液"
+      ],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "definition": "前列腺液，勃起时阴茎流出的透明液体",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    },
+    "interspecies": {
+      "aliases": [
+        "异种交配",
+        "异种奸",
+        "异种和奸",
+        "异种间恋爱",
+        "异种",
+        "异种配对",
+        "跨物种配对",
+        "异种恋"
+      ],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "definition": "人类与类人异种（兽人、怪物娘等）的性或恋爱配对",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  "basis": "本批 research/ 中的原站英文定义：wrist_cuffs/white_wrist_cuffs、gangbang、precum、interspecies。未使用模型译文作为定义事实。"
+}

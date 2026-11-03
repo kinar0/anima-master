@@ -1,0 +1,14 @@
+{
+  "initial_calls": 40,
+  "research_calls": 22,
+  "wiki_lookup_attempts": 55,
+  "wiki_definitions_found": 55,
+  "usage": {
+    "input_other": 40279,
+    "input_cached": 13568,
+    "output": 25812
+  },
+  "initial_response_seconds": 126.113,
+  "research_elapsed_seconds": 59.128,
+  "note": "模型响应/联网耗时不代表端到端耗时；一组tag连字符误写已从原始回复人工校正恢复，无重复翻译调用。"
+}

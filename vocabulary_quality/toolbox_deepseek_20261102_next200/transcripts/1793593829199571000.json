@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"basket\"}, {\"tag\": \"curtained_hair\"}, {\"tag\": \"highleg_one-piece_swimsuit\"}, {\"tag\": \"yokozuwari\"}, {\"tag\": \"id_card\"}, {\"tag\": \"animification\"}, {\"tag\": \"forehead_jewel\"}, {\"tag\": \"covered_eyes\"}, {\"tag\": \"name_tag\"}, {\"tag\": \"japanese_armor\"}, {\"tag\": \"feather_hair_ornament\"}, {\"tag\": \"frilled_bow\"}, {\"tag\": \"limited_palette\"}, {\"tag\": \"pool\"}, {\"tag\": \"halloween_costume\"}, {\"tag\": \"aircraft\"}, {\"tag\": \"curled_horns\"}, {\"tag\": \"scales\"}, {\"tag\": \"fairy_wings\"}, {\"tag\": \"pov_crotch\"}, {\"tag\": \"petticoat\"}, {\"tag\": \"controller\"}, {\"tag\": \"undershirt\"}, {\"tag\": \"hand_on_headwear\"}, {\"tag\": \"company_name\"}]",
+  "response": "[\n{\"tag\": \"basket\", \"aliases\": [\"篮子\", \"提篮\", \"筐\"]},\n{\"tag\": \"curtained_hair\", \"aliases\": [\"窗帘式发型\", \"两侧垂发\", \"帘幕式长发\"]},\n{\"tag\": \"highleg_one-piece_swimsuit\", \"aliases\": [\"高叉连体泳衣\", \"高衩连体泳装\"]},\n{\"tag\": \"yokozuwari\", \"aliases\": [\"侧坐\", \"侧身坐姿\"]},\n{\"tag\": \"id_card\", \"aliases\": [\"身份证\", \"证件卡\", \"ID卡\"]},\n{\"tag\": \"animification\", \"aliases\": [\"拟人化\", \"动画化\"]},\n{\"tag\": \"forehead_jewel\", \"aliases\": [\"额头宝石\", \"眉心宝石\"]},\n{\"tag\": \"covered_eyes\", \"aliases\": [\"遮眼\", \"眼睛被遮住\"]},\n{\"tag\": \"name_tag\", \"aliases\": [\"名牌\", \"姓名牌\", \"胸牌\"]},\n{\"tag\": \"japanese_armor\", \"aliases\": [\"日本铠甲\", \"日式盔甲\", \"和甲\"]},\n{\"tag\": \"feather_hair_ornament\", \"aliases\": [\"羽毛头饰\", \"羽毛发饰\"]},\n{\"tag\": \"frilled_bow\", \"aliases\": [\"褶边蝴蝶结\", \"荷叶边蝴蝶结\"]},\n{\"tag\": \"limited_palette\", \"aliases\": [\"限制色板\", \"有限配色\", \"限定色调\"]},\n{\"tag\": \"pool\", \"aliases\": [\"游泳池\", \"水池\"]},\n{\"tag\": \"halloween_costume\", \"aliases\": [\"万圣节服装\", \"万圣节装扮\", \"万圣节cos服\"]},\n{\"tag\": \"aircraft\", \"aliases\": [\"飞机\", \"航空器\"]},\n{\"tag\": \"curled_horns\", \"aliases\": [\"卷角\", \"弯曲的角\"]},\n{\"tag\": \"scales\", \"aliases\": [\"鳞片\", \"鳞\"]},\n{\"tag\": \"fairy_wings\", \"aliases\": [\"妖精翅膀\", \"精灵翅膀\"]},\n{\"tag\": \"pov_crotch\", \"aliases\": [\"裆部视角\", \"下体第一人称视角\"]},\n{\"tag\": \"petticoat\", \"aliases\": [\"衬裙\", \"内裙\"]},\n{\"tag\": \"controller\", \"aliases\": [\"手柄\", \"控制器\"]},\n{\"tag\": \"undershirt\", \"aliases\": [\"内衬衫\", \"贴身汗衫\", \"打底衫\"]},\n{\"tag\": \"hand_on_headwear\", \"aliases\": [\"手扶头饰\", \"手碰帽子\", \"手放在头饰上\"]},\n{\"tag\": \"company_name\", \"aliases\": [\"公司名称\", \"公司名\"]}\n]",
+  "elapsed_seconds": 2.978,
+  "usage": {
+    "input_other": 436,
+    "input_cached": 128,
+    "output": 613
+  },
+  "omitted_aliases": [
+    {
+      "tag": "basket",
+      "alias": "筐",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "scales",
+      "alias": "鳞",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"basket\", \"aliases\": [\"篮子\", \"提篮\"]}, {\"tag\": \"curtained_hair\", \"aliases\": [\"窗帘式发型\", \"两侧垂发\", \"帘幕式长发\"]}, {\"tag\": \"highleg_one-piece_swimsuit\", \"aliases\": [\"高叉连体泳衣\", \"高衩连体泳装\"]}, {\"tag\": \"yokozuwari\", \"aliases\": [\"侧坐\", \"侧身坐姿\"]}, {\"tag\": \"id_card\", \"aliases\": [\"身份证\", \"证件卡\", \"ID卡\"]}, {\"tag\": \"animification\", \"aliases\": [\"拟人化\", \"动画化\"]}, {\"tag\": \"forehead_jewel\", \"aliases\": [\"额头宝石\", \"眉心宝石\"]}, {\"tag\": \"covered_eyes\", \"aliases\": [\"遮眼\", \"眼睛被遮住\"]}, {\"tag\": \"name_tag\", \"aliases\": [\"名牌\", \"姓名牌\", \"胸牌\"]}, {\"tag\": \"japanese_armor\", \"aliases\": [\"日本铠甲\", \"日式盔甲\", \"和甲\"]}, {\"tag\": \"feather_hair_ornament\", \"aliases\": [\"羽毛头饰\", \"羽毛发饰\"]}, {\"tag\": \"frilled_bow\", \"aliases\": [\"褶边蝴蝶结\", \"荷叶边蝴蝶结\"]}, {\"tag\": \"limited_palette\", \"aliases\": [\"限制色板\", \"有限配色\", \"限定色调\"]}, {\"tag\": \"pool\", \"aliases\": [\"游泳池\", \"水池\"]}, {\"tag\": \"halloween_costume\", \"aliases\": [\"万圣节服装\", \"万圣节装扮\", \"万圣节cos服\"]}, {\"tag\": \"aircraft\", \"aliases\": [\"飞机\", \"航空器\"]}, {\"tag\": \"curled_horns\", \"aliases\": [\"卷角\", \"弯曲的角\"]}, {\"tag\": \"scales\", \"aliases\": [\"鳞片\"]}, {\"tag\": \"fairy_wings\", \"aliases\": [\"妖精翅膀\", \"精灵翅膀\"]}, {\"tag\": \"pov_crotch\", \"aliases\": [\"裆部视角\", \"下体第一人称视角\"]}, {\"tag\": \"petticoat\", \"aliases\": [\"衬裙\", \"内裙\"]}, {\"tag\": \"controller\", \"aliases\": [\"手柄\", \"控制器\"]}, {\"tag\": \"undershirt\", \"aliases\": [\"内衬衫\", \"贴身汗衫\", \"打底衫\"]}, {\"tag\": \"hand_on_headwear\", \"aliases\": [\"手扶头饰\", \"手碰帽子\", \"手放在头饰上\"]}, {\"tag\": \"company_name\", \"aliases\": [\"公司名称\", \"公司名\"]}]"
+}

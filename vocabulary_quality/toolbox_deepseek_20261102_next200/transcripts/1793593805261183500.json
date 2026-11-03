@@ -1,0 +1,36 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"fence\"}, {\"tag\": \"print_kimono\"}, {\"tag\": \"white_capelet\"}, {\"tag\": \"symbol_in_eye\"}, {\"tag\": \"holding_polearm\"}, {\"tag\": \"huge_ass\"}, {\"tag\": \"bow_(weapon)\"}, {\"tag\": \"palm_tree\"}, {\"tag\": \"skirt_hold\"}, {\"tag\": \"goatee\"}, {\"tag\": \"vibrator\"}, {\"tag\": \"android\"}, {\"tag\": \"bespectacled\"}, {\"tag\": \"floral_background\"}, {\"tag\": \"camera\"}, {\"tag\": \"grabbing_from_behind\"}, {\"tag\": \"apple\"}, {\"tag\": \"spear\"}, {\"tag\": \"star-shaped_pupils\"}, {\"tag\": \"snake\"}, {\"tag\": \"potted_plant\"}, {\"tag\": \"hime_cut\"}, {\"tag\": \"pokemon_focus\"}, {\"tag\": \"no_nose\"}, {\"tag\": \"dildo\"}]",
+  "response": "[\n  {\"tag\": \"fence\", \"aliases\": [\"栅栏\", \"围栏\", \"篱笆\"]},\n  {\"tag\": \"print_kimono\", \"aliases\": [\"印花和服\", \"花纹和服\"]},\n  {\"tag\": \"white_capelet\", \"aliases\": [\"白色短披肩\", \"白色小披肩\"]},\n  {\"tag\": \"symbol_in_eye\", \"aliases\": [\"眼中有符号\", \"眼睛里有符号\"]},\n  {\"tag\": \"holding_polearm\", \"aliases\": [\"手持长柄武器\", \"拿着长柄武器\"]},\n  {\"tag\": \"huge_ass\", \"aliases\": [\"巨臀\", \"大屁股\", \"超大臀部\"]},\n  {\"tag\": \"bow_(weapon)\", \"aliases\": [\"弓\", \"弓箭\"]},\n  {\"tag\": \"palm_tree\", \"aliases\": [\"棕榈树\"]},\n  {\"tag\": \"skirt_hold\", \"aliases\": [\"提着裙子\", \"提着裙摆\", \"掀起裙摆\", \"捏着裙边\"]},\n  {\"tag\": \"goatee\", \"aliases\": [\"山羊胡\", \"山羊胡子\"]},\n  {\"tag\": \"vibrator\", \"aliases\": [\"振动器\", \"震动棒\", \"按摩棒\"]},\n  {\"tag\": \"android\", \"aliases\": [\"机器人\", \"人造人\", \"仿生人\"]},\n  {\"tag\": \"bespectacled\", \"aliases\": [\"戴眼镜\", \"戴眼镜的\"]},\n  {\"tag\": \"floral_background\", \"aliases\": [\"花卉背景\", \"花朵背景\", \"花丛背景\"]},\n  {\"tag\": \"camera\", \"aliases\": [\"相机\", \"照相机\"]},\n  {\"tag\": \"grabbing_from_behind\", \"aliases\": [\"从背后抓住\", \"从后面抓住\", \"从后方抓\"]},\n  {\"tag\": \"apple\", \"aliases\": [\"苹果\"]},\n  {\"tag\": \"spear\", \"aliases\": [\"长矛\", \"矛\", \"枪\"]},\n  {\"tag\": \"star-shaped_pupils\", \"aliases\": [\"星形瞳孔\", \"星星瞳孔\", \"星状瞳孔\"]},\n  {\"tag\": \"snake\", \"aliases\": [\"蛇\"]},\n  {\"tag\": \"potted_plant\", \"aliases\": [\"盆栽\", \"盆栽植物\"]},\n  {\"tag\": \"hime_cut\", \"aliases\": [\"姬发式\", \"公主切发型\"]},\n  {\"tag\": \"pokemon_focus\", \"aliases\": [\"宝可梦焦点\", \"以宝可梦为主\"]},\n  {\"tag\": \"no_nose\", \"aliases\": [\"没有鼻子\", \"无鼻子\"]},\n  {\"tag\": \"dildo\", \"aliases\": [\"假阳具\", \"假阴茎\"]}\n]",
+  "elapsed_seconds": 2.555,
+  "usage": {
+    "input_other": 432,
+    "input_cached": 128,
+    "output": 613
+  },
+  "omitted_aliases": [
+    {
+      "tag": "bow_(weapon)",
+      "alias": "弓",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "spear",
+      "alias": "矛",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "spear",
+      "alias": "枪",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "snake",
+      "alias": "蛇",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"fence\", \"aliases\": [\"栅栏\", \"围栏\", \"篱笆\"]}, {\"tag\": \"print_kimono\", \"aliases\": [\"印花和服\", \"花纹和服\"]}, {\"tag\": \"white_capelet\", \"aliases\": [\"白色短披肩\", \"白色小披肩\"]}, {\"tag\": \"symbol_in_eye\", \"aliases\": [\"眼中有符号\", \"眼睛里有符号\"]}, {\"tag\": \"holding_polearm\", \"aliases\": [\"手持长柄武器\", \"拿着长柄武器\"]}, {\"tag\": \"huge_ass\", \"aliases\": [\"巨臀\", \"大屁股\", \"超大臀部\"]}, {\"tag\": \"bow_(weapon)\", \"aliases\": [\"弓箭\"]}, {\"tag\": \"palm_tree\", \"aliases\": [\"棕榈树\"]}, {\"tag\": \"skirt_hold\", \"aliases\": [\"提着裙子\", \"提着裙摆\", \"掀起裙摆\", \"捏着裙边\"]}, {\"tag\": \"goatee\", \"aliases\": [\"山羊胡\", \"山羊胡子\"]}, {\"tag\": \"vibrator\", \"aliases\": [\"振动器\", \"震动棒\", \"按摩棒\"]}, {\"tag\": \"android\", \"aliases\": [\"机器人\", \"人造人\", \"仿生人\"]}, {\"tag\": \"bespectacled\", \"aliases\": [\"戴眼镜\", \"戴眼镜的\"]}, {\"tag\": \"floral_background\", \"aliases\": [\"花卉背景\", \"花朵背景\", \"花丛背景\"]}, {\"tag\": \"camera\", \"aliases\": [\"相机\", \"照相机\"]}, {\"tag\": \"grabbing_from_behind\", \"aliases\": [\"从背后抓住\", \"从后面抓住\", \"从后方抓\"]}, {\"tag\": \"apple\", \"aliases\": [\"苹果\"]}, {\"tag\": \"spear\", \"aliases\": [\"长矛\"]}, {\"tag\": \"star-shaped_pupils\", \"aliases\": [\"星形瞳孔\", \"星星瞳孔\", \"星状瞳孔\"]}, {\"tag\": \"snake\", \"aliases\": []}, {\"tag\": \"potted_plant\", \"aliases\": [\"盆栽\", \"盆栽植物\"]}, {\"tag\": \"hime_cut\", \"aliases\": [\"姬发式\", \"公主切发型\"]}, {\"tag\": \"pokemon_focus\", \"aliases\": [\"宝可梦焦点\", \"以宝可梦为主\"]}, {\"tag\": \"no_nose\", \"aliases\": [\"没有鼻子\", \"无鼻子\"]}, {\"tag\": \"dildo\", \"aliases\": [\"假阳具\", \"假阴茎\"]}]"
+}

@@ -1,0 +1,189 @@
+{
+  "revision": "bf2c79759878055719ca467eaf5f9c2727f1412dac2e7842e41de74c09200499",
+  "entries": [
+    {
+      "tag": "white_wrist_cuffs",
+      "count": 20608,
+      "aliases": [
+        "白色腕饰",
+        "白腕饰",
+        "白色袖口装饰",
+        "白色装饰袖口",
+        "白色袖口腕饰"
+      ],
+      "definition": "白色的独立袖口式腕饰，外观类似衬衫袖口；不指手铐等束缚具。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "white_wrist_cuffs",
+        "count": 20608,
+        "aliases": [
+          "白色腕饰",
+          "白腕饰",
+          "白色袖口装饰"
+        ],
+        "definition": "白色的腕部束带、手腕护环",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装/配饰"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "gangbang",
+      "count": 22568,
+      "aliases": [
+        "轮奸",
+        "多人对一",
+        "多人轮交",
+        "多人对一性交"
+      ],
+      "definition": "总人数至少四人的一对多性行为，不限定轮流或同时，也不单独确定是否强迫。",
+      "trap": "轮奸是圈内常见译法但带强迫含义；不能仅因原英文标签存在而补造强迫情节。",
+      "contrasts": [
+        [
+          "orgy",
+          "四人以上对一人，多组则用orgy"
+        ]
+      ],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "gangbang",
+        "count": 22568,
+        "aliases": [
+          "轮奸",
+          "轮番",
+          "多人对一",
+          "和轮奸"
+        ],
+        "definition": "四人及以上轮流与一人性交",
+        "trap": "",
+        "contrasts": [
+          [
+            "orgy",
+            "四人以上对一人，多组则用orgy"
+          ]
+        ],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "precum",
+      "count": 20618,
+      "aliases": [
+        "前列腺液",
+        "先汁",
+        "我慢汁",
+        "考伯氏腺液",
+        "欲汁",
+        "尿道球腺液",
+        "射精前液",
+        "前液"
+      ],
+      "definition": "性兴奋时阴茎流出的透明润滑液，常称射精前液。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "precum",
+        "count": 20618,
+        "aliases": [
+          "前列腺液",
+          "先汁",
+          "我慢汁",
+          "考伯氏腺液",
+          "欲汁",
+          "尿道球腺液"
+        ],
+        "definition": "前列腺液，勃起时阴茎流出的透明液体",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "interspecies",
+      "count": 19880,
+      "aliases": [
+        "异种交配",
+        "异种奸",
+        "异种和奸",
+        "异种间恋爱",
+        "异种",
+        "异种配对",
+        "跨物种配对",
+        "异种恋"
+      ],
+      "definition": "人类与类人异种或不同类人异种之间的性或恋爱配对；普通动物不适用，仅有兽耳等基本人类外形的角色不作异种计。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "interspecies",
+        "count": 19880,
+        "aliases": [
+          "异种交配",
+          "异种奸",
+          "异种和奸",
+          "人外×少女",
+          "异种间恋爱",
+          "人外×人间",
+          "异种"
+        ],
+        "definition": "人类与类人异种（兽人、怪物娘等）的性或恋爱配对",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1793605226195739500-0ac7fe86fc8c.json"
+}

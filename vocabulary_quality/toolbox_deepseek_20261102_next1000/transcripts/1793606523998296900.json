@@ -1,0 +1,36 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"torn_shirt\"}, {\"tag\": \"kitsune\"}, {\"tag\": \"o-ring_bikini\"}, {\"tag\": \"covering_crotch\"}, {\"tag\": \"christmas_tree\"}, {\"tag\": \"pinstripe_pattern\"}, {\"tag\": \"flat_cap\"}, {\"tag\": \"house\"}, {\"tag\": \"hair_up\"}, {\"tag\": \"neck_ring\"}, {\"tag\": \"cross_hair_ornament\"}, {\"tag\": \"light\"}, {\"tag\": \"fur-trimmed_cape\"}, {\"tag\": \"crescent_moon\"}, {\"tag\": \"clitoral_hood\"}, {\"tag\": \"food_focus\"}, {\"tag\": \"stool\"}, {\"tag\": \"dark_persona\"}, {\"tag\": \"police\"}, {\"tag\": \"singing\"}, {\"tag\": \"anchor\"}, {\"tag\": \"tea\"}, {\"tag\": \"sphere_hair_ornament\"}, {\"tag\": \"hibiscus\"}, {\"tag\": \"braided_bun\"}]",
+  "response": "[\n{\"tag\": \"torn_shirt\", \"aliases\": [\"破衬衫\", \"撕破的衬衫\", \"破损衬衫\"]},\n{\"tag\": \"kitsune\", \"aliases\": [\"狐狸\", \"狐\"]},\n{\"tag\": \"o-ring_bikini\", \"aliases\": [\"O型环比基尼\", \"金属环比基尼\"]},\n{\"tag\": \"covering_crotch\", \"aliases\": [\"遮挡裆部\", \"遮住下体\", \"挡住裆部\"]},\n{\"tag\": \"christmas_tree\", \"aliases\": [\"圣诞树\"]},\n{\"tag\": \"pinstripe_pattern\", \"aliases\": [\"细条纹\", \"细条纹图案\", \"细竖条纹\"]},\n{\"tag\": \"flat_cap\", \"aliases\": [\"鸭舌帽\", \"平顶帽\"]},\n{\"tag\": \"house\", \"aliases\": [\"房子\", \"房屋\", \"住宅\"]},\n{\"tag\": \"hair_up\", \"aliases\": [\"盘发\", \"头发盘起\", \"挽发\"]},\n{\"tag\": \"neck_ring\", \"aliases\": [\"颈环\", \"项圈\"]},\n{\"tag\": \"cross_hair_ornament\", \"aliases\": [\"十字发饰\", \"十字架发饰\"]},\n{\"tag\": \"light\", \"aliases\": [\"光\", \"光线\"]},\n{\"tag\": \"fur-trimmed_cape\", \"aliases\": [\"毛边斗篷\", \"毛领斗篷\", \"皮草边斗篷\"]},\n{\"tag\": \"crescent_moon\", \"aliases\": [\"新月\", \"月牙\", \"弯月\"]},\n{\"tag\": \"clitoral_hood\", \"aliases\": [\"阴蒂包皮\"]},\n{\"tag\": \"food_focus\", \"aliases\": [\"食物特写\", \"以食物为主\", \"食物焦点\"]},\n{\"tag\": \"stool\", \"aliases\": [\"凳子\", \"矮凳\"]},\n{\"tag\": \"dark_persona\", \"aliases\": [\"暗黑人格\", \"黑化形态\", \"黑暗人格\"]},\n{\"tag\": \"police\", \"aliases\": [\"警察\", \"警方\"]},\n{\"tag\": \"singing\", \"aliases\": [\"唱歌\", \"歌唱\"]},\n{\"tag\": \"anchor\", \"aliases\": [\"船锚\", \"锚\"]},\n{\"tag\": \"tea\", \"aliases\": [\"茶\", \"茶水\"]},\n{\"tag\": \"sphere_hair_ornament\", \"aliases\": [\"球形发饰\", \"圆球发饰\", \"球状发饰\"]},\n{\"tag\": \"hibiscus\", \"aliases\": [\"扶桑花\", \"木槿花\", \"芙蓉花\"]},\n{\"tag\": \"braided_bun\", \"aliases\": [\"编发丸子头\", \"麻花辫盘发\", \"辫子发髻\"]}\n]",
+  "elapsed_seconds": 3.003,
+  "usage": {
+    "input_other": 431,
+    "input_cached": 128,
+    "output": 606
+  },
+  "omitted_aliases": [
+    {
+      "tag": "kitsune",
+      "alias": "狐",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "light",
+      "alias": "光",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "anchor",
+      "alias": "锚",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "tea",
+      "alias": "茶",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"torn_shirt\", \"aliases\": [\"破衬衫\", \"撕破的衬衫\", \"破损衬衫\"]}, {\"tag\": \"kitsune\", \"aliases\": [\"狐狸\"]}, {\"tag\": \"o-ring_bikini\", \"aliases\": [\"O型环比基尼\", \"金属环比基尼\"]}, {\"tag\": \"covering_crotch\", \"aliases\": [\"遮挡裆部\", \"遮住下体\", \"挡住裆部\"]}, {\"tag\": \"christmas_tree\", \"aliases\": [\"圣诞树\"]}, {\"tag\": \"pinstripe_pattern\", \"aliases\": [\"细条纹\", \"细条纹图案\", \"细竖条纹\"]}, {\"tag\": \"flat_cap\", \"aliases\": [\"鸭舌帽\", \"平顶帽\"]}, {\"tag\": \"house\", \"aliases\": [\"房子\", \"房屋\", \"住宅\"]}, {\"tag\": \"hair_up\", \"aliases\": [\"盘发\", \"头发盘起\", \"挽发\"]}, {\"tag\": \"neck_ring\", \"aliases\": [\"颈环\", \"项圈\"]}, {\"tag\": \"cross_hair_ornament\", \"aliases\": [\"十字发饰\", \"十字架发饰\"]}, {\"tag\": \"light\", \"aliases\": [\"光线\"]}, {\"tag\": \"fur-trimmed_cape\", \"aliases\": [\"毛边斗篷\", \"毛领斗篷\", \"皮草边斗篷\"]}, {\"tag\": \"crescent_moon\", \"aliases\": [\"新月\", \"月牙\", \"弯月\"]}, {\"tag\": \"clitoral_hood\", \"aliases\": [\"阴蒂包皮\"]}, {\"tag\": \"food_focus\", \"aliases\": [\"食物特写\", \"以食物为主\", \"食物焦点\"]}, {\"tag\": \"stool\", \"aliases\": [\"凳子\", \"矮凳\"]}, {\"tag\": \"dark_persona\", \"aliases\": [\"暗黑人格\", \"黑化形态\", \"黑暗人格\"]}, {\"tag\": \"police\", \"aliases\": [\"警察\", \"警方\"]}, {\"tag\": \"singing\", \"aliases\": [\"唱歌\", \"歌唱\"]}, {\"tag\": \"anchor\", \"aliases\": [\"船锚\"]}, {\"tag\": \"tea\", \"aliases\": [\"茶水\"]}, {\"tag\": \"sphere_hair_ornament\", \"aliases\": [\"球形发饰\", \"圆球发饰\", \"球状发饰\"]}, {\"tag\": \"hibiscus\", \"aliases\": [\"扶桑花\", \"木槿花\", \"芙蓉花\"]}, {\"tag\": \"braided_bun\", \"aliases\": [\"编发丸子头\", \"麻花辫盘发\", \"辫子发髻\"]}]"
+}

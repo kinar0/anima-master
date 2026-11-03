@@ -1,0 +1,31 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"unworn_skirt\"}, {\"tag\": \"xd\"}, {\"tag\": \"heart-shaped_food\"}, {\"tag\": \"ranguage\"}, {\"tag\": \"barbell_piercing\"}, {\"tag\": \"aiguillette\"}, {\"tag\": \"full_armor\"}, {\"tag\": \"jiangshi\"}, {\"tag\": \"untied_bikini\"}, {\"tag\": \"multiple_wings\"}, {\"tag\": \"pillow_hug\"}, {\"tag\": \"bikini_pull\"}, {\"tag\": \"bokeh\"}, {\"tag\": \"black_robe\"}, {\"tag\": \"noodles\"}, {\"tag\": \"cane\"}, {\"tag\": \"cum_on_ass\"}, {\"tag\": \"star_symbol_background\"}, {\"tag\": \"fashion\"}, {\"tag\": \"river\"}, {\"tag\": \"chain_necklace\"}, {\"tag\": \"animal_on_shoulder\"}, {\"tag\": \"octoling\"}, {\"tag\": \"holding_box\"}, {\"tag\": \"sweater_lift\"}]",
+  "response": "[\n  {\"tag\": \"unworn_skirt\", \"aliases\": [\"未穿的裙子\", \"没穿的裙子\", \"未穿上的裙子\"]},\n  {\"tag\": \"xd\", \"aliases\": [\"XD表情\", \"大笑表情\", \"XD\"]},\n  {\"tag\": \"heart-shaped_food\", \"aliases\": [\"心形食物\", \"爱心形食物\", \"心形食品\"]},\n  {\"tag\": \"ranguage\", \"aliases\": []},\n  {\"tag\": \"barbell_piercing\", \"aliases\": [\"杠铃形穿孔饰品\", \"杠铃钉\", \"杠铃环\"]},\n  {\"tag\": \"aiguillette\", \"aliases\": [\"饰绳\", \"军服饰绳\", \"肩饰绳\"]},\n  {\"tag\": \"full_armor\", \"aliases\": [\"全身铠甲\", \"全身甲\", \"全身盔甲\"]},\n  {\"tag\": \"jiangshi\", \"aliases\": [\"僵尸\", \"中国僵尸\", \"跳尸\"]},\n  {\"tag\": \"untied_bikini\", \"aliases\": [\"未系好的比基尼\", \"解开的比基尼\", \"松开的比基尼\"]},\n  {\"tag\": \"multiple_wings\", \"aliases\": [\"多只翅膀\", \"多重羽翼\", \"多对翅膀\"]},\n  {\"tag\": \"pillow_hug\", \"aliases\": [\"抱枕头\", \"抱着枕头\"]},\n  {\"tag\": \"bikini_pull\", \"aliases\": [\"拉比基尼\", \"拽比基尼\", \"扯比基尼\"]},\n  {\"tag\": \"bokeh\", \"aliases\": [\"背景散景\", \"散景\", \"焦外虚化\"]},\n  {\"tag\": \"black_robe\", \"aliases\": [\"黑色长袍\", \"黑色罩袍\"]},\n  {\"tag\": \"noodles\", \"aliases\": [\"面条\", \"面\"]},\n  {\"tag\": \"cane\", \"aliases\": [\"手杖\", \"拐杖\"]},\n  {\"tag\": \"cum_on_ass\", \"aliases\": [\"屁股上的精液\", \"臀部上的精液\"]},\n  {\"tag\": \"star_symbol_background\", \"aliases\": [\"星星符号背景\", \"星形符号背景\", \"星星图案背景\"]},\n  {\"tag\": \"fashion\", \"aliases\": [\"时尚\", \"时装\", \"时尚穿搭\"]},\n  {\"tag\": \"river\", \"aliases\": [\"河流\", \"河\", \"江\"]},\n  {\"tag\": \"chain_necklace\", \"aliases\": [\"链状项链\", \"链条项链\", \"链子项链\"]},\n  {\"tag\": \"animal_on_shoulder\", \"aliases\": [\"肩上的动物\", \"肩膀上趴着动物\", \"肩上站着动物\"]},\n  {\"tag\": \"octoling\", \"aliases\": [\"章鱼人\", \"章鱼族\", \"八爪鱼人\"]},\n  {\"tag\": \"holding_box\", \"aliases\": [\"抱着箱子\", \"拿着盒子\", \"抱着盒子\"]},\n  {\"tag\": \"sweater_lift\", \"aliases\": [\"掀起毛衣\", \"撩起毛衣\", \"拉起毛衣\"]}\n]",
+  "elapsed_seconds": 3.376,
+  "usage": {
+    "input_other": 433,
+    "input_cached": 128,
+    "output": 679
+  },
+  "omitted_aliases": [
+    {
+      "tag": "noodles",
+      "alias": "面",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "river",
+      "alias": "河",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "river",
+      "alias": "江",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"unworn_skirt\", \"aliases\": [\"未穿的裙子\", \"没穿的裙子\", \"未穿上的裙子\"]}, {\"tag\": \"xd\", \"aliases\": [\"XD表情\", \"大笑表情\", \"XD\"]}, {\"tag\": \"heart-shaped_food\", \"aliases\": [\"心形食物\", \"爱心形食物\", \"心形食品\"]}, {\"tag\": \"ranguage\", \"aliases\": []}, {\"tag\": \"barbell_piercing\", \"aliases\": [\"杠铃形穿孔饰品\", \"杠铃钉\", \"杠铃环\"]}, {\"tag\": \"aiguillette\", \"aliases\": [\"饰绳\", \"军服饰绳\", \"肩饰绳\"]}, {\"tag\": \"full_armor\", \"aliases\": [\"全身铠甲\", \"全身甲\", \"全身盔甲\"]}, {\"tag\": \"jiangshi\", \"aliases\": [\"僵尸\", \"中国僵尸\", \"跳尸\"]}, {\"tag\": \"untied_bikini\", \"aliases\": [\"未系好的比基尼\", \"解开的比基尼\", \"松开的比基尼\"]}, {\"tag\": \"multiple_wings\", \"aliases\": [\"多只翅膀\", \"多重羽翼\", \"多对翅膀\"]}, {\"tag\": \"pillow_hug\", \"aliases\": [\"抱枕头\", \"抱着枕头\"]}, {\"tag\": \"bikini_pull\", \"aliases\": [\"拉比基尼\", \"拽比基尼\", \"扯比基尼\"]}, {\"tag\": \"bokeh\", \"aliases\": [\"背景散景\", \"散景\", \"焦外虚化\"]}, {\"tag\": \"black_robe\", \"aliases\": [\"黑色长袍\", \"黑色罩袍\"]}, {\"tag\": \"noodles\", \"aliases\": [\"面条\"]}, {\"tag\": \"cane\", \"aliases\": [\"手杖\", \"拐杖\"]}, {\"tag\": \"cum_on_ass\", \"aliases\": [\"屁股上的精液\", \"臀部上的精液\"]}, {\"tag\": \"star_symbol_background\", \"aliases\": [\"星星符号背景\", \"星形符号背景\", \"星星图案背景\"]}, {\"tag\": \"fashion\", \"aliases\": [\"时尚\", \"时装\", \"时尚穿搭\"]}, {\"tag\": \"river\", \"aliases\": [\"河流\"]}, {\"tag\": \"chain_necklace\", \"aliases\": [\"链状项链\", \"链条项链\", \"链子项链\"]}, {\"tag\": \"animal_on_shoulder\", \"aliases\": [\"肩上的动物\", \"肩膀上趴着动物\", \"肩上站着动物\"]}, {\"tag\": \"octoling\", \"aliases\": [\"章鱼人\", \"章鱼族\", \"八爪鱼人\"]}, {\"tag\": \"holding_box\", \"aliases\": [\"抱着箱子\", \"拿着盒子\", \"抱着盒子\"]}, {\"tag\": \"sweater_lift\", \"aliases\": [\"掀起毛衣\", \"撩起毛衣\", \"拉起毛衣\"]}]"
+}

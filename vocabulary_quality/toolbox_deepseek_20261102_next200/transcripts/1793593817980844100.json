@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"split-color_hair\"}, {\"tag\": \"holding_tray\"}, {\"tag\": \"clitoris\"}, {\"tag\": \"pen\"}, {\"tag\": \"bloomers\"}, {\"tag\": \"animal_ear_hairband\"}, {\"tag\": \"guitar\"}, {\"tag\": \"car\"}, {\"tag\": \"holding_instrument\"}, {\"tag\": \"suspender_skirt\"}, {\"tag\": \"chibi_inset\"}, {\"tag\": \"bound_wrists\"}, {\"tag\": \"food-themed_hair_ornament\"}, {\"tag\": \"covering_breasts\"}, {\"tag\": \"food_on_face\"}, {\"tag\": \"alternate_hair_length\"}, {\"tag\": \"highleg_panties\"}, {\"tag\": \"wrist_scrunchie\"}, {\"tag\": \"duel_monster\"}, {\"tag\": \"food_in_mouth\"}, {\"tag\": \"newsboy_cap\"}, {\"tag\": \"wand\"}, {\"tag\": \"antennae\"}, {\"tag\": \"top-down_bottom-up\"}, {\"tag\": \"bookshelf\"}]",
+  "response": "[\n  {\"tag\": \"split-color_hair\", \"aliases\": [\"双色头发\", \"分段染色头发\", \"拼色头发\"]},\n  {\"tag\": \"holding_tray\", \"aliases\": [\"端着托盘\", \"拿着托盘\"]},\n  {\"tag\": \"clitoris\", \"aliases\": [\"阴蒂\"]},\n  {\"tag\": \"pen\", \"aliases\": [\"钢笔\", \"笔\"]},\n  {\"tag\": \"bloomers\", \"aliases\": [\"灯笼裤\", \"布鲁马\", \"运动短裤\"]},\n  {\"tag\": \"animal_ear_hairband\", \"aliases\": [\"兽耳发箍\", \"动物耳朵发箍\"]},\n  {\"tag\": \"guitar\", \"aliases\": [\"吉他\"]},\n  {\"tag\": \"car\", \"aliases\": [\"汽车\", \"车\"]},\n  {\"tag\": \"holding_instrument\", \"aliases\": [\"拿着乐器\", \"手持乐器\"]},\n  {\"tag\": \"suspender_skirt\", \"aliases\": [\"背带裙\"]},\n  {\"tag\": \"chibi_inset\", \"aliases\": [\"Q版小图\", \"Q版插图\", \"Q版嵌图\"]},\n  {\"tag\": \"bound_wrists\", \"aliases\": [\"手腕被绑\", \"双手被绑\", \"绑住手腕\"]},\n  {\"tag\": \"food-themed_hair_ornament\", \"aliases\": [\"食物造型发饰\", \"食物主题发饰\"]},\n  {\"tag\": \"covering_breasts\", \"aliases\": [\"遮胸\", \"遮挡胸部\", \"捂住胸部\"]},\n  {\"tag\": \"food_on_face\", \"aliases\": [\"脸上有食物\", \"脸上沾食物\"]},\n  {\"tag\": \"alternate_hair_length\", \"aliases\": [\"另一种发型长度\", \"不同发型长度\"]},\n  {\"tag\": \"highleg_panties\", \"aliases\": [\"高叉内裤\", \"高开叉内裤\"]},\n  {\"tag\": \"wrist_scrunchie\", \"aliases\": [\"手腕大肠发圈\", \"腕上发圈\"]},\n  {\"tag\": \"duel_monster\", \"aliases\": []},\n  {\"tag\": \"food_in_mouth\", \"aliases\": [\"嘴里含着食物\", \"口中食物\"]},\n  {\"tag\": \"newsboy_cap\", \"aliases\": [\"报童帽\", \"鸭舌帽\"]},\n  {\"tag\": \"wand\", \"aliases\": [\"魔杖\", \"法杖\"]},\n  {\"tag\": \"antennae\", \"aliases\": [\"触角\"]},\n  {\"tag\": \"top-down_bottom-up\", \"aliases\": [\"上下颠倒构图\", \"上下组合视角\"]},\n  {\"tag\": \"bookshelf\", \"aliases\": [\"书架\", \"书柜\"]}\n]",
+  "elapsed_seconds": 2.683,
+  "usage": {
+    "input_other": 444,
+    "input_cached": 128,
+    "output": 602
+  },
+  "omitted_aliases": [
+    {
+      "tag": "pen",
+      "alias": "笔",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "car",
+      "alias": "车",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"split-color_hair\", \"aliases\": [\"双色头发\", \"分段染色头发\", \"拼色头发\"]}, {\"tag\": \"holding_tray\", \"aliases\": [\"端着托盘\", \"拿着托盘\"]}, {\"tag\": \"clitoris\", \"aliases\": [\"阴蒂\"]}, {\"tag\": \"pen\", \"aliases\": [\"钢笔\"]}, {\"tag\": \"bloomers\", \"aliases\": [\"灯笼裤\", \"布鲁马\", \"运动短裤\"]}, {\"tag\": \"animal_ear_hairband\", \"aliases\": [\"兽耳发箍\", \"动物耳朵发箍\"]}, {\"tag\": \"guitar\", \"aliases\": [\"吉他\"]}, {\"tag\": \"car\", \"aliases\": [\"汽车\"]}, {\"tag\": \"holding_instrument\", \"aliases\": [\"拿着乐器\", \"手持乐器\"]}, {\"tag\": \"suspender_skirt\", \"aliases\": [\"背带裙\"]}, {\"tag\": \"chibi_inset\", \"aliases\": [\"Q版小图\", \"Q版插图\", \"Q版嵌图\"]}, {\"tag\": \"bound_wrists\", \"aliases\": [\"手腕被绑\", \"双手被绑\", \"绑住手腕\"]}, {\"tag\": \"food-themed_hair_ornament\", \"aliases\": [\"食物造型发饰\", \"食物主题发饰\"]}, {\"tag\": \"covering_breasts\", \"aliases\": [\"遮胸\", \"遮挡胸部\", \"捂住胸部\"]}, {\"tag\": \"food_on_face\", \"aliases\": [\"脸上有食物\", \"脸上沾食物\"]}, {\"tag\": \"alternate_hair_length\", \"aliases\": [\"另一种发型长度\", \"不同发型长度\"]}, {\"tag\": \"highleg_panties\", \"aliases\": [\"高叉内裤\", \"高开叉内裤\"]}, {\"tag\": \"wrist_scrunchie\", \"aliases\": [\"手腕大肠发圈\", \"腕上发圈\"]}, {\"tag\": \"duel_monster\", \"aliases\": []}, {\"tag\": \"food_in_mouth\", \"aliases\": [\"嘴里含着食物\", \"口中食物\"]}, {\"tag\": \"newsboy_cap\", \"aliases\": [\"报童帽\", \"鸭舌帽\"]}, {\"tag\": \"wand\", \"aliases\": [\"魔杖\", \"法杖\"]}, {\"tag\": \"antennae\", \"aliases\": [\"触角\"]}, {\"tag\": \"top-down_bottom-up\", \"aliases\": [\"上下颠倒构图\", \"上下组合视角\"]}, {\"tag\": \"bookshelf\", \"aliases\": [\"书架\", \"书柜\"]}]"
+}

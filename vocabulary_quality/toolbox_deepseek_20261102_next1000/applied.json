@@ -1,0 +1,15 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 779,
+  "keep_current": 221,
+  "deferred": [],
+  "new_aliases": 1152,
+  "removed_aliases": 184,
+  "applied": true,
+  "imported": 779,
+  "manual_after": 2782,
+  "preserved_prior_manual": 2003,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

@@ -1,0 +1,63 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 779,
+  "keep_current": 221,
+  "deferred": [],
+  "new_aliases": 1152,
+  "removed_aliases": 184,
+  "applied": true,
+  "imported": 779,
+  "manual_after": 2782,
+  "preserved_prior_manual": 2003,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "state": "applied",
+  "metadata_clarified": [
+    "ranguage"
+  ],
+  "model_calls": 62,
+  "cold_lookup_checks": {
+    "两条尾巴": "two_tails",
+    "多个戒指": "multiple_rings",
+    "插在地上": "planted",
+    "闭眼面对他人": "facing_another",
+    "同公司角色联动": "company_connection",
+    "声痕": "tacet_mark_(wuthering_waves)",
+    "千年科学学园校徽": "millennium_science_school_logo",
+    "背部中线": "median_furrow"
+  },
+  "rejected_model_aliases_checked": {
+    "two_tails": [
+      "双马尾"
+    ],
+    "multiple_rings": [
+      "多个圆环",
+      "多重环"
+    ],
+    "median_furrow": [
+      "人中沟",
+      "上唇中沟"
+    ],
+    "deep_skin": [
+      "深肤色",
+      "黑皮肤"
+    ],
+    "no_shirt": [
+      "无上衣",
+      "光膀子",
+      "赤膊"
+    ],
+    "deformed": [
+      "畸形"
+    ],
+    "sideways_mouth": [
+      "歪嘴",
+      "撇嘴"
+    ],
+    "tacet_mark_(wuthering_waves)": [
+      "休止符标记(鸣潮)"
+    ]
+  },
+  "english_tag_only_inputs_verified": true
+}

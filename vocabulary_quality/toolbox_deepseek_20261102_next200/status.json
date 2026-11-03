@@ -1,0 +1,24 @@
+{
+  "state": "applied_with_one_deferred",
+  "user_resumed": true,
+  "reviewed": 200,
+  "applied": 155,
+  "kept": 44,
+  "deferred": [
+    {
+      "tag": "skirt_hold",
+      "reason": "Official wiki marks it ambiguous; reuse holding_own_skirt / holding_own_dress after separate canonical review."
+    }
+  ],
+  "model_calls": 14,
+  "wiki_research_tags": 15,
+  "cold_lookup_checks": {
+    "荷叶边圆帽": "mob_cap",
+    "挂指手套": "bridal_gauntlets",
+    "半截手套": "half_gloves",
+    "三指W手势": "w",
+    "俯首抬臀姿势": "top-down_bottom-up"
+  },
+  "manual_total": 1857,
+  "unrelated_prior_decisions_applied": false
+}

@@ -1,0 +1,38 @@
+{
+  "tag": "ranguage",
+  "before": {
+    "aliases": [
+      "外国人蹩脚语言",
+      "蹩脚外语",
+      "日式英语错误",
+      "L/R混淆",
+      "蹩脚外语文字",
+      "外语拼写或语法错误"
+    ],
+    "categories": [
+      "画面构成/文字"
+    ],
+    "definition": "母语者说外语时出的拼写或语法错误",
+    "trap": "非「语言名称」",
+    "contrasts": [],
+    "disabled": false
+  },
+  "after": {
+    "aliases": [
+      "外国人蹩脚语言",
+      "蹩脚外语",
+      "日式英语错误",
+      "L/R混淆",
+      "蹩脚外语文字",
+      "外语拼写或语法错误"
+    ],
+    "categories": [
+      "画面构成/文字"
+    ],
+    "definition": "文字中出现不熟练使用语言造成的拼写或语法错误，不限英语或日语，也不只限L/R混淆。",
+    "trap": "非「语言名称」",
+    "contrasts": [],
+    "disabled": false
+  },
+  "basis": "research/ 中的官方 ranguage 定义，明确为 written text。"
+}

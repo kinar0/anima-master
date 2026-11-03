@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"voice_actor_connection\"}, {\"tag\": \"mitakihara_school_uniform\"}, {\"tag\": \"gold_earrings\"}, {\"tag\": \"power_lines\"}, {\"tag\": \"checkered_floor\"}, {\"tag\": \"multicolored_gloves\"}, {\"tag\": \"double_penetration\"}, {\"tag\": \"tasuki\"}, {\"tag\": \"track_suit\"}, {\"tag\": \"oversized_object\"}, {\"tag\": \"torn_pants\"}, {\"tag\": \"crescent_hat_ornament\"}, {\"tag\": \"pee\"}, {\"tag\": \"female_orgasm\"}, {\"tag\": \"print_dress\"}, {\"tag\": \"lamppost\"}, {\"tag\": \"bamboo\"}, {\"tag\": \"planet\"}, {\"tag\": \"huge_weapon\"}, {\"tag\": \"solid_oval_eyes\"}, {\"tag\": \"speed_lines\"}, {\"tag\": \"black_sandals\"}, {\"tag\": \"bare_tree\"}, {\"tag\": \"peach\"}, {\"tag\": \"symmetrical_docking\"}]",
+  "response": "[\n  {\"tag\": \"voice_actor_connection\", \"aliases\": [\"声优关联\", \"声优梗\"]},\n  {\"tag\": \"mitakihara_school_uniform\", \"aliases\": [\"见泷原校服\"]},\n  {\"tag\": \"gold_earrings\", \"aliases\": [\"金耳环\", \"金色耳环\"]},\n  {\"tag\": \"power_lines\", \"aliases\": [\"电线\", \"输电线\", \"高压电线\"]},\n  {\"tag\": \"checkered_floor\", \"aliases\": [\"格子地板\", \"棋盘格地板\"]},\n  {\"tag\": \"multicolored_gloves\", \"aliases\": [\"多色手套\", \"彩色手套\"]},\n  {\"tag\": \"double_penetration\", \"aliases\": [\"双插\", \"双重插入\", \"双穴\"]},\n  {\"tag\": \"tasuki\", \"aliases\": [\"襷带\", \"束袖带\", \"和服束袖带\"]},\n  {\"tag\": \"track_suit\", \"aliases\": [\"运动服套装\", \"田径服\", \"运动套装\"]},\n  {\"tag\": \"oversized_object\", \"aliases\": [\"超大物体\", \"巨大物件\"]},\n  {\"tag\": \"torn_pants\", \"aliases\": [\"破裤子\", \"破烂长裤\"]},\n  {\"tag\": \"crescent_hat_ornament\", \"aliases\": [\"新月帽饰\", \"月牙帽饰\"]},\n  {\"tag\": \"pee\", \"aliases\": [\"尿尿\", \"小便\"]},\n  {\"tag\": \"female_orgasm\", \"aliases\": [\"女性高潮\", \"女方高潮\"]},\n  {\"tag\": \"print_dress\", \"aliases\": [\"印花连衣裙\", \"花纹连衣裙\"]},\n  {\"tag\": \"lamppost\", \"aliases\": [\"路灯柱\", \"路灯杆\"]},\n  {\"tag\": \"bamboo\", \"aliases\": [\"竹子\", \"竹\"]},\n  {\"tag\": \"planet\", \"aliases\": [\"行星\"]},\n  {\"tag\": \"huge_weapon\", \"aliases\": [\"巨型武器\", \"巨大武器\"]},\n  {\"tag\": \"solid_oval_eyes\", \"aliases\": [\"实心椭圆眼\", \"实心椭圆眼睛\"]},\n  {\"tag\": \"speed_lines\", \"aliases\": [\"速度线\", \"动感线\"]},\n  {\"tag\": \"black_sandals\", \"aliases\": [\"黑凉鞋\", \"黑色凉鞋\"]},\n  {\"tag\": \"bare_tree\", \"aliases\": [\"光秃的树\", \"枯树\"]},\n  {\"tag\": \"peach\", \"aliases\": [\"桃子\", \"桃\"]},\n  {\"tag\": \"symmetrical_docking\", \"aliases\": [\"对称对接\", \"对称插入式对接\"]}\n]",
+  "elapsed_seconds": 3.134,
+  "usage": {
+    "input_other": 441,
+    "input_cached": 128,
+    "output": 601
+  },
+  "omitted_aliases": [
+    {
+      "tag": "bamboo",
+      "alias": "竹",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "peach",
+      "alias": "桃",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"voice_actor_connection\", \"aliases\": [\"声优关联\", \"声优梗\"]}, {\"tag\": \"mitakihara_school_uniform\", \"aliases\": [\"见泷原校服\"]}, {\"tag\": \"gold_earrings\", \"aliases\": [\"金耳环\", \"金色耳环\"]}, {\"tag\": \"power_lines\", \"aliases\": [\"电线\", \"输电线\", \"高压电线\"]}, {\"tag\": \"checkered_floor\", \"aliases\": [\"格子地板\", \"棋盘格地板\"]}, {\"tag\": \"multicolored_gloves\", \"aliases\": [\"多色手套\", \"彩色手套\"]}, {\"tag\": \"double_penetration\", \"aliases\": [\"双插\", \"双重插入\", \"双穴\"]}, {\"tag\": \"tasuki\", \"aliases\": [\"襷带\", \"束袖带\", \"和服束袖带\"]}, {\"tag\": \"track_suit\", \"aliases\": [\"运动服套装\", \"田径服\", \"运动套装\"]}, {\"tag\": \"oversized_object\", \"aliases\": [\"超大物体\", \"巨大物件\"]}, {\"tag\": \"torn_pants\", \"aliases\": [\"破裤子\", \"破烂长裤\"]}, {\"tag\": \"crescent_hat_ornament\", \"aliases\": [\"新月帽饰\", \"月牙帽饰\"]}, {\"tag\": \"pee\", \"aliases\": [\"尿尿\", \"小便\"]}, {\"tag\": \"female_orgasm\", \"aliases\": [\"女性高潮\", \"女方高潮\"]}, {\"tag\": \"print_dress\", \"aliases\": [\"印花连衣裙\", \"花纹连衣裙\"]}, {\"tag\": \"lamppost\", \"aliases\": [\"路灯柱\", \"路灯杆\"]}, {\"tag\": \"bamboo\", \"aliases\": [\"竹子\"]}, {\"tag\": \"planet\", \"aliases\": [\"行星\"]}, {\"tag\": \"huge_weapon\", \"aliases\": [\"巨型武器\", \"巨大武器\"]}, {\"tag\": \"solid_oval_eyes\", \"aliases\": [\"实心椭圆眼\", \"实心椭圆眼睛\"]}, {\"tag\": \"speed_lines\", \"aliases\": [\"速度线\", \"动感线\"]}, {\"tag\": \"black_sandals\", \"aliases\": [\"黑凉鞋\", \"黑色凉鞋\"]}, {\"tag\": \"bare_tree\", \"aliases\": [\"光秃的树\", \"枯树\"]}, {\"tag\": \"peach\", \"aliases\": [\"桃子\"]}, {\"tag\": \"symmetrical_docking\", \"aliases\": [\"对称对接\", \"对称插入式对接\"]}]"
+}

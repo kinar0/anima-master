@@ -1,0 +1,13 @@
+{
+  "initial_calls": 8,
+  "research_calls": 6,
+  "research_tags": 15,
+  "usage": {
+    "input_other": 10006,
+    "input_cached": 2432,
+    "output": 5247
+  },
+  "initial_response_seconds": 21.835,
+  "research_elapsed_seconds": 11.292,
+  "timing_note": "仅为请求记录中的响应/联网核对耗时，不含助手审核和写库，不是端到端耗时。"
+}

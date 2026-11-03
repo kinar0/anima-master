@@ -1,0 +1,4762 @@
+[
+  {
+    "tag": "1other",
+    "count": 107809,
+    "aliases": [
+      "另一个人",
+      "另一个人物",
+      "另一个角色"
+    ],
+    "definition": "画面中一名性别不明或无性别的类人角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/人数"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "一个性别不明角色",
+      "性别不明",
+      "中性角色",
+      "性别不详",
+      "中性"
+    ]
+  },
+  {
+    "tag": "mob_cap",
+    "count": 93108,
+    "aliases": [
+      "报童帽",
+      "鸭舌帽",
+      "移动帽"
+    ],
+    "definition": "带荷叶边的圆形布帽，18-19世纪女性室内帽",
+    "trap": "",
+    "contrasts": [
+      [
+        "the more general use of the term",
+        "特指此款帽，非泛用同名"
+      ]
+    ],
+    "categories": [
+      "服装/头饰-帽-宽檐"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "莫布帽",
+      "圆帽",
+      "女仆帽"
+    ]
+  },
+  {
+    "tag": "bara",
+    "count": 85763,
+    "aliases": [],
+    "definition": "由男同志创作、面向男同志、强调阳刚肌肉男的漫画艺术风格",
+    "trap": "非玫瑰花",
+    "contrasts": [],
+    "categories": [
+      "画面构成/视觉风格"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "熊派男同风格",
+      "bara",
+      "大叔向",
+      "男同向",
+      "大叔"
+    ]
+  },
+  {
+    "tag": "cover",
+    "count": 82109,
+    "aliases": [
+      "封面"
+    ],
+    "definition": "封面美术图，无论真实或仿制",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/构图与视角"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "封面"
+    ]
+  },
+  {
+    "tag": "trap",
+    "count": 69809,
+    "aliases": [
+      "伪娘",
+      "男扮女"
+    ],
+    "definition": "外表看起来像女性的男性角色，即伪娘",
+    "trap": "非「陷阱、圈套」",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/人物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "伪娘",
+      "男の娘",
+      "萝太",
+      "伪伪郎",
+      "男娘",
+      "秀吉"
+    ]
+  },
+  {
+    "tag": "bridal_gauntlets",
+    "count": 64320,
+    "aliases": [
+      "婚纱手套",
+      "新娘长手套"
+    ],
+    "definition": "靠指环固定、无独立指孔的贴身长手套，常见于婚纱",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/手部穿戴"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "新娘手套",
+      "指环手套",
+      "婚礼手套"
+    ]
+  },
+  {
+    "tag": "adapted_costume",
+    "count": 61861,
+    "aliases": [
+      "改编服装",
+      "改造戏服"
+    ],
+    "definition": "基于角色原有官方服装改编的替代服装",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "改编服装",
+      "衣装改编",
+      "服装改绘",
+      "衣装アレンジ"
+    ]
+  },
+  {
+    "tag": "disembodied_linked_eye",
+    "count": 47785,
+    "aliases": [
+      "离体连动眼",
+      "分离的连接眼"
+    ],
+    "definition": "以线等连接本体的离体眼睛",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/眼睛"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "有线分离之眼",
+      "线眼"
+    ]
+  },
+  {
+    "tag": "blue_halo",
+    "count": 47409,
+    "aliases": [
+      "蓝色光环"
+    ],
+    "definition": "蓝色的光环",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/符号"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "蓝色光环"
+    ]
+  },
+  {
+    "tag": "notice_lines",
+    "count": 44074,
+    "aliases": [
+      "注意线",
+      "提示线"
+    ],
+    "definition": "角色头部周围出现的\\|/线条，表示注意到某事物",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/符号"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "惊觉线",
+      "发现线",
+      "注意线",
+      "察觉线",
+      "注意到"
+    ]
+  },
+  {
+    "tag": "cleft_of_venus",
+    "count": 43326,
+    "aliases": [
+      "维纳斯丘",
+      "阴阜缝隙"
+    ],
+    "definition": "大阴唇之间形成的细缝，不可见小阴唇时使用",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/私处"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "阴裂",
+      "一线天",
+      "すじ",
+      "裂缝"
+    ]
+  },
+  {
+    "tag": "tokin_hat",
+    "count": 43128,
+    "aliases": [
+      "船形帽",
+      "托金帽"
+    ],
+    "definition": "头巾（兜巾），天狗和山伏戴的小盒状帽",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰-帽-无檐"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "头巾帽（天狗小帽）",
+      "头巾",
+      "天狗帽",
+      "ときん",
+      "头襟",
+      "小帽"
+    ]
+  },
+  {
+    "tag": "pink_halo",
+    "count": 42833,
+    "aliases": [
+      "粉色光环"
+    ],
+    "definition": "粉色光环",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "粉色光环",
+      "粉光环"
+    ]
+  },
+  {
+    "tag": "puffy_nipples",
+    "count": 42574,
+    "aliases": [
+      "鼓胀乳头",
+      "肿胀乳头"
+    ],
+    "definition": "肿胀鼓起的乳头及乳晕",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/胸部"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "突出乳头（蓬松型）",
+      "肿胀乳头",
+      "puffy乳头",
+      "膨胀乳首",
+      "巨乳首"
+    ]
+  },
+  {
+    "tag": "spread_pussy",
+    "count": 37265,
+    "aliases": [
+      "掰开阴部",
+      "张开阴部"
+    ],
+    "definition": "用手或器具将阴唇拉开露出阴道口",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "性相关/性行为"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "掰开阴部",
+      "掰穴",
+      "くぱぁ",
+      "掰开小穴"
+    ]
+  },
+  {
+    "tag": "naughty_face",
+    "count": 33359,
+    "aliases": [
+      "调皮表情",
+      "坏笑表情"
+    ],
+    "definition": "带挑逗意味的调皮坏笑表情",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "淘气的表情",
+      "坏笑脸",
+      "坏笑",
+      "挑逗表情",
+      "ニヤニヤ",
+      "调皮脸"
+    ]
+  },
+  {
+    "tag": "card_(medium)",
+    "count": 32690,
+    "aliases": [],
+    "definition": "整幅画作绘制成卡牌或卡面本身的样子",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "卡牌风格画面",
+      "卡牌形式",
+      "卡片化"
+    ]
+  },
+  {
+    "tag": "rigging",
+    "count": 32463,
+    "aliases": [
+      "舰装",
+      "索具"
+    ],
+    "definition": "舰娘装备，通常绑在背部和四肢",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "舰装",
+      "舣装",
+      "舰娘装备"
+    ]
+  },
+  {
+    "tag": "zoom_layer",
+    "count": 32425,
+    "aliases": [],
+    "definition": "放大局部（多为角色）的附加图层，常用于背景",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/构图与视角"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "缩放图层",
+      "放大图层",
+      "背景放大层"
+    ]
+  },
+  {
+    "tag": "yellow_halo",
+    "count": 31149,
+    "aliases": [
+      "黄色光环"
+    ],
+    "definition": "黄色的光环",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/符号"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "黄色光环"
+    ]
+  },
+  {
+    "tag": "borrowed_character",
+    "count": 31014,
+    "aliases": [
+      "借用角色",
+      "借来的人物"
+    ],
+    "definition": "画师绘制他人原创角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "借用角色",
+      "借角色",
+      "借绘",
+      "他人OC"
+    ]
+  },
+  {
+    "tag": "contemporary",
+    "count": 30027,
+    "aliases": [],
+    "definition": "架空作品角色穿现代服装或身处现代场景",
+    "trap": "非「当代艺术风格」",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "现代服装",
+      "现代服",
+      "现代风",
+      "现代化"
+    ]
+  },
+  {
+    "tag": "two-tone_dress",
+    "count": 29267,
+    "aliases": [
+      "双色连衣裙"
+    ],
+    "definition": "恰好两种颜色的连衣裙",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/裙装"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "双色连衣裙",
+      "双色裙"
+    ]
+  },
+  {
+    "tag": "two-sided_fabric",
+    "count": 29249,
+    "aliases": [
+      "双面布料",
+      "双面面料"
+    ],
+    "definition": "两面颜色或花纹不同的布料衣物",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "双面织物",
+      "双面布料",
+      "双面衣料",
+      "里地"
+    ]
+  },
+  {
+    "tag": "red_halo",
+    "count": 29216,
+    "aliases": [
+      "红色光环"
+    ],
+    "definition": "红色光环",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/符号"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "红色光环",
+      "红光环"
+    ]
+  },
+  {
+    "tag": "fence",
+    "count": 29166,
+    "aliases": [
+      "栅栏",
+      "围栏",
+      "篱笆"
+    ],
+    "definition": "栅栏，围界的篱笆或围墙",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/地点与场景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "围栏/栅栏",
+      "围栏",
+      "栅栏",
+      "篱笆",
+      "栅"
+    ]
+  },
+  {
+    "tag": "print_kimono",
+    "count": 29111,
+    "aliases": [
+      "印花和服",
+      "花纹和服"
+    ],
+    "definition": "带有印花图案的和服",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-民族服饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "印花和服",
+      "图案和服"
+    ]
+  },
+  {
+    "tag": "white_capelet",
+    "count": 29061,
+    "aliases": [
+      "白色短披肩",
+      "白色小披肩"
+    ],
+    "definition": "白色短披肩",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-制服与戏服"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "白色小披肩",
+      "白小披肩"
+    ]
+  },
+  {
+    "tag": "symbol_in_eye",
+    "count": 29055,
+    "aliases": [
+      "眼中有符号",
+      "眼睛里有符号"
+    ],
+    "definition": "眼睛虹膜内含有某种符号图案，非瞳孔本身呈符号形",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/眼睛"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "眼中有符号",
+      "眼中符号"
+    ]
+  },
+  {
+    "tag": "holding_polearm",
+    "count": 28943,
+    "aliases": [
+      "手持长柄武器",
+      "拿着长柄武器"
+    ],
+    "definition": "手持长柄武器（如长矛、戟等）",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "持长柄武器",
+      "握长枪",
+      "手握长柄武器",
+      "手握长枪"
+    ]
+  },
+  {
+    "tag": "huge_ass",
+    "count": 28872,
+    "aliases": [
+      "巨臀",
+      "大屁股",
+      "超大臀部"
+    ],
+    "definition": "臀部比例夸张巨大，明显向后突出",
+    "trap": "",
+    "contrasts": [
+      [
+        "wide hips or thick thighs — the buttocks",
+        "强调臀部本身夸大，非宽胯或粗腿"
+      ]
+    ],
+    "categories": [
+      "身体/臀部"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "巨臀",
+      "大屁股",
+      "爆尻",
+      "巨尻",
+      "超尻"
+    ]
+  },
+  {
+    "tag": "bow_(weapon)",
+    "count": 28755,
+    "aliases": [
+      "弓箭"
+    ],
+    "definition": "发射箭矢的弓，用于狩猎、竞技或战斗",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/武器与防具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "弓（武器）",
+      "弓",
+      "弓箭"
+    ]
+  },
+  {
+    "tag": "palm_tree",
+    "count": 28728,
+    "aliases": [
+      "棕榈树"
+    ],
+    "definition": "棕榈树，高大无枝树干顶部长大掌状叶，常见于热带海滩",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/地点与场景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "棕榈树",
+      "椰子树",
+      "椰树",
+      "椰子"
+    ]
+  },
+  {
+    "tag": "skirt_hold",
+    "count": 28649,
+    "aliases": [
+      "提着裙子",
+      "提着裙摆",
+      "掀起裙摆",
+      "捏着裙边"
+    ],
+    "definition": "轻提裙摆但不露内的动作，避免裙子触地",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "提裙",
+      "撩裙"
+    ]
+  },
+  {
+    "tag": "goatee",
+    "count": 28559,
+    "aliases": [
+      "山羊胡",
+      "山羊胡子"
+    ],
+    "definition": "山羊胡，仅长在下巴的一撮尖胡子",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "山羊胡",
+      "下巴胡须",
+      "山羊须"
+    ]
+  },
+  {
+    "tag": "vibrator",
+    "count": 28502,
+    "aliases": [
+      "振动器",
+      "震动棒",
+      "按摩棒"
+    ],
+    "definition": "蛋形或子弹形的震动性玩具",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "性相关/性道具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "震动棒",
+      "按摩棒",
+      "跳蛋",
+      "バイブ",
+      "震动器"
+    ]
+  },
+  {
+    "tag": "android",
+    "count": 28450,
+    "aliases": [
+      "机器人",
+      "人造人",
+      "仿生人"
+    ],
+    "definition": "外貌近似人类、有类皮肤和完整人脸的机器人，带少量机械特征",
+    "trap": "",
+    "contrasts": [
+      [
+        "cyborg",
+        "android近人类；cyborg是加装机械部件的真人"
+      ]
+    ],
+    "categories": [
+      "场景与设定/人物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "人形机器人",
+      "机器人",
+      "安卓人",
+      "仿生人",
+      "女性机器人",
+      "人造人间",
+      "合成人间"
+    ]
+  },
+  {
+    "tag": "bespectacled",
+    "count": 28423,
+    "aliases": [
+      "戴眼镜",
+      "戴眼镜的"
+    ],
+    "definition": "平常不戴眼镜的角色戴上了眼镜（墨镜不算）",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/眼部穿戴"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "（平时不戴眼镜的角色）戴眼镜",
+      "戴眼镜",
+      "眼镜属性",
+      "东方眼镜娘"
+    ]
+  },
+  {
+    "tag": "floral_background",
+    "count": 28391,
+    "aliases": [
+      "花卉背景",
+      "花朵背景",
+      "花丛背景"
+    ],
+    "definition": "以花卉构成的背景，可为图案或写实",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/背景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "花卉背景",
+      "花背景",
+      "花朵背景"
+    ]
+  },
+  {
+    "tag": "camera",
+    "count": 28335,
+    "aliases": [
+      "相机",
+      "照相机"
+    ],
+    "definition": "拍摄静态照片的相机，非摄像机",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/科技产品"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "相机",
+      "照相机",
+      "カメラ"
+    ]
+  },
+  {
+    "tag": "grabbing_from_behind",
+    "count": 28288,
+    "aliases": [
+      "从背后抓住",
+      "从后面抓住",
+      "从后方抓"
+    ],
+    "definition": "从背后前后贴身抱住并抓住另一角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "其他/动作（动词）"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "从背后抓握",
+      "背后抓胸",
+      "从后方揉胸",
+      "背后揉胸"
+    ]
+  },
+  {
+    "tag": "apple",
+    "count": 28272,
+    "aliases": [
+      "苹果"
+    ],
+    "definition": "苹果，红黄绿皮、白色脆甜果肉的水果",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/食物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "苹果",
+      "林檎"
+    ]
+  },
+  {
+    "tag": "spear",
+    "count": 28250,
+    "aliases": [
+      "长矛"
+    ],
+    "definition": "长矛，长杆前端带尖头或刃、用于刺击的长柄武器",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/武器与防具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "长矛",
+      "枪",
+      "标枪"
+    ]
+  },
+  {
+    "tag": "star-shaped_pupils",
+    "count": 28244,
+    "aliases": [
+      "星形瞳孔",
+      "星星瞳孔",
+      "星状瞳孔"
+    ],
+    "definition": "整个瞳孔呈星形，为角色固定眼型",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/眼睛"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "星形瞳孔",
+      "星星瞳",
+      "星形瞳",
+      "眼里有星星"
+    ]
+  },
+  {
+    "tag": "snake",
+    "count": 28218,
+    "aliases": [],
+    "definition": "蛇，无腿的爬行动物，头部通常可辨",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/幻想生物与种族"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "蛇",
+      "蛇奸"
+    ]
+  },
+  {
+    "tag": "potted_plant",
+    "count": 28196,
+    "aliases": [
+      "盆栽",
+      "盆栽植物"
+    ],
+    "definition": "盆栽植物，种在花盆容器中的绿植",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/家具与陈设"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "盆栽植物",
+      "盆栽",
+      "盆景",
+      "观叶植物",
+      "植木",
+      "観叶植物"
+    ]
+  },
+  {
+    "tag": "hime_cut",
+    "count": 28181,
+    "aliases": [
+      "姬发式",
+      "公主切发型"
+    ],
+    "definition": "公主切，直长发配齐刘海与齐平鬓发",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "头发/发型"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "姬发式",
+      "姬发",
+      "公主切",
+      "姬カット"
+    ]
+  },
+  {
+    "tag": "pokemon_focus",
+    "count": 28161,
+    "aliases": [
+      "宝可梦焦点",
+      "以宝可梦为主"
+    ],
+    "definition": "画面聚焦于一只或多只宝可梦",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/焦点与景深"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "宝可梦为主体",
+      "宝可梦主体",
+      "神奇宝贝焦点"
+    ]
+  },
+  {
+    "tag": "no_nose",
+    "count": 28153,
+    "aliases": [
+      "没有鼻子",
+      "无鼻子"
+    ],
+    "definition": "角色脸上没有可辨识的鼻子",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/鼻子"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "无鼻子",
+      "无鼻"
+    ]
+  },
+  {
+    "tag": "dildo",
+    "count": 28128,
+    "aliases": [
+      "假阳具",
+      "假阴茎"
+    ],
+    "definition": "假阳具，用于自慰的仿阴茎性玩具",
+    "trap": "",
+    "contrasts": [
+      [
+        "a phallic symbol",
+        "实际性玩具，非仅象征性道具"
+      ]
+    ],
+    "categories": [
+      "性相关/性道具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "假阳具",
+      "假阴茎",
+      "迪尔多"
+    ]
+  },
+  {
+    "tag": "tail_ornament",
+    "count": 28079,
+    "aliases": [
+      "尾巴装饰",
+      "尾巴饰品"
+    ],
+    "definition": "系在尾巴上的装饰物",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "尾巴装饰",
+      "尾饰"
+    ]
+  },
+  {
+    "tag": "size_difference",
+    "count": 28065,
+    "aliases": [
+      "体型差",
+      "身材差异"
+    ],
+    "definition": "画面强调两个或多个角色间的体型差异",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "体型差异",
+      "体型差",
+      "大小差",
+      "体格差"
+    ]
+  },
+  {
+    "tag": "cross-laced_clothes",
+    "count": 28056,
+    "aliases": [
+      "交叉系带服装",
+      "交叠系绳衣服"
+    ],
+    "definition": "带交叉系带、绳带的服装",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "交叉系带服装",
+      "交叉系带",
+      "绑带服装",
+      "交叉绑带"
+    ]
+  },
+  {
+    "tag": "creature",
+    "count": 28045,
+    "aliases": [
+      "生物",
+      "怪物",
+      "非人生物"
+    ],
+    "definition": "虚构的非恐怖小动物，如吉祥物、助手角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/幻想生物与种族"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "虚构生物",
+      "幻想生物",
+      "奇异生物",
+      "小生物"
+    ]
+  },
+  {
+    "tag": "selfie",
+    "count": 28043,
+    "aliases": [
+      "自拍"
+    ],
+    "definition": "用相机或手机自拍，含以照片本身为画面",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "其他/动作（动词）"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "自拍",
+      "自摄",
+      "自画撮り"
+    ]
+  },
+  {
+    "tag": "holding_bottle",
+    "count": 28017,
+    "aliases": [
+      "拿着瓶子",
+      "手持瓶子"
+    ],
+    "definition": "某人手持瓶子",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "手持瓶子",
+      "拿着瓶子"
+    ]
+  },
+  {
+    "tag": "gag",
+    "count": 27968,
+    "aliases": [
+      "口塞",
+      "塞口物"
+    ],
+    "definition": "塞住或盖住嘴以限制说话的口塞道具",
+    "trap": "",
+    "contrasts": [
+      [
+        "gagging",
+        "gag是道具，gagging指反胃干呕动作"
+      ]
+    ],
+    "categories": [
+      "性相关/束缚与调教"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "口塞",
+      "猿辔",
+      "堵嘴物"
+    ]
+  },
+  {
+    "tag": "nose",
+    "count": 27890,
+    "aliases": [
+      "鼻子"
+    ],
+    "definition": "鼻子画得比一般动漫风格更明显",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/鼻子"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "明显鼻子",
+      "鼻子",
+      "写实鼻",
+      "鼻"
+    ]
+  },
+  {
+    "tag": "hair_bell",
+    "count": 27809,
+    "aliases": [
+      "发铃",
+      "头发上的铃铛"
+    ],
+    "definition": "作为发饰佩戴的铃铛",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "发铃",
+      "铃铛发饰",
+      "头发铃铛"
+    ]
+  },
+  {
+    "tag": "valentine",
+    "count": 27767,
+    "aliases": [
+      "情人节"
+    ],
+    "definition": "情人节相关，尤其制作赠送巧克力礼物",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/节日与庆典"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "情人节",
+      "瓦伦丁节",
+      "バレンタイン"
+    ]
+  },
+  {
+    "tag": "antlers",
+    "count": 27680,
+    "aliases": [
+      "鹿角"
+    ],
+    "definition": "鹿科动物有分叉的骨质角",
+    "trap": "",
+    "contrasts": [
+      [
+        "Eastern dragon horns",
+        "分叉但更细，非龙角"
+      ]
+    ],
+    "categories": [
+      "身体/身体部位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "鹿角",
+      "枝角",
+      "麋鹿角"
+    ]
+  },
+  {
+    "tag": "gift_box",
+    "count": 27615,
+    "aliases": [
+      "礼盒",
+      "礼物盒"
+    ],
+    "definition": "包装并系丝带的礼物盒",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/容器与餐具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "礼物盒",
+      "礼盒",
+      "礼品盒",
+      "礼物箱"
+    ]
+  },
+  {
+    "tag": "hand_on_another's_face",
+    "count": 27608,
+    "aliases": [
+      "手放在对方脸上",
+      "抚摸对方的脸"
+    ],
+    "definition": "一只手放在他人脸上",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "其他/动作（动词）"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "手放在他人脸上",
+      "触碰他人脸"
+    ]
+  },
+  {
+    "tag": "gagged",
+    "count": 27583,
+    "aliases": [
+      "被塞住嘴",
+      "嘴里塞着东西"
+    ],
+    "definition": "嘴被塞堵物或胶带封住无法说话",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "性相关/束缚与调教"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "被堵嘴",
+      "堵嘴",
+      "口塞"
+    ]
+  },
+  {
+    "tag": "crotch_seam",
+    "count": 27557,
+    "aliases": [
+      "裆部接缝",
+      "裆缝"
+    ],
+    "definition": "裤裆处的接缝勾勒出私处",
+    "trap": "",
+    "contrasts": [
+      [
+        "cameltoe",
+        "是布料接缝，非阴唇凸起"
+      ]
+    ],
+    "categories": [
+      "服装状态/紧绷宽松"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "裆部缝线",
+      "裆缝",
+      "中央缝线",
+      "センターシーム"
+    ]
+  },
+  {
+    "tag": "adjusting_eyewear",
+    "count": 27536,
+    "aliases": [
+      "调整眼镜",
+      "扶眼镜",
+      "整理眼镜"
+    ],
+    "definition": "用手调整眼镜位置",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "调整眼镜",
+      "推眼镜",
+      "扶眼镜",
+      "メガネクイッ"
+    ]
+  },
+  {
+    "tag": "licking_lips",
+    "count": 27536,
+    "aliases": [
+      "舔嘴唇",
+      "舔唇"
+    ],
+    "definition": "舔嘴唇，暗示渴望或享受",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "舔嘴唇",
+      "舔唇",
+      "舌舐め"
+    ]
+  },
+  {
+    "tag": "grabbing_another's_ass",
+    "count": 27516,
+    "aliases": [
+      "抓对方屁股",
+      "捏对方臀部"
+    ],
+    "definition": "抓他人的臀部",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "性相关/性行为"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "抓握他人臀部",
+      "抓臀",
+      "揉屁股",
+      "捏臀"
+    ]
+  },
+  {
+    "tag": "breast_pocket",
+    "count": 27464,
+    "aliases": [
+      "胸前口袋",
+      "胸口口袋"
+    ],
+    "definition": "衣服胸前的口袋",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "胸前口袋",
+      "胸袋",
+      "胸口袋"
+    ]
+  },
+  {
+    "tag": "underwater",
+    "count": 27432,
+    "aliases": [
+      "水下",
+      "水中"
+    ],
+    "definition": "完全在水下拍摄或发生的画面",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/背景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "水下场景",
+      "水中",
+      "水下"
+    ]
+  },
+  {
+    "tag": "covered_mouth",
+    "count": 27343,
+    "aliases": [
+      "捂住嘴",
+      "遮住嘴"
+    ],
+    "definition": "嘴被物体或身体遮住看不见",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "遮住嘴巴",
+      "捂嘴",
+      "口部遮挡"
+    ]
+  },
+  {
+    "tag": "kneepits",
+    "count": 27307,
+    "aliases": [
+      "膝窝",
+      "腘窝"
+    ],
+    "definition": "膝盖后方的凹陷处，即腘窝",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位-四肢与末端"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "膝窝",
+      "腘",
+      "腿弯",
+      "膝里"
+    ]
+  },
+  {
+    "tag": "angel",
+    "count": 27254,
+    "aliases": [
+      "天使"
+    ],
+    "definition": "天使，多为白翼加光环的人形",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/幻想生物与种族"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "天使",
+      "女天使"
+    ]
+  },
+  {
+    "tag": "blindfold",
+    "count": 27244,
+    "aliases": [
+      "眼罩",
+      "蒙眼布"
+    ],
+    "definition": "蒙住眼睛的软布眼罩",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "眼罩",
+      "蒙眼",
+      "蒙眼布",
+      "眼睛遮挡"
+    ]
+  },
+  {
+    "tag": "midriff_peek",
+    "count": 27244,
+    "aliases": [
+      "露腰",
+      "露出腹部",
+      "腰腹微露"
+    ],
+    "definition": "小面积腹部露出，常为衣服意外走光",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "微露腹部",
+      "腹チラ",
+      "露肚",
+      "腹部微露",
+      "腹部露出"
+    ]
+  },
+  {
+    "tag": "spoken_question_mark",
+    "count": 27196,
+    "aliases": [
+      "口头问号",
+      "说话问号"
+    ],
+    "definition": "对话框内出现的问号符号，表困惑",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/符号"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "气泡问号",
+      "说出问号",
+      "？气泡"
+    ]
+  },
+  {
+    "tag": "abyssal_ship",
+    "count": 27118,
+    "aliases": [
+      "深海栖舰"
+    ],
+    "definition": "《舰队Collection》中的深海栖舰，苍白皮肤黑甲怪物敌舰",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/幻想生物与种族"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "深海栖舰",
+      "舰娘深海敌舰",
+      "深海栖舰化"
+    ]
+  },
+  {
+    "tag": "other_focus",
+    "count": 27116,
+    "aliases": [
+      "其他焦点",
+      "焦点在其他处"
+    ],
+    "definition": "画面聚焦于无性别或性别模糊的类人角色",
+    "trap": "非「其他事物为焦点」",
+    "contrasts": [],
+    "categories": [
+      "画面构成/焦点与景深"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "性别不明角色为主",
+      "other主"
+    ]
+  },
+  {
+    "tag": "butt_crack",
+    "count": 27074,
+    "aliases": [
+      "股沟",
+      "屁股沟",
+      "臀沟"
+    ],
+    "definition": "衣物过短或宽松致臀部上方股沟部分露出",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/臀部"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "露出臀裂",
+      "露臀缝",
+      "半ケツ",
+      "露屁沟"
+    ]
+  },
+  {
+    "tag": "holding_fan",
+    "count": 27049,
+    "aliases": [
+      "拿着扇子",
+      "手持扇子",
+      "拿扇子"
+    ],
+    "definition": "手持团扇或折扇",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "拿着扇子",
+      "持扇",
+      "手持扇子"
+    ]
+  },
+  {
+    "tag": "anklet",
+    "count": 27030,
+    "aliases": [
+      "脚链",
+      "脚镯",
+      "脚踝链"
+    ],
+    "definition": "戴在脚踝上的首饰，形似手镯",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "脚踝手链",
+      "脚链",
+      "踝链",
+      "脚环",
+      "脚镯"
+    ]
+  },
+  {
+    "tag": "shota",
+    "count": 27018,
+    "aliases": [
+      "正太"
+    ],
+    "definition": "性暗示或色情向的幼男（约3-12岁）作品，纯视觉判定",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/人物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "正太",
+      "ショタ",
+      "萝卜",
+      "翔太",
+      "裸足男子"
+    ]
+  },
+  {
+    "tag": "vision_(genshin_impact)",
+    "count": 27009,
+    "aliases": [
+      "神之眼",
+      "原神神之眼"
+    ],
+    "definition": "《原神》中神授元素之力的证明，宝石状神之眼",
+    "trap": "非「视力、视野」",
+    "contrasts": [],
+    "categories": [
+      "物件/珠宝与贵重物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "神之眼（原神）",
+      "神之眼",
+      "Vision"
+    ]
+  },
+  {
+    "tag": "holding_microphone",
+    "count": 27007,
+    "aliases": [
+      "拿着麦克风",
+      "手持麦克风",
+      "握麦克风"
+    ],
+    "definition": "手持麦克风",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "拿着麦克风",
+      "持麦",
+      "手持话筒"
+    ]
+  },
+  {
+    "tag": "pixel_art",
+    "count": 27004,
+    "aliases": [
+      "像素画",
+      "像素图",
+      "像素艺术"
+    ],
+    "definition": "像素风格作画，大颗粒像素与有限配色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "像素画",
+      "像素风",
+      "点阵画",
+      "ドット絵",
+      "像素"
+    ]
+  },
+  {
+    "tag": "sunflower",
+    "count": 26940,
+    "aliases": [
+      "向日葵"
+    ],
+    "definition": "向日葵，单朵大黄花、中心由绿转黑褐",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/花卉"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "向日葵",
+      "太阳花",
+      "葵花"
+    ]
+  },
+  {
+    "tag": "bishounen",
+    "count": 26902,
+    "aliases": [
+      "美少年",
+      "美男子"
+    ],
+    "definition": "美少年，约13-18岁、纤长唯美但仍可辨为男性",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/人物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "美少年",
+      "花样美男",
+      "美男子"
+    ]
+  },
+  {
+    "tag": "o_o",
+    "count": 26892,
+    "aliases": [
+      "圆眼表情",
+      "瞪眼脸"
+    ],
+    "definition": "眼睛画成带粗黑边的纯白圆圈，表惊讶",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/眼睛"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "圆圈眼",
+      "丸目",
+      "〇目",
+      "圆目"
+    ]
+  },
+  {
+    "tag": "confetti",
+    "count": 26868,
+    "aliases": [
+      "彩纸屑",
+      "五彩纸屑",
+      "撒彩纸"
+    ],
+    "definition": "庆典时抛撒的彩色碎纸屑",
+    "trap": "",
+    "contrasts": [
+      [
+        "petals",
+        "碎纸片，非花瓣"
+      ]
+    ],
+    "categories": [
+      "物件/日用杂物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "彩色纸屑",
+      "纸屑",
+      "五彩纸屑",
+      "纸吹雪",
+      "彩纸屑"
+    ]
+  },
+  {
+    "tag": "horizon",
+    "count": 26860,
+    "aliases": [
+      "地平线"
+    ],
+    "definition": "地平线或海平线，天地交界",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/背景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "地平线",
+      "水平线"
+    ]
+  },
+  {
+    "tag": "cum_on_hair",
+    "count": 26768,
+    "aliases": [
+      "头发上的精液",
+      "发上的精液",
+      "精液沾发"
+    ],
+    "definition": "精液沾在头发上",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "性相关/性行为"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "精液沾发",
+      "发射",
+      "髪射"
+    ]
+  },
+  {
+    "tag": "uniform",
+    "count": 26703,
+    "aliases": [
+      "制服"
+    ],
+    "definition": "团队、职业或组织的统一制服",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "制服"
+    ]
+  },
+  {
+    "tag": "petite",
+    "count": 26687,
+    "aliases": [
+      "娇小",
+      "小巧身材"
+    ],
+    "definition": "娇小但仍有发育曲线的女性体型",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "娇小体型",
+      "娇小"
+    ]
+  },
+  {
+    "tag": "head_out_of_frame",
+    "count": 26669,
+    "aliases": [
+      "头在画外",
+      "头部出框"
+    ],
+    "definition": "头部被裁出画面外、躯干仍在",
+    "trap": "非「探头出框」",
+    "contrasts": [],
+    "categories": [
+      "画面构成/构图与视角"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "头部出画面",
+      "头出框",
+      "头部裁切"
+    ]
+  },
+  {
+    "tag": "sample_watermark",
+    "count": 26636,
+    "aliases": [
+      "样图水印",
+      "示例水印"
+    ],
+    "definition": "图上带有「Sample/见本」样张水印，多用于防伪",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/文字"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "样品水印",
+      "SAMPLE水印",
+      "样本水印"
+    ]
+  },
+  {
+    "tag": "page_number",
+    "count": 26619,
+    "aliases": [
+      "页码"
+    ],
+    "definition": "书籍、漫画或杂志上的页码",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/文字"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "页码"
+    ]
+  },
+  {
+    "tag": "sun",
+    "count": 26603,
+    "aliases": [
+      "太阳"
+    ],
+    "definition": "太阳",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/背景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "太阳",
+      "日"
+    ]
+  },
+  {
+    "tag": "zipper_pull_tab",
+    "count": 26442,
+    "aliases": [
+      "拉链拉片",
+      "拉链头",
+      "拉链拉环"
+    ],
+    "definition": "拉链头上的拉片",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "拉链拉片",
+      "拉链头"
+    ]
+  },
+  {
+    "tag": "oekaki",
+    "count": 26437,
+    "aliases": [
+      "涂鸦板绘画",
+      "涂鸦画"
+    ],
+    "definition": "用简易网页绘图板画的涂鸦，线条细而锯齿明显",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "涂鸦绘图",
+      "涂鸦",
+      "简笔画",
+      "お絵描き"
+    ]
+  },
+  {
+    "tag": "dakimakura_(medium)",
+    "count": 26404,
+    "aliases": [
+      "抱枕",
+      "等身抱枕"
+    ],
+    "definition": "抱枕形式的作品，印有角色全身图，常为多视角",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/构图与视角"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "抱枕图",
+      "抱枕",
+      "抱枕封面",
+      "抱き枕"
+    ]
+  },
+  {
+    "tag": "split-color_hair",
+    "count": 26404,
+    "aliases": [
+      "双色头发",
+      "分段染色头发",
+      "拼色头发"
+    ],
+    "definition": "从头顶纵向分成两种明显不同颜色的头发",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "头发/发色"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "阴阳发色",
+      "阴阳头",
+      "双色分割发",
+      "阴阳发"
+    ]
+  },
+  {
+    "tag": "holding_tray",
+    "count": 26368,
+    "aliases": [
+      "端着托盘",
+      "拿着托盘"
+    ],
+    "definition": "手持托盘",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "托着托盘",
+      "端托盘",
+      "端着托盘"
+    ]
+  },
+  {
+    "tag": "clitoris",
+    "count": 26365,
+    "aliases": [
+      "阴蒂"
+    ],
+    "definition": "阴蒂，女性性器官",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/私处"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "阴蒂",
+      "阴核"
+    ]
+  },
+  {
+    "tag": "pen",
+    "count": 26360,
+    "aliases": [
+      "钢笔"
+    ],
+    "definition": "蘸墨书写或绘画的笔",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/书籍与文具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "钢笔/圆珠笔",
+      "笔",
+      "ペン"
+    ]
+  },
+  {
+    "tag": "bloomers",
+    "count": 26279,
+    "aliases": [
+      "灯笼裤",
+      "布鲁马",
+      "运动短裤"
+    ],
+    "definition": "女性灯笼状内裤，裤口收紧，常带蕾丝褶边",
+    "trap": "",
+    "contrasts": [
+      [
+        "buruma",
+        "buruma是运动短裤外穿遮挡内裤"
+      ]
+    ],
+    "categories": [
+      "服装/内裤"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "南瓜裤",
+      "灯笼裤",
+      "ドロワーズ"
+    ]
+  },
+  {
+    "tag": "animal_ear_hairband",
+    "count": 26260,
+    "aliases": [
+      "兽耳发箍",
+      "动物耳朵发箍"
+    ],
+    "definition": "带仿动物耳装饰的发箍，常见于兔女郎",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "动物耳发箍",
+      "兽耳发箍",
+      "动物耳朵发带"
+    ]
+  },
+  {
+    "tag": "guitar",
+    "count": 26194,
+    "aliases": [
+      "吉他"
+    ],
+    "definition": "吉他，六弦长颈拨弦乐器",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/乐器与音响"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "吉他"
+    ]
+  },
+  {
+    "tag": "car",
+    "count": 26137,
+    "aliases": [
+      "汽车"
+    ],
+    "definition": "汽车",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/科技产品"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "汽车",
+      "车",
+      "轿车",
+      "车辆",
+      "自动车",
+      "机动车",
+      "改造车",
+      "外车"
+    ]
+  },
+  {
+    "tag": "holding_instrument",
+    "count": 26111,
+    "aliases": [
+      "拿着乐器",
+      "手持乐器"
+    ],
+    "definition": "手持任意乐器，通常用来演奏",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "持乐器",
+      "拿乐器"
+    ]
+  },
+  {
+    "tag": "suspender_skirt",
+    "count": 26092,
+    "aliases": [
+      "背带裙"
+    ],
+    "definition": "由背带吊起的背带裙（JSK）",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/裙装"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "背带半裙",
+      "背带裙",
+      "吊带半裙",
+      "JSK",
+      "跳伞裙"
+    ]
+  },
+  {
+    "tag": "chibi_inset",
+    "count": 26062,
+    "aliases": [
+      "Q版小图",
+      "Q版插图",
+      "Q版嵌图"
+    ],
+    "definition": "在非Q版画面里插入的小Q版角色，多为搞笑用途",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "Q版插图",
+      "Q版插入",
+      "赤壁小人",
+      "chibi插图"
+    ]
+  },
+  {
+    "tag": "bound_wrists",
+    "count": 26010,
+    "aliases": [
+      "手腕被绑",
+      "双手被绑",
+      "绑住手腕"
+    ],
+    "definition": "双手手腕被绑在一起",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "性相关/束缚与调教"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "束缚双腕",
+      "绑手腕",
+      "手腕捆绑",
+      "手枷"
+    ]
+  },
+  {
+    "tag": "food-themed_hair_ornament",
+    "count": 25985,
+    "aliases": [
+      "食物造型发饰",
+      "食物主题发饰"
+    ],
+    "definition": "造型像食物的发饰",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "食物主题发饰",
+      "食物发饰"
+    ]
+  },
+  {
+    "tag": "covering_breasts",
+    "count": 25959,
+    "aliases": [
+      "遮胸",
+      "遮挡胸部",
+      "捂住胸部"
+    ],
+    "definition": "用手、臂或物体遮住自己的胸部",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/胸部"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "遮胸",
+      "手罩胸",
+      "手ブラ",
+      "覆盖胸部"
+    ]
+  },
+  {
+    "tag": "food_on_face",
+    "count": 25945,
+    "aliases": [
+      "脸上有食物",
+      "脸上沾食物"
+    ],
+    "definition": "脸上沾着食物残渣，多因吃相狼狈",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "脸上沾食物"
+    ]
+  },
+  {
+    "tag": "alternate_hair_length",
+    "count": 25923,
+    "aliases": [
+      "另一种发型长度",
+      "不同发型长度"
+    ],
+    "definition": "发长与官方设定不同（非官方来源）",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "头发/发型"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "变更发长",
+      "长发化",
+      "短发化",
+      "长髪化"
+    ]
+  },
+  {
+    "tag": "highleg_panties",
+    "count": 25890,
+    "aliases": [
+      "高叉内裤",
+      "高开叉内裤"
+    ],
+    "definition": "腰线开得很高的内裤，常为丁字裤",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/内裤"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "高叉内裤",
+      "高开叉内裤"
+    ]
+  },
+  {
+    "tag": "wrist_scrunchie",
+    "count": 25815,
+    "aliases": [
+      "手腕大肠发圈",
+      "腕上发圈"
+    ],
+    "definition": "像手镯一样戴在手腕上的发圈",
+    "trap": "",
+    "contrasts": [
+      [
+        "wrist cuffs",
+        "软质发圈，非硬质束缚手铐"
+      ]
+    ],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "手腕发圈",
+      "发圈手饰"
+    ]
+  },
+  {
+    "tag": "duel_monster",
+    "count": 25753,
+    "aliases": [],
+    "definition": "游戏王卡片上出现的怪兽或元素角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/卡牌"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "决斗怪兽（游戏王）",
+      "决斗怪兽",
+      "游戏王OCG怪兽",
+      "游戯王OCG",
+      "虫惑魔",
+      "机械族"
+    ]
+  },
+  {
+    "tag": "food_in_mouth",
+    "count": 25752,
+    "aliases": [
+      "嘴里含着食物",
+      "口中食物"
+    ],
+    "definition": "食物含在或垂在嘴里，通常不用手拿",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "口含食物"
+    ]
+  },
+  {
+    "tag": "newsboy_cap",
+    "count": 25747,
+    "aliases": [
+      "报童帽",
+      "鸭舌帽"
+    ],
+    "definition": "八片圆顶带短硬帽檐、顶部有纽扣的报童帽",
+    "trap": "",
+    "contrasts": [
+      [
+        "berets",
+        "有硬帽檐，帽身圆鼓；贝雷帽扁软无檐"
+      ]
+    ],
+    "categories": [
+      "服装/头饰-帽-有帽檐前舌"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "报童帽",
+      "鸭舌帽",
+      "Cabbie帽"
+    ]
+  },
+  {
+    "tag": "wand",
+    "count": 25668,
+    "aliases": [
+      "魔杖",
+      "法杖"
+    ],
+    "definition": "短小的魔杖，单手持用于施法，常见于童话",
+    "trap": "",
+    "contrasts": [
+      [
+        "conductor baton",
+        "魔杖短小；指挥棒用于奏乐"
+      ]
+    ],
+    "categories": [
+      "物件/其他物件"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "魔法棒",
+      "魔杖",
+      "法杖",
+      "杖",
+      "魔法权杖"
+    ]
+  },
+  {
+    "tag": "antennae",
+    "count": 25571,
+    "aliases": [
+      "触角"
+    ],
+    "definition": "昆虫等头部的触角，也含仿其形状的假触角",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/耳朵"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "触角",
+      "触须"
+    ]
+  },
+  {
+    "tag": "top-down_bottom-up",
+    "count": 25550,
+    "aliases": [
+      "上下颠倒构图",
+      "上下组合视角"
+    ],
+    "definition": "脸贴地面、臀部高高翘起的姿势",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/姿势"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "俯首翘臀姿势",
+      "翘臀低头",
+      "胸膝位",
+      "face down ass up"
+    ]
+  },
+  {
+    "tag": "bookshelf",
+    "count": 25522,
+    "aliases": [
+      "书架",
+      "书柜"
+    ],
+    "definition": "用于成排存放书籍的书架",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/家具与陈设"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "书架",
+      "书柜",
+      "本棚"
+    ]
+  },
+  {
+    "tag": "checkered_clothes",
+    "count": 25449,
+    "aliases": [
+      "格子衣物",
+      "格子花纹衣服",
+      "棋盘格衣服"
+    ],
+    "definition": "棋盘格图案衣物，两色方块交替排列",
+    "trap": "",
+    "contrasts": [
+      [
+        "plaid clothes or gingham clothes",
+        "棋盘格为方块；plaid/格子布为条纹交织"
+      ]
+    ],
+    "categories": [
+      "服装/衣物-花纹与印花"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "格纹服装",
+      "格纹服",
+      "棋盘格服装"
+    ]
+  },
+  {
+    "tag": "tress_ribbon",
+    "count": 25433,
+    "aliases": [
+      "发带",
+      "发丝缎带",
+      "发丝丝带"
+    ],
+    "definition": "只系在一缕头发上的发带",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "发束丝带",
+      "发绺丝带"
+    ]
+  },
+  {
+    "tag": "blanket",
+    "count": 25405,
+    "aliases": [
+      "毯子",
+      "毛毯"
+    ],
+    "definition": "毯子，用于床上保暖或铺地野餐等",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/日用杂物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "毯子",
+      "毛毯",
+      "被毯",
+      "毛布"
+    ]
+  },
+  {
+    "tag": "hand_on_own_chin",
+    "count": 25391,
+    "aliases": [
+      "手托下巴",
+      "手撑下巴",
+      "手抵下巴"
+    ],
+    "definition": "一只手托着自己的下巴，常表沉思或无聊",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "手托下巴",
+      "手放下巴",
+      "手放在下巴"
+    ]
+  },
+  {
+    "tag": "w",
+    "count": 25385,
+    "aliases": [
+      "笑死",
+      "哈哈哈"
+    ],
+    "definition": "竖起三指（或两指加拇指）的手势",
+    "trap": "字母W外观的手势，非英文字母本身",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "W手势"
+    ]
+  },
+  {
+    "tag": "half_gloves",
+    "count": 25363,
+    "aliases": [
+      "半指手套",
+      "露指手套"
+    ],
+    "definition": "不遮盖手腕的短手套",
+    "trap": "",
+    "contrasts": [
+      [
+        "fingerless gloves",
+        "露手腕不露指，与无指手套相反"
+      ]
+    ],
+    "categories": [
+      "服装/手部穿戴"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "半截手套",
+      "短手套"
+    ]
+  },
+  {
+    "tag": "wristwatch",
+    "count": 25354,
+    "aliases": [
+      "腕表",
+      "手表"
+    ],
+    "definition": "戴在手腕上的手表",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "手表",
+      "腕表",
+      "腕时计"
+    ]
+  },
+  {
+    "tag": "claw_pose",
+    "count": 25325,
+    "aliases": [
+      "猫爪手势",
+      "爪子手势",
+      "爪爪姿势"
+    ],
+    "definition": "手指弯曲张开模仿利爪",
+    "trap": "非真的有爪子",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "爪子手势",
+      "爪爪手势",
+      "ガオー手势",
+      "爪形手势"
+    ]
+  },
+  {
+    "tag": "gyaru",
+    "count": 25309,
+    "aliases": [
+      "辣妹",
+      "日系辣妹"
+    ],
+    "definition": "辣妹风，常见小麦肤色、染发、浓妆和性感潮流服饰",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/服装风格"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "辣妹风",
+      "辣妹",
+      "ギャル",
+      "gal"
+    ]
+  },
+  {
+    "tag": "saliva_trail",
+    "count": 25227,
+    "aliases": [
+      "口水丝",
+      "拉丝口水",
+      "口水拉丝"
+    ],
+    "definition": "连接两点之间悬空的唾液丝，常见于接吻后",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "唾液丝",
+      "口水线",
+      "唾液线"
+    ]
+  },
+  {
+    "tag": "adjusting_hair",
+    "count": 25197,
+    "aliases": [
+      "整理头发",
+      "拨弄头发",
+      "理头发"
+    ],
+    "definition": "用手整理、拨弄自己的头发",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "头发/头发状态与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "整理头发",
+      "整发",
+      "拨发",
+      "调整发型",
+      "调整侧发"
+    ]
+  },
+  {
+    "tag": "eighth_note",
+    "count": 25188,
+    "aliases": [
+      "八分音符"
+    ],
+    "definition": "八分音符符号♪",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/符号"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "八分音符",
+      "♪",
+      "8分音符"
+    ]
+  },
+  {
+    "tag": "long_legs",
+    "count": 25170,
+    "aliases": [
+      "长腿",
+      "大长腿"
+    ],
+    "definition": "明显比平均更长的腿，长于上半身",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位-四肢与末端"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "修长的腿",
+      "长腿",
+      "美腿",
+      "美脚",
+      "足长",
+      "脚长",
+      "长足",
+      "长脚"
+    ]
+  },
+  {
+    "tag": "mask_on_head",
+    "count": 25165,
+    "aliases": [
+      "口罩戴在头上",
+      "口罩挂头上",
+      "口罩拉到头顶"
+    ],
+    "definition": "面具戴在头顶而非遮住脸部",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/面具与口罩"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "面具戴在头上",
+      "头戴面具"
+    ]
+  },
+  {
+    "tag": "cable",
+    "count": 25144,
+    "aliases": [
+      "线缆",
+      "电缆",
+      "线材"
+    ],
+    "definition": "各种带包层的电缆、电线、管线",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/科技产品"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "电缆/线缆",
+      "电缆",
+      "电线",
+      "数据线"
+    ]
+  },
+  {
+    "tag": "bikini_under_clothes",
+    "count": 25125,
+    "aliases": [
+      "衣服下的比基尼",
+      "内搭比基尼",
+      "外套下的比基尼"
+    ],
+    "definition": "在衣服里面穿着比基尼",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/泳装"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "比基尼穿在衣服下面",
+      "比基尼内穿",
+      "衣服下的比基尼"
+    ]
+  },
+  {
+    "tag": "ahegao",
+    "count": 25119,
+    "aliases": [
+      "阿黑颜",
+      "翻白眼吐舌高潮脸",
+      "雌堕表情"
+    ],
+    "definition": "翻白眼、张嘴吐舌的高潮脸",
+    "trap": "与 ahoge 无关，两者仅拼写相近",
+    "contrasts": [
+      [
+        "torogao",
+        "眼上翻吐舌更夸张，非恍惚的蕩漾脸"
+      ]
+    ],
+    "categories": [
+      "身体/面部与表情"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "阿黑颜",
+      "高潮脸",
+      "乐死脸"
+    ]
+  },
+  {
+    "tag": "bandeau",
+    "count": 25118,
+    "aliases": [
+      "抹胸",
+      "无肩带抹胸",
+      "绑带式抹胸"
+    ],
+    "definition": "无肩带的窄条状抹胸上衣，仅遮胸部",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-上衣"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "抹胸上衣",
+      "抹胸",
+      "裹胸"
+    ]
+  },
+  {
+    "tag": "balloon",
+    "count": 25081,
+    "aliases": [
+      "气球"
+    ],
+    "definition": "充气派对气球",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/玩具与人偶"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "气球",
+      "风船"
+    ]
+  },
+  {
+    "tag": "underbust",
+    "count": 25060,
+    "aliases": [
+      "胸下",
+      "胸部下方"
+    ],
+    "definition": "外衣上缘正好位于乳房下方的穿着方式",
+    "trap": "",
+    "contrasts": [
+      [
+        "underboob",
+        "指衣缘在乳下，非乳房下侧裸露"
+      ]
+    ],
+    "categories": [
+      "服装/衣物-上衣"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "托胸服饰",
+      "托胸",
+      "胸下托",
+      "显胸服饰"
+    ]
+  },
+  {
+    "tag": "joints",
+    "count": 25055,
+    "aliases": [
+      "关节"
+    ],
+    "definition": "角色拥有人造的手臂或腿部关节",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位-四肢与末端"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "人工关节",
+      "关节",
+      "机械关节",
+      "関节"
+    ]
+  },
+  {
+    "tag": "headpiece",
+    "count": 25014,
+    "aliases": [
+      "头饰",
+      "头部饰品"
+    ],
+    "definition": "戴在头部（常近额头）的装饰头饰，非冠冕发箍",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "头饰"
+    ]
+  },
+  {
+    "tag": "mecha_pilot_suit",
+    "count": 25008,
+    "aliases": [
+      "机甲驾驶员服",
+      "萝卜驾驶员服",
+      "机体驾驶员服"
+    ],
+    "definition": "机甲驾驶员穿的科幻紧身衣",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-制服与戏服"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "机甲驾驶员紧身服",
+      "驾驶服",
+      "机甲驾驶服",
+      "飞行员紧身衣"
+    ]
+  },
+  {
+    "tag": "partially_visible_vulva",
+    "count": 24945,
+    "aliases": [],
+    "definition": "衣物未完全遮住外阴的侧面或后部",
+    "trap": "",
+    "contrasts": [
+      [
+        "pussy peek",
+        "外阴部分未被遮盖，非仅露缝隙"
+      ]
+    ],
+    "categories": [
+      "身体/私处"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "部分可见的外阴",
+      "外阴外露",
+      "大阴唇外露",
+      "大阴唇"
+    ]
+  },
+  {
+    "tag": "hanging_breasts",
+    "count": 24928,
+    "aliases": [
+      "下垂胸",
+      "悬垂乳房",
+      "垂乳"
+    ],
+    "definition": "前倾或弯腰时大胸自然下垂",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/胸部"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "悬垂的乳房",
+      "垂乳",
+      "下垂乳",
+      "悬垂乳"
+    ]
+  },
+  {
+    "tag": "haori",
+    "count": 24901,
+    "aliases": [
+      "羽织",
+      "和服外套"
+    ],
+    "definition": "穿在和服外的宽袖丝质外套，长至腰或大腿",
+    "trap": "",
+    "contrasts": [
+      [
+        "kataginu",
+        "和服袖的正式外套，非背心或筒袖法被"
+      ]
+    ],
+    "categories": [
+      "服装/衣物-民族服饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "羽织"
+    ]
+  },
+  {
+    "tag": "poke_ball_(basic)",
+    "count": 24898,
+    "aliases": [
+      "精灵球",
+      "普通精灵球"
+    ],
+    "definition": "经典红白配色的精灵球",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/其他物件"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "精灵球（普通款）",
+      "精灵球",
+      "怪兽球",
+      "普通精灵球"
+    ]
+  },
+  {
+    "tag": "sleeve_cuffs",
+    "count": 24833,
+    "aliases": [
+      "袖口",
+      "袖子翻边"
+    ],
+    "definition": "袖口处与衣身有明显区别的一层布料",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/袖子"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "袖口"
+    ]
+  },
+  {
+    "tag": "folded_ponytail",
+    "count": 24807,
+    "aliases": [
+      "折叠马尾",
+      "对折马尾"
+    ],
+    "definition": "在后方向上折起的马尾",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "头发/发型"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "折叠马尾",
+      "环扣式马尾"
+    ]
+  },
+  {
+    "tag": "center_opening",
+    "count": 24796,
+    "aliases": [
+      "中间开襟",
+      "前开襟"
+    ],
+    "definition": "紧身衣或上衣中央敞开露出大量肌肤与乳沟",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装状态/开口镂空"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "中央开口露沟",
+      "中央开口",
+      "绝对领域开胸",
+      "深V开胸",
+      "半开紧身衣",
+      "中心打开"
+    ]
+  },
+  {
+    "tag": "clock",
+    "count": 24755,
+    "aliases": [
+      "时钟"
+    ],
+    "definition": "显示时间的钟表，含指针式与数字式",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/家具与陈设"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "时钟",
+      "钟表",
+      "时计"
+    ]
+  },
+  {
+    "tag": "silent_comic",
+    "count": 24754,
+    "aliases": [
+      "无对白漫画",
+      "无声漫画"
+    ],
+    "definition": "不显式呈现对话或旁白的无声漫画",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/文字"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "无字漫画",
+      "无字漫",
+      "沉默漫画",
+      "无对话漫画"
+    ]
+  },
+  {
+    "tag": "electricity",
+    "count": 24719,
+    "aliases": [
+      "电流",
+      "电气"
+    ],
+    "definition": "角色、武器或物体产生的电流放电",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/视觉风格"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "电气放电",
+      "放电",
+      "电击",
+      "闪电",
+      "电気",
+      "电撃"
+    ]
+  },
+  {
+    "tag": "folding_fan",
+    "count": 24682,
+    "aliases": [
+      "折扇",
+      "扇子"
+    ],
+    "definition": "可折叠的手持扇子，有时可作武器或礼器",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/日用杂物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "折扇",
+      "扇子"
+    ]
+  },
+  {
+    "tag": "winter_clothes",
+    "count": 24636,
+    "aliases": [
+      "冬装",
+      "冬季服装"
+    ],
+    "definition": "主要在冬季穿着的服装",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "冬季服装",
+      "冬装",
+      "冬服",
+      "冬衣"
+    ]
+  },
+  {
+    "tag": "panties_around_one_leg",
+    "count": 24618,
+    "aliases": [
+      "内裤挂在一只腿上",
+      "内裤褪到一条腿"
+    ],
+    "definition": "内裤半褪只挂在一条腿上",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装状态/掀拉移位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "内裤套在一条腿上",
+      "单腿内裤",
+      "片足内裤"
+    ]
+  },
+  {
+    "tag": "multiple_others",
+    "count": 24610,
+    "aliases": [
+      "多个其他角色",
+      "其他多人"
+    ],
+    "definition": "画面中有多名性别不明或无性别的角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/人数"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "多个性别不明角色",
+      "多个其他"
+    ]
+  },
+  {
+    "tag": "open_cardigan",
+    "count": 24570,
+    "aliases": [
+      "敞开开衫",
+      "开衫未扣"
+    ],
+    "definition": "敞开未系扣或未拉拉链的开衫毛衣",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装状态/敞开未扣"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "敞开的开衫",
+      "敞开开衫",
+      "开胸毛衣"
+    ]
+  },
+  {
+    "tag": "lactation",
+    "count": 24539,
+    "aliases": [
+      "泌乳",
+      "分泌乳汁"
+    ],
+    "definition": "女性乳房分泌乳汁（泌乳）",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/胸部"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "哺乳/泌乳",
+      "泌乳",
+      "母乳",
+      "喷乳",
+      "搾乳"
+    ]
+  },
+  {
+    "tag": "bush",
+    "count": 24512,
+    "aliases": [
+      "灌木",
+      "灌木丛"
+    ],
+    "definition": "灌木丛，多茎且低于六米的木本植物",
+    "trap": "非「体毛、阴毛」",
+    "contrasts": [],
+    "categories": [
+      "场景与设定/地点与场景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "灌木丛",
+      "灌木",
+      "矮树丛",
+      "丛木",
+      "低木",
+      "薮"
+    ]
+  },
+  {
+    "tag": "cow_print",
+    "count": 24498,
+    "aliases": [
+      "奶牛纹",
+      "奶牛花纹"
+    ],
+    "definition": "仿荷斯坦奶牛的黑白斑纹图案",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/图案"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "奶牛花纹",
+      "牛纹",
+      "牛柄",
+      "牛柄水着",
+      "牛柄衣装"
+    ]
+  },
+  {
+    "tag": "candle",
+    "count": 24369,
+    "aliases": [
+      "蜡烛"
+    ],
+    "definition": "蜡烛，蜡制带芯的照明或仪式用物",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/日用杂物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "蜡烛",
+      "蝋烛"
+    ]
+  },
+  {
+    "tag": "tube_top",
+    "count": 24342,
+    "aliases": [
+      "抹胸上衣",
+      "无肩带上衣"
+    ],
+    "definition": "无肩带的束身抹胸上衣，环绕躯干",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-上衣"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "裹胸上衣",
+      "抹胸",
+      "裹胸",
+      "管顶"
+    ]
+  },
+  {
+    "tag": "cow_ears",
+    "count": 24324,
+    "aliases": [
+      "牛耳",
+      "奶牛耳朵"
+    ],
+    "definition": "角色头上长有或佩戴牛耳",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/耳朵"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "牛耳",
+      "牛耳朵"
+    ]
+  },
+  {
+    "tag": "toeless_legwear",
+    "count": 24306,
+    "aliases": [
+      "露趾袜",
+      "露趾腿套"
+    ],
+    "definition": "覆盖脚部但露出脚趾的腿部服饰",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/腿部穿戴"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "露趾袜"
+    ]
+  },
+  {
+    "tag": "blue_gem",
+    "count": 24266,
+    "aliases": [
+      "蓝宝石",
+      "蓝色宝石"
+    ],
+    "definition": "蓝色的宝石，如蓝宝石",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "蓝色宝石",
+      "蓝宝石",
+      "蓝玉",
+      "青玉"
+    ]
+  },
+  {
+    "tag": "3d",
+    "count": 24209,
+    "aliases": [
+      "3D"
+    ],
+    "definition": "用三维建模软件制作的图像",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "3D建模",
+      "3D",
+      "3DCG",
+      "三维"
+    ]
+  },
+  {
+    "tag": "print_shirt",
+    "count": 24202,
+    "aliases": [
+      "印花衬衫",
+      "图案衬衫"
+    ],
+    "definition": "正面或背面带有印花图案的衬衫",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-上衣"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "印花衬衫",
+      "印花衫",
+      "图案衬衫"
+    ]
+  },
+  {
+    "tag": "on_head",
+    "count": 24168,
+    "aliases": [
+      "在头顶",
+      "头上"
+    ],
+    "definition": "有活物（动物等）待在某人头顶上",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/构图与视角"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "在头顶上",
+      "头顶"
+    ]
+  },
+  {
+    "tag": "fish_tail",
+    "count": 24118,
+    "aliases": [
+      "鱼尾"
+    ],
+    "definition": "从脊椎根部长出鱼尾但仍有人腿的角色",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位-四肢与末端"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "鱼尾"
+    ]
+  },
+  {
+    "tag": "basket",
+    "count": 24105,
+    "aliases": [
+      "篮子",
+      "提篮"
+    ],
+    "definition": "用来盛装或携带物品的篮子",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/容器与餐具"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "篮子",
+      "筐",
+      "篮"
+    ]
+  },
+  {
+    "tag": "curtained_hair",
+    "count": 24077,
+    "aliases": [
+      "窗帘式发型",
+      "两侧垂发",
+      "帘幕式长发"
+    ],
+    "definition": "刘海中分向两侧垂下的窗帘式发型",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "头发/发型"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "窗帘刘海",
+      "窗帘发",
+      "M形刘海",
+      "开窗刘海",
+      "窗帘式刘海"
+    ]
+  },
+  {
+    "tag": "highleg_one-piece_swimsuit",
+    "count": 24025,
+    "aliases": [
+      "高叉连体泳衣",
+      "高衩连体泳装"
+    ],
+    "definition": "高衩连体泳衣，腿部开口极高露出更多臀部",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/泳装"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "高叉连体泳衣",
+      "高叉泳衣",
+      "高腿连体泳衣"
+    ]
+  },
+  {
+    "tag": "yokozuwari",
+    "count": 23978,
+    "aliases": [
+      "侧坐",
+      "侧身坐姿"
+    ],
+    "definition": "横坐，跪坐姿势但双腿折向同一侧",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/姿势"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "横坐",
+      "侧身坐",
+      "侧坐"
+    ]
+  },
+  {
+    "tag": "id_card",
+    "count": 23961,
+    "aliases": [
+      "身份证",
+      "证件卡",
+      "ID卡"
+    ],
+    "definition": "身份证件卡，学生证、驾照、工牌等，常挂颈绳",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/卡牌"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "身份证件",
+      "证件",
+      "工牌",
+      "学生证",
+      "员工证",
+      "身分证",
+      "社员证",
+      "职员证",
+      "身份证",
+      "工卡"
+    ]
+  },
+  {
+    "tag": "animification",
+    "count": 23876,
+    "aliases": [
+      "拟人化",
+      "动画化"
+    ],
+    "definition": "将非动漫角色（真人、影视、游戏等）改绘成动漫风格",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/画法与表现"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "动漫风格化",
+      "动漫化",
+      "二次元化"
+    ]
+  },
+  {
+    "tag": "forehead_jewel",
+    "count": 23803,
+    "aliases": [
+      "额头宝石",
+      "眉心宝石"
+    ],
+    "definition": "贴在额头的宝石装饰，即印度眉心痣",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "额饰宝石",
+      "额宝石",
+      "眉心宝石",
+      "额间宝石"
+    ]
+  },
+  {
+    "tag": "covered_eyes",
+    "count": 23753,
+    "aliases": [
+      "遮眼",
+      "眼睛被遮住"
+    ],
+    "definition": "角色双眼被头发、衣物、视角等完全遮住",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/眼睛"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "遮眼",
+      "眼睛被遮挡"
+    ]
+  },
+  {
+    "tag": "name_tag",
+    "count": 23747,
+    "aliases": [
+      "名牌",
+      "姓名牌",
+      "胸牌"
+    ],
+    "definition": "缝或别在衣服上的姓名牌，如体操服、校泳装上",
+    "trap": "",
+    "contrasts": [
+      [
+        "other clothes writing",
+        "缝在衣服上，非挂绳证件或其他文字"
+      ]
+    ],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "名牌",
+      "名札",
+      "姓名标签"
+    ]
+  },
+  {
+    "tag": "japanese_armor",
+    "count": 23655,
+    "aliases": [
+      "日本铠甲",
+      "日式盔甲",
+      "和甲"
+    ],
+    "definition": "日本传统盔甲，多为武士穿着",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物-制服与戏服"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "日本传统铠甲",
+      "铠甲",
+      "铠兜",
+      "具足",
+      "武士铠甲",
+      "当世具足",
+      "大铠",
+      "胴丸",
+      "胴丸铠"
+    ]
+  },
+  {
+    "tag": "feather_hair_ornament",
+    "count": 23627,
+    "aliases": [
+      "羽毛头饰",
+      "羽毛发饰"
+    ],
+    "definition": "作为发饰佩戴的羽毛",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/头饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "羽毛发饰",
+      "羽根饰"
+    ]
+  },
+  {
+    "tag": "frilled_bow",
+    "count": 23594,
+    "aliases": [
+      "褶边蝴蝶结",
+      "荷叶边蝴蝶结"
+    ],
+    "definition": "缎带末端带荷叶边的蝴蝶结",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/配饰"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "荷叶边蝴蝶结",
+      "荷叶蝴蝶结"
+    ]
+  },
+  {
+    "tag": "limited_palette",
+    "count": 23528,
+    "aliases": [
+      "限制色板",
+      "有限配色",
+      "限定色调"
+    ],
+    "definition": "仅用少量几种颜色绘制的画面",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/色彩"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "有限色彩",
+      "限色",
+      "限制色盘",
+      "少色调"
+    ]
+  },
+  {
+    "tag": "pool",
+    "count": 23476,
+    "aliases": [
+      "游泳池",
+      "水池"
+    ],
+    "definition": "游泳池，用于游泳等水上活动的封闭水体",
+    "trap": "",
+    "contrasts": [
+      [
+        "a public bath or onsen",
+        "人工泳池，非公共浴池或温泉"
+      ]
+    ],
+    "categories": [
+      "场景与设定/地点与场景"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "游泳池",
+      "泳池"
+    ]
+  },
+  {
+    "tag": "halloween_costume",
+    "count": 23450,
+    "aliases": [
+      "万圣节服装",
+      "万圣节装扮",
+      "万圣节cos服"
+    ],
+    "definition": "万圣节装扮，常含橙黑配色、骷髅、南瓜、恶魔角尾等元素",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "万圣节服装",
+      "万圣节装",
+      "仮装"
+    ]
+  },
+  {
+    "tag": "aircraft",
+    "count": 23448,
+    "aliases": [
+      "飞机",
+      "航空器"
+    ],
+    "definition": "各种飞行器，含现实或虚构飞机、飞艇、可变形机甲",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/科技产品"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "航空器",
+      "飞行器",
+      "飞机",
+      "航空机"
+    ]
+  },
+  {
+    "tag": "curled_horns",
+    "count": 23435,
+    "aliases": [
+      "卷角",
+      "弯曲的角"
+    ],
+    "definition": "卷曲的角，如绵羊角或恶魔角",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "卷曲的角",
+      "卷角",
+      "羊角"
+    ]
+  },
+  {
+    "tag": "scales",
+    "count": 23425,
+    "aliases": [
+      "鳞片"
+    ],
+    "definition": "鳞片，爬行动物或鱼类的鳞状皮肤",
+    "trap": "非「天平、秤」",
+    "contrasts": [],
+    "categories": [
+      "身体/身体部位"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "鳞片",
+      "鱼鳞",
+      "鳞甲",
+      "鳞"
+    ]
+  },
+  {
+    "tag": "fairy_wings",
+    "count": 23377,
+    "aliases": [
+      "妖精翅膀",
+      "精灵翅膀"
+    ],
+    "definition": "精灵翅膀，设计多样，从昆虫状到特定形状",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/翅膀"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "精灵翅膀",
+      "仙翼",
+      "妖精翅膀"
+    ]
+  },
+  {
+    "tag": "pov_crotch",
+    "count": 23353,
+    "aliases": [
+      "裆部视角",
+      "下体第一人称视角"
+    ],
+    "definition": "POV视角中可见观者的胯部，视点约在胯或胸高度",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "画面构成/构图与视角"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "第一视角裆部",
+      "视角裆部"
+    ]
+  },
+  {
+    "tag": "petticoat",
+    "count": 23334,
+    "aliases": [
+      "衬裙",
+      "内裙"
+    ],
+    "definition": "衬裙，穿在裙下的女性内衬，多层荷叶边增加蓬度",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/裙装"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "衬裙",
+      "蓬蓬裙内衬",
+      "裙撑衬裙"
+    ]
+  },
+  {
+    "tag": "controller",
+    "count": 23299,
+    "aliases": [
+      "手柄",
+      "控制器"
+    ],
+    "definition": "操控设备，含游戏手柄、遥控器、摇杆等",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/科技产品"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "控制器",
+      "手柄",
+      "遥控器",
+      "控制手柄"
+    ]
+  },
+  {
+    "tag": "undershirt",
+    "count": 23267,
+    "aliases": [
+      "内衬衫",
+      "贴身汗衫",
+      "打底衫"
+    ],
+    "definition": "内搭衫，穿在其他衣物下的轻薄上衣，常为素白",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "服装/衣物"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "内衬衫",
+      "打底衫",
+      "内搭"
+    ]
+  },
+  {
+    "tag": "hand_on_headwear",
+    "count": 23259,
+    "aliases": [
+      "手扶头饰",
+      "手碰帽子",
+      "手放在头饰上"
+    ],
+    "definition": "单手触摸或扶着正戴着的帽子",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "身体/手势与动作"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "手扶帽子",
+      "扶帽"
+    ]
+  },
+  {
+    "tag": "company_name",
+    "count": 23218,
+    "aliases": [
+      "公司名称",
+      "公司名"
+    ],
+    "definition": "画面中出现公司名称或标志",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/公司与品牌"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "公司名称",
+      "公司名",
+      "会社名"
+    ]
+  }
+]

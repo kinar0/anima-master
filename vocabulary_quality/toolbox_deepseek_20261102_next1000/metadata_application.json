@@ -1,0 +1,48 @@
+{
+  "revision": "4875e968ed75b61d1dbce1b8f116226d6b9186794fe0cb7e7f8ac60c0dfb78bd",
+  "entries": [
+    {
+      "tag": "ranguage",
+      "count": 9990,
+      "aliases": [
+        "外国人蹩脚语言",
+        "蹩脚外语",
+        "日式英语错误",
+        "L/R混淆",
+        "蹩脚外语文字",
+        "外语拼写或语法错误"
+      ],
+      "definition": "文字中出现不熟练使用语言造成的拼写或语法错误，不限英语或日语，也不只限L/R混淆。",
+      "trap": "非「语言名称」",
+      "contrasts": [],
+      "categories": [
+        "画面构成/文字"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "ranguage",
+        "count": 9990,
+        "aliases": [
+          "外国人蹩脚语言",
+          "蹩脚外语",
+          "日式英语错误",
+          "L/R混淆"
+        ],
+        "definition": "母语者说外语时出的拼写或语法错误",
+        "trap": "非「语言名称」",
+        "contrasts": [],
+        "categories": [
+          "画面构成/文字"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1793607848235643400-65ea2156965a.json"
+}

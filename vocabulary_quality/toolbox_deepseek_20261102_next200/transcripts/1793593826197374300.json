@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"haori\"}, {\"tag\": \"poke_ball_(basic)\"}, {\"tag\": \"sleeve_cuffs\"}, {\"tag\": \"folded_ponytail\"}, {\"tag\": \"center_opening\"}, {\"tag\": \"clock\"}, {\"tag\": \"silent_comic\"}, {\"tag\": \"electricity\"}, {\"tag\": \"folding_fan\"}, {\"tag\": \"winter_clothes\"}, {\"tag\": \"panties_around_one_leg\"}, {\"tag\": \"multiple_others\"}, {\"tag\": \"open_cardigan\"}, {\"tag\": \"lactation\"}, {\"tag\": \"bush\"}, {\"tag\": \"cow_print\"}, {\"tag\": \"candle\"}, {\"tag\": \"tube_top\"}, {\"tag\": \"cow_ears\"}, {\"tag\": \"toeless_legwear\"}, {\"tag\": \"blue_gem\"}, {\"tag\": \"3d\"}, {\"tag\": \"print_shirt\"}, {\"tag\": \"on_head\"}, {\"tag\": \"fish_tail\"}]",
+  "response": "[{\"tag\": \"haori\", \"aliases\": [\"羽织\", \"和服外套\"]}, {\"tag\": \"poke_ball_(basic)\", \"aliases\": [\"精灵球\", \"普通精灵球\"]}, {\"tag\": \"sleeve_cuffs\", \"aliases\": [\"袖口\", \"袖子翻边\"]}, {\"tag\": \"folded_ponytail\", \"aliases\": [\"折叠马尾\", \"对折马尾\"]}, {\"tag\": \"center_opening\", \"aliases\": [\"中间开襟\", \"前开襟\"]}, {\"tag\": \"clock\", \"aliases\": [\"时钟\", \"钟\"]}, {\"tag\": \"silent_comic\", \"aliases\": [\"无对白漫画\", \"无声漫画\"]}, {\"tag\": \"electricity\", \"aliases\": [\"电\", \"电流\", \"电气\"]}, {\"tag\": \"folding_fan\", \"aliases\": [\"折扇\", \"扇子\"]}, {\"tag\": \"winter_clothes\", \"aliases\": [\"冬装\", \"冬季服装\"]}, {\"tag\": \"panties_around_one_leg\", \"aliases\": [\"内裤挂在一只腿上\", \"内裤褪到一条腿\"]}, {\"tag\": \"multiple_others\", \"aliases\": [\"多个其他角色\", \"其他多人\"]}, {\"tag\": \"open_cardigan\", \"aliases\": [\"敞开开衫\", \"开衫未扣\"]}, {\"tag\": \"lactation\", \"aliases\": [\"泌乳\", \"分泌乳汁\"]}, {\"tag\": \"bush\", \"aliases\": [\"灌木\", \"灌木丛\"]}, {\"tag\": \"cow_print\", \"aliases\": [\"奶牛纹\", \"奶牛花纹\"]}, {\"tag\": \"candle\", \"aliases\": [\"蜡烛\"]}, {\"tag\": \"tube_top\", \"aliases\": [\"抹胸上衣\", \"无肩带上衣\"]}, {\"tag\": \"cow_ears\", \"aliases\": [\"牛耳\", \"奶牛耳朵\"]}, {\"tag\": \"toeless_legwear\", \"aliases\": [\"露趾袜\", \"露趾腿套\"]}, {\"tag\": \"blue_gem\", \"aliases\": [\"蓝宝石\", \"蓝色宝石\"]}, {\"tag\": \"3d\", \"aliases\": [\"3D\"]}, {\"tag\": \"print_shirt\", \"aliases\": [\"印花衬衫\", \"图案衬衫\"]}, {\"tag\": \"on_head\", \"aliases\": [\"在头顶\", \"头上\"]}, {\"tag\": \"fish_tail\", \"aliases\": [\"鱼尾\"]}]",
+  "elapsed_seconds": 2.455,
+  "usage": {
+    "input_other": 434,
+    "input_cached": 128,
+    "output": 545
+  },
+  "omitted_aliases": [
+    {
+      "tag": "clock",
+      "alias": "钟",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "electricity",
+      "alias": "电",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"haori\", \"aliases\": [\"羽织\", \"和服外套\"]}, {\"tag\": \"poke_ball_(basic)\", \"aliases\": [\"精灵球\", \"普通精灵球\"]}, {\"tag\": \"sleeve_cuffs\", \"aliases\": [\"袖口\", \"袖子翻边\"]}, {\"tag\": \"folded_ponytail\", \"aliases\": [\"折叠马尾\", \"对折马尾\"]}, {\"tag\": \"center_opening\", \"aliases\": [\"中间开襟\", \"前开襟\"]}, {\"tag\": \"clock\", \"aliases\": [\"时钟\"]}, {\"tag\": \"silent_comic\", \"aliases\": [\"无对白漫画\", \"无声漫画\"]}, {\"tag\": \"electricity\", \"aliases\": [\"电流\", \"电气\"]}, {\"tag\": \"folding_fan\", \"aliases\": [\"折扇\", \"扇子\"]}, {\"tag\": \"winter_clothes\", \"aliases\": [\"冬装\", \"冬季服装\"]}, {\"tag\": \"panties_around_one_leg\", \"aliases\": [\"内裤挂在一只腿上\", \"内裤褪到一条腿\"]}, {\"tag\": \"multiple_others\", \"aliases\": [\"多个其他角色\", \"其他多人\"]}, {\"tag\": \"open_cardigan\", \"aliases\": [\"敞开开衫\", \"开衫未扣\"]}, {\"tag\": \"lactation\", \"aliases\": [\"泌乳\", \"分泌乳汁\"]}, {\"tag\": \"bush\", \"aliases\": [\"灌木\", \"灌木丛\"]}, {\"tag\": \"cow_print\", \"aliases\": [\"奶牛纹\", \"奶牛花纹\"]}, {\"tag\": \"candle\", \"aliases\": [\"蜡烛\"]}, {\"tag\": \"tube_top\", \"aliases\": [\"抹胸上衣\", \"无肩带上衣\"]}, {\"tag\": \"cow_ears\", \"aliases\": [\"牛耳\", \"奶牛耳朵\"]}, {\"tag\": \"toeless_legwear\", \"aliases\": [\"露趾袜\", \"露趾腿套\"]}, {\"tag\": \"blue_gem\", \"aliases\": [\"蓝宝石\", \"蓝色宝石\"]}, {\"tag\": \"3d\", \"aliases\": [\"3D\"]}, {\"tag\": \"print_shirt\", \"aliases\": [\"印花衬衫\", \"图案衬衫\"]}, {\"tag\": \"on_head\", \"aliases\": [\"在头顶\", \"头上\"]}, {\"tag\": \"fish_tail\", \"aliases\": [\"鱼尾\"]}]"
+}

@@ -1,0 +1,23 @@
+{
+  "target": "toolbox",
+  "reviewed": 200,
+  "planned_changes": 155,
+  "keep_current": 44,
+  "deferred": [
+    "skirt_hold"
+  ],
+  "new_aliases": 201,
+  "removed_aliases": 123,
+  "models_called_by_this_script": 0,
+  "applied": true,
+  "result": {
+    "target": "toolbox",
+    "imported": 155,
+    "aliases": 626,
+    "skipped": 0,
+    "existing": 0
+  },
+  "manual_after": 1857,
+  "unaffected_manual_preserved": 1702,
+  "source_files_unchanged": true
+}

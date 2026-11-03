@@ -1,0 +1,14 @@
+{
+  "initial_calls": 8,
+  "research_calls": 10,
+  "wiki_lookup_attempts": 25,
+  "wiki_definitions_found": 24,
+  "usage": {
+    "input_other": 12584,
+    "input_cached": 4864,
+    "output": 5313
+  },
+  "initial_response_seconds": 22.475,
+  "research_elapsed_seconds": 19.478,
+  "note": "仅为模型响应/联网核对耗时，不含助手审查与保存；一次 gangBang 大小写输入未找到定义，原始记录保留，正确 gangbang 已另行核实。"
+}

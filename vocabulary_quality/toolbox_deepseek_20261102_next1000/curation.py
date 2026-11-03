@@ -1,0 +1,347 @@
+"""Human review of the 1,000 English-tag-only DeepSeek proposals."""
+import argparse
+import hashlib
+import json
+from pathlib import Path
+import shutil
+import sys
+import time
+BATCH=Path(__file__).resolve().parent
+ROOT=BATCH.parents[1]
+sys.path.insert(0,str(ROOT))
+from toolbox_alias_review import merge_aliases
+from toolbox_batch_review import ToolboxBatchReview
+from toolbox_library import ToolboxLibrary
+from toolbox_vocabulary import ToolboxVocabulary
+
+OVERRIDES={
+ 'loose_socks':['泡泡袜','堆堆袜','松垮袜'],
+ 'tied_shirt':['下摆打结的衬衫','衬衫下摆打结'],
+ 'lowleg':['低腰款','低腰设计'],
+ 'alternate_eye_color':['与原设不同的眼睛颜色','非原设瞳色'],
+ 'hand_on_own_arm':['手放在自己手臂上','手搭在自己胳膊上'],
+ 'hand_on_own_thigh':['手放在自己大腿上','手搭在自己大腿上'],
+ 'autumn_leaves':['秋叶','秋天的树叶'],
+ 'hip_vent':['髋部开口','胯侧镂空'],
+ 'unzipped':['拉链没拉','拉链敞开'],
+ 'aqua_necktie':['水蓝色领带','青绿色领带'],
+ 'dark':['黑暗','昏暗'],
+ 'spoken_exclamation_mark':['对话气泡中的感叹号','感叹号气泡'],
+ 'face-to-face':['面对面'],
+ 'anal_object_insertion':['肛门异物插入'],
+ 'uneven_legwear':['左右长短不同的袜子','长短不一的腿袜'],
+ 'sarong':['纱笼','裹裙'],
+ 'bare_pectorals':['裸露胸肌','露胸肌'],
+ 'multiple_rings':['多个戒指','戴多枚戒指'],
+ 'randoseru':['日本小学生书包','日式硬壳双肩书包'],
+ 'everyone':['全员集合','全角色集合'],
+ 'two_tails':['两条尾巴','双尾'],
+ 'fur-trimmed_sleeves':['毛边袖子','毛皮镶边袖子'],
+ 'snowflakes':['雪花','雪花结晶'],
+ 'charm_(object)':['小挂饰','挂件'],
+ 'gameplay_mechanics':['游戏机制元素','画面中的游戏机制'],
+ 'alternate_hair_length_(longer)':['头发比原设更长','长发化'],
+ 'imminent_kiss':['即将接吻','快要亲上'],
+ 'fang_out':['闭嘴露出的单颗尖牙','嘴角露出小獠牙'],
+ 'oversized_clothes':['超大号衣服','衣服尺码过大','宽大衣物'],
+ 'foursome':['四人性行为','四人行'],
+ 'blank_eyes':['空白眼','没有瞳孔的眼睛'],
+ 'two-tone_eyes':['同一只眼睛有两种颜色','双色眼睛'],
+ 'animal_collar':['动物项圈','宠物项圈'],
+ 'nervous':['紧张','紧张不安'],
+ 'frilled_hair_tubes':['荷叶边发管','花边发管'],
+ 'strap_gap':['胸前带子与身体之间的空隙','胸带间隙'],
+ 'string_panties':['细带内裤','细绳内裤'],
+}
+DEFERRED={}
+REMOVALS={}
+def remove(tag,aliases,reason):
+    REMOVALS.setdefault(tag,{}).update({a:reason for a in aliases.split('|')})
+
+remove('alternate_eye_color','异色眼','易表示双眼异色；此词限定与角色原设不同的眼睛颜色')
+remove('carrot','萝卜','普通萝卜与胡萝卜是不同蔬菜，不能删去胡字泛化')
+remove('giant','大人','中文大人通常是成年人或尊称，不等于巨人')
+remove('scabbard','入鞘|入鞘的武器','刀剑鞘是物件，不等于收刀动作或已经入鞘的武器')
+remove('afterimage','乳分身','额外限定乳房，普通残影不限身体部位')
+remove('raccoon_ears','浣熊耳/狸耳','拆分拼接字段；原有独立名称仍保留')
+remove('sarong','沙笼/裹裙','拆分拼接字段；纱笼与裹裙单独保存')
+remove('chestnut_mouth','三角嘴倒','倒装拼接不是自然中文名称；栗子嘴等已有表达保留')
+remove('facing_another','面朝他人（闭眼）','额外限定闭眼；面朝他人不要求闭眼')
+remove('shoe_soles','靴里','靴子内部与外部鞋底不是同一部位')
+for tag,aliases in {
+ 'tied_shirt':'裾结び','cannon':'砲兵','black_cat':'黒猫','drunk':'泥酔',
+ 'vampire':'ヴァンパイア','face-to-face':'対面侧位','sarong':'パレオ',
+ 'air_bubble':'気泡','wind_lift':'风チラ','animalization':'拟獣化',
+ 'randoseru':'ランドセル','everyone':'集合絵|集合写真','idol':'アイドル',
+ 'aura':'気|霊気','merfolk':'人魚化','waitress':'给仕',
+ 'picture_frame':'额縁','drink_can':'缶饮料','alternate_hair_length_(longer)':'長髪化',
+ 'cross-section':'断面図',
+}.items():
+    remove(tag,aliases,'旧中文字段混入日语词形或日式写法；保留/补充对应自然中文，不因模型遗漏而删除')
+
+OVERRIDES.update({
+ 'heart_of_string':['心形线环','线条形成的爱心'],
+ 'tunic':['束腰长上衣','长罩衫'],
+ 'gameplay_mechanics':['游戏机制梗','游戏系统梗','游戏规则梗'],
+ 'hip_focus':['胯部特写','以髋部为重点'],
+ 'blank_eyes':['空白眼','只剩眼白的眼睛'],
+ 'assertive_female':['主动的女性','女方主动'],
+ 'aqua_background':['青色背景','水蓝色背景','青绿色背景'],
+ 'bukkake':['精液浴','射满身'],
+ 'two-tone_shirt':['双色衬衫','两色衬衫'],
+ 'white_camisole':['白色吊带背心','白色吊带衫'],
+ 'holding_cigarette':['拿着香烟','手持香烟','夹着烟'],
+ 'onee-shota':['御姐与正太','姐姐与正太'],
+ 'bonnet':['波奈特帽','系带软帽'],
+ 'over_shoulder':['扛在肩上','肩扛'],
+ '2000s_(style)':['2000年代画风','零零年代画风'],
+ 'braided_bangs':['编发刘海','编成辫子的刘海'],
+ 'vaginal_object_insertion':['阴道异物插入','阴道内塞物'],
+ 'x-ray':['内部透视','体内透视视角'],
+ 'folded':['对折体位','身体对折姿势'],
+ 'kitsune':['狐妖','妖狐','狐仙'],
+ 'flat_cap':['平顶鸭舌帽','扁帽'],
+ 'fur-trimmed_cape':['毛皮镶边披风','毛边斗篷'],
+ 'hibiscus':['扶桑花','朱槿'],
+ 'gold':['黄金','金子'],
+ 'braided_base':['辫子缠绕的发根','辫绕发根'],
+ 'fur-trimmed_dress':['毛皮镶边连衣裙','毛边连衣裙'],
+ 'deep_skin':['深陷皮肤','压陷的皮肤'],
+ 'split':['劈叉','一字马'],
+ 'fur-trimmed_capelet':['毛边短披肩','毛皮镶边小披肩'],
+ 'brick_wall':['砖墙','砖块墙'],
+ 'glowing_eye':['单眼发光','一只眼睛发光'],
+ 'goat_horns':['山羊角'],
+ 'multiple_hair_bows':['多个蝴蝶结发饰','多个发蝴蝶结'],
+ 'falling':['坠落','跌落','下落'],
+ 'jacket_partially_removed':['夹克半脱','夹克脱了一半'],
+ 'gigantic_breasts':['超巨乳','超巨胸'],
+ 'official_alternate_hair_length':['官方设定的另一种发长','官方异版发长'],
+ 'heads_together':['头靠头','头碰头'],
+ 'drop_shadow':['投影效果','投影阴影'],
+ 'burger':['汉堡','汉堡包'],
+ 'hasu_no_sora_school_uniform':['莲之空女学院校服','莲之空校服'],
+ 'muneate':['弓道护胸','和式弓道胸当'],
+ 'showgirl_skirt':['前开襟舞裙','歌舞女郎裙'],
+ 'cow_girl':['牛娘','奶牛娘'],
+ 'old_man':['老头','老爷爷','老年男子'],
+ 'asymmetrical_docking':['不对称胸贴胸','不对称乳合'],
+ 'horse':['马匹'],
+ 'black_bag':['黑色包','黑包'],
+ 'cutoffs':['剪短裤','毛边短裤','剪短牛仔裤'],
+ 'pee':['尿液','小便'],
+ 'symmetrical_docking':['对称胸贴胸','对称乳合'],
+ 'white_veil':['白色面纱','白色头纱'],
+ 'halter_dress':['挂脖连衣裙','挂脖裙','系颈连衣裙'],
+ 'holding_pen':['拿着笔','手持笔'],
+ 'name_connection':['名字关联梗','名字相同或相近'],
+})
+remove('assertive_female','女上位|女性上位|女性优位','主动/主导行为不等于女方在上方的体位，不能按身体上下位置判定')
+remove('latex','PVC','聚氯乙烯与乳胶不是同一种材料')
+remove('cum_on_clothes','着衣','仅穿着衣服并不表示衣物上有精液')
+remove('sanpaku','四白眼','三白眼与四白眼的眼白分布不同，不能等同')
+remove('shimenawa','七五三縄|注连縄|标縄','中文字段沿用日式縄字形；保留注连绳等中文名称')
+remove('digimon_(creature)','디지몬','韩语名称混入中文别名；保留数码兽/数码宝贝等中文专名')
+remove('one-eyed','単眼','日式字形；已有独眼/单眼保留')
+remove('2000s_(style)','萌え絵','萌系画风不限2000年代，此处又为日语写法')
+remove('strap','肩带/背带','拼接字段拆分；肩带与背带分别保留')
+remove('shell','贝壳/甲壳','拼接字段拆分；原有贝壳和甲壳分别保留')
+remove('horse','马奸','把动物名无故改成性行为，马匹本身不包含该动作')
+remove('cow_girl','丑娘','错字，丑不表示牛这种动物')
+remove('female_orgasm','潮吹','女性高潮与潮吹并非同一状态，前者不要求喷液')
+remove('holding_pen','手持钢笔/圆珠笔','拆去拼接字段，改为手持笔；不限制钢笔或圆珠笔')
+remove('name_connection','名字相同/相近','拆去拼接字段；名字相同和名字相近等独立项保留')
+remove('raccoon_tail','貉/浣熊尾巴','拆去拼接字段；狸尾、浣熊尾等独立旧称保留')
+for tag,aliases in {
+ 'onee-shota':'おね正太|姉弟','folded':'まんぐり返し',
+ 'cum_on_clothes':'着衣ぶっかけ','dark_persona':'黒化',
+ 'singing':'歌う','hibiscus':'ハイビスカス','very_dark_skin':'黒人',
+ 'mecha_musume':'戦车拟人化','shell':'甲罗','raised_inner_eyebrows':'困り眉',
+ 'cunnilingus':'クンニ','bath':'泡风吕|风吕','slingshot_swimsuit':'V字水着',
+ 'explosion':'爆発','stomach_bulge':'腹ボコ','necktie_between_breasts':'ネクパイ',
+ 'badge':'バッジ','television':'テレビ','biceps':'上腕二头筋',
+ 'tiger_print':'虎缟','birthday':'诞生日絵|生诞祭',
+ 'extra_arms':'六本腕|四本腕|十本腕','dappled_sunlight':'木漏れ日',
+ 'ruins':'廃墟','raccoon_tail':'狸尻尾','muneate':'胸当て',
+ 'maple_leaf':'もみじ','presenting_armpit':'腋见せ','jumpsuit':'作业着',
+ 'kita_high_school_uniform':'県立北高校制服','mitakihara_school_uniform':'见滝原中学校制服',
+ 'track_suit':'ジャージ','bamboo':'笹','huge_weapon':'大剣',
+ 'symmetrical_docking':'乳合わせ','one-piece_tan':'水着痕|水着迹',
+}.items():remove(tag,aliases,'中文别名中的日语词形/字形或直接搬入的短语；对应中文名称继续保留')
+
+OVERRIDES.update({
+ 'multiple_persona':['同一角色的三种以上形态同框','多形态同框'],
+ 'squeans':['晕眩符号','醉意符号','困倦符号'],
+ 'crop_top_overhang':['宽松下垂的短上衣','短上衣下摆悬垂'],
+ '2others':['两个性别不明的角色','两名其他性别角色'],
+ 'mismatched_pupils':['左右瞳孔不同','瞳孔形状不一致'],
+ 'vertical-striped_shirt':['竖条纹衬衫'],
+ 'no_eyes':['没有眼睛','无眼'],
+ 'alternate_hair_length_(shorter)':['头发比原设更短','短发化'],
+ 'medium_dress':['及膝连衣裙','中长连衣裙'],
+ 'submachine_gun':['冲锋枪'],
+ 'mouth_drool':['嘴边的口水凹痕','嘴角口水缺口'],
+ 'trait_connection':['共同特征梗','相似特征联动'],
+ 'arms_under_breasts':['双臂放在胸部下方','双臂托胸'],
+ 'holding_lollipop':['拿着棒棒糖','手持棒棒糖'],
+ 'median_furrow':['背部中线','背部凹沟'],
+ 'recording':['录像中','录制中'],
+ 'fur-trimmed_headwear':['毛边头饰','毛皮镶边帽子'],
+ 'big_hair':['蓬松发型','大发量发型'],
+ 'surrounded_by_penises':['被阴茎包围'],
+ 'trigger_discipline':['扳机纪律','食指离开扳机'],
+ 'artist_self-insert':['画师自我代入','作者自设形象'],
+ 'dog_boy':['犬耳男孩','犬耳少年'],
+ 'millennium_science_school_logo':['千年科学学园校徽','千年科学学园标志'],
+ 'tacet_mark_(wuthering_waves)':['声痕','鸣潮声痕'],
+ 'convenient_hair':['头发遮住私密部位','头发遮挡要害'],
+ 'scene_reference':['名场面致敬','场景致敬'],
+ 'egg':['蛋类','鸡蛋'],
+ 'pillar':['柱子','立柱'],
+ 'material_growth':['身体上长出异质物','皮肤异物生长'],
+ 'breast_rest':['胸部搭放在物体上','胸部搁放'],
+ 'hand_on_own_stomach':['手放在自己腹部','手放在自己肚子上'],
+ 'the_pose':['俯卧翘脚姿势','趴着翘起双脚'],
+ 'bobby_socks':['翻边短袜','翻口短袜'],
+ 'brown_bag':['棕色包','棕色包包'],
+ 'draph':['多拉夫族','Draph族'],
+ 'see-through_cleavage':['透过衣服看到乳沟','衣服下透出的乳沟'],
+ 'evening':['傍晚','黄昏'],
+ 'mobile_suit':['机动战士','MS机体'],
+ 'unconventional_maid':['非传统女仆装','另类女仆装'],
+ 'dougi':['道服','武道服'],
+ 'planted':['插在地上','插入地面'],
+ 'covered_collarbone':['衣服下的锁骨轮廓','隔着衣服显出锁骨'],
+ '0_0':['竖椭圆眼表情','0_0眼'],
+ 'unworn_panties':['没穿上的内裤','脱下的内裤'],
+ 'button_gap':['胸前纽扣间的缝隙','衬衫纽扣撑开的空隙'],
+ 'turtleneck_shirt':['高领衫','高领上衣'],
+ 'fox_shadow_puppet':['狐狸手影','狐狸手势'],
+ 'greyscale_with_colored_background':['黑白主体配彩色背景','灰度主体彩色背景'],
+ 'beach_umbrella':['沙滩伞','海滩遮阳伞'],
+ 'arm_belt':['手臂皮带','系在手臂上的皮带'],
+ 'reference_inset':['嵌入的参考小图','参考图嵌入'],
+ 'bow-shaped_hair':['蝴蝶结形状发型','蝴蝶结发型'],
+ 'd:':['张嘴不悦表情','D:表情'],
+ 'projectile_cum':['喷射精液','精液喷出'],
+ 'reclining':['斜倚','斜靠','半躺'],
+ 'arm_garter':['袖箍','臂环带'],
+ 'teamwork_(sexual)':['多人协同性行为','协同服务'],
+ 'nekomata':['猫又','双尾猫妖'],
+ 'oripathy_lesion_(arknights)':['矿石病病灶','源石结晶病灶'],
+ 'unworn_jacket':['没穿上的夹克','脱下的夹克'],
+ 'ranguage':['蹩脚外语','L和R混淆的口音'],
+ 'octoling':['章鱼族','斯普拉遁章鱼族','Octoling'],
+})
+remove('bruise','痣|青痣','痣是皮肤色素标记，不等于撞伤出血造成的瘀青')
+remove('pregnant','多胎|経产妇','多胎另加胎儿数量；经产妇只说明曾生育，不表示当前怀孕')
+remove('doll_joints','人形|人形娘','人偶/人偶角色本身不表示画出了人偶关节，丢失关节限定')
+remove('father_and_daughter','父子|亲子','父子通常指父亲和儿子；亲子不限定父亲与女儿，丢失关系双方限定')
+remove('oripathy_lesion_(arknights)','鉴石病结晶','矿石病的误字；对应源石结晶和矿石病病灶保留')
+remove('sunbeam','丁达尔光/云隙光','拆去拼接字段；云隙光等独立表达仍保留')
+remove('cardboard_box','段纸箱','不自然的日语直搬/残缺词；纸板箱、瓦楞纸箱保留')
+remove('train_interior','员电车','损坏词形；列车内部和车厢内等自然说法保留')
+for tag,aliases in {
+ 'chalkboard':'黒板','mind_control':'洗脳|洗脳装置',
+ 'alternate_hair_length_(shorter)':'短髪化','magic_circle':'魔法円',
+ 'naked_apron':'はだかエプロン','submachine_gun':'短机関铳','monster_boy':'亜人',
+ 'braided_hair_rings':'ポンデリング发型','foreskin':'仮性包茎','chest_sarashi':'さらし',
+ 'flower_field':'花畑','pregnant':'腹ボテ','bra_lift':'上ズレ',
+ 'motorcycle':'バイク','reverse_cowgirl_position':'背面骑乗位',
+ 'convenient_hair':'髪ブラ','scroll':'巻物','yin_yang':'太极図',
+ 'breast_rest':'乳乗せ','torogao':'トロ颜','crack':'亀裂',
+ 'evening':'夕暮|夕方','bestiality':'獣奸','dougi':'稽古着|弓道着',
+ 'demon_boy':'小悪魔','obijime':'帯缔め（腰带装饰绳）|帯缔|帯缔め',
+ 'giantess':'巨大ヒロイン','sticker':'シール|ステッカー',
+ 'sniper_rifle':'狙撃铳','fox_shadow_puppet':'キツネポーズ','futon':'布団',
+ 'paper_lantern':'灯篭','iron_cross':'鉄十字','punching':'打撃',
+ 'footjob':'足コキ','kariginu':'浄衣','taking_picture':'写真撮影',
+ 'knight':'姫骑士','tank':'戦车|架空戦车|戦车拟人化',
+ 'netorare':'寝取られ|寝取り','father_and_daughter':'父娘',
+ 'ooarai_school_uniform':'県立大洗女子学园','kogal':'コギャル',
+ 'squatting_cowgirl_position':'M字骑乗位','noodles':'麺','octoling':'オクトリング',
+}.items():remove(tag,aliases,'旧中文字段中的日语词形或日式字形；自然中文与常用专名另行保留')
+
+OVERRIDES.update({
+ 'breast_rest':['胸部搁放','胸部搭放在他人或物体上'],
+ 'the_pose':['俯卧翘脚姿势','趴着翘脚'],
+ 'trait_connection':['相似性格梗','相似经历联动'],
+ 'company_connection':['同公司角色联动','同制作公司梗'],
+ 'spoken_blush':['对话气泡里的腮红符号','害羞符号气泡'],
+ 'erune':['Erune族'],
+ 'low-braided_long_hair':['低位编发长发','低辫长发'],
+ 'two-tone_gloves':['双色手套','两色手套'],
+ 'boy_on_top':['男方在上','男上位'],
+ 'panty_peek':['内裤边缘微露','内裤露边'],
+ 'hachimaki':['钵卷头带','日式额头头带'],
+ 'single_elbow_glove':['单只过肘手套','单侧过肘长手套'],
+ 'striped_skirt':['条纹裙'],
+ 'half-closed_eye':['一只眼睛半闭','单眼半眯'],
+ 'print_skirt':['印花裙','图案裙'],
+ 'center-flap_bangs':['中间一片垂下的刘海','中央垂片刘海'],
+ 'deformed':['变形风格','夸张变形画风'],
+ 'competition_school_swimsuit':['竞技款学校泳装','竞泳款校用泳衣'],
+ 'costume_switch':['服装互换','互换衣服'],
+ 'bandaid_on_cheek':['脸颊上的创可贴','脸颊贴创可贴'],
+ 'cowlick':['翘发','自然翘起的头发'],
+ 'single_hair_intake':['单侧发翘','单侧拱起的发根'],
+ 'over-kneehighs':['过膝袜','刚过膝的长袜'],
+ 'downblouse':['领口走光','从领口看见胸部'],
+ 'blue_overalls':['蓝色背带工装裤','蓝色工装裤'],
+ 'rectangular_eyewear':['矩形镜框眼镜','长方框眼镜'],
+ 'cum_on_tongue':['舌头上的精液'],
+ 'multicolored_bodysuit':['多色连体紧身衣','拼色连体紧身衣'],
+ 'artistic_error':['作画错误','画师失误'],
+ 'hot':['炎热','天气热'],
+ 'muted_colors':['低饱和色彩','低饱和色调'],
+ 'sideways_mouth':['侧脸嘴画在脸颊上','侧脸画嘴'],
+ 'parted_hair':['分缝发型','有发缝的头发'],
+ 'multi-tied_hair':['分段束发','香肠辫','串珠辫'],
+ 'hands_on_own_knees':['双手放在自己膝盖上','双手扶膝'],
+ '3:':['皱眉猫嘴','皱眉猫猫嘴'],
+ 'girl_sandwich':['被两个女孩夹在中间','女孩夹心'],
+ 'holding_mask':['手持面具','拿着面具'],
+ 'east-west_crossover':['东西方作品联动','东西方跨作品联动'],
+ 'sleeveless_kimono':['无袖和服'],
+})
+remove('father_and_daughter','父娘','日语用娘表示女儿，中文娘通常表示母亲，不是父女的自然等价名')
+remove('thigh_holster','大腿全息套','把 holster 错认作全息，正确物件是枪套')
+remove('costume_switch','毛皮交换','衣服互换不是交换动物毛皮')
+for tag,aliases in {
+ 'erune':'エルーン','explosive':'爆発物','panty_peek':'隙パン','hachimaki':'钵巻',
+ 'dango':'だんご|団子','leather_jacket':'革ジャン','teardrop':'涙|涙滴型',
+ 'deformed':'デフォルメ','competition_school_swimsuit':'竞スク',
+ 'firing':'発砲|射撃','barcode':'バーコード','downblouse':'胸チラ',
+ 'thank_you':'ありがとう','viewfinder':'撮影','landscape':'景観',
+ 'onigiri':'おにぎり','water_gun':'水鉄砲','armpit_hair':'脇毛',
+}.items():remove(tag,aliases,'中文字段中的日语词形/字形；相应中文别名保留')
+
+# Do not reject accurate older Chinese merely because it is literary or uncommon.
+REMOVALS.get('waitress',{}).pop('给仕',None)
+REMOVALS.get('evening',{}).pop('夕暮',None)
+REMOVALS.get('kariginu',{}).pop('浄衣',None)
+REMOVALS={tag:values for tag,values in REMOVALS.items() if values}
+
+OVERRIDES.update({
+ 'facing_another':['闭眼面对他人','闭眼面向另一个人'],
+})
+remove('no_shirt','无上衣','原站仍要求穿胸罩/比基尼上装及下装，不适用于赤裸上身；无上衣容易反向触发裸上身')
+
+OVERRIDES.update({
+ 'naked_shirt':['裸穿衬衫','只穿一件衬衫'],
+ 'navel_cutout':['肚脐部位镂空','露脐开口'],
+ 'ear_bow':['耳朵上的蝴蝶结','兽耳蝴蝶结'],
+ 'sexually_suggestive':['性暗示','情色暗示','色气'],
+ 'east_asian_architecture':['东亚建筑'],
+ 'holding_can':['拿着罐子','手持罐子'],
+ 'frilled_choker':['荷叶边颈圈','褶边项圈'],
+ 'no_shirt':['不穿衬衫','没穿衬衫'],
+ 'pantyhose_pull':['连裤袜拉下','裤袜下拉至大腿'],
+ 'ranguage':['蹩脚外语文字','外语拼写或语法错误'],
+ 'jaggy_lines':['锯齿状线条','有锯齿的线稿'],
+})
+REMOVALS.get('facing_another',{}).pop('面朝他人（闭眼）',None)
+REMOVALS.get('cannon',{}).pop('砲兵',None)
+remove('cannon','砲兵','指使用火炮的兵种，不是火炮物件本身')
+remove('artistic_error','作画崩坏','原站区分实际画错与单纯画得不好；崩坏画风不一定是作画错误')
+REMOVALS={tag:values for tag,values in REMOVALS.items() if values}
