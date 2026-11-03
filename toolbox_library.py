@@ -84,22 +84,34 @@ class ToolboxLibrary:
 
     def save(self,directory,payload):
         if not isinstance(payload,dict):raise ValueError("请求格式无效")
-        tag=payload.get('tag','')
-        if not isinstance(tag,str) or len(tag)>160 or not TAG.fullmatch(tag):
-            raise ValueError("请填写有效的英文 canonical tag")
-        action=payload.get('action','save')
-        if action not in {'save','restore'}:raise ValueError("操作无效")
+        result=self.save_many(directory,[payload],base_revision=payload.get('base_revision'))
+        return {**result,'tag':payload['tag'],'exists':result['entries'][0] is not None,
+                'entry':result['entries'][0],
+                'message':'已恢复原始值' if payload.get('action')=='restore' else '已保存，下次词汇检索生效'}
+
+    def save_many(self,directory,changes,*,base_revision):
+        """Validate a local maintenance batch before one revision-checked write."""
+        if not isinstance(changes,list) or not 1<=len(changes)<=500:
+            raise ValueError("一次维护需要 1–500 个词条")
+        normalized=[]
+        seen=set()
+        for payload in changes:
+            if not isinstance(payload,dict):raise ValueError("请求格式无效")
+            tag,action=self._validate_change(payload)
+            if tag in seen:raise ValueError("同一批不能重复维护同一个 tag")
+            seen.add(tag)
+            normalized.append((tag,action,validate_entry(payload.get('entry')) if action=='save' else None))
         with self.service._lock:
             path,data,revision=self._snapshot(directory)
-            if payload.get('base_revision')!=revision:
+            if base_revision!=revision:
                 raise ValueError("词库已变化，请刷新后重试；未保存的内容仍保留")
             edits,raw=read_overlay(path)
-            if action=='restore':edits.pop(tag,None)
-            else:
-                edit=validate_entry(payload.get('entry'))
-                if tag not in data['base'] and (not edit['definition'] or not edit['aliases']):
-                    raise ValueError("新词条需要中文别名和释义")
-                edits[tag]=edit
+            for tag,action,edit in normalized:
+                if action=='restore':edits.pop(tag,None)
+                else:
+                    if tag not in data['base'] and (not edit['definition'] or not edit['aliases']):
+                        raise ValueError("新词条需要中文别名和释义")
+                    edits[tag]=edit
             if len(edits)>10000:raise ValueError("本地维护词条已达上限")
             encoded=(json.dumps({'version':1,'entries':edits},ensure_ascii=False,indent=2)+'\n').encode()
             if len(encoded)>4_000_000:raise ValueError("本地维护记录过大")
@@ -112,11 +124,26 @@ class ToolboxLibrary:
                 os.replace(temporary,path/OVERLAY_FILE)
             finally:
                 temporary.unlink(missing_ok=True)
-            # Atomic replacement changes the shared signature. The next request
-            # rebuilds its local index, with no plugin reload or model request.
+            # The shared service applies only the changed overlay postings.
             _,new_data,new_revision=self._snapshot(directory)
-            return {'revision':new_revision,'tag':tag,'exists':tag in {e['tag'] for e in new_data['catalog']},
-                    'message':'已恢复原始值' if action=='restore' else '已保存，下次词汇检索生效'}
+            catalog={e['tag']:e for e in new_data['catalog']}
+            rows=[]
+            for tag,_,_ in normalized:
+                entry=catalog.get(tag)
+                row=self._row(new_data,entry) if entry is not None else None
+                if row is not None:
+                    row['original']=self._row(new_data,new_data['base'][tag],original=True) if tag in new_data['base'] else None
+                rows.append(row)
+            return {'revision':new_revision,'entries':rows,'history_file':str(history_file)}
+
+    @staticmethod
+    def _validate_change(payload):
+        tag=payload.get('tag','')
+        if not isinstance(tag,str) or len(tag)>160 or not TAG.fullmatch(tag):
+            raise ValueError("请填写有效的英文 canonical tag")
+        action=payload.get('action','save')
+        if action not in {'save','restore'}:raise ValueError("操作无效")
+        return tag,action
 
     def probe(self,directory,text):
         if not isinstance(text,str) or not 1<=len(text.strip())<=160:

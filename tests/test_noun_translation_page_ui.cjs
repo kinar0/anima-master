@@ -98,9 +98,35 @@ setImmediate(async () => {
   assert.match(document.getElementById("batch-rows").children[0].children[3].textContent, /大胸：已在词库/);
   document.getElementById("batch-enabled").checked = false;
   document.getElementById("batch-enabled").handlers.change();
-  setImmediate(() => {
+  setImmediate(async () => {
     assert.equal(document.getElementById("batch-enabled").checked, false);
     assert.equal(document.getElementById("batch-enabled").disabled, false);
     assert.match(document.getElementById("batch-status").textContent, /已停用/);
+    const api = context.window.AstrBotPluginPage;
+    const pending = [];
+    const data = (translated) => ({total:100,translated,verified:translated,importable:1,
+      manual_review:0,existing:0,rows:[],enabled:true,review_revision:'review-version',job:{state:'idle',message:''}});
+    api.apiGet = (endpoint,query) => new Promise(resolve => pending.push({endpoint,query,resolve}));
+    const oldLoad = vm.runInContext('load()',context);
+    document.getElementById('batch-target').value = 'toolbox';
+    document.getElementById('batch-target').handlers.change();
+    assert.equal(pending[0].query.target,'noun');
+    assert.equal(pending[1].query.target,'toolbox');
+    pending[1].resolve(data(2));
+    await vm.runInContext('loading',context);
+    pending[0].resolve(data(99));
+    await oldLoad;
+    assert.equal(document.getElementById('batch-translated').textContent,'2 / 100');
+    assert.equal(document.getElementById('batch-import').textContent,'写入已审核 Toolbox 词条');
+    assert.equal(document.getElementById('batch-translate').textContent,'初译下一批，转本地审核');
+    assert.equal(document.getElementById('batch-verify').textContent,'按需追加模型复核');
+    let submitted;
+    api.apiPost = async (endpoint,body) => {submitted={endpoint,body}; return {imported:1,aliases:2,skipped:0};};
+    api.apiGet = async () => data(2);
+    await vm.runInContext('importTerms()',context);
+    assert.equal(submitted.body.target,'toolbox');
+    assert.equal(submitted.body.base_revision,'review-version');
+    assert.match(document.getElementById('batch-status').textContent,/已写入 Toolbox 1 个词条/);
+    console.log('noun and Toolbox UI target routing and stale response checks passed');
   });
 });

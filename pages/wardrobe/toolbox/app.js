@@ -68,11 +68,12 @@ async function save(action) {
   }
   const payload = {tag:$('tag').value.trim(),base_revision:revision,action,entry};
   freeze(true); ++loading; ++detailRequest; status('正在保存本地维护记录…');
-  try { const result = await bridge.apiPost('toolbox/save',payload); dirty = false; revision = result.revision; await load(); if (result.exists) await select(result.tag); else { selected = ''; $('editor').hidden = true; $('welcome').hidden = false; } status(result.message); }
+  try { const result = await bridge.apiPost('toolbox/save',payload); dirty = false; revision = result.revision; if (result.entry) { current = result.entry; selected = result.tag; fill(); } else if (!result.exists) { selected = ''; $('editor').hidden = true; $('welcome').hidden = false; } await load(); if (result.exists && !result.entry) await select(result.tag); status(result.message); }
   catch (error) { status(`保存失败：${error.message || error}。编辑内容仍保留。`,true); }
   finally { freeze(false); $('tag').readOnly = Boolean(current?.tag); }
 }
 $('editor').addEventListener('submit',event => { event.preventDefault(); save('save').catch(error => status(error.message,true)); });
+document.addEventListener('keydown',event => { if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 's' && !$('editor').hidden) { event.preventDefault(); if (dirty && !busy) save('save').catch(error => status(error.message,true)); } });
 $('restore').addEventListener('click',() => save('restore').catch(error => status(error.message,true)));
 $('copy').addEventListener('click',async () => { try { await navigator.clipboard.writeText($('tag').value); status('已复制英文 tag。'); } catch { $('tag').focus(); $('tag').select(); status('浏览器未允许自动复制；已选中 tag，可手动复制。'); } });
 $('probe').addEventListener('click',async () => { if (busy) return; const text = $('query').value.trim(); if (!text) { status('先在搜索框填写试查内容。',true); return; } $('probe').disabled = true; try { const data = await bridge.apiPost('toolbox/probe',{text}); const d = data.diagnostics; $('probe-result').hidden = false; $('probe-result').replaceChildren(make('p',data.note)); for (const c of d.candidates || []) { const b = make('button',`${c.tag} · ${c.score.toFixed(2)}`); b.type = 'button'; b.addEventListener('click',() => { if (canNavigate()) select(c.tag); }); $('probe-result').append(b); } $('probe-result').append(make('p',`${d.candidates?.length || 0} 个候选 · 匹配分数不是生成概率${d.state === 'ready' ? '' : ' · 数据状态：'+d.state}`)); } catch (error) { status(`试查失败：${error.message || error}`,true); } finally { $('probe').disabled = false; } });

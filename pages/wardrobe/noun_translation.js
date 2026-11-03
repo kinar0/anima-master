@@ -7,6 +7,8 @@ const filter = byId("batch-filter");
 let snapshot = null;
 let timer = null;
 let loading = null;
+let targetVersion = 0;
+const target = () => byId('batch-target')?.value === 'toolbox' ? 'toolbox' : 'noun';
 const details = byId("batch-details");
 const pagination = new window.WardrobePagination([byId("batch-pagination")], render);
 
@@ -23,7 +25,7 @@ function cell(tr, value) {
 
 function rowStatus(row) {
   const details = row.alias_statuses.map((item) => `${item.alias}：${item.reason}`);
-  if (!details.length) details.push(row.approved_aliases === null ? "待模型复核" : "初译未提供中文别名，未导入");
+  if (!details.length) details.push(target() === 'toolbox' ? '初译为空，待本地核对' : row.approved_aliases === null ? "待模型复核" : "初译未提供中文别名，未导入");
   return `${row.needs_manual_review ? "需人工复核；" : ""}${details.join("；")}`;
 }
 
@@ -53,7 +55,10 @@ function render() {
   byId("batch-translate").disabled = running || snapshot.translated >= snapshot.total;
   byId("batch-verify").disabled = running || snapshot.verified >= snapshot.translated;
   byId("batch-import").disabled = running || snapshot.importable === 0;
-  const message = snapshot.job.message || (snapshot.translated ? "翻译断点已加载；可继续下一批或导入复核通过的别名。" : "尚无翻译断点。");
+  byId('batch-translate').textContent = target() === 'toolbox' ? '初译下一批，转本地审核' : '翻译下一批并复核';
+  byId('batch-verify').textContent = target() === 'toolbox' ? '按需追加模型复核' : '复核未完成条目';
+  byId('batch-import').textContent = target() === 'toolbox' ? '写入已审核 Toolbox 词条' : '导入可用别名';
+  const message = snapshot.job.message || (target() === 'toolbox' ? '结果进入候选审核；选择 Toolbox 审查后，再写回 Toolbox。' : snapshot.translated ? "翻译断点已加载；可继续下一批或导入复核通过的别名。" : "尚无翻译断点。");
   setStatus(snapshot.enabled === false ? `名词映射已停用，不参与生图。${message}` : message, snapshot.job.state === "error");
 
   const visible = filteredRows();
@@ -63,7 +68,7 @@ function render() {
     const tr = document.createElement("tr");
     cell(tr, row.tag);
     cell(tr, row.aliases.join("、") || "—");
-    cell(tr, row.approved_aliases === null ? "待模型复核" : row.approved_aliases.join("、") || "无通过别名");
+    cell(tr, row.approved_aliases === null ? (target() === 'toolbox' ? '本地审核；模型复核可选' : "待模型复核") : row.approved_aliases.join("、") || "无通过别名");
     cell(tr, rowStatus(row));
     rowsNode.append(tr);
   }
@@ -82,16 +87,21 @@ function render() {
 async function load() {
   if (!bridge) { setStatus("请在 AstrBot WebUI 中打开此页面。", true); return; }
   if (loading) return loading;
-  loading = (async () => {
+  const version = targetVersion;
+  const call = (async () => {
   try {
-    snapshot = await bridge.apiGet("noun-translation");
+    const data = await bridge.apiGet("noun-translation", {target:target()});
+    if (version !== targetVersion) return;
+    snapshot = data;
     render();
   } catch (error) {
+    if (version !== targetVersion) return;
     setStatus(`读取失败：${error.message || error}`, true);
     clearTimeout(timer);
   }
   })();
-  try { await loading; } finally { loading = null; }
+  loading = call;
+  try { await call; } finally { if (loading === call) loading = null; }
 }
 
 async function loadStatus() {
@@ -116,24 +126,35 @@ async function loadStatus() {
 }
 
 async function run(action) {
+  const version = targetVersion;
+  if (!snapshot) { await load(); if (!snapshot) return; }
+  if (version !== targetVersion) return;
   const providerId = provider.value.trim();
   if (!providerId) { setStatus("请填写 AstrBot 中配置的 DeepSeek provider ID。", true); provider.focus(); return; }
   try {
-    const result = await bridge.apiPost("noun-translation/run", { action, provider_id: providerId });
+    const result = await bridge.apiPost("noun-translation/run", { action, provider_id: providerId, target:target() });
+    if (version !== targetVersion) return;
     snapshot.job = result.job;
     render();
   } catch (error) {
+    if (version !== targetVersion) return;
     setStatus(`启动失败：${error.message || error}`, true);
   }
 }
 
 async function importTerms() {
+  const version = targetVersion;
   if (!byId("dirty-bar").hidden) { setStatus("请先保存上方词库的未保存修改，再导入。", true); return; }
   try {
-    const result = await bridge.apiPost("noun-translation/import", { mode: "apply" });
+    const selectedTarget = target();
+    const result = await bridge.apiPost("noun-translation/import", { mode: "apply", target:selectedTarget, base_revision:snapshot?.review_revision });
+    if (version !== targetVersion) return;
     await load();
+    if (version !== targetVersion) return;
+    if (selectedTarget === 'toolbox') { setStatus(`已写入 Toolbox ${result.imported} 个词条、${result.aliases} 个别名；旧别名默认保留，共有中文按审核结果保留。现有名词翻译未改。`); return; }
     setStatus(`已导入 ${result.imported} 个别名；已有 ${result.existing} 个相同映射；${result.skipped} 个因冲突或格式问题未导入。需处理的条目请筛选“需人工复核”。刷新页面可在“名词翻译”中编辑。`);
   } catch (error) {
+    if (version !== targetVersion) return;
     setStatus(`导入失败：${error.message || error}`, true);
   }
 }
@@ -161,5 +182,6 @@ byId("batch-verify").addEventListener("click", () => run("verify"));
 byId("batch-import").addEventListener("click", importTerms);
 byId("batch-enabled").addEventListener("change", setEnabled);
 filter.addEventListener("change", () => { pagination.reset(); render(); });
+byId('batch-target')?.addEventListener('change', () => { ++targetVersion; loading = null; snapshot = null; clearTimeout(timer); pagination.reset(); load(); });
 if (bridge) bridge.ready().then(loadStatus).catch((error) => setStatus(`页面初始化失败：${error.message || error}`, true));
 else load();

@@ -53,6 +53,17 @@ this directory unless the task context explicitly says otherwise:
 Treat the task-provided working directory and permission boundaries as
 authoritative if they differ from this file.
 
+# Toolbox glossary maintenance
+
+For Toolbox translation/alias maintenance, read and follow
+[Toolbox 批量校对工作流程](docs/Toolbox批量校对工作流程.md).
+Bulk work uses DeepSeek English-tag-only initial translation and focused local
+review; model verification is optional, not an automatic second full pass.
+Preserve old aliases unless each deletion has a specific review reason. Shared
+Chinese aliases are semantic review items, not automatic deletion grounds.
+Keep Toolbox storage separate from noun mappings and respect the user's latest
+stop/resume instruction; workflow optimization alone does not resume batches.
+
 # LLM prompt maintenance: do not casually simplify
 
 **严正警告，适用于后来的维护者、AI 代理和用户本人：不要随便精简或简化给 LLM 的提示词。**

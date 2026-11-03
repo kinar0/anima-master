@@ -23,6 +23,7 @@ _POSITIVE_ACTION = re.compile(r"穿着|穿|戴着|戴|拿着|拿|持有|保留|�
 _QUOTES = re.compile(r'“[^”]*”|「[^」]*」|『[^』]*』|"[^"\n]*"')
 _SPEECH = re.compile(r"(?:说|说道|说出|念|读|喊|台词|对白|文字|字样|写着|写上|写有|标语|题词)\s*[:：]?\s*$")
 _LITERAL_SUFFIX = re.compile(r"(?:这|那)?(?:两|三|几|二|一个|两个)?(?:个)?(?:字|词|这个词|这个字)")
+_MENTION_SUFFIX = re.compile(r"(?:(?:这|那)[一二两三四五六七八九十百几0-9]*个?|[一二两三四五六七八九十百几0-9]+个?)(?:字|词语|词|短语|名称)")
 _LITERAL_PREFIX = re.compile(r"(?:说|念|读|写|提到|提及|喊|台词是|名字是)\s*$")
 _MENTAL_PREFIX = re.compile(r"(?:心里|心中|内心)(?:的)?\s*$")
 _METAPHOR = re.compile(r"(?:只是|仅是|只是一种|只是个|仅仅是)(?:比喻|隐喻|修辞|形容|象征说法)")
@@ -34,7 +35,8 @@ class TermMatchContext:
         self.blocked: list[tuple[int,int]] = []
         self.negative: list[tuple[int,int]] = []
         for quoted in _QUOTES.finditer(text):
-            if _SPEECH.search(text[max(0,quoted.start()-24):quoted.start()]):
+            if (_SPEECH.search(text[max(0,quoted.start()-24):quoted.start()])
+                    or _MENTION_SUFFIX.match(text[quoted.end():].lstrip())):
                 self.blocked.append(quoted.span())
         for clause in _CLAUSE.finditer(text):
             # Explicit "just a metaphor" is evidence; generic "like" is not.
@@ -67,6 +69,6 @@ class TermMatchContext:
         suffix=self.text[end:end+8]
         if _MENTAL_PREFIX.search(prefix):
             return True
-        if re.match(r"(?:这个字|这个词|这两个字|这几个字|两个字|三个字|二字)", suffix):
+        if _MENTION_SUFFIX.match(suffix):
             return True
         return bool(_LITERAL_PREFIX.search(prefix) and _LITERAL_SUFFIX.match(suffix))

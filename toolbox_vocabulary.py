@@ -203,11 +203,27 @@ class ToolboxVocabulary:
             if self._failure:
                 raise ValueError(self._failure)
             return self._data
+        # Local maintenance changes one overlay, not the four source files.
+        # Preserve the parsed source and update only affected search postings.
+        if self._data and self._signature and signature[:-1] == self._signature[:-1]:
+            try:
+                overrides, _ = read_overlay(directory)
+            except Exception as exc:
+                self._signature, self._failure = signature, type(exc).__name__
+                raise
+            try:
+                self._update_overlay(overrides)
+            except Exception:
+                self._data = {}  # Never expose a partly updated index.
+                self._signature = None
+                raise
+            self._signature, self._failure = signature, ""
+            return self._data
         self._signature, self._data, self._failure = signature, {}, ""
         started = time.perf_counter()
         try:
             raw = _general_rows(directory/_FILES[0])
-            entries, by_tag, index = [], {}, defaultdict(lambda: array("I"))
+            entries, by_tag = [], {}
             for row in raw:
                 if not isinstance(row, dict) or not isinstance(row.get("tag"), str) or not _TAG.fullmatch(row["tag"]):
                     continue
@@ -267,35 +283,115 @@ class ToolboxVocabulary:
                 effective.append(entry)
             entries = [e for e in effective if e['tag'] not in disabled]
             by_tag = {e['tag']:e for e in entries}
-            literal_index: dict[str, Any] = {}
-            for number, entry in enumerate(entries):
-                grams = set()
-                for name in (entry['tag'], *(s for k in _FIELDS for s in entry[k])):
-                    grams.update(_grams(normalize(name)))
-                    # Search queries are whole clauses, often containing several
-                    # names/concepts. Preserve exact local aliases independently
-                    # of the clause's fuzzy overlap score. Build once per snapshot.
-                    for literal in {name.lower(), name.lower().replace('_', ' ')}:
-                        if not 2 <= len(literal) <= 48:
-                            continue
-                        node = literal_index
-                        for char in literal:
-                            node = node.setdefault(char, {})
-                        node.setdefault('', set()).add(entry['tag'])
-                for gram in grams:
-                    index[gram].append(number)
-            self._data = {"entries":entries, "by_tag":by_tag, "index":dict(index), "gloss":gloss,
-                          "literal_index":literal_index,
+            self._data = {"entries":entries, "by_tag":by_tag, "index":{}, "gloss":gloss,
+                          "literal_index":{},
+                          # Stable slots let disable/restore avoid renumbering
+                          # every posting in the general vocabulary.
+                          "slots":list(effective),
+                          "slot_by_tag":{e['tag']:i for i,e in enumerate(effective)},
                           "categories":dict(categories), "deprecated":deprecated,
                           "catalog":effective, "base":base, "base_gloss":base_gloss,
                           "base_categories":base_categories, "overrides":overrides,
                           "disabled":disabled,
                           "load_ms":round((time.perf_counter()-started)*1000, 2)}
+            for number, entry in enumerate(effective):
+                if entry['tag'] not in disabled:
+                    self._index_entry(number, entry, add=True)
+            self._data['load_ms'] = round((time.perf_counter()-started)*1000, 2)
             return self._data
         except Exception as exc:
             # Cache failure by signature too; do not repeatedly parse a broken 29MB file.
             self._failure = type(exc).__name__
             raise
+
+    def _index_entry(self, number, entry, *, add):
+        """Add/remove one entry while the caller holds the shared snapshot lock."""
+        grams, literals = set(), set()
+        for name in (entry['tag'], *(s for k in _FIELDS for s in entry[k])):
+            grams.update(_grams(normalize(name)))
+            literals.update(s for s in (name.lower(), name.lower().replace('_', ' '))
+                            if 2 <= len(s) <= 48)
+        index = self._data['index']
+        for gram in grams:
+            if add:
+                index.setdefault(gram, array('I')).append(number)
+            else:
+                posting = index[gram]
+                posting.remove(number)
+                if not posting:
+                    del index[gram]
+        for literal in literals:
+            node = self._data['literal_index']
+            parents = []
+            for char in literal:
+                parents.append((node, char))
+                node = node.setdefault(char, {}) if add else node[char]
+            if add:
+                node.setdefault('', set()).add(entry['tag'])
+            else:
+                node[''].remove(entry['tag'])
+                if not node['']:
+                    del node['']
+                for parent, char in reversed(parents):
+                    if parent[char]:
+                        break
+                    del parent[char]
+
+    def _update_overlay(self, overrides):
+        data = self._data
+        previous = data['overrides']
+        changed = {t for t in previous.keys() | overrides.keys()
+                   if previous.get(t) != overrides.get(t)}
+        catalog = {e['tag']:e for e in data['catalog']}
+        for tag in dict.fromkeys((*previous, *overrides)):
+            if tag not in changed:
+                continue
+            old = catalog.get(tag)
+            edit = overrides.get(tag)
+            entry = None
+            if tag in data['base'] or edit is not None:
+                entry = dict(data['base'].get(tag, {'tag':tag, 'count':0, **{k:() for k in _FIELDS}}))
+                if edit is not None:
+                    base_aliases = {s for k in ('zhFull','zhShort','zhNick','zh') for s in entry[k]}
+                    if set(edit['aliases']) != base_aliases:
+                        entry.update(zh=tuple(edit['aliases']), zhFull=(), zhShort=(), zhNick=())
+            was_active = old is not None and tag not in data['disabled']
+            active = entry is not None and not (edit and edit['disabled'])
+            number = data['slot_by_tag'].get(tag)
+            if was_active and (not active or old != entry):
+                self._index_entry(number, old, add=False)
+            if entry is None:
+                catalog.pop(tag, None)
+                if number is not None:
+                    data['slots'][number] = None
+                    del data['slot_by_tag'][tag]
+            else:
+                catalog[tag] = entry
+                if number is None:
+                    number = len(data['slots'])
+                    data['slot_by_tag'][tag] = number
+                    data['slots'].append(entry)
+                else:
+                    data['slots'][number] = entry
+                if active and (not was_active or old != entry):
+                    self._index_entry(number, entry, add=True)
+            if edit is not None:
+                data['gloss'][tag] = {'g':edit['definition'], 'trap':edit['trap'],
+                                      'vs':tuple(tuple(x) for x in edit['contrasts'])}
+                data['categories'][tag] = list(edit['categories'])
+            else:
+                for key, base_key in (('gloss','base_gloss'), ('categories','base_categories')):
+                    data[key].pop(tag, None)
+                    if tag in data[base_key]:
+                        data[key][tag] = data[base_key][tag]
+            data['disabled'].discard(tag)
+            if edit and edit['disabled']:
+                data['disabled'].add(tag)
+        # Retain source ordering (including custom overlay insertion order).
+        data['catalog'] = [catalog[t] for t in dict.fromkeys((*data['base'], *overrides))]
+        data['entries'] = [e for e in data['catalog'] if e['tag'] not in data['disabled']]
+        data['by_tag'] = {e['tag']:e for e in data['entries']}
+        data['overrides'] = overrides
 
     @staticmethod
     def _search(data: dict[str, Any], query: str, limit: int = 2) -> tuple[list[dict[str, Any]], bool]:
@@ -310,10 +406,10 @@ class ToolboxVocabulary:
         indices = [i for i,n in counts.items() if n >= threshold]
         clipped = len(indices)>1000
         # Request-time bound is an intentional adaptation of upstream searchOne.
-        indices.sort(key=lambda i:(-counts[i], -data["entries"][i]["count"], i))
+        indices.sort(key=lambda i:(-counts[i], -data["slots"][i]["count"], i))
         scored = []
         for i in indices[:1000]:
-            entry = data["entries"][i]
+            entry = data["slots"][i]
             score, field = match_entry(query, entry)
             if score >= .5:
                 scored.append({"tag":entry["tag"], "score":math.floor(score*100+.5)/100,
@@ -427,7 +523,12 @@ class ToolboxVocabulary:
             protected = [m.span() for phrase in protected_phrases if phrase
                          for m in re.finditer(re.escape(phrase), text, re.I)]
             for phrase, a, b, tags in self._literal_matches(data, text):
-                if context.suppressed(a,b) or any(x <= a and b <= y for x,y in protected):
+                if context.suppressed(a,b):
+                    # A suppressed complete alias must also hide its internal
+                    # shorter aliases from the clause-level fuzzy fallback.
+                    context.blocked.append((a,b))
+                    continue
+                if any(x <= a and b <= y for x,y in protected):
                     continue
                 queries.append((phrase, a, b, None))
                 literal_candidates[(phrase,a,b)] = tags

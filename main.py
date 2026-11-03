@@ -18,6 +18,7 @@ from astrbot.core.utils.astrbot_path import get_astrbot_plugin_data_path
 
 try:
     from .toolbox_library import ToolboxLibrary
+    from .toolbox_batch_review import ToolboxBatchReview
     from .vocabulary_review import VocabularyReview
     from .agent_tools.comfyui_sizes import MAX_NON_WHITELIST_EXPLICIT_PIXELS
     from .autofilter_settings import AutofilterSettings
@@ -48,6 +49,7 @@ try:
     from .prompt_block_rules import blocked_prompt_message
 except ImportError:  # pragma: no cover - fallback for direct script-style imports.
     from toolbox_library import ToolboxLibrary
+    from toolbox_batch_review import ToolboxBatchReview
     from vocabulary_review import VocabularyReview
     from agent_tools.comfyui_sizes import MAX_NON_WHITELIST_EXPLICIT_PIXELS
     from autofilter_settings import AutofilterSettings
@@ -174,6 +176,7 @@ class ComfyUIAgentPlugin(Star):
         self._runtime.autofilter_settings = self._autofilter_settings
         self._prompt_pipeline = self._services.prompt_pipeline
         self._toolbox_library = ToolboxLibrary(self._prompt_pipeline._toolbox_vocabulary)
+        self._toolbox_batch = ToolboxBatchReview(self._toolbox_library, Path(__file__).parent / 'data/toolbox/review')
         self._prompt_pipeline.artist_session_settings = self._artist_session_settings
         self._generation_task = self._services.generation_task
         self._action_handler = self._services.action_handler
@@ -819,6 +822,10 @@ class ComfyUIAgentPlugin(Star):
     async def get_noun_translation(self):
         try:
             self._ensure_dashboard_user()
+            if ComfyUIAgentPlugin._translation_target(request.query.get('target')) == 'toolbox':
+                value = await asyncio.to_thread(self._toolbox_batch.snapshot,self._toolbox_directory())
+                return json_response({**value,'job':dict(self._noun_web_job),
+                    'enabled':bool(self.config.get('danbooru_term_mappings_enabled',True))})
             snapshot = await asyncio.to_thread(self._noun_translation_snapshot)
             return json_response(snapshot)
         except PermissionError as exc:
@@ -838,6 +845,11 @@ class ComfyUIAgentPlugin(Star):
         try:
             self._ensure_dashboard_user()
             params = request.query
+            if ComfyUIAgentPlugin._translation_target(params.get('target')) == 'toolbox':
+                value = await asyncio.to_thread(self._toolbox_batch.review_snapshot,self._toolbox_directory(),
+                    query=params.get('query',''),state=params.get('state','focus'),
+                    page=int(params.get('page',1)),page_size=int(params.get('page_size',30)))
+                return json_response(value)
             existing = self._existing_term_mappings()
             value = await asyncio.to_thread(self._vocabulary_review.snapshot,
                 existing=existing, query=params.get("query", ""), state=params.get("state", "focus"),
@@ -852,7 +864,10 @@ class ComfyUIAgentPlugin(Star):
         try:
             self._ensure_dashboard_user()
             payload = await request.json(default={})
-            value = await asyncio.to_thread(self._vocabulary_review.decide, payload)
+            if not isinstance(payload,dict):raise ValueError('请求内容必须是对象')
+            target=ComfyUIAgentPlugin._translation_target(payload.get('target'))
+            review=self._toolbox_batch.review if target=='toolbox' else self._vocabulary_review
+            value = await asyncio.to_thread(review.decide, payload)
             return json_response(value)
         except PermissionError as exc:
             return error_response(str(exc), status_code=403)
@@ -889,9 +904,21 @@ class ComfyUIAgentPlugin(Star):
             logger.exception("名词翻译开关保存失败")
             return error_response("保存开关失败，请查看 AstrBot 日志。", status_code=500)
 
-    async def _run_noun_web_job(self, action: str, provider_id: str) -> None:
+    @staticmethod
+    def _translation_target(value):
+        if value is None:return 'noun'
+        if not isinstance(value,str) or value not in {'noun','toolbox'}:raise ValueError('词库目标无效')
+        return value
+
+    async def _run_noun_web_job(self, action: str, provider_id: str, target: str = 'noun') -> None:
         try:
             async with self._noun_translation_lock:
+                if target=='toolbox':
+                    result=await self._toolbox_batch.run(self._toolbox_directory(),self.context,provider_id,action=action)
+                    a,b=result['translation'],result['verification']
+                    self._noun_web_job={'state':'done','target':'toolbox',
+                        'message':f"Toolbox 本轮新译 {a['newly_translated']} 词、复核 {b['newly_verified']} 词；模型调用 {a['calls']+b['calls']} 次。请在候选审核中选择 Toolbox 审查，再写回 Toolbox 词库。"}
+                    return
                 if action == "translate":
                     candidates = select_general_tags(self._noun_catalog_path())
                     checkpoint = self._plugin_data_path / "noun_translation_review.json"
@@ -930,6 +957,7 @@ class ComfyUIAgentPlugin(Star):
             if not isinstance(payload, dict):
                 raise ValueError("请求内容必须是对象")
             action = payload.get("action")
+            target=ComfyUIAgentPlugin._translation_target(payload.get('target'))
             provider_id = str(payload.get("provider_id") or "").strip()
             if action not in {"translate", "verify"} or not provider_id or any(
                 char.isspace() for char in provider_id
@@ -937,8 +965,8 @@ class ComfyUIAgentPlugin(Star):
                 raise ValueError("请选择翻译或复核，并填写有效的 provider ID。")
             if self._noun_translation_lock.locked() or self._noun_web_job["state"] == "running":
                 return error_response("已有名词翻译任务正在运行。", status_code=409)
-            self._noun_web_job = {"state": "running", "message": "翻译中…" if action == "translate" else "复核中…"}
-            self._noun_web_task = asyncio.create_task(self._run_noun_web_job(action, provider_id))
+            self._noun_web_job = {"state": "running", 'target':target, "message": "翻译中…" if action == "translate" else "复核中…"}
+            self._noun_web_task = asyncio.create_task(self._run_noun_web_job(action, provider_id, target))
             return json_response({"job": dict(self._noun_web_job)})
         except PermissionError as exc:
             return error_response(str(exc), status_code=403)
@@ -955,6 +983,9 @@ class ComfyUIAgentPlugin(Star):
                 raise ValueError("请求内容必须是对象")
             if payload.get("mode") != "apply":
                 raise ValueError("导入模式无效")
+            if ComfyUIAgentPlugin._translation_target(payload.get('target'))=='toolbox':
+                result=await asyncio.to_thread(self._toolbox_batch.apply_reviewed,self._toolbox_directory(),payload.get('base_revision'))
+                return json_response(result)
             async with self._wardrobe_lock:
                 translated = json.loads((self._plugin_data_path / "noun_translation_review.json").read_text(encoding="utf-8"))
                 verified = json.loads((self._plugin_data_path / "noun_translation_verified.json").read_text(encoding="utf-8"))

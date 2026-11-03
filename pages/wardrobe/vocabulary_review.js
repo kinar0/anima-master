@@ -7,6 +7,7 @@ let snapshot = null;
 let page = 1;
 let requestVersion = 0;
 let saving = false;
+let target = 'noun';
 
 function node(tag, text, className = "") {
   const value = document.createElement(tag);
@@ -20,7 +21,7 @@ const split = (text) => [...new Set(text.split(/[,，\n]+/).map((a) => a.trim())
 async function load() {
   if (!bridge) { status("请在 AstrBot WebUI 中打开审核资料。", true); return; }
   const version = ++requestVersion;
-  const params = { query: el("review-query").value.trim(), state: el("review-filter").value, page: String(page), page_size: "30" };
+  const params = { target, query: el("review-query").value.trim(), state: el("review-filter").value, page: String(page), page_size: "30" };
   status("正在读取候选资料…");
   try {
     await bridge.ready();
@@ -30,7 +31,7 @@ async function load() {
     snapshot = data;
     page = data.page;
     render();
-    status(`显示 ${data.total} 个概念中的第 ${data.page} / ${data.pages} 页；审核记录与正式词库分开保存。`);
+    status(`目标：${target === 'toolbox' ? 'Toolbox 词库' : '名词翻译'}。显示 ${data.total} 个概念中的第 ${data.page} / ${data.pages} 页；审核记录与正式词库分开保存。`);
   } catch (error) { if (version === requestVersion) { page = snapshot?.page || 1; status(`读取失败：${error.message || error}`, true); } }
 }
 
@@ -88,7 +89,7 @@ function render() {
       const button = node("button", label, "button ghost"); button.type = "button";
       button.addEventListener("click", async () => {
         if (saving) return;
-        const payload = { base_revision: snapshot.revision, tag: row.tag, state, aliases: split(aliasInput.value), note: notes.value };
+        const payload = { target, base_revision: snapshot.revision, tag: row.tag, state, aliases: split(aliasInput.value), note: notes.value };
         const submitted = { aliases: aliasInput.value, note: notes.value };
         remember(); saving = true; button.disabled = true; ++requestVersion;
         try {
@@ -111,6 +112,7 @@ details.addEventListener("toggle", () => { if (details.open && !snapshot) load()
 el("review-search").addEventListener("submit", (event) => { event.preventDefault(); page = 1; load(); });
 el("review-filter").addEventListener("change", () => { page = 1; load(); });
 el("review-refresh").addEventListener("click", load);
+el('review-target').addEventListener('change', () => { if (drafts.size || saving) { el('review-target').value = target; status('请先保存当前审核草稿，再切换目标。', true); return; } target = el('review-target').value; page = 1; snapshot = null; load(); });
 el("review-prev").addEventListener("click", () => { page -= 1; load(); });
 el("review-next").addEventListener("click", () => { page += 1; load(); });
 window.addEventListener("beforeunload", (event) => { if (drafts.size) { event.preventDefault(); event.returnValue = ""; } });

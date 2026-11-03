@@ -55,6 +55,74 @@ def test_definition_only_edit_preserves_upstream_alias_weighting(tmp_path):
     assert service.search(path,'俯视')==before
 
 
+def test_warm_edits_do_not_reparse_sources_or_reindex_unrelated_entries(tmp_path, monkeypatch):
+    import toolbox_vocabulary
+    lib,path,service=library(tmp_path)
+    lib.list(path)
+    def unexpected(*args, **kwargs):
+        raise AssertionError('warm maintenance must not reload the source dictionary')
+    monkeypatch.setattr(toolbox_vocabulary, '_general_rows', unexpected)
+    indexed=[]
+    index_entry=service._index_entry
+    def track(number, entry, *, add):
+        indexed.append(entry['tag'])
+        return index_entry(number, entry, add=add)
+    monkeypatch.setattr(service, '_index_entry', track)
+    result=edit(lib,path,'smile',definition='高兴时微微扬起嘴角')
+    assert result['entry']['definition']=='高兴时微微扬起嘴角'
+    assert result['entry']['original']['definition']=='微笑'
+    assert indexed==[]
+    edit(lib,path,'smile',aliases=['日常笑容'])
+    assert indexed==['smile','smile']
+    assert lib.list(path,query='日常笑容')['rows'][0]['tag']=='smile'
+    assert 'smile' in packet(path,'日常笑容',service=service).rows
+    assert 'smile' not in packet(path,'微笑',service=service).rows
+
+
+def test_incremental_overlay_matches_cold_search_through_disable_restore_and_custom_removal(tmp_path):
+    lib,path,service=library(tmp_path)
+    lib.list(path)
+    operations=[
+        ('smile', {'aliases':['共同别名','共同别名加长']}),
+        ('looking_down', {'aliases':['共同别名']}),
+        ('from_above', {'disabled':True}),
+        ('local_word', {'aliases':['本地新词'], 'definition':'本地测试词'}),
+        ('smile', {'aliases':['新笑容']}),
+        ('from_above', None),
+        ('local_word', None),
+        ('local_word', {'aliases':['再次新增'], 'definition':'重新添加的本地词'}),
+    ]
+    for tag,updates in operations:
+        if updates is None:
+            result=lib.save(path,dict(tag=tag,action='restore',base_revision=lib.list(path)['revision']))
+            assert (result['entry'] is not None)==result['exists']
+        elif tag=='local_word' and not any(e['tag']==tag for e in service._data['catalog']):
+            lib.save(path,dict(tag=tag,base_revision=lib.list(path)['revision'],entry=updates))
+        else:
+            edit(lib,path,tag,**updates)
+        cold=ToolboxVocabulary()
+        for query in ('共同别名','共同别名加长','新笑容','微笑','俯视','本地新词','再次新增','smile'):
+            assert service.search(path,query)==cold.search(path,query)
+            assert packet(path,query,service=service).rows==packet(path,query,service=cold).rows
+        assert lib.list(path)==ToolboxLibrary(cold).list(path)
+
+
+def test_warm_snapshot_recovers_after_corrupt_overlay_and_reloads_changed_source(tmp_path):
+    lib,path,service=library(tmp_path)
+    edit(lib,path,'smile',aliases=['本地笑容'])
+    overlay=path/'local_overrides.json'
+    saved=overlay.read_bytes()
+    overlay.write_text('{broken',encoding='utf-8')
+    assert packet(path,'本地笑容',service=service).diagnostics['state']=='unavailable'
+    overlay.write_bytes(saved)
+    assert 'smile' in packet(path,'本地笑容',service=service).rows
+    gloss=path/'tag_gloss.json'
+    value=json.loads(gloss.read_text(encoding='utf-8'))
+    value['wet_clothes']['g']='修改原始文件后的释义'
+    gloss.write_text(json.dumps(value,ensure_ascii=False),encoding='utf-8')
+    assert '修改原始文件后的释义' in packet(path,'湿衣服',service=service).rows
+
+
 def test_disable_removes_generation_and_browse_but_stays_editable(tmp_path):
     lib,path,service=library(tmp_path)
     edit(lib,path,'from_above',disabled=True)
@@ -99,6 +167,77 @@ def test_invalid_edits_are_not_persisted(tmp_path,tag,value):
     with pytest.raises(ValueError):
         lib.save(path,dict(tag=tag,base_revision=lib.list(path)['revision'],entry=value))
     assert not (path/'local_overrides.json').exists()
+
+
+def test_batch_is_atomic_and_preserves_unrelated_local_edits(tmp_path):
+    lib,path,service=library(tmp_path)
+    edit(lib,path,'smile',aliases=['人工笑容'],definition='人工维护的笑容')
+    before=(path/'local_overrides.json').read_bytes()
+    revision=lib.list(path)['revision']
+    with pytest.raises(ValueError):
+        lib.save_many(path,[{'tag':'from_above','entry':{'aliases':['上方镜头']}},
+                            {'tag':'looking_down','entry':{'definition':'x'*101}}],base_revision=revision)
+    assert (path/'local_overrides.json').read_bytes()==before
+    result=lib.save_many(path,[{'tag':'from_above','entry':{'aliases':['上方镜头'],'definition':'从上方向下拍摄'}},
+                               {'tag':'looking_down','entry':{'aliases':['向下看'],'definition':'人物视线向下'}}],base_revision=revision)
+    assert Path(result['history_file']).read_bytes()==before
+    assert len(result['entries'])==2
+    assert lib.detail(path,'smile')['entry']['aliases']==['人工笑容']
+    assert 'from_above' in packet(path,'上方镜头',service=service).rows
+    raw=(path/'local_overrides.json').read_bytes()
+    with pytest.raises(ValueError,match='刷新'):
+        lib.save_many(path,[{'tag':'from_above','action':'restore'}],base_revision=revision)
+    assert (path/'local_overrides.json').read_bytes()==raw
+
+
+def test_colloquial_plan_preserves_manual_and_rechecks_deferred_originals(tmp_path):
+    from scripts.toolbox_colloquial_review import prepare
+    lib,path,_=library(tmp_path)
+    edit(lib,path,'smile',aliases=['人工笑容'])
+    batch=tmp_path/'batch'
+    batch.mkdir()
+    (batch/'candidates.tsv').write_text('tag\taliases\nsmile\t新笑容\nfrom_above\t同一个词\nlooking_down\t同一个词\nwet_clothes\t俯视|湿透衣服\n',encoding='utf-8')
+    before=(path/'local_overrides.json').read_bytes()
+    plan=prepare(lib,path,batch)
+    assert all(row['tag']!='smile' for row in plan['changes'])
+    # Both colliding proposals are deferred, so from_above's original 俯视
+    # remains active and must not become a new wet_clothes trigger.
+    wet=next(row for row in plan['changes'] if row['tag']=='wet_clothes')
+    assert '湿透衣服' in wet['entry']['aliases']
+    assert '俯视' not in wet['entry']['aliases']
+    assert set(lib.detail(path,'wet_clothes')['entry']['aliases']) <= set(wet['entry']['aliases'])
+    assert (path/'local_overrides.json').read_bytes()==before
+
+
+def test_colloquial_plan_keeps_shared_old_names_and_requires_removal_reasons(tmp_path, monkeypatch):
+    from scripts import toolbox_colloquial_review as maintenance
+    lib,path,service=library(tmp_path)
+    batch=tmp_path/'batch'
+    batch.mkdir()
+    (batch/'candidates.tsv').write_text(
+        'tag\taliases\nfrom_above\t俯视|相机向下拍\nlooking_down\t俯视|人物向下看\n',encoding='utf-8')
+    plan=maintenance.prepare(lib,path,batch)
+    assert all('俯视' in row['entry']['aliases'] for row in plan['changes'])
+    assert {row['tag'] for row in plan['existing_shared_aliases']}=={'from_above','looking_down'}
+    assert plan['unreviewed_removals']==[]
+    by_tag={r['tag']:r['entry']['aliases'] for r in plan['changes']}
+    assert '从上方拍摄' in by_tag['from_above'] and '低头' in by_tag['looking_down']
+    monkeypatch.setattr(maintenance,'ToolboxLibrary',lambda _:lib)
+    monkeypatch.setattr('sys.argv',['review','--directory',str(path),'--batch',str(batch),'--apply'])
+    (batch/'removal_review.json').write_text(json.dumps({'from_above':{'从上方拍摄':''}},ensure_ascii=False),encoding='utf-8')
+    with pytest.raises(ValueError,match='逐项理由'): maintenance.main()
+    assert not (path/'local_overrides.json').exists()
+    assert not (batch/'pending.json').exists()
+    assert not (path/'maintenance_history').exists()
+    (batch/'removal_review.json').write_text(json.dumps({
+        'from_above':{'从上方拍摄':'测试用逐项删除理由'}},ensure_ascii=False),encoding='utf-8')
+    assert maintenance.prepare(lib,path,batch)['unreviewed_removals']==[]
+    maintenance.main()
+    assert '俯视' in lib.detail(path,'from_above')['entry']['aliases']
+    assert '俯视' in lib.detail(path,'looking_down')['entry']['aliases']
+    assert '从上方拍摄' not in lib.detail(path,'from_above')['entry']['aliases']
+    assert '低头' in lib.detail(path,'looking_down')['entry']['aliases']
+    assert {'from_above','looking_down'} <= {x['tag'] for x in service.search(path,'俯视')}
 
 
 def test_corrupt_overlay_abstains_and_does_not_get_overwritten(tmp_path):

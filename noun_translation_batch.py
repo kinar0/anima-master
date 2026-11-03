@@ -16,8 +16,10 @@ from typing import Any
 
 try:
     from .mapping_syntax import parse_mapping_entry
+    from .llm_request import generate_with_request_controls
 except ImportError:  # Direct script-style imports.
     from mapping_syntax import parse_mapping_entry
+    from llm_request import generate_with_request_controls
 
 
 _CHINESE = re.compile(r"[\u3400-\u9fff]")
@@ -84,7 +86,8 @@ def _completion_text(response: Any) -> str:
     return ""
 
 
-def parse_translation(response: str, batch: list[dict[str, Any]]) -> list[dict[str, Any]]:
+def parse_translation(response: str, batch: list[dict[str, Any]], *, alias_limit: int = 2,
+                      allow_latin_aliases: bool = False) -> list[dict[str, Any]]:
     """Reject incomplete or malformed replies instead of silently skipping tags."""
     body = response.strip()
     if body.startswith("```"):
@@ -97,14 +100,14 @@ def parse_translation(response: str, batch: list[dict[str, Any]]) -> list[dict[s
         if not isinstance(row, dict) or row.get("tag") != source["tag"]:
             raise ValueError("翻译响应的 canonical tag 或顺序不一致")
         aliases = row.get("aliases")
-        if not isinstance(aliases, list) or len(aliases) > 2:
+        if not isinstance(aliases, list) or len(aliases) > alias_limit:
             raise ValueError("中文别名格式无效")
         clean: list[str] = []
         for alias in aliases:
             if not isinstance(alias, str):
                 raise ValueError("中文别名必须是字符串")
             alias = re.sub(r"\s+", " ", alias.strip())
-            if (not _CHINESE.search(alias) or len(alias) > 30
+            if ((not _CHINESE.search(alias) and not (allow_latin_aliases and re.search(r'[A-Za-z]',alias))) or len(alias) > 30
                     or any(char in alias for char in "=|\n\r\t")):
                 raise ValueError(f"中文别名无效：{alias}")
             if alias not in clean:
@@ -221,7 +224,10 @@ async def verify_with_astrbot(context: Any, provider_id: str,
                               translated_path: Path, verified_path: Path,
                               existing_mappings: dict[str, str], *,
                               batch_size: int = 25,
-                              max_batches: int = 4) -> dict[str, int]:
+                              max_batches: int = 4,
+                              prompt_builder=verification_prompt,
+                              max_tokens: int = 1800,
+                              tag_filter: set[str] | None = None) -> dict[str, int]:
     """Independently verify all pending translated rows in bounded batches."""
     if not provider_id.strip():
         raise ValueError("请指定审核 provider ID")
@@ -240,7 +246,8 @@ async def verify_with_astrbot(context: Any, provider_id: str,
         ):
             raise ValueError("审核断点与初译结果不一致")
         completed[tag] = row
-    pending = [row for row in translated if row["tag"] not in completed]
+    pending = [row for row in translated if row["tag"] not in completed
+               and (tag_filter is None or row['tag'] in tag_filter)]
     previously_verified = len(completed)
     calls = 0
     input_tokens = 0
@@ -248,11 +255,11 @@ async def verify_with_astrbot(context: Any, provider_id: str,
     output_tokens = 0
     for offset in range(0, min(len(pending), batch_size * max_batches), batch_size):
         batch = pending[offset:offset + batch_size]
-        reply = await context.llm_generate(
+        reply = await generate_with_request_controls(context,
             chat_provider_id=provider_id,
-            prompt=verification_prompt(batch, existing_mappings),
+            prompt=prompt_builder(batch, existing_mappings),
             system_prompt="你是独立的 Danbooru 中文别名审核员，只输出指定 JSON。",
-            max_tokens=1800,
+            max_tokens=max_tokens,
             thinking={"type": "disabled"},
         )
         parsed = parse_verification(_completion_text(reply), batch)
@@ -273,7 +280,8 @@ async def verify_with_astrbot(context: Any, provider_id: str,
 
 def build_import_plan(translated: list[dict[str, Any]],
                       verified: list[dict[str, Any]],
-                      existing_mappings: dict[str, str]) -> dict[str, Any]:
+                      existing_mappings: dict[str, str], *,
+                      allow_latin_aliases: bool = False) -> dict[str, Any]:
     """Keep only independently approved, conflict-free aliases for import."""
     source = {row["tag"]: set(row["aliases"]) for row in translated}
     proposals: dict[str, set[str]] = {}
@@ -290,7 +298,8 @@ def build_import_plan(translated: list[dict[str, Any]],
     skipped: dict[str, str] = {}
     existing: dict[str, str] = {}
     for alias, tags in proposals.items():
-        if (len(alias) < 2 or len(alias) > 30 or not _CHINESE.search(alias)
+        if (len(alias) < 2 or len(alias) > 30 or (not _CHINESE.search(alias)
+                and not (allow_latin_aliases and re.search(r'[A-Za-z]',alias)))
                 or any(char in alias for char in "=|\n\r\t")):
             skipped[alias] = "触发词过短、过长或无中文"
         elif len(tags) != 1:
@@ -354,7 +363,11 @@ def translation_review_rows(translated: list[dict[str, Any]],
 async def translate_with_astrbot(context: Any, provider_id: str,
                                  candidates: list[dict[str, Any]],
                                  checkpoint: Path, *, batch_size: int = 25,
-                                 max_batches: int = 2) -> dict[str, int]:
+                                 max_batches: int = 2,
+                                 prompt_builder=translation_prompt,
+                                 alias_limit: int = 2,
+                                 allow_latin_aliases: bool = False,
+                                 max_tokens: int = 1800) -> dict[str, int]:
     """Run a bounded, resumable batch through AstrBot's configured provider."""
     if not provider_id.strip():
         raise ValueError("请先配置名词翻译专用 provider ID")
@@ -377,14 +390,15 @@ async def translate_with_astrbot(context: Any, provider_id: str,
     output_tokens = 0
     for offset in range(0, min(len(pending), batch_size * max_batches), batch_size):
         batch = pending[offset:offset + batch_size]
-        reply = await context.llm_generate(
+        reply = await generate_with_request_controls(context,
             chat_provider_id=provider_id,
-            prompt=translation_prompt(batch),
+            prompt=prompt_builder(batch),
             system_prompt="你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
-            max_tokens=1800,
+            max_tokens=max_tokens,
             thinking={"type": "disabled"},
         )
-        parsed = parse_translation(_completion_text(reply), batch)
+        parsed = parse_translation(_completion_text(reply), batch, alias_limit=alias_limit,
+                                   allow_latin_aliases=allow_latin_aliases)
         usage = getattr(reply, "usage", None)
         input_tokens += int(getattr(usage, "input_other", 0) or 0)
         cached_tokens += int(getattr(usage, "input_cached", 0) or 0)

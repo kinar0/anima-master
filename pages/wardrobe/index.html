@@ -74,6 +74,7 @@
         <details id="review-details">
           <summary>展开候选审核</summary>
           <form id="review-search" class="batch-actions">
+            <label>审核目标 <select id="review-target"><option value="noun">名词翻译候选</option><option value="toolbox">Toolbox 口语校对</option></select></label>
             <label>搜索 <input id="review-query" placeholder="中文、tag 或说明；可查字面相近候选" autocomplete="off" /></label>
             <label>范围 <select id="review-filter"><option value="focus">首轮缺口</option><option value="issues">原库待复核</option><option value="all">全部资料</option><option value="pending">未审核</option><option value="keep_current">保留现值</option><option value="proposed">采纳待验收</option><option value="modified">修改待验收</option><option value="deferred">暂缓</option><option value="rejected">拒绝</option></select></label>
             <button class="button soft" type="submit">查找</button>
@@ -87,7 +88,7 @@
       </section>
       <section id="noun-translation" class="batch-panel" aria-label="批量名词翻译">
         <div class="batch-heading">
-          <div><p class="eyebrow">BATCH TRANSLATION</p><h2>批量名词翻译</h2><p>从插件自带的 Anima 通用标签中分批翻译，每轮最多 50 个并自动复核。复核通过的别名经预览后才会进入生图词库。</p></div>
+          <div><p class="eyebrow">BATCH TRANSLATION</p><h2>批量名词翻译</h2><p>每轮最多 50 个。名词翻译自动复核；Toolbox 先初译再本地审核，模型复核按需使用。审核结果经确认后写入所选词库。</p></div>
           <div class="batch-heading-actions"><label class="batch-switch"><input id="batch-enabled" type="checkbox" disabled /><span>名词翻译参与生图<small>关闭后保留词库和断点，但不向模型提供名词参考</small></span></label><button id="batch-refresh" class="button ghost" type="button">刷新进度</button></div>
         </div>
         <details id="batch-details"><summary>展开翻译进度与断点</summary>
@@ -99,6 +100,7 @@
           <div><span>需人工复核的标签</span><strong id="batch-review-count">—</strong></div>
         </div>
         <div class="batch-actions">
+          <label>处理目标 <select id="batch-target"><option value="noun">名词翻译</option><option value="toolbox">Toolbox 词库校对</option></select></label>
           <label>DeepSeek provider ID <input id="batch-provider" autocomplete="off" placeholder="例如 deepseek/deepseek-v4-flash" /></label>
           <button id="batch-translate" class="button primary" type="button" disabled>翻译下一批并复核</button>
           <button id="batch-verify" class="button soft" type="button" disabled>复核未完成条目</button>

@@ -64,6 +64,31 @@ def test_negative_or_literal_mentions_do_not_become_visual_candidates(tmp_path,t
     assert packet(data_dir(tmp_path),text).rows == ''
 
 
+@pytest.mark.parametrize('text', [
+    '“湿衣服”这三个字', '“湿衣服”那3个字', '「俯视」这两个字',
+    '"牛仔构图"这四个字', '湿衣服这三个字', '俯视二字',
+    '“微笑” 这个词语', '“微笑”那几个字',
+])
+def test_explicit_word_mentions_cover_quotes_and_character_counts(tmp_path,text):
+    assert packet(data_dir(tmp_path),text).rows == ''
+
+
+@pytest.mark.parametrize('text,tag', [
+    ('穿着“湿衣服”这件衣服','wet_clothes'),
+    ('选择“俯视”这个角度','from_above'),
+    ('“微笑”这个表情','smile'),
+])
+def test_quoted_visual_choices_are_not_word_mentions(tmp_path,text,tag):
+    assert tag in packet(data_dir(tmp_path),text).rows
+
+
+def test_suppressed_complete_alias_cannot_leak_shorter_prefix_through_fuzzy_fallback(tmp_path):
+    path=data_dir(tmp_path)  # wet_clothes has both 湿衣服 and its shorter prefix 湿衣.
+    result=packet(path,'湿衣服这三个字，另一个人微笑')
+    assert 'wet_clothes' not in result.rows and 'smile' in result.rows
+    assert 'wet_clothes' in packet(path,'湿衣服这三个字，另一个人穿湿衣').rows
+
+
 def test_positive_clause_after_negative_and_full_absence_concepts(tmp_path):
     path = data_dir(tmp_path)
     p = packet(path,'不要俯视，微笑')

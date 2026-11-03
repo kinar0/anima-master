@@ -52,6 +52,33 @@ def test_page_snapshot_shows_verified_alias_and_manual_conflict(tmp_path):
     assert result["rows"][0]["needs_manual_review"] is True
 
 
+def test_toolbox_target_routes_review_and_apply_without_touching_nouns(tmp_path,monkeypatch):
+    from test_toolbox_batch_review import service, seed
+    handler,store=_handler(tmp_path)
+    batch,directory=service(tmp_path)
+    seed(batch,directory)
+    handler._toolbox_batch=batch
+    handler._toolbox_directory=lambda: directory
+    monkeypatch.setattr(main,'json_response',lambda value:value)
+    monkeypatch.setattr(main,'error_response',lambda message,status_code:(message,status_code))
+    monkeypatch.setattr(main,'request',SimpleNamespace(query={'target':'toolbox'}))
+    progress=asyncio.run(ComfyUIAgentPlugin.get_noun_translation(handler))
+    assert progress['target']=='toolbox' and progress['importable']==0
+    review=asyncio.run(ComfyUIAgentPlugin.get_vocabulary_review(handler))
+    body={'target':'toolbox','base_revision':review['revision'],'tag':'smile',
+          'state':'modified','aliases':['测试笑容']}
+    async def payload(*,default):return body
+    monkeypatch.setattr(main,'request',SimpleNamespace(json=payload))
+    saved=asyncio.run(ComfyUIAgentPlugin.save_vocabulary_review(handler))
+    body={'target':'toolbox','mode':'apply','base_revision':saved['revision']}
+    applied=asyncio.run(ComfyUIAgentPlugin.import_noun_translation(handler))
+    assert applied['target']=='toolbox' and applied['imported']==1
+    body={'target':'unknown','mode':'apply'}
+    assert asyncio.run(ComfyUIAgentPlugin.import_noun_translation(handler))[1]==400
+    assert handler.config['danbooru_term_mappings']==['巨乳=huge_breasts'] and not store.saved
+    assert len(json.loads((tmp_path/'noun_translation_review.json').read_text(encoding='utf-8')))==2
+
+
 def test_page_import_uses_same_safe_plan_and_hot_applies(tmp_path, monkeypatch):
     handler, store = _handler(tmp_path)
 
