@@ -1,0 +1,38 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、非中文译名及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"hetero\"}, {\"tag\": \"sweat\"}, {\"tag\": \"teeth\"}, {\"tag\": \"frills\"}, {\"tag\": \"red_hair\"}, {\"tag\": \"comic\"}, {\"tag\": \"collared_shirt\"}, {\"tag\": \"pleated_skirt\"}, {\"tag\": \"small_breasts\"}, {\"tag\": \"nude\"}, {\"tag\": \"greyscale\"}, {\"tag\": \"multiple_boys\"}, {\"tag\": \"pants\"}, {\"tag\": \"horns\"}, {\"tag\": \"black_gloves\"}, {\"tag\": \"censored\"}, {\"tag\": \"necktie\"}, {\"tag\": \"alternate_costume\"}, {\"tag\": \"sleeveless\"}, {\"tag\": \"food\"}, {\"tag\": \"virtual_youtuber\"}, {\"tag\": \"wings\"}, {\"tag\": \"sky\"}, {\"tag\": \"green_hair\"}, {\"tag\": \"artist_name\"}]",
+  "response": "[\n{\"tag\": \"hetero\", \"aliases\": [\"异性恋\", \"男女\", \"异性\"]},\n{\"tag\": \"sweat\", \"aliases\": [\"汗水\", \"汗\", \"流汗\"]},\n{\"tag\": \"teeth\", \"aliases\": [\"牙齿\", \"牙\", \"露齿\"]},\n{\"tag\": \"frills\", \"aliases\": [\"褶边\", \"荷叶边\", \"花边\", \"饰边\"]},\n{\"tag\": \"red_hair\", \"aliases\": [\"红发\", \"红色头发\"]},\n{\"tag\": \"comic\", \"aliases\": [\"漫画\", \"连环画\"]},\n{\"tag\": \"collared_shirt\", \"aliases\": [\"有领衬衫\", \"翻领衬衫\", \"带领衬衫\"]},\n{\"tag\": \"pleated_skirt\", \"aliases\": [\"百褶裙\", \"褶裙\"]},\n{\"tag\": \"small_breasts\", \"aliases\": [\"小胸\", \"平胸\", \"胸部小\"]},\n{\"tag\": \"nude\", \"aliases\": [\"裸体\", \"全裸\", \"裸露\"]},\n{\"tag\": \"greyscale\", \"aliases\": [\"灰度\", \"灰阶\", \"黑白灰\"]},\n{\"tag\": \"multiple_boys\", \"aliases\": [\"多个男孩\", \"多名男孩\", \"几个男孩\"]},\n{\"tag\": \"pants\", \"aliases\": [\"裤子\", \"长裤\"]},\n{\"tag\": \"horns\", \"aliases\": [\"角\", \"犄角\", \"兽角\"]},\n{\"tag\": \"black_gloves\", \"aliases\": [\"黑色手套\", \"黑手套\"]},\n{\"tag\": \"censored\", \"aliases\": [\"打码\", \"遮挡\", \"审查遮挡\"]},\n{\"tag\": \"necktie\", \"aliases\": [\"领带\", \"西装领带\"]},\n{\"tag\": \"alternate_costume\", \"aliases\": [\"替换服装\", \"另一套服装\", \"不同服装\"]},\n{\"tag\": \"sleeveless\", \"aliases\": [\"无袖\", \"露肩无袖\"]},\n{\"tag\": \"food\", \"aliases\": [\"食物\", \"食品\", \"吃的\"]},\n{\"tag\": \"virtual_youtuber\", \"aliases\": [\"虚拟主播\", \"虚拟YouTuber\", \"VTuber\"]},\n{\"tag\": \"wings\", \"aliases\": [\"翅膀\", \"羽翼\", \"翼\"]},\n{\"tag\": \"sky\", \"aliases\": [\"天空\", \"蓝天\"]},\n{\"tag\": \"green_hair\", \"aliases\": [\"绿发\", \"绿色头发\"]},\n{\"tag\": \"artist_name\", \"aliases\": [\"画师名\", \"作者名\", \"绘师名\"]}\n]",
+  "elapsed_seconds": 3.089,
+  "usage": {
+    "input_other": 397,
+    "input_cached": 128,
+    "output": 581
+  },
+  "effective_response": "[{\"tag\": \"hetero\", \"aliases\": [\"异性恋\", \"男女\", \"异性\"]}, {\"tag\": \"sweat\", \"aliases\": [\"汗水\", \"流汗\"]}, {\"tag\": \"teeth\", \"aliases\": [\"牙齿\", \"露齿\"]}, {\"tag\": \"frills\", \"aliases\": [\"褶边\", \"荷叶边\", \"花边\", \"饰边\"]}, {\"tag\": \"red_hair\", \"aliases\": [\"红发\", \"红色头发\"]}, {\"tag\": \"comic\", \"aliases\": [\"漫画\", \"连环画\"]}, {\"tag\": \"collared_shirt\", \"aliases\": [\"有领衬衫\", \"翻领衬衫\", \"带领衬衫\"]}, {\"tag\": \"pleated_skirt\", \"aliases\": [\"百褶裙\", \"褶裙\"]}, {\"tag\": \"small_breasts\", \"aliases\": [\"小胸\", \"平胸\", \"胸部小\"]}, {\"tag\": \"nude\", \"aliases\": [\"裸体\", \"全裸\", \"裸露\"]}, {\"tag\": \"greyscale\", \"aliases\": [\"灰度\", \"灰阶\", \"黑白灰\"]}, {\"tag\": \"multiple_boys\", \"aliases\": [\"多个男孩\", \"多名男孩\", \"几个男孩\"]}, {\"tag\": \"pants\", \"aliases\": [\"裤子\", \"长裤\"]}, {\"tag\": \"horns\", \"aliases\": [\"犄角\", \"兽角\"]}, {\"tag\": \"black_gloves\", \"aliases\": [\"黑色手套\", \"黑手套\"]}, {\"tag\": \"censored\", \"aliases\": [\"打码\", \"遮挡\", \"审查遮挡\"]}, {\"tag\": \"necktie\", \"aliases\": [\"领带\", \"西装领带\"]}, {\"tag\": \"alternate_costume\", \"aliases\": [\"替换服装\", \"另一套服装\", \"不同服装\"]}, {\"tag\": \"sleeveless\", \"aliases\": [\"无袖\", \"露肩无袖\"]}, {\"tag\": \"food\", \"aliases\": [\"食物\", \"食品\", \"吃的\"]}, {\"tag\": \"virtual_youtuber\", \"aliases\": [\"虚拟主播\", \"虚拟YouTuber\", \"VTuber\"]}, {\"tag\": \"wings\", \"aliases\": [\"翅膀\", \"羽翼\"]}, {\"tag\": \"sky\", \"aliases\": [\"天空\", \"蓝天\"]}, {\"tag\": \"green_hair\", \"aliases\": [\"绿发\", \"绿色头发\"]}, {\"tag\": \"artist_name\", \"aliases\": [\"画师名\", \"作者名\", \"绘师名\"]}]",
+  "omitted_aliases": [
+    {
+      "tag": "sweat",
+      "alias": "汗",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "teeth",
+      "alias": "牙",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "horns",
+      "alias": "角",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "wings",
+      "alias": "翼",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "recovered_without_new_model_call": true,
+  "latin_alias_correction_applied": true
+}

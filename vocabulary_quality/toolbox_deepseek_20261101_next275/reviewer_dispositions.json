@@ -1,0 +1,7 @@
+{
+  "water": {"state":"keep_current","note":"自然名称为单字水，不为满足当前审核入口的二字限制硬凑同义词；本轮保留原值。"},
+  "bed": {"state":"keep_current","note":"自然名称为单字床，不硬凑更窄床型；本轮保留原值。"},
+  "mole": {"state":"keep_current","note":"自然名称为单字痣，不硬凑更窄痣型；本轮保留原值。"},
+  "sword": {"state":"deferred","note":"刀剑包含其他刀类，长剑又过窄；不为当前审核入口的二字限制采用不等价别名。"},
+  "frown": {"state":"deferred","note":"Danbooru 与眉头皱起标签另有区分，先不把皱眉直接作为该词唯一别名。"}
+}

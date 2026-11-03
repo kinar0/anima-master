@@ -1,0 +1,341 @@
+{
+  "state": "passed",
+  "changed_tags": 303,
+  "alias_checks": 622,
+  "requests": [
+    {
+      "text": "少女摸摸头",
+      "expected": "headpat",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "headpat"
+      ]
+    },
+    {
+      "text": "两人手牵手",
+      "expected": "holding_hands",
+      "forbidden": [
+        "handshake"
+      ],
+      "found": [
+        "holding_hands"
+      ]
+    },
+    {
+      "text": "人物十指相扣",
+      "expected": "interlocked_fingers",
+      "forbidden": [
+        "handshake"
+      ],
+      "found": [
+        "interlocked_fingers"
+      ]
+    },
+    {
+      "text": "少女抱抱同伴",
+      "expected": "hug",
+      "forbidden": [
+        "carry_me"
+      ],
+      "found": [
+        "1girl",
+        "hug"
+      ]
+    },
+    {
+      "text": "女孩头发乱蓬蓬",
+      "expected": "messy_hair",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "messy_hair"
+      ]
+    },
+    {
+      "text": "少女高扎马尾",
+      "expected": "high_ponytail",
+      "forbidden": [
+        "horse_tail"
+      ],
+      "found": [
+        "1girl",
+        "high_ponytail"
+      ]
+    },
+    {
+      "text": "少女扎着马尾",
+      "expected": "ponytail",
+      "forbidden": [
+        "horse_tail"
+      ],
+      "found": [
+        "1girl",
+        "ponytail"
+      ]
+    },
+    {
+      "text": "少女站着微笑",
+      "expected": "smile",
+      "forbidden": [
+        "light_smile"
+      ],
+      "found": [
+        "1girl",
+        "smile",
+        "standing"
+      ]
+    },
+    {
+      "text": "人物穿着连体泳装",
+      "expected": "one-piece_swimsuit",
+      "forbidden": [],
+      "found": [
+        "one-piece_swimsuit"
+      ]
+    },
+    {
+      "text": "少女穿着牛仔半身裙",
+      "expected": "denim_skirt",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "denim_skirt"
+      ]
+    },
+    {
+      "text": "人物穿着针织开衫",
+      "expected": "cardigan",
+      "forbidden": [],
+      "found": [
+        "cardigan"
+      ]
+    },
+    {
+      "text": "少女戴着露指手套",
+      "expected": "fingerless_gloves",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "fingerless_gloves"
+      ]
+    },
+    {
+      "text": "人物身穿短款连衣裙",
+      "expected": "short_dress",
+      "forbidden": [
+        "miniskirt"
+      ],
+      "found": [
+        "short_dress"
+      ]
+    },
+    {
+      "text": "人物穿着半身裙",
+      "expected": "skirt",
+      "forbidden": [
+        "dress"
+      ],
+      "found": [
+        "skirt"
+      ]
+    },
+    {
+      "text": "女孩光脚站着",
+      "expected": "barefoot",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "barefoot",
+        "standing"
+      ]
+    },
+    {
+      "text": "女孩穿着袜子但没穿鞋",
+      "expected": "no_shoes",
+      "forbidden": [
+        "barefoot"
+      ],
+      "found": [
+        "1girl",
+        "no_shoes",
+        "socks"
+      ]
+    },
+    {
+      "text": "少女坐着",
+      "expected": "sitting",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "sitting"
+      ]
+    },
+    {
+      "text": "女孩趴着",
+      "expected": "on_stomach",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "on_stomach"
+      ]
+    },
+    {
+      "text": "少女侧躺",
+      "expected": "on_side",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "on_side"
+      ]
+    },
+    {
+      "text": "少女回头看",
+      "expected": "looking_back",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "looking_back"
+      ]
+    },
+    {
+      "text": "少女歪着头",
+      "expected": "head_tilt",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "head_tilt"
+      ]
+    },
+    {
+      "text": "少女拿着杯子",
+      "expected": "holding_cup",
+      "forbidden": [],
+      "found": [
+        "1girl",
+        "holding_cup"
+      ]
+    },
+    {
+      "text": "人物撑伞",
+      "expected": "holding_umbrella",
+      "forbidden": [],
+      "found": [
+        "holding_umbrella"
+      ]
+    },
+    {
+      "text": "房间里有床铺",
+      "expected": "bed",
+      "forbidden": [
+        "floor"
+      ],
+      "found": [
+        "bed"
+      ]
+    },
+    {
+      "text": "房间里有沙发",
+      "expected": "couch",
+      "forbidden": [
+        "bench"
+      ],
+      "found": [
+        "couch"
+      ]
+    },
+    {
+      "text": "天空正在下雪",
+      "expected": "snowing",
+      "forbidden": [
+        "snow"
+      ],
+      "found": [
+        "sky",
+        "snowing"
+      ]
+    },
+    {
+      "text": "地上的雪",
+      "expected": "snow",
+      "forbidden": [
+        "snowing"
+      ],
+      "found": [
+        "snow"
+      ]
+    },
+    {
+      "text": "画面背景是星空",
+      "expected": "starry_sky",
+      "forbidden": [
+        "space"
+      ],
+      "found": [
+        "scenery",
+        "screen",
+        "starry_sky"
+      ]
+    },
+    {
+      "text": "不要摸摸头",
+      "forbidden": [
+        "headpat"
+      ],
+      "found": []
+    },
+    {
+      "text": "不要手牵手",
+      "forbidden": [
+        "holding_hands"
+      ],
+      "found": []
+    },
+    {
+      "text": "不要连体泳装",
+      "forbidden": [
+        "one-piece_swimsuit"
+      ],
+      "found": []
+    },
+    {
+      "text": "不要牛仔半身裙",
+      "forbidden": [
+        "denim_skirt"
+      ],
+      "found": []
+    },
+    {
+      "text": "人物说：“摸摸头”",
+      "forbidden": [
+        "headpat"
+      ],
+      "found": []
+    },
+    {
+      "text": "摸摸头这个词",
+      "forbidden": [
+        "headpat"
+      ],
+      "found": []
+    },
+    {
+      "text": "“摸摸头”这三个字",
+      "forbidden": [
+        "headpat"
+      ],
+      "found": []
+    },
+    {
+      "text": "不要高扎马尾",
+      "forbidden": [
+        "high_ponytail"
+      ],
+      "found": []
+    }
+  ],
+  "manual_edits_preserved": 25,
+  "failures": [],
+  "rollback_preserves_later_edit": true,
+  "scope": "isolated local reference checks; no model/image calls"
+}

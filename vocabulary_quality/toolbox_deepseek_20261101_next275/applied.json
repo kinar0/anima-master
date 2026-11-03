@@ -1,0 +1,42 @@
+{
+  "target": "toolbox",
+  "imported": 243,
+  "aliases": 480,
+  "skipped": 55,
+  "existing": 0,
+  "reviewed": 275,
+  "states": {
+    "modified": 89,
+    "proposed": 165,
+    "keep_current": 19,
+    "deferred": 2
+  },
+  "previous_overrides_preserved": 370,
+  "overrides_after": 613,
+  "blocked_tags": [
+    "animal",
+    "bell",
+    "bodysuit",
+    "chibi",
+    "facial_hair",
+    "glowing",
+    "neckerchief",
+    "pubic_hair",
+    "shadow",
+    "sparkle",
+    "stomach"
+  ],
+  "protected_file_hashes": {
+    "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\config\\astrbot_plugin_anima_master_config.json": "37ad0d5a020bac89567372a4e16746e573d58a6d35d289ac720cdfbeb9fb3a65",
+    "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugin_data\\astrbot_plugin_anima_master\\noun_translation_flagged.json": "4445d3d7adae1c31ac303a857c6b7d74c335242417ab6efb7a05ec5327dec9af",
+    "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugin_data\\astrbot_plugin_anima_master\\noun_translation_review.json": "1534d3ca4e24a81208db61a67ffd598a9b50bf16b4ff7cfd2a1badbf5aafa151",
+    "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugin_data\\astrbot_plugin_anima_master\\noun_translation_verified.json": "9a8e2071703a6b71d0ab9f33314b86a5d23f9a9773ce013c182902955eb00760"
+  },
+  "calls": 23,
+  "seconds": 60.947,
+  "usage": {
+    "input_other": 13570,
+    "input_cached": 1408,
+    "output": 12730
+  }
+}

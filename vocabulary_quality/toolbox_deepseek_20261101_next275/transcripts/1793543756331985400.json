@@ -1,0 +1,13 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是独立的 Danbooru 中文别名审核员，只输出指定 JSON。",
+  "prompt": "独立审核一批 Danbooru 中文词典别名。原英文 tag 的准确含义、限定和实际常用中文优先；输入只有英文 tag 与本轮新译文，不提供旧词库资料。新译文可能有错。只批准准确、自然、适合用户日常描述的等价说法。中文中常用的英文缩写和专有名词可以保留，不能仅因没有汉字而拒绝。删除颜色/部位/对象/程度丢失、上下位概念混淆、动作换义、机翻及歧义短词；数量和构图限定同样不能丢；排除日语汉字词、日式字形及生造简称。不为追求数量批准近义但不等价的词。检查同一 tag 内重复；跨词条重复由保存阶段另行检查。只能从每项 aliases 中选择，不新增不改写；不确定可全部拒绝。只返回同序同数量 JSON 数组，每项仅含 tag 和 approved_aliases，后者必须是对应 aliases 的子集。不要 Markdown。\n待审核：[{\"tag\": \"virtual_youtuber\", \"aliases\": [\"虚拟主播\", \"虚拟YouTuber\", \"VTuber\"]}]",
+  "response": "[{\"tag\":\"virtual_youtuber\",\"approved_aliases\":[\"虚拟主播\",\"虚拟YouTuber\",\"VTuber\"]}]",
+  "elapsed_seconds": 1.235,
+  "usage": {
+    "input_other": 265,
+    "input_cached": 0,
+    "output": 27
+  }
+}

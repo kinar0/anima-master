@@ -1,0 +1,243 @@
+{
+  "changes": [
+    {
+      "tag": "large_breasts",
+      "entry": {
+        "aliases": [
+          "大胸"
+        ],
+        "definition": "大胸，比中等大但比巨乳小",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/胸部"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "stomach",
+      "entry": {
+        "aliases": [
+          "肚子",
+          "腹部"
+        ],
+        "definition": "裸露的正面腹部，尤指肚脐周围显著区域",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/身体部位-下半身"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "from_side",
+      "entry": {
+        "aliases": [
+          "侧面视角",
+          "从侧面看",
+          "侧视"
+        ],
+        "categories": [
+          "画面构成/构图与视角"
+        ],
+        "definition": "从侧面观看主体的视角",
+        "trap": "",
+        "contrasts": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "flat_chest",
+      "entry": {
+        "aliases": [
+          "平胸",
+          "胸部平坦"
+        ],
+        "categories": [
+          "身体/胸部"
+        ],
+        "definition": "完全平坦、毫无胸部的女性角色",
+        "trap": "",
+        "contrasts": [],
+        "disabled": false
+      }
+    }
+  ],
+  "revision": "f9cd24c9599ad9a80995d9d58ea71e0ce1579f1859f0c3eede693f2ac6aed2e5",
+  "entries": [
+    {
+      "tag": "large_breasts",
+      "count": 2003890,
+      "aliases": [
+        "大胸"
+      ],
+      "definition": "大胸，比中等大但比巨乳小",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "large_breasts",
+        "count": 2003890,
+        "aliases": [
+          "大胸",
+          "巨乳",
+          "大奶",
+          "美巨乳",
+          "豊乳",
+          "着衣巨乳",
+          "巨乳化",
+          "圧倒的胸囲",
+          "眼镜巨乳",
+          "巨乳美女",
+          "金眼巨乳",
+          "巨乳长",
+          "白髪巨乳",
+          "银髪巨乳",
+          "金髪巨乳"
+        ],
+        "definition": "大胸，比中等大但比巨乳小",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/胸部"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "stomach",
+      "count": 361198,
+      "aliases": [
+        "肚子",
+        "腹部"
+      ],
+      "definition": "裸露的正面腹部，尤指肚脐周围显著区域",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-下半身"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "stomach",
+        "count": 361198,
+        "aliases": [
+          "裸露腹部",
+          "裸腹",
+          "腹部",
+          "肚子",
+          "下腹"
+        ],
+        "definition": "裸露的正面腹部，尤指肚脐周围显著区域",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/身体部位-下半身"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "from_side",
+      "count": 291214,
+      "aliases": [
+        "侧面视角",
+        "从侧面看",
+        "侧视"
+      ],
+      "definition": "从侧面观看主体的视角",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/构图与视角"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "from_side",
+        "count": 291214,
+        "aliases": [
+          "从侧面看",
+          "侧视角",
+          "侧面",
+          "横颜",
+          "侧身",
+          "侧面全裸",
+          "从侧面"
+        ],
+        "definition": "从侧面观看主体的视角",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "画面构成/构图与视角"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    },
+    {
+      "tag": "flat_chest",
+      "count": 216745,
+      "aliases": [
+        "平胸",
+        "胸部平坦"
+      ],
+      "definition": "完全平坦、毫无胸部的女性角色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "flat_chest",
+        "count": 216745,
+        "aliases": [
+          "平胸",
+          "贫乳",
+          "无乳",
+          "ぺったんこ"
+        ],
+        "definition": "完全平坦、毫无胸部的女性角色",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/胸部"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1793544768985411900-ab95c5b05321.json",
+  "previous_overrides_preserved": 370,
+  "new_entries_this_turn": 245,
+  "overrides_after": 615,
+  "aliases_in_changed_entries": 485
+}

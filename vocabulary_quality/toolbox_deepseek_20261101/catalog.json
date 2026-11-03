@@ -1,0 +1,2009 @@
+{
+  "source": {
+    "target": "toolbox",
+    "scope": "DeepSeek 口语校对；审查通过后写回 Toolbox"
+  },
+  "records": [
+    {
+      "tag": "1girl",
+      "definition": "画面中有一名女性角色，可同时有男性",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/人数"
+      ],
+      "aliases": [
+        {
+          "alias": "一个女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "一位少女",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "单人女性",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "单人女性",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "solo",
+      "definition": "画面中仅有一名角色单独出现",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/人数"
+      ],
+      "aliases": [
+        {
+          "alias": "单人",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "独自一人",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "只有一人",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "breasts",
+      "definition": "胸部明显可见，非平胸",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "aliases": [
+        {
+          "alias": "胸部",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "乳房",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "blue_eyes",
+      "definition": "蓝色眼睛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "aliases": [
+        {
+          "alias": "蓝眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "蓝色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "蓝眸",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "蓝眸",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "long_sleeves",
+      "definition": "长袖，至少覆盖到手腕",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "aliases": [
+        {
+          "alias": "长袖",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "长袖衣物",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "large_breasts",
+      "definition": "大胸，比中等大但比巨乳小",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "aliases": [
+        {
+          "alias": "大胸",
+          "ambiguous": true,
+          "owners": [
+            "huge_breasts"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "巨乳",
+          "ambiguous": true,
+          "owners": [
+            "huge_breasts"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "大胸部",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "丰满胸部",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "大胸",
+          "reason": "与其他 Toolbox 词条重复：huge_breasts"
+        },
+        {
+          "alias": "巨乳",
+          "reason": "与其他 Toolbox 词条重复：huge_breasts"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "black_hair",
+      "definition": "黑色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "黑发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "黑色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "黑头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "blonde_hair",
+      "definition": "金色或黄色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "金发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "金色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "金头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "holding",
+      "definition": "用手拿着可携带的物品",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "aliases": [
+        {
+          "alias": "拿着",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "手持",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "握着",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "捧着",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "捧着",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "multiple_girls",
+      "definition": "画面中有两名或以上女性角色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/人数"
+      ],
+      "aliases": [
+        {
+          "alias": "多个女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "多名女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "复数女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "复数女孩",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "brown_hair",
+      "definition": "棕色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "棕发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "棕色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "褐发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "1boy",
+      "definition": "画面中有一名男性角色，可同时有女性",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/人数"
+      ],
+      "aliases": [
+        {
+          "alias": "一个男孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "一位少年",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "单人男性",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "单人男性",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "red_eyes",
+      "definition": "红色眼睛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "aliases": [
+        {
+          "alias": "红眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "红色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "红眸",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "红眸",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "animal_ears",
+      "definition": "角色长有真假兽耳，即兽耳娘",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/耳朵"
+      ],
+      "aliases": [
+        {
+          "alias": "兽耳",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "动物耳朵",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "navel",
+      "definition": "露出肚脐",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-下半身"
+      ],
+      "aliases": [
+        {
+          "alias": "肚脐",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "肚脐眼",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "jewelry",
+      "definition": "首饰，如戒指、项链、耳环、手镯等",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "aliases": [
+        {
+          "alias": "珠宝",
+          "ambiguous": true,
+          "owners": [
+            "gem"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "首饰",
+          "ambiguous": true,
+          "owners": [
+            "accessories"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "饰品",
+          "ambiguous": true,
+          "owners": [
+            "accessories"
+          ],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "珠宝",
+          "reason": "与其他 Toolbox 词条重复：gem"
+        },
+        {
+          "alias": "首饰",
+          "reason": "与其他 Toolbox 词条重复：accessories"
+        },
+        {
+          "alias": "饰品",
+          "reason": "与其他 Toolbox 词条重复：accessories"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "ribbon",
+      "definition": "细长的丝带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/配饰"
+      ],
+      "aliases": [
+        {
+          "alias": "丝带",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "缎带",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "蝴蝶结",
+          "ambiguous": true,
+          "owners": [
+            "bow"
+          ],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "蝴蝶结",
+          "reason": "与其他 Toolbox 词条重复：bow"
+        },
+        {
+          "alias": "蝴蝶结",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "2girls",
+      "definition": "画面中有两名女性角色，可同时有男性",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/人数"
+      ],
+      "aliases": [
+        {
+          "alias": "两个女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "两名女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "双人女孩",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "双人女孩",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "cleavage",
+      "definition": "乳沟，胸部部分裸露形成的凹陷",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "aliases": [
+        {
+          "alias": "乳沟",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "事业线",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "事业线",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "bare_shoulders",
+      "definition": "裸露的肩膀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/肩膀"
+      ],
+      "aliases": [
+        {
+          "alias": "裸露肩膀",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "露肩",
+          "ambiguous": true,
+          "owners": [
+            "off_shoulder",
+            "shoulder_peek"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "光着肩膀",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "露肩",
+          "reason": "与其他 Toolbox 词条重复：off_shoulder / shoulder_peek"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "white_shirt",
+      "definition": "白色衬衫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-上衣"
+      ],
+      "aliases": [
+        {
+          "alias": "白衬衫",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "白色衬衫",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "白上衣",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "白上衣",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "full_body",
+      "definition": "全身入镜且占据画面大部分",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/构图与视角"
+      ],
+      "aliases": [
+        {
+          "alias": "全身",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "全身像",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "完整身体",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "完整身体",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "medium_breasts",
+      "definition": "中等大小的乳房，介于小与大之间",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "aliases": [
+        {
+          "alias": "中等胸",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "中等大小胸部",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "中等胸围",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "blue_hair",
+      "definition": "蓝色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "蓝发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "蓝色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "蓝头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "green_eyes",
+      "definition": "绿色眼睛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "aliases": [
+        {
+          "alias": "绿眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "绿色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "绿眸",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "绿眸",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "purple_eyes",
+      "definition": "紫色眼睛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "aliases": [
+        {
+          "alias": "紫色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "紫瞳",
+          "ambiguous": true,
+          "owners": [
+            "purple_pupils"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "紫眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "紫色眼瞳",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "紫瞳",
+          "reason": "与其他 Toolbox 词条重复：purple_pupils"
+        },
+        {
+          "alias": "紫眼睛",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "upper_body",
+      "definition": "约从腰部以上的上半身构图，可能含或不含头部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/构图与视角"
+      ],
+      "aliases": [
+        {
+          "alias": "上半身",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "tail",
+      "definition": "从下背部伸出的长尾巴，常有毛发或鳞片",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "aliases": [
+        {
+          "alias": "尾巴",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "nipples",
+      "definition": "乳头本身可见时使用",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/胸部"
+      ],
+      "aliases": [
+        {
+          "alias": "乳头",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "brown_eyes",
+      "definition": "棕色眼睛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "aliases": [
+        {
+          "alias": "棕色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "褐眼",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "褐色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "棕瞳",
+          "ambiguous": true,
+          "owners": [
+            "brown_pupils"
+          ],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "褐色眼瞳",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "褐眼",
+          "reason": "DeepSeek 独立复核未通过"
+        },
+        {
+          "alias": "棕瞳",
+          "reason": "与其他 Toolbox 词条重复：brown_pupils"
+        },
+        {
+          "alias": "棕瞳",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "multicolored_hair",
+      "definition": "由多种颜色组成的头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "多色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "彩色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "杂色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "多色发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "彩色头发",
+          "reason": "DeepSeek 独立复核未通过"
+        },
+        {
+          "alias": "杂色头发",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "collarbone",
+      "definition": "锁骨明显可见",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-上半身"
+      ],
+      "aliases": [
+        {
+          "alias": "锁骨",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "male_focus",
+      "definition": "画面只有或极度侧重男性角色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/焦点与景深"
+      ],
+      "aliases": [
+        {
+          "alias": "男性焦点",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "以男性为主",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "男性为主",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "男性焦点",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "underwear",
+      "definition": "贴身内衣物，含胸罩、内裤、男性内裤等",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物"
+      ],
+      "aliases": [
+        {
+          "alias": "内衣",
+          "ambiguous": true,
+          "owners": [
+            "bra"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "内裤",
+          "ambiguous": true,
+          "owners": [
+            "panties"
+          ],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "内衣",
+          "reason": "与其他 Toolbox 词条重复：bra"
+        },
+        {
+          "alias": "内裤",
+          "reason": "与其他 Toolbox 词条重复：panties"
+        },
+        {
+          "alias": "内裤",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "white_hair",
+      "definition": "白色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "白发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "白色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "白头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "银发",
+          "ambiguous": true,
+          "owners": [
+            "grey_hair"
+          ],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "银发",
+          "reason": "与其他 Toolbox 词条重复：grey_hair"
+        },
+        {
+          "alias": "银发",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "pink_hair",
+      "definition": "粉色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "粉发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "粉色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "粉红色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "grey_hair",
+      "definition": "灰色头发，注意与白发的阴影区分",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "灰发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "灰色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "灰白头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "灰白头发",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "yellow_eyes",
+      "definition": "黄色眼睛",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/眼睛"
+      ],
+      "aliases": [
+        {
+          "alias": "黄色眼睛",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "黄眼",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "黄瞳",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "黄色眼瞳",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "黄眼",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "purple_hair",
+      "definition": "紫色头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发色"
+      ],
+      "aliases": [
+        {
+          "alias": "紫发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "紫色头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "紫头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "sidelocks",
+      "definition": "鬓发，耳前垂下的长发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "头发/发型"
+      ],
+      "aliases": [
+        {
+          "alias": "鬓发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "侧发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "两鬓头发",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "垂鬓",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "垂鬓",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "short_sleeves",
+      "definition": "短袖，袖子不过肘",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/袖子"
+      ],
+      "aliases": [
+        {
+          "alias": "短袖",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "flower",
+      "definition": "花朵",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "aliases": [
+        {
+          "alias": "花",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "花朵",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "heart",
+      "definition": "心形♥符号，象征爱与愉悦",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/符号"
+      ],
+      "aliases": [
+        {
+          "alias": "心",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "爱心",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "心形",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "心形图案",
+          "ambiguous": true,
+          "owners": [
+            "heart_print"
+          ],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "心",
+          "reason": "DeepSeek 独立复核未通过"
+        },
+        {
+          "alias": "心形图案",
+          "reason": "与其他 Toolbox 词条重复：heart_print"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "monochrome",
+      "definition": "单色画面，以一种颜色为主，不限于黑白",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/色彩"
+      ],
+      "aliases": [
+        {
+          "alias": "单色",
+          "ambiguous": true,
+          "owners": [
+            "greyscale"
+          ],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "黑白",
+          "ambiguous": true,
+          "owners": [
+            "greyscale"
+          ],
+          "language_note": "待人工核对"
+        },
+        {
+          "alias": "单色调",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "单色",
+          "reason": "与其他 Toolbox 词条重复：greyscale"
+        },
+        {
+          "alias": "黑白",
+          "reason": "与其他 Toolbox 词条重复：greyscale"
+        },
+        {
+          "alias": "黑白",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "panties",
+      "definition": "女性内裤",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/内裤"
+      ],
+      "aliases": [
+        {
+          "alias": "内裤",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "女内裤",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "底裤",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "底裤",
+          "reason": "DeepSeek 独立复核未通过"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "cowboy_shot",
+      "definition": "大腿以上的构图（含头部）",
+      "trap": "与牛仔、西部题材无关",
+      "contrasts": [],
+      "categories": [
+        "画面构成/构图与视角"
+      ],
+      "aliases": [
+        {
+          "alias": "牛仔镜头",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "牛仔构图",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "七分身镜头",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "shoes",
+      "definition": "鞋子，低于脚踝的闭合鞋类",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "aliases": [
+        {
+          "alias": "鞋",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "鞋子",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "weapon",
+      "definition": "手持武器",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/武器与防具"
+      ],
+      "aliases": [
+        {
+          "alias": "武器",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "thighs",
+      "definition": "大腿，尤其突出显眼时使用",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/身体部位-四肢与末端"
+      ],
+      "aliases": [
+        {
+          "alias": "大腿",
+          "ambiguous": true,
+          "owners": [
+            "thigh_focus"
+          ],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "大腿",
+          "reason": "与其他 Toolbox 词条重复：thigh_focus"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "ass",
+      "definition": "臀部，屁股",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/臀部"
+      ],
+      "aliases": [
+        {
+          "alias": "臀部",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        },
+        {
+          "alias": "屁股",
+          "ambiguous": false,
+          "owners": [],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    }
+  ]
+}

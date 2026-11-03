@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-01",
+  "scope": "Full local vocabulary copied into temporary plugin-owned directories; backend only, no authenticated WebUI timing",
+  "entries": 36893,
+  "before": {
+    "local_overrides": 25,
+    "cold_list_ms": 8484.84,
+    "samples": [
+      {"save_ms": 11068.02, "list_and_detail_ms": 231.35},
+      {"save_ms": 11790.95, "list_and_detail_ms": 193.78},
+      {"save_ms": 11663.36, "list_and_detail_ms": 245.06}
+    ]
+  },
+  "after": {
+    "local_overrides": 328,
+    "cold_list_ms": 8553.37,
+    "samples": [
+      {"save_ms": 97.36, "list_and_detail_ms": 196.25},
+      {"save_ms": 96.15, "list_and_detail_ms": 202.19},
+      {"save_ms": 100.87, "list_and_detail_ms": 193.98}
+    ]
+  },
+  "notes": [
+    "The second save sample also changes aliases, exercising both search indexes.",
+    "The final after measurement includes the newly applied 303-entry batch; the four source files have the same hashes.",
+    "First opening still builds the full vocabulary. Network/bridge/rendering time is not included.",
+    "The new page no longer requests detail again after a successful save."
+  ]
+}

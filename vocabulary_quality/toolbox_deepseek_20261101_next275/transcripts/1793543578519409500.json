@@ -1,0 +1,27 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、非中文译名及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"off_shoulder\"}, {\"tag\": \"black_eyes\"}, {\"tag\": \"armpits\"}, {\"tag\": \"3girls\"}, {\"tag\": \"from_behind\"}, {\"tag\": \"sweatdrop\"}, {\"tag\": \"from_side\"}, {\"tag\": \"rabbit_ears\"}, {\"tag\": \"huge_breasts\"}, {\"tag\": \"yuri\"}, {\"tag\": \"red_bow\"}, {\"tag\": \"blurry\"}, {\"tag\": \"bag\"}, {\"tag\": \"animal_ear_fluff\"}, {\"tag\": \"armor\"}, {\"tag\": \"apron\"}, {\"tag\": \"arm_up\"}, {\"tag\": \"character_name\"}, {\"tag\": \"water\"}, {\"tag\": \"mosaic_censoring\"}, {\"tag\": \"clothes_lift\"}, {\"tag\": \"blue_sky\"}, {\"tag\": \"vaginal\"}, {\"tag\": \"completely_nude\"}, {\"tag\": \"bra\"}]",
+  "response": "[\n  {\"tag\": \"off_shoulder\", \"aliases\": [\"露肩\", \"露肩装\", \"一字肩\", \"滑肩\"]},\n  {\"tag\": \"black_eyes\", \"aliases\": [\"黑色眼睛\", \"黑眼睛\", \"黑眼珠\"]},\n  {\"tag\": \"armpits\", \"aliases\": [\"腋下\", \"胳肢窝\", \"腋窝\"]},\n  {\"tag\": \"3girls\", \"aliases\": [\"三个女孩\", \"三个女生\", \"三位女孩\"]},\n  {\"tag\": \"from_behind\", \"aliases\": [\"背面视角\", \"从背后看\", \"背面\", \"后视\", \"从后方看\"]},\n  {\"tag\": \"sweatdrop\", \"aliases\": [\"汗滴\", \"一滴汗\", \"汗珠\"]},\n  {\"tag\": \"from_side\", \"aliases\": [\"侧面视角\", \"从侧面看\", \"侧视\", \"侧面\"]},\n  {\"tag\": \"rabbit_ears\", \"aliases\": [\"兔耳\", \"兔子耳朵\", \"兔耳朵\"]},\n  {\"tag\": \"huge_breasts\", \"aliases\": [\"巨乳\", \"巨胸\", \"巨大胸部\", \"超大胸\"]},\n  {\"tag\": \"yuri\", \"aliases\": [\"百合\", \"女性恋爱\", \"女生之间恋爱\", \"女同\"]},\n  {\"tag\": \"red_bow\", \"aliases\": [\"红色蝴蝶结\"]},\n  {\"tag\": \"blurry\", \"aliases\": [\"模糊\", \"画面模糊\", \"虚化\"]},\n  {\"tag\": \"bag\", \"aliases\": [\"包\", \"袋子\", \"手提包\"]},\n  {\"tag\": \"animal_ear_fluff\", \"aliases\": [\"兽耳绒毛\", \"动物耳绒毛\", \"兽耳毛绒\"]},\n  {\"tag\": \"armor\", \"aliases\": [\"盔甲\", \"铠甲\", \"护甲\"]},\n  {\"tag\": \"apron\", \"aliases\": [\"围裙\"]},\n  {\"tag\": \"arm_up\", \"aliases\": [\"举手\", \"抬起手臂\", \"手臂上举\", \"举起手臂\"]},\n  {\"tag\": \"character_name\", \"aliases\": [\"角色名\"]},\n  {\"tag\": \"water\", \"aliases\": [\"水\"]},\n  {\"tag\": \"mosaic_censoring\", \"aliases\": [\"马赛克打码\", \"马赛克遮挡\", \"马赛克审查\"]},\n  {\"tag\": \"clothes_lift\", \"aliases\": [\"掀衣\", \"撩起衣服\", \"掀起衣服\"]},\n  {\"tag\": \"blue_sky\", \"aliases\": [\"蓝天\", \"蓝色天空\"]},\n  {\"tag\": \"vaginal\", \"aliases\": [\"阴道\", \"阴道性交\"]},\n  {\"tag\": \"completely_nude\", \"aliases\": [\"全裸\", \"完全裸体\", \"一丝不挂\"]},\n  {\"tag\": \"bra\", \"aliases\": [\"胸罩\", \"文胸\", \"内衣\"]}\n]",
+  "elapsed_seconds": 3.361,
+  "usage": {
+    "input_other": 402,
+    "input_cached": 128,
+    "output": 650
+  },
+  "omitted_aliases": [
+    {
+      "tag": "bag",
+      "alias": "包",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "water",
+      "alias": "水",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"off_shoulder\", \"aliases\": [\"露肩\", \"露肩装\", \"一字肩\", \"滑肩\"]}, {\"tag\": \"black_eyes\", \"aliases\": [\"黑色眼睛\", \"黑眼睛\", \"黑眼珠\"]}, {\"tag\": \"armpits\", \"aliases\": [\"腋下\", \"胳肢窝\", \"腋窝\"]}, {\"tag\": \"3girls\", \"aliases\": [\"三个女孩\", \"三个女生\", \"三位女孩\"]}, {\"tag\": \"from_behind\", \"aliases\": [\"背面视角\", \"从背后看\", \"背面\", \"后视\", \"从后方看\"]}, {\"tag\": \"sweatdrop\", \"aliases\": [\"汗滴\", \"一滴汗\", \"汗珠\"]}, {\"tag\": \"from_side\", \"aliases\": [\"侧面视角\", \"从侧面看\", \"侧视\", \"侧面\"]}, {\"tag\": \"rabbit_ears\", \"aliases\": [\"兔耳\", \"兔子耳朵\", \"兔耳朵\"]}, {\"tag\": \"huge_breasts\", \"aliases\": [\"巨乳\", \"巨胸\", \"巨大胸部\", \"超大胸\"]}, {\"tag\": \"yuri\", \"aliases\": [\"百合\", \"女性恋爱\", \"女生之间恋爱\", \"女同\"]}, {\"tag\": \"red_bow\", \"aliases\": [\"红色蝴蝶结\"]}, {\"tag\": \"blurry\", \"aliases\": [\"模糊\", \"画面模糊\", \"虚化\"]}, {\"tag\": \"bag\", \"aliases\": [\"袋子\", \"手提包\"]}, {\"tag\": \"animal_ear_fluff\", \"aliases\": [\"兽耳绒毛\", \"动物耳绒毛\", \"兽耳毛绒\"]}, {\"tag\": \"armor\", \"aliases\": [\"盔甲\", \"铠甲\", \"护甲\"]}, {\"tag\": \"apron\", \"aliases\": [\"围裙\"]}, {\"tag\": \"arm_up\", \"aliases\": [\"举手\", \"抬起手臂\", \"手臂上举\", \"举起手臂\"]}, {\"tag\": \"character_name\", \"aliases\": [\"角色名\"]}, {\"tag\": \"water\", \"aliases\": []}, {\"tag\": \"mosaic_censoring\", \"aliases\": [\"马赛克打码\", \"马赛克遮挡\", \"马赛克审查\"]}, {\"tag\": \"clothes_lift\", \"aliases\": [\"掀衣\", \"撩起衣服\", \"掀起衣服\"]}, {\"tag\": \"blue_sky\", \"aliases\": [\"蓝天\", \"蓝色天空\"]}, {\"tag\": \"vaginal\", \"aliases\": [\"阴道\", \"阴道性交\"]}, {\"tag\": \"completely_nude\", \"aliases\": [\"全裸\", \"完全裸体\", \"一丝不挂\"]}, {\"tag\": \"bra\", \"aliases\": [\"胸罩\", \"文胸\", \"内衣\"]}]",
+  "latin_alias_correction_applied": true
+}

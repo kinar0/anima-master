@@ -1,0 +1,32 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、非中文译名及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"loli\"}, {\"tag\": \"buttons\"}, {\"tag\": \"torn_clothes\"}, {\"tag\": \"fox_ears\"}, {\"tag\": \"covered_nipples\"}, {\"tag\": \"neck_ribbon\"}, {\"tag\": \"tattoo\"}, {\"tag\": \"horse_ears\"}, {\"tag\": \"colored_skin\"}, {\"tag\": \"sash\"}, {\"tag\": \"horse_girl\"}, {\"tag\": \"ascot\"}, {\"tag\": \"sketch\"}, {\"tag\": \"wet\"}, {\"tag\": \"muscular\"}, {\"tag\": \"gun\"}, {\"tag\": \"covered_navel\"}, {\"tag\": \"uncensored\"}, {\"tag\": \"groin\"}, {\"tag\": \"bare_arms\"}, {\"tag\": \"legs\"}, {\"tag\": \"plaid_clothes\"}, {\"tag\": \"black_ribbon\"}, {\"tag\": \"gradient_background\"}, {\"tag\": \"pov\"}]",
+  "response": "[\n  {\"tag\": \"loli\", \"aliases\": [\"幼女\", \"小女孩\"]},\n  {\"tag\": \"buttons\", \"aliases\": [\"纽扣\", \"扣子\", \"排扣\"]},\n  {\"tag\": \"torn_clothes\", \"aliases\": [\"破衣服\", \"破烂衣服\", \"破损衣物\", \"衣物破损\"]},\n  {\"tag\": \"fox_ears\", \"aliases\": [\"狐狸耳朵\", \"狐耳\"]},\n  {\"tag\": \"covered_nipples\", \"aliases\": [\"遮挡乳头\", \"乳头被遮\", \"遮住乳头\"]},\n  {\"tag\": \"neck_ribbon\", \"aliases\": [\"颈部丝带\", \"脖子丝带\", \"颈间丝带\"]},\n  {\"tag\": \"tattoo\", \"aliases\": [\"纹身\", \"刺青\"]},\n  {\"tag\": \"horse_ears\", \"aliases\": [\"马耳朵\", \"马耳\"]},\n  {\"tag\": \"colored_skin\", \"aliases\": [\"彩色皮肤\", \"异色皮肤\"]},\n  {\"tag\": \"sash\", \"aliases\": [\"腰带\", \"饰带\", \"肩带\"]},\n  {\"tag\": \"horse_girl\", \"aliases\": [\"马娘\", \"马女孩\"]},\n  {\"tag\": \"ascot\", \"aliases\": [\"领巾\", \"阿斯科特领巾\"]},\n  {\"tag\": \"sketch\", \"aliases\": [\"草图\", \"速写\", \"素描\"]},\n  {\"tag\": \"wet\", \"aliases\": [\"湿\", \"湿透\", \"淋湿\"]},\n  {\"tag\": \"muscular\", \"aliases\": [\"肌肉发达\", \"健硕\", \"壮实\"]},\n  {\"tag\": \"gun\", \"aliases\": [\"枪\", \"枪支\", \"手枪\"]},\n  {\"tag\": \"covered_navel\", \"aliases\": [\"遮挡肚脐\", \"肚脐被遮\", \"遮住肚脐\"]},\n  {\"tag\": \"uncensored\", \"aliases\": [\"无码\", \"未打码\", \"无修正\"]},\n  {\"tag\": \"groin\", \"aliases\": [\"腹股沟\", \"裆部\", \"鼠蹊部\"]},\n  {\"tag\": \"bare_arms\", \"aliases\": [\"裸臂\", \"露出胳膊\", \"手臂裸露\", \"光着胳膊\"]},\n  {\"tag\": \"legs\", \"aliases\": [\"腿\", \"双腿\"]},\n  {\"tag\": \"plaid_clothes\", \"aliases\": [\"格纹衣服\", \"格子衣服\", \"格纹衣物\"]},\n  {\"tag\": \"black_ribbon\", \"aliases\": [\"黑色丝带\", \"黑丝带\", \"黑色蝴蝶结\"]},\n  {\"tag\": \"gradient_background\", \"aliases\": [\"渐变背景\"]},\n  {\"tag\": \"pov\", \"aliases\": [\"第一人称视角\", \"主观视角\"]}\n]",
+  "elapsed_seconds": 3.028,
+  "usage": {
+    "input_other": 397,
+    "input_cached": 128,
+    "output": 625
+  },
+  "omitted_aliases": [
+    {
+      "tag": "wet",
+      "alias": "湿",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "gun",
+      "alias": "枪",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "legs",
+      "alias": "腿",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"loli\", \"aliases\": [\"幼女\", \"小女孩\"]}, {\"tag\": \"buttons\", \"aliases\": [\"纽扣\", \"扣子\", \"排扣\"]}, {\"tag\": \"torn_clothes\", \"aliases\": [\"破衣服\", \"破烂衣服\", \"破损衣物\", \"衣物破损\"]}, {\"tag\": \"fox_ears\", \"aliases\": [\"狐狸耳朵\", \"狐耳\"]}, {\"tag\": \"covered_nipples\", \"aliases\": [\"遮挡乳头\", \"乳头被遮\", \"遮住乳头\"]}, {\"tag\": \"neck_ribbon\", \"aliases\": [\"颈部丝带\", \"脖子丝带\", \"颈间丝带\"]}, {\"tag\": \"tattoo\", \"aliases\": [\"纹身\", \"刺青\"]}, {\"tag\": \"horse_ears\", \"aliases\": [\"马耳朵\", \"马耳\"]}, {\"tag\": \"colored_skin\", \"aliases\": [\"彩色皮肤\", \"异色皮肤\"]}, {\"tag\": \"sash\", \"aliases\": [\"腰带\", \"饰带\", \"肩带\"]}, {\"tag\": \"horse_girl\", \"aliases\": [\"马娘\", \"马女孩\"]}, {\"tag\": \"ascot\", \"aliases\": [\"领巾\", \"阿斯科特领巾\"]}, {\"tag\": \"sketch\", \"aliases\": [\"草图\", \"速写\", \"素描\"]}, {\"tag\": \"wet\", \"aliases\": [\"湿透\", \"淋湿\"]}, {\"tag\": \"muscular\", \"aliases\": [\"肌肉发达\", \"健硕\", \"壮实\"]}, {\"tag\": \"gun\", \"aliases\": [\"枪支\", \"手枪\"]}, {\"tag\": \"covered_navel\", \"aliases\": [\"遮挡肚脐\", \"肚脐被遮\", \"遮住肚脐\"]}, {\"tag\": \"uncensored\", \"aliases\": [\"无码\", \"未打码\", \"无修正\"]}, {\"tag\": \"groin\", \"aliases\": [\"腹股沟\", \"裆部\", \"鼠蹊部\"]}, {\"tag\": \"bare_arms\", \"aliases\": [\"裸臂\", \"露出胳膊\", \"手臂裸露\", \"光着胳膊\"]}, {\"tag\": \"legs\", \"aliases\": [\"双腿\"]}, {\"tag\": \"plaid_clothes\", \"aliases\": [\"格纹衣服\", \"格子衣服\", \"格纹衣物\"]}, {\"tag\": \"black_ribbon\", \"aliases\": [\"黑色丝带\", \"黑丝带\", \"黑色蝴蝶结\"]}, {\"tag\": \"gradient_background\", \"aliases\": [\"渐变背景\"]}, {\"tag\": \"pov\", \"aliases\": [\"第一人称视角\", \"主观视角\"]}]",
+  "latin_alias_correction_applied": true
+}

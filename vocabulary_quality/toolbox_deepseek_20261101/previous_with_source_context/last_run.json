@@ -1,0 +1,22 @@
+{
+  "target": "toolbox",
+  "provider_id": "deepseek/deepseek-v4-flash",
+  "translation": {
+    "calls": 2,
+    "completed": 50,
+    "newly_translated": 50,
+    "remaining": 0,
+    "input_tokens": 3706,
+    "cached_tokens": 128,
+    "output_tokens": 1202
+  },
+  "verification": {
+    "calls": 2,
+    "verified": 50,
+    "newly_verified": 50,
+    "remaining": 0,
+    "input_tokens": 3764,
+    "cached_tokens": 0,
+    "output_tokens": 999
+  }
+}
