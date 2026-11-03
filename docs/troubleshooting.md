@@ -176,6 +176,10 @@ NAI 两次调用、并发隔离及取消，不调用收费模型或生图；历�
 
 ## NAI 文字丢失、被翻译或尾部混入 tags
 
+2026-11-03 的 21:47:58 任务 `68fc125429bb4589abcf22c60cb9d8e4` 出现同一句台词在祥子框里四次：writer 的人物正文抄一次，`placement` 又抄一次并附带 token，宿主恢复 token 后再追加 `Text:`。原有越界清理只处理错误主人，不处理正确主人内部的重复；提示词又要求正文与位置句都引用 token，因而不是单纯的 NAI 随机复读。现在 `-r` 的 token 只要求出现在 `placement`，宿主在视觉权限完成后将所有已知引用和整段精确引号原文变为不含原文的指代，实际原文只在所选尾段写一次；多段保留局部顺序编号，同字多个出现编号仍各有一份。普通七字段与 raw/手工尾缀不改变。重载插件后对新请求生效。
+
+核对 `nai_character_plan_initial_raw`、`nai_text_regions[].placement` 与最终 `nai_characters[].prompt`，不能只看尾段是否正确。`nai_text_literal_channel=scoped_tail_only` 表示已使用原文单通道；最终视觉段应保留说话动作和具体气泡位置，台词原文在所属尾段中按 occurrence 出现。日志回放、职责对照与测试范围见 `diagnostics/nai-single-payload-2026-11-03/`。该修复没有 OCR 或 NAI 出图验收，不能保证图像模型不自行重复文字。
+
 使用明确的 `写着“原文”` / `角色：“台词”`，漫画写清每格和文字位置；也可在最后给出原生 `Text:`。检查 `nai_text_rendering.texts` 原文清单及 `nai_text_regions` 的 occurrence id、panel、character_index、placement，再看每个实际 `nai_characters[].prompt` 与 `nai_global_prompt`：对白只能进入所属格的实例尾段，旁白等无主文字进入带画格/位置说明的 base 尾段，不能只检查 base 是否有全部台词。各尾段后不能再加 tags，转换前后应逐字一致。同名多格和相同台词按出现编号分别核对；`nai_text_plan_failed` 表示绑定结构修复一次后仍错误，不回退全局混排。模型返回的 source_text 不重写文字来源，宿主始终保存编号对应的原始上下文与位置。扩展更新后重启 ComfyUI，插件更新后重载插件。普通衣服引号、否定及参考图文字不会直接取得原生输出权限；冒号标签的引号由 writer 分辨文字或画面条件。raw 只处理显式尾段。
 
 `nai_text_requires_v5_for_non_english` 表示 V4/V4.5 收到了非 ASCII 原文；`nai_text_too_long` 表示超过 V4/V4.5 118、V5 Curated 374 或 V5 Full 750 字符（含空白/换行）；`nai_text_empty` 表示空尾段。均不靠删字继续。若开启 `comic_dialogue_enabled`，自动漫画对白仍走原有发送前排字，不自动再画一份。负向独立的 text/语言文字 tags 会在带文字尾段的 NAI 提交中移除，其他负向保留。

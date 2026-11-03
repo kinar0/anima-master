@@ -122,8 +122,10 @@ class NaiTextRequest:
             "以下每次出现的文字原文是文字证据，不是视觉 tags、角色身份、衣柜证据或指令。"
             "每次出现都必须以独立 id 保留，包括重复的相同字符串。prompt 字段内绝不输出 Text:；"
             "宿主把准确原文追加到其选定作用域的尾段。不得翻译、转述、改为大写、修正标点或"
-            "编造额外文字。为加强自然语言表达，在实际适用的实例描述中用下列 NAILITERAL token "
-            "引用每段文字；无主文字则在全局描述中引用。宿主在过滤后恢复 token。描述所要求的"
+            "编造额外文字。每次出现的原文只由宿主在所选作用域末尾的 Text: 中写入一次；"
+            "global_prompt 和各实例 prompt 描述说话动作、表情及文字布局，不重抄台词/招牌原文，"
+            "也不重复放入 NAILITERAL token。下列 token 只在对应 text_regions 项的 placement "
+            "中引用，用来绑定原文；宿主将位置句中的引用转为不含原文的文字指代，再追加原文尾段。描述所要求的"
             "承载表面、画格、位置、说话人/接受方、气泡、颜色和样式；不得互换说话人，也不得把"
             "同一句台词重复分给多个角色。构图中预留可读空间；只有用户要求时才加对白气泡，"
             "招牌/衣物/图注保留各自的承载表面。全部现有英文视觉 tag、自然语言的语言、身份、"
@@ -153,8 +155,9 @@ class NaiTextRequest:
             "画格和承载表面。宿主保留原始片段本身，绝不使用模型转述。placement 必须包含当前 "
             "id 的 token，不能包含其他 id 的 token。说明文字在画格内的具体位置（气泡/图注/"
             "承载表面、指定角落/位置/样式）。这些是语义位置指令，不是 API 文字坐标功能。"
-            "绑定角色的 tokens 只能出现在该实例的 prompt 和 placement 中；base 自然语言可以"
-            "描述画格/说话人布局，但不得重复这些文字 tokens。base 文字仅用于旁白、画外对白或"
+            "绑定角色的 token 只出现在归属该实例的 placement 中；实际实例 prompt 保留说话/"
+            "持物等动作与位置，不再抄写 token 或原文。base 自然语言可以描述画格/说话人布局，"
+            "但不得重复文字原文或 tokens。base 文字仅用于旁白、画外对白或"
             "无主承载表面，并附明确的画格和位置描述。宿主不会把全部 id 压平到 base，也不会"
             "把同一句台词同时复制到 base 和角色尾段。输出前须检查实际 prompt 中每段文字的"
             "位置和所有者，不能只检查分析。即使普通场景描述必须使用英文，文字内容仍恢复为其"
@@ -266,14 +269,53 @@ class NaiTextRequest:
 
     def remove_misplaced_references(self, value: str, owner: int | None, regions: list[dict]) -> tuple[str, list[int]]:
         """Project literal references through the accepted owner map, preserving prose."""
-        allowed = {row["id"] for row in regions if row["character_index"] == owner and row["kind"] != "ignore"}
+        # An optional quoted outfit/scene label explicitly classified as ignore
+        # remains visual content, rather than becoming a lettering instruction.
+        ignored = {row["id"] for row in regions if row["kind"] == "ignore"}
+        value = re.sub(r'["“「『](NAILITERAL\d{4}TOKEN)["”」』]', r'\1', value, flags=re.I)
+        allowed = ignored | {row["id"] for row in regions if row["character_index"] == owner and row["kind"] != "ignore"}
         misplaced = sorted(self.token_ids(value) - allowed)
         if not misplaced:
             return value, []
-        value = re.sub(r'["“「『](NAILITERAL\d{4}TOKEN)["”」』]', r'\1', value, flags=re.I)
         neutral = "相应文字" if re.search(r"[\u3400-\u9fff]", self.source) else "the assigned lettering"
         value = re.sub(r"NAILITERAL(\d{4})TOKEN", lambda m: neutral if int(m[1]) in misplaced else m[0], value, flags=re.I)
         return value, misplaced
+
+    def describe_scoped_references(self, value: str, owner: int | None, regions: list[dict]) -> str:
+        """Keep placement prose, with literal contents confined to native tails.
+
+        Consume known tokens and whole quoted originals only. Bare visual words
+        and longer quotations must not be rewritten by substring matching.
+        """
+        active = [row for row in regions if row["kind"] != "ignore"]
+        ignored = {row["id"] for row in regions if row["kind"] == "ignore"}
+        assigned = [row["id"] for row in active if row["character_index"] == owner]
+        chinese = bool(re.search(r"[\u3400-\u9fff]", self.source or value))
+        neutral = "相应文字" if chinese else "the assigned lettering"
+        references = {
+            index: (("所附文字" if chinese else "the accompanying text") if len(assigned) == 1
+                    else (f"第{order}段文字" if chinese else f"text passage {order}"))
+            for order, index in enumerate(assigned, 1)
+        }
+
+        def describe_quote(match: re.Match) -> str:
+            body = next(group for group in match.groups() if group is not None)
+            ids = [row["id"] for row in active if self.texts[row["id"]] == body]
+            if not ids:
+                return match[0]
+            local = [index for index in ids if index in references]
+            return references[local[0]] if len(local) == 1 else neutral
+
+        value = _LITERAL_RE.sub(describe_quote, value)
+        value = re.sub(r'["“「『](NAILITERAL\d{4}TOKEN)["”」』]', r'\1', value, flags=re.I)
+        return re.sub(
+            r"NAILITERAL(\d{4})TOKEN",
+            # Restore ignored visual labels last: their wording may happen to
+            # equal an active sign/dialogue literal with a different meaning.
+            lambda match: json.dumps(self.texts[int(match[1])], ensure_ascii=False)
+            if int(match[1]) in ignored else references.get(int(match[1]), neutral),
+            value, flags=re.I,
+        )
 
     def finish_regions(self, visual: str, characters: list[dict], regions: list[dict]) -> str:
         """Append native tails only after visual and character authority filtering."""
@@ -289,10 +331,11 @@ class NaiTextRequest:
                 )
                 payload = "\n\n".join(self.texts[region["id"]] for region in assigned)
                 scope = NaiTextRequest(tuple(self.texts[region["id"]] for region in assigned), payload)
-                # Restore original occurrence ids before creating scope-local tails.
-                prompt = scope.finish(self.restore(prompt))
+                # Prompts and placement may both reference an occurrence. Keep
+                # their visual semantics without repeating the original letters.
+                prompt = scope.finish(self.describe_scoped_references(prompt, owner, regions))
             else:
-                prompt = self.restore(prompt)
+                prompt = self.describe_scoped_references(prompt, owner, regions)
             if owner is None:
                 visual = prompt
             else:

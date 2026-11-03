@@ -6075,6 +6075,8 @@ class PromptPipeline:
             if text_request.texts:
                 writer_system_prompt += (
                     " 文字请求必须有 text_regions，每个不可变原文 id 对应一条记录。本地确认名单列的是唯一身份，不是可见画格实例数。"
+                    "文字原文只由宿主写入对应 Text: 尾段一次；global_prompt 和实例 prompt 保留动作与布局，"
+                    "不重抄台词/招牌原文或 NAILITERAL token。每个 token 只在对应 placement 中绑定，位置句保留全部要求。"
                     "同一人物出现在不同格时，即使衣服相同，也要在独立 characters 对象中重复 canonical 名。"
                     "对白按最终数组从零开始的实例索引分配；旁白的 owner 为 null。绝不把同一角色在不同格中的 prompt、中心或文字作用域合并。"
                 )
@@ -6442,6 +6444,7 @@ class PromptPipeline:
                     except ValueError as exc:
                         return PromptPipelineResult("", {**summary, "skipped_reason": str(exc).split(":")[0], "llm_error": str(exc)})
                 final = text_request.finish_regions(result.final_prompt, summary.get("nai_characters", []), summary["nai_text_regions"])
+                summary["nai_text_literal_channel"] = "scoped_tail_only"
             summary.update(
                 nai_text_rendering={"model": canvas["model"], "texts": list(text_request.texts),
                                     "characters": len(text_request.payload), "native": True},

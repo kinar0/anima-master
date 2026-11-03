@@ -1,0 +1,35 @@
+{
+  "test_file": "tests/test_nai_text_single_payload.py",
+  "baseline": {
+    "failed": 10,
+    "passed": 3,
+    "seconds": 70.83,
+    "note": "Initial collection predates the two added ignore-token regressions; loaded the original finish_regions implementation."
+  },
+  "fixed": {
+    "passed": 15,
+    "seconds": 14.06,
+    "note": "Includes the active lettering and ignored visual candidate sharing identical wording."
+  },
+  "live": {
+    "test_file": "tests/live/test_nai_text_single_payload_live.py",
+    "provider": "deepseek/deepseek-v4-flash",
+    "passed": 2,
+    "seconds": 170.33,
+    "model_calls_per_case": [2, 2],
+    "accepted_attempts": ["initial", "initial"],
+    "reports": ["live/single_payload_reported_sakiko.json", "live/single_payload_same_text_comic.json"],
+    "note": "The original fixture initially skipped both cases without model calls because the legacy default provider field is absent. A test-local in-memory bridge now reads agent_runner.config.model.provider_id; runtime configuration was not changed."
+  },
+  "checks": [
+    "Literal copies in writer prompts and placement become neutral references; each assigned occurrence remains once in its Text tail.",
+    "Base narration and character speech keep separate tails and scope-local passage numbering.",
+    "Identical requested text retains distinct occurrence IDs within one scope or across scopes.",
+    "Text:, C#, line breaks, punctuation and weight-like literal contents are preserved verbatim.",
+    "Whole quoted originals are projected without replacing unquoted red hair or longer red velvet quotations.",
+    "Ignored clothing candidates retain their visual meaning, including a token sharing the wording of active lettering.",
+    "A complete prompt pipeline and NAI workflow input carry a single dialogue payload.",
+    "Raw input, manual suffixes and ordinary seven-field output retain their existing boundaries."
+  ],
+  "limits": "No image generation, OCR, runtime reload or runtime configuration update."
+}

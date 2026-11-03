@@ -1,6 +1,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+.task-tmp/
 .ruff_cache/
 .mypy_cache/
 .venv/
@@ -16,6 +17,9 @@ AGENTS.md
 # Keep diagnostic evidence, but exclude test scratch data and cold-cache state.
 diagnostics/**/pytest-temp/
 diagnostics/**/pytest*.xml
+# Named reports retain these same live results in a reviewable form.
+diagnostics/nai-single-payload-2026-11-03/live/build_*.json
+diagnostics/nai-single-payload-2026-11-03/nai_text.task.diff
 diagnostics/hitori-learning-2026-10-24/cold-cache-learning/*/profiles.json
 
 # Download the censor model from Hugging Face; do not commit model weights.

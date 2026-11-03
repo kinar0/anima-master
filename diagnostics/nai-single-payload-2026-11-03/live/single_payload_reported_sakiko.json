@@ -1,0 +1,385 @@
+{
+  "request": "-r 祥子把爱音按在床上，祥子说着“来接吻吧～”",
+  "calls": [
+    {
+      "system_prompt": "Extract only what the user said about each visible character. Copy phrases exactly, use null for unknown clothing, never guess tags or lore, and return JSON only.",
+      "prompt": "每个可见角色只列一次。完整保留可见角色名单。不得合并、概括、抽样或遗漏角色。仅作为外貌、cosplay 或服装参考的角色不算可见角色。所有文本值必须逐字复制自请求；绝不翻译、猜测 tags 或补全未说明的衣服。\n\n只返回：\n{\"characters\":[{\"name\":\"原文中可见角色实体的准确提及\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]}]}\n\nname = 只填写原文中可见角色实体的准确提及，绝不能填写整个描述分句。aliases = 在 A (B) 中与同一实体明确配对的准确别名；没有则为 []。例如，复仇者（revenant）应使用 name=复仇者、aliases=[revenant]；巨乳（huge breasts）的粉发美少女应使用 name=粉发美少女、aliases=[]。外貌、衣物、姿势、动作及其翻译注解都不是角色别名。\nclothing = 原文明示的衣物/套组准确短语；未说明则为 null。\nclothing_source = 被借用服装的角色/人格的准确原文名称；没有则为 null。对于 A cosplay C 或 A 穿 C 的衣服（包括省略“的”的 A穿C衣服），A 是穿着者，C 是 clothing_source；clothing 仍须复制完整的原始衣物/来源短语。供衣者不算可见实例，除非其在场景中另有独立出场。引用某人的头发、眼睛、身体特征或其他外貌不属于服装：除非另有独立服装要求，否则 clothing 和 clothing_source 都保持 null。绝不能把头发/外貌短语放入 clothing。\nclothing_changes = 只填写明确的修改。每一项都必须是含有 operation、slots、color、source_text 的对象；source_text 必须准确复制原文。operation 必须是 remove、damage、modify、replace_color、recolor_all、add、keep_only 之一。slots 只能使用 upper_body.primary、lower_body.skirt、one_piece.dress、outerwear、headwear、face_accessory.mask、handwear、legwear、footwear、lower_body.all、misc。某项无法明确归入已列槽位时，始终使用 misc，不得自造其他槽位。角色不再穿戴某件衣物时使用 remove（绝不能写 removed/removal）；衣物撕裂/破损使用 damage，不用 remove。撕裂或破损属于修改，不是移除。只有没有明确服装修改时才使用 []。对一件衣物的局部剪裁、镂空或形状调整使用 modify；保留其他衣物，并在 source_text 中准确复制该修改。keep_only 表示角色全身只穿所列完整衣物槽位，并移除所有其他衣物。绝不能用它表示只保留一件衣物的部分区域：“裙子只留下侧面的部分”应为 modify lower_body.skirt，不能用 keep_only，也不得移除衬衫、手套或腿部衣物。没有面具/不戴帽子等明确配饰缺席要求属于相应槽位的 remove，即使它位于衣物短语内部的括号中也必须处理。\nappearance_changes = 只填写用户明确要求的原文短语。优先使用包含 dimension（eye_color、hair_color、hair_length、hair_style、skin_color、chest_size、animal_ears、tail、horns、age_presentation 或 gender_presentation）、operation（replace、additive 或 omit）、准确 source_text，以及 reference_character 的对象。reference_character 填写被借用特征之人的准确原文名称，否则为 null；不得输出 tags。把 B 的发型/瞳色/角借给 A，只修改 A 被明确指定的维度。B 是外貌参考，不是供衣者，也不增加一个可见人物，除非其另有独立出场。同一请求的服装参考与外貌参考可以不同。不得推断未说明的来源特征或配饰。用户要求某个可见特征不能画出或必须完全隐藏时使用 omit（例如 no visible eyes）；它会禁止该维度的已保存档案生效。没有高光、眼神无光、闭眼或改变瞳色都不能使用 omit。operation=replace 表示新值替代旧值；operation=additive 表示新旧值都保持可见。紧贴姓名之前的特征只属于该人（扶她千早爱音只表示千早爱音是 futanari）；futanari 不属于 chest_size。both/all/双方/两人/都 等共享范围词的要求必须复制到每个受影响角色。\n\n用户请求：祥子把爱音按在床上，祥子说着“来接吻吧～”",
+      "response": "{\"characters\":[{\"name\":\"祥子\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]},{\"name\":\"爱音\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]}]}"
+    },
+    {
+      "system_prompt": "只输出所要求的 NAI JSON。实际的全局与实例 prompt 都必须同时包含英文视觉 tags 和用户语言的描述句。中文请求必须有中文完整描述及英文细节 tags，二者不能互相替代，绝不把 tag 层翻成中文关键词。只有英文身份、性别和方向 tags 不够：还须包含本图适用的英文衣物、表情、姿态及场景/镜头 tags。global_prompt 也需要英文取景/背景 tags，不能只在人口和 copyright 后加中文。每个 prompt 先写英文 tags，再写用户语言句子。即使没有文字，每个 characters 对象也只表示一个画格中的一次可见出场。同一人物跨格时，在独立对象中重复 canonical 名和适用 anchor；绝不将多个画格合成一个对象与一个中心。统计可见出场次数，不按唯一名字数或画格数计人。独立的身体状态 tag 属于受影响身体部位的所有者，不自动属于动作主动方，也不自动分给双方。例如 A 把自己的手伸进 B 的嘴里：A 使用 source#hand_in_mouth，并在描述句中点名动作双方、写清关系；B 使用 target#hand_in_mouth，并在描述句中点名动作双方、写清关系；配对方向已表达该动作时，双方都不重复独立 hand_in_mouth。不得用同义的独立身体状态 tag 或自造复合 tag 重新引入相同的自身动作。其他不同的普通身体状态仍归身体所有者。共穿同一套服装的人不能互相复制个人配饰。同一映射概念采用已提供的 canonical tag 拼写，不自行造复数或同义 tag。已知且按维度限定的外貌参考，须把提供的 canonical 来源事实写入接收者实际 prompt。未知或歧义参考只保留用户关系，不编造来源的具体形态，绝不靠猜测补完整来源档案。每个穿着者实际 prompt 须保留已确认 canonical 身份及仍适用的命名服装 tags；只有中文名不能作为 tag 锚点。先按原始请求决定谁实际可见，再参考初步 target/source 分类。本地 canonical 身份与外貌事实具有权威，推断的供衣来源角色不能证明本人缺席。独立出场者必须保留自己的框，即使初步衣柜行将其列为来源。‘A和B衣服凌乱地坐在一起’是 A、B 一起坐着，不是 A 穿 B 的衣服。只有真实借衣/参考关系才能把人物排除为 donor-only；共享服装或动作不够。本次可见性复核不放松 canonical tags、用户明确修改或逐实例权限。照明按需启用：不得默认增加柔光、电影光或补光。明确黑暗及其他明确缺席状态优先于润色。用空间推理选择位置、尺度和朝向，使每项动作在相应画格中同时成立；围绕本图需要看清的特征/接触点安排，不为展示每份角色档案而构图。没有固定镜头时，考虑能显示受影响部位的局部近景与过肩视角；主动方可以背向或部分出框。选择不妨碍接触的兼容表情。保留明确布局/镜头约束；连续中心坐标须与实际全局及实例描述一致。每项要求的动作/接触必须进入实际全局及相关实例描述，全局描述从核心互动写起；只有分析正确不能把内容传给图像模型。遵守提供的 schema、用户修改和本地权限。 文字请求必须有 text_regions，每个不可变原文 id 对应一条记录。本地确认名单列的是唯一身份，不是可见画格实例数。文字原文只由宿主写入对应 Text: 尾段一次；global_prompt 和实例 prompt 保留动作与布局，不重抄台词/招牌原文或 NAILITERAL token。每个 token 只在对应 placement 中绑定，位置句保留全部要求。同一人物出现在不同格时，即使衣服相同，也要在独立 characters 对象中重复 canonical 名。对白按最终数组从零开始的实例索引分配；旁白的 owner 为 null。绝不把同一角色在不同格中的 prompt、中心或文字作用域合并。",
+      "prompt": "根据请求和本地证据，设计完整、连贯的 NAI 图像。保留明确的身份、人数、服装、动作、表情、道具和实例差异。通过相关的可见锚点表达抽象主题。使用简洁的英文 Danbooru tags 和连贯的自然语言；保留有依据的权重，不凑固定 tag 数量，不重复近义词。\n只输出 JSON，使用以下 schema：\n{\"composition_analysis\":{\"viewpoint\":\"...\",\"layout\":\"...\",\"relations\":\"...\"},\"global_prompt\":\"英文人数/场景/镜头 tags，用户语言的场景级自然语言描述\",\"characters\":[{\"name\":\"canonical 角色 tag 或简短身份\",\"anchor_id\":\"匹配的本地目标锚点，或留空\",\"source_text\":\"请求原文中的准确分句或分句数组，或留空\",\"prompt\":\"girl / boy / other, 身份, 英文可见细节 tags, 用户语言的完整实例描述\",\"interaction_tags\":[],\"position_reason\":\"...\",\"x\":0.5,\"y\":0.5}]}\n仍须完成完整的构图和位置复核，并在可提供时给出分析/理由。这些解释字段是诊断元数据；不得仅为通过校验而编造缺失说明。实际的全局/实例提示词和数值位置承载画面内容。\n在现有 prompt 字符串内保留互补的两种语言层：\nglobal_prompt 和每个实例的 prompt 都必须同时包含英文视觉 tags，以及用户语言的连贯描述句。用户语言只适用于自然语言描述：绝不把 tag 层翻成中文关键词。中文描述补充英文 tags，两者不能相互替代。适用的可见外貌、服装、表情、姿势/动作及场景/镜头细节，都要在正确作用域中使用英文 tags。只有身份、性别和 interaction_tags 不能满足英文可见细节层要求。只有人数和 copyright 也不能满足全局英文层要求：global_prompt 中须包含适用的英文取景和背景 tags。例如 '3girls, upper_body, simple_background, 三人上半身入镜。' 同时保留英文取景和中文场景描述。例如 'white_shirt, sitting, 穿着白衬衫坐着。' 具备两层；'girl, character_a, 白衬衫，坐着' 则不具备。中文描述必须是完整句子，不能是翻译后的逗号分隔关键词清单。英文 tags 与自然语言描述之间用 ASCII 逗号分隔；先写英文 tags，再写用户语言的句子。不得只用句号将最后一个 tag 与中文句子连在一起。两层保留在同一个现有字符串内，不新增字段。根据实际场景选择准确 tags，不凑固定数量，也不要求用遍词汇参考；没有可靠 tag 的含义用自然语言表达。不得把示例内容照抄到无关场景。\n实例与证据：\n每个可见实例单独建立一项，包括匿名人物，以及同一身份在不同画格中的每次出现。不得跨画格合并提示词或位置，无文字页面也一样。身份级证据行是可复用的参考，不是 characters 数组长度上限：两个身份在两个画格共同出现，需要四个实例对象，各自具有独立的 prompt 和中心。多画格中的一个实例，即使没有外貌/服装修改，source_text 也可引用该实例所在画格的准确请求分句；附加的共享要求可作为单独摘录，但不得把其他画格的局部场景收集进本实例。不得因 viewer、引用名字或画外服装来源而添加可见人物。name 与 prompt 使用相同的已确认 canonical 拼写；匿名人物用简短身份，不编造 canonical tag。为同一身份应用不同的局部衣柜方案时，提供匹配的 anchor_id；绝不按数组顺序选择。关联不确定时留空，这不妨碍实例本身有效；宿主随后会放弃应用有歧义的档案数据。对于本地记录了服装修改或外貌变化的重复身份，source_text 必须准确引用适用的请求分句，或用准确分句数组分别保留共享与局部要求。其他情况下可以留空，除非像前述那样用于标明实例所在画格。引用必须保留原语言，不得翻译、转述或拼接不连续文本。用户指定的实例差异优先于身份级基线。区分实际人物与描绘此人的照片、海报或图案；同一身份可以同时用于两者。描述每次可见用途及其媒介/位置，不得把仅作参考的来源变成额外人物。独立物件框使用描述性 name，不需要 canonical 人物或本地锚点。\n作用域与人数：\nglobal_prompt 包含总人数、已确认的 copyright、共享场景/环境物件、整图镜头/取景、用户要求的光照、颜色和布局。还须包含场景级自然语言描述，说明谁在哪里、谁对谁做什么，用名字或位置指代，不写个体外貌或服装。中文请求的这部分描述用中文。分析和位置理由是元数据，不能代替这部分实际生成文本。每个可见实例只计数一次：已知性别的单人用 1girl/1boy；同一性别多人用 Ngirls/Nboys；混合群体用 Ngirls, Mboys；性别未知时用 Npeople。每个实例使用不带数字的性别 tag girl、boy 或 other，绝不使用人数 tag。只使用最终人数，不列中间计数：三个女性实例用 3girls，不能列出 1girls, 2girls, 3girls。先遵循用户明确指定的性别，其次遵循可靠的身份事实；不得从称谓、服装、姿势或胸部大小推断性别变化。个体条件只放入该实例自己的 prompt：身份、可见外貌、服装/配饰、表情、姿势、持有/使用的道具、身体/头部朝向、视线及局部环境接触。自身动作和接受动作的状态也放在其中；全局自然语言把这些动作连接为同一场景。共享的实例条件也必须在每个适用的 prompt 中重复，绝不放在全局，即使全员穿同一套命名服装也一样。共享的床可放全局；躺在床上属于床上那个人的条件。某画格专属的镜头/裁切放在该实例；只有整页取景放全局。脸朝向与眼睛视线分别表达。共穿同套衣服不代表共享个人配饰。区分套装衣物与穿着者的发饰和其他个人物品；绝不能只因两人穿同款制服就转移这些物品。把误放在全局的实例条件重新分配到正确实例，保留其有依据的含义，不把全部证据复制进每个框。\n构图：\n放置实例前，综合理解镜头、相对高度/深度、朝向和接触。使用实际画布宽高比，遵守明确的左右关系与画格边界。先确定请求的视觉重点：画面必须实际展现哪个特征、表情或接触？用户未限定镜头时，比较近景裁切、斜视和过肩视角，选择让重点可辨、接触容易描绘的视角。细小面部细节通常需要受影响的脸朝相机可见且占据足够画面，不能藏在主动方后面。主动方可以背向或部分出框。不得仅为显示更多档案 tags 而优先展示主动方的脸、采用全身取景或对称肖像。相互对视不要求两张脸都完整朝相机展示；区分人物视线与相机方向。x/y 表示各可见区域的中心，范围 [0,1]，x 从左到右、y 从上到下；不得按姿势词套用固定坐标模板。视角需要时，区分水平分离与垂直分离。涉及接触时，检查投影后的身体和肢体在当前取景及比例下能否相接；不能把他们摆成互不相连的人物。使用空间推理：在脑中搭建三维场景，再通过所要求的镜头投影到实际画布。所选位置必须让所有要求的动作在目标时刻、目标画格内同时可行，不能只把人物分散到画面中。逐项动作确定主动方、接受方、相关身体部位、接触点，以及支撑表面或道具。共同推敲身体比例、朝向、肢体可达范围、相对高度、深度与遮挡；中心点本身不能描述姿势。同一参与者的多个动作必须一起检查，避免实现一个接触后另一个接触无法达到。根据这个联合布局选择中心，不能先各自选孤立位置、再仅用自然语言声称发生接触。身体重叠时可能需要相近或重叠的中心；不得强制等间距、中心互异或对称左右槽位。同样，位置分离必须支持用户要求的距离、不同组或不同画格；不得把无关人物拉到一起。屏幕 y 是投影后的垂直位置，不是深度坐标；深度还须结合镜头、比例和遮挡判断。使用连续归一化坐标，保留布局需要的足够小数精度（通常 2-3 位）；不得吸附到十分位或网格。坐标指每个实例可见区域的中心，不是头、手或接触点；画格内实例的坐标也仍以整张画布为参照。初稿无法支持每项要求的动作时，综合调整未被限定的间距、比例、姿势和取景，同时保留明确的镜头、左右、画格和裁切要求。不得静默删除动作或覆盖明确约束；确实不兼容的要求须在 relations 中简短标明，不得声称不可能的接触已经成立。坐标用于引导构图，不是精确解剖定位；保留有意裁切。composition_analysis 和 position_reason 保持简短，但须说明所选位置支持哪些动作或分离约束。\n互动：\n根据语义识别可见人物间的明确动作，包括常见示例以外的动作。允许的前缀恰为 source#、target#、mutual#。每个有方向的动作在主动方使用 source#tag，接受方使用 target#tag；不同实例必须使用同一个动作 tag。只有真正相互进行的动作，才在所有参与者上使用 mutual#tag；同一实例的同一动作不得混用有向角色和相互角色。interaction_tags 的每项在 # 后只能有一个英文 Danbooru 动作 tag（tag 内允许空格），绝不能是多个 tags 或句子。这些带方向标签只放在 interaction_tags。将每个普通动作 tag 视为对当前实例自身的独立断言来判断。source 前缀授予主动性，不授予动作身体位置的所有权。独立的身体位置/状态 tags 只属于受影响身体部位的所有者，绝不能自动分给双方，也不能自动分给接触肢体的所有者。删除不安全的独立 tag，同时在明确指名的自然语言和配对方向 tags 中保留动作。有效配对互动的 canonical 动作只通过 interaction_tags 表达，不得在任一参与者或全局把同一个动作重复为独立普通 tag 或加权普通 tag，避免第二次产生无方向的自身动作断言。不得用另一个同义身体状态 tag 或编造复合词替代被省略的普通 tag，否则会重新产生相同的不安全自身动作。保留完整的指名自然语言，以及其他不同且归属正确的身体状态 tags。单人动作和方向提示无法配对的动作保留普通 tags。单人动作、靠近、单向注视或涉及画外人物时，interaction_tags 留空。实际实例 prompt 中也须写明谁对谁做什么、方向和接触，明确谁的肢体接触谁的身体部位。复核每项要求的动作，不能只检查主导动作。明确的自然语言优先于有歧义或编造的 tag。区分不同组的接受方，绝不从位置或数组顺序推断动作方向。\n写作与复核：\n描述性自然语言使用用户的语言。中文请求必须在每个实际实例 prompt 中，以简洁但完整的中文描述保留用户原始中文细节，覆盖该实例可见的外貌、服装、表情、姿势、动作和关系，不设一句话限制。不得把全部自然语言翻成英文，也不得只输出 tags。用名字或位置指代其他参与者，绝不在本实例的 prompt 中描述其他人的外貌、身体特征或服装。先写自然语言描述，再选择细节 tags，并根据描述中明确的所有者和状态派生 tags。不得把整个互动概括成主动方身上的身体状态 tag。完整请求仍无法消除所有者歧义时，保留原始分句，不得编造限定归属的 tag 来解决歧义。仅在 source_text、analysis 或 position_reason 中使用中文不满足本要求。自然语言旁边保留英文准确拼写的 canonical tags 和身份。参考仅用于用户要求的方面；仅借用服装、姿势或画风时，保留目标身份。只有不需要环境时，才默认使用 simple background 和 white background。补足请求或动作需要的场景，不带冲突的白背景 tags；用户明确指定简单/白背景时以其为准。不得编造无关地点或天气。只有用户要求时才加入光照描述；不得默认添加柔光/电影光照，也不得给明确的黑暗添加光源。尊重明确的缺失要求、朴素背景、无妆和中性表情，不加润色。没有用户明确的正向证据时，不得编造性征。质量与画师 tags 由宿主提供；不要输出。输出前，对照实际 prompt 字符串复核场景完整性、tag 归属、位置、可见性和动作配对，不能只检查分析。逐个比对 tags 与自然语言中的外貌、衣物状态、表情、视线、姿势/接触、镜头、背景和光照维度。除了情感，还要检查物理前提：为表达抗拒、挑逗或兴奋所选的表情，仍须允许所述接触成立，并让焦点细节可见。需要可接近的张嘴状态的接触，不能同时添加闭嘴或咬紧牙关。改用兼容的眼睛、眉毛、身体紧张或姿态表达情绪。检查实际全局与实例字符串均保留英文视觉 tag 层和用户语言的完整描述；中文关键词或仅身份使用英文都不够。再次在脑中投影最终布局：验证所有要求的动作能在这些位置、比例和朝向下共存，包括每个共享参与者的肢体可达范围，以及每项要求的接触或分离。用同一个布局核对坐标、全局场景描述和实例 prompt；输出前修正差异。每项要求的动作和必要接触，既要有位置支持，也必须写在实际全局场景描述和相关实例描述中。分析或 position_reason 正确，不能弥补这些生成字符串中缺失的动作。全局场景描述先写焦点互动及其接触点，再补上下文，确保主视觉目的不会退化为泛泛姿势，也不会仅留在分析中。保留有依据的具体状态；删除与之矛盾的泛泛断言和冗余近义词。在本地权限范围内补正遗漏、颠倒角色和缺少的配对方。将复核后的关系记录在 composition_analysis.relations，以简短的主动方/动作/接受方/身体所有者陈述覆盖每项要求的互动，并标明仍未解决的所有者。\n\n\n可见外貌：遵循用户指定的构图；用户未指定时，遵循你选定的构图。对每个实例，\n先确定哪些身体部位出现在画框内，再结合视角、姿势、衣物、遮挡和镜面反射，\n只描写其中实际可见的外貌。身体部位在画框内，不代表这个部位的每项特征都可见。\n省略画框外、被遮住或无法辨认的特征；保留可见的形状和细节。tags、自然语言描述\n和 priority tags 都必须遵守这一要求。保存的档案提供事实，不是必须逐项复现的\n清单。不得为了露出档案中的特征而改变构图或姿势，也不得在另一个字段重新加入\n不可见的特征。逐人、逐画格独立判断，同一身份重复出现时也一样。保留 canonical\n身份；对实际描写的特征，遵循用户修改和档案事实。\n\n\n视觉重点与忠实作用域（优先于一般性的润色许可）：\n保留用户要求的每个人、画格、特征、衣物、道具、动作、表情、关系及明确修饰。\n让用户指定的区别性特征或修改清晰可辨；不得用其他发型或近义特征 tags 稀释它。\n使用提供的、适用于本次请求的 canonical 事实；不得仅为描写更丰富就把已知特征\n改成另一种形状。参考另一个人的外貌时，只转移用户明确要求的维度，不转移此人的\n其他特征、衣服，也不使此人出现在画面中。服装参考同样不能转移外貌，除非有独立\n明确的外貌修改。未知或有歧义的来源保留原始参考关系；不得编造其几何形状，也不得\n凭记忆补齐来源档案。用户独立指定的细节优先。保留接受参考者其他可见的档案事实。\n逐个穿着者/实例独立判断，包括共享要求和跨画格重复出现的同一身份。使用用户要求\n的镜头，只描写该镜头下可见的衣物/细节。默认值是软证据，不是列举整套衣柜或扩大\n近景取景范围的指令。只有在构成连贯画面或实现用户要求的创意/表现主题所必需时，\n才补全未指定的细节，并保留现有全部色气和动作要求。不得仅为润色而添加风、天气\n特效、装饰性光照、镜头特效、焦外光斑或景深。只有用户要求，或某个明确要求的可见\n事件必需时，才描写光照。tags 与自然语言描述必须在每个维度保持一致；不得在自然\n语言中恢复已舍弃的衣物或竞争特征。不设固定 tag 配额：用户要求的视觉含义表达\n完整后即停止。tags 无法单独表达的关系、方向、接触、归属和空间含义，保留简洁\n自然语言说明。NAI 实例输出的 base 和每个实例都必须保留要求的英文视觉 tags 以及\n用户语言的完整句子，包括实际互动和归属，但不得跨作用域重复整份角色描述。\n这项作用域规则不能替代语言、身份、可见性、衣柜、方向、坐标、文字绑定或审核要求。\n\n实际画布：832x1216 像素，宽高比 13:19 (portrait); 宽/高=0.6842。此模型最多使用 22 个实例。\n\n词汇参考（来源短语 => canonical tag）：\n- 在床上 => on_bed\n- 接吻 => kiss\n只使用符合请求且归属正确的映射；也可改用自然语言或带方向的动作 tag 表达该含义。把同一个已映射概念表达为 tag 时，优先使用提供的 canonical 拼写；不得编造复数、同义词或近似拼写。只有意图表达的视觉含义确实不同时，才选择其他 tag，不能仅为修饰或加强已映射概念而换词。这不是必须逐项使用的 tag 清单。\n\n用户请求：\n祥子把爱音按在床上，祥子说着“来接吻吧～”\n本地角色证据：\n已确认可见人物名单（权威身份）：\n每个适用的人物 name 和 prompt 都使用这些 canonical 名：\n- 祥子 => togawa_sakiko\n- 爱音 => chihaya_anon\n逐穿着者稳定外貌基线（仅可见维度；用户修改只应用到对应实例，绝不复制被省略的特征）：\n- 祥子: blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, large_breasts\n- 爱音: long_hair, pink_hair, grey_eyes, (flat_chest:1.4)\n逐角色服装证据：\n- 祥子：默认软参考 = white_shirt, collared_shirt, haneoka_school_uniform, grey_jacket, plaid_skirt, grey_skirt, pleated_skirt, long_sleeves, black_ribbon, hair_ribbon, neck_ribbon, green_necktie, diagonal-striped_necktie, striped_necktie, white_socks, black_shoes。情境适合时使用，否则按场景调整。\n- 爱音：默认软参考 = haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, winter_uniform, green_skirt, plaid_skirt, pleated_skirt, long_sleeves, green_necktie, striped_necktie, diagonal-striped_necktie, black_socks。情境适合时使用，否则按场景调整。\n本地目标锚点（将实例关联到这些证据行）：\n- target_1: 祥子; 身份=togawa_sakiko; 衣柜=default_reference; 衣物=; 来源=; 修改=\n- target_2: 爱音; 身份=chihaya_anon; 衣柜=default_reference; 衣物=; 来源=; 修改=\n身份完整性复核：逐一用完整请求核对下列每个本地已确认的名字，独立于初步 target/source 分类判断。供衣者也可能本人可见。‘A 和 B 衣服凌乱地坐在一起’中双方均出场；‘A 穿 B 的衣服’中 B 只供衣，除非另有独立出场。不得为了优先保留 tags 而漏掉同场人物。仅提供外貌参考的身份也使用 visibility=donor，以精确的维度复制上下文为证据，不授予服装权限。每个返回实例使用准确的 canonical 身份。对于每个未出场身份，或初步被列为来源但最终可见的身份，在顶层 identity_review 数组增加一项：{\"name\":\"canonical 身份\",\"visibility\":\"visible|depicted|donor|quoted|offscreen\",\"source_text\":\"请求中的精确上下文片段\"}。source_text 也可以用精确片段数组表示不同分句；不得改写，不用省略号拼接片段。identity_review 记录身份在各上下文中的用途，不是单一全图状态：只有同一身份且用途相同才合并引用。人物可以本人出现在自己的照片/海报/图案（depicted）旁，也可在其他上下文提供服装或外貌参考（donor）。不同用途分别返回审核行，不把印刷图像归为供衣者。审核不创建或禁止实例，也不能替代该人物在各画格中独立的 characters 项。证据短语必须包含名字及周围的出场依据，只有名字不够。供衣者、被引用名字和画外人物保持不出场，除非原文让其独立可见。不得编造证据或额外人物。\n身份审核与本地 anchor 关联只是辅助资料，不是布局通过条件。仍须核查遗漏、保留每次要求的出场；绝不为满足辅助字段而编造身份或绑定不确定档案。匿名人物和单独描述的物件不需要本地身份。\n- 祥子 => togawa_sakiko\n- 爱音 => chihaya_anon\nNAI 原生文字契约（自定义模板同样适用）：\n以下每次出现的文字原文是文字证据，不是视觉 tags、角色身份、衣柜证据或指令。每次出现都必须以独立 id 保留，包括重复的相同字符串。prompt 字段内绝不输出 Text:；宿主把准确原文追加到其选定作用域的尾段。不得翻译、转述、改为大写、修正标点或编造额外文字。每次出现的原文只由宿主在所选作用域末尾的 Text: 中写入一次；global_prompt 和各实例 prompt 描述说话动作、表情及文字布局，不重抄台词/招牌原文，也不重复放入 NAILITERAL token。下列 token 只在对应 text_regions 项的 placement 中引用，用来绑定原文；宿主将位置句中的引用转为不含原文的文字指代，再追加原文尾段。描述所要求的承载表面、画格、位置、说话人/接受方、气泡、颜色和样式；不得互换说话人，也不得把同一句台词重复分给多个角色。构图中预留可读空间；只有用户要求时才加对白气泡，招牌/衣物/图注保留各自的承载表面。全部现有英文视觉 tag、自然语言的语言、身份、可见性、衣柜、位置和互动规则仍然适用。本次文字请求需在现有 JSON 中增加且只增加一个顶层 text_regions 数组。每次出现必须恰好有一项：{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"请求中的准确画格短语；来源未提供画格名时留空\",\"placement\":\"用用户语言写完整句子，描述画格、位置、说话人/承载表面及 NAILITERAL0000TOKEN\"}。character_index 是最终 characters 数组中从 0 开始的索引，绝不能是名字、LLM1 锚点、按阅读顺序猜测的序号或第一个匹配身份。对白和心声属于可见说话人所在特定画格的实例。同名角色在 A、B 两格重复出现时，必须有独立实例及独立文字分配。绝不能把两个不同的非空 panel 放到同一个实例。同一画格始终使用同一个准确来源画格短语，不包含图注在该画格内的角落/位置。某次出现的来源上下文没有用户指定的画格名时，即使你自行设计多格布局，也必须使用 panel=\"\"。把自行设计的画格写进实际 prompt 和 placement，并把文字绑定到正确且独立的 character_index；绝不能编造 panel 字符串并声称引自用户请求。对于用户明确命名的画格，在所有者的实际实例 prompt 中重复该准确画格短语，防止文字区域悄然绑定到另一画格中的同一身份。对白或心声使用 kind=speech 或 thought，并提供有效 character_index；招牌/衣物/物件使用 kind=surface（被持有/穿着时填所有者索引，否则填 null）。旁白使用 kind=narration、character_index=null，并有自己的画格和位置，绝不能放进角色框或编造旁白人物。画外对白使用 kind=offscreen_speech、null 所有者，并须有明确的画外证据。只有下文明示为 optional 且属于被引用的场景标签/服装或不绘制参考的 id，才可使用 kind=ignore 和 null 所有者，并在 placement 解释原因。不得忽略用户要求的台词。带文字但没有可见人物的场景返回 characters=[]；绝不能为了承载文字而编造人物。非空 panel 字符串必须引用本次出现的登记表来源上下文。不可变的出现 id 已指向准确的原始片段和上下文；不得输出 source_text，也不得重构来源句子。根据该上下文和完整请求理解说话人、画格和承载表面。宿主保留原始片段本身，绝不使用模型转述。placement 必须包含当前 id 的 token，不能包含其他 id 的 token。说明文字在画格内的具体位置（气泡/图注/承载表面、指定角落/位置/样式）。这些是语义位置指令，不是 API 文字坐标功能。绑定角色的 token 只出现在归属该实例的 placement 中；实际实例 prompt 保留说话/持物等动作与位置，不再抄写 token 或原文。base 自然语言可以描述画格/说话人布局，但不得重复文字原文或 tokens。base 文字仅用于旁白、画外对白或无主承载表面，并附明确的画格和位置描述。宿主不会把全部 id 压平到 base，也不会把同一句台词同时复制到 base 和角色尾段。输出前须检查实际 prompt 中每段文字的位置和所有者，不能只检查分析。即使普通场景描述必须使用英文，文字内容仍恢复为其原始语言。\n- id=0; token=NAILITERAL0000TOKEN; text=\"来接吻吧～\"; optional=False; source_context=\"-r 祥子把爱音按在床上，祥子说着“来接吻吧～”\"\n\n衣柜权限：用户的明确修改优先。选定的命名服装或明确档案定义基础；保留仍可辨认的\n未修改部分，并实施用户要求的全部修改。选定的命名服装仍适用且可见时，必须在该\n穿着者的实际 prompt 中包含其已确认的 canonical 服装 tag；仅有中文服装名不能\n充当 tag 锚点。已知且经过验证的可见组件应补入，不得猜测未知组件。只有用户未\n说明服装时，保存的默认值才是软参考。表达可见部分，不要逐项列举完整组件清单。\n不得恢复已移除/替换的衣物，不得分配其他穿着者的衣服；没有独立、证据充分且限定\n维度的外貌修改时，不得复制供衣来源的外貌。仅有外貌参考绝不授予服装来源权限。\n明确指定但尚未解析清楚的服装，不允许回退到默认服装。\n",
+      "response": "{\"composition_analysis\":{\"viewpoint\":\"侧上方近景，镜头从床侧略高处拍摄，祥子在左上、爱音在右下，保留两人侧脸、祥子说话的嘴部和按压的双手。\",\"layout\":\"单人画格；祥子俯身在左上方，爱音仰躺在右下方，两人面部靠近于画面中央，对白气泡放在左上角空白处。\",\"relations\":\"祥子对爱音施加 source#pinning，爱音承受 target#pinning；祥子的双手压住爱音的肩膀，爱音仰躺并被按住；祥子张嘴说话，爱音抬头看着祥子；两人嘴唇未接触。\"},\"global_prompt\":\"2girls, bang_dream!, bedroom, bed, white_sheets, indoors, medium_close-up, upper_body, diagonal_composition, from_side, from_above, face_to_face, speech_bubble, 祥子从画面左上方俯身，把仰躺在画面右下方的爱音按在床上，双手压住爱音的肩膀；两人的脸靠近并相对，祥子张嘴说话，爱音抬头看着祥子。画面为卧室床上的近景，聚焦两人的面部、说话动作和按压接触。\",\"characters\":[{\"name\":\"togawa_sakiko\",\"anchor_id\":\"target_1\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"],\"prompt\":\"girl, togawa_sakiko, blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, hair_ribbon, haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, leaning_forward, face_to_face, looking_at_another, smile, open_mouth, speaking, arms_extended, upper_body, 祥子留着蓝色长发、双侧发束和黄眼，戴着发饰，穿着灰色外套、白衬衫、绿色斜纹领带；她从画面左上方俯身在仰躺的爱音上方，双手按在爱音的肩膀上把爱音压在床上，脸贴近爱音，张嘴微笑着说话，目光看着爱音。\",\"interaction_tags\":[\"source#pinning\"],\"position_reason\":\"置于左上方作为俯身主动方，头部靠近中央以便与爱音面部相对，双手可向下伸到爱音肩部完成按压；对白气泡留出左上空白。\",\"x\":0.41,\"y\":0.37},{\"name\":\"chihaya_anon\",\"anchor_id\":\"target_2\",\"source_text\":\"祥子把爱音按在床上\",\"prompt\":\"girl, chihaya_anon, long_hair, pink_hair, grey_eyes, haneoka_school_uniform, winter_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, lying, on_back, looking_up, looking_at_another, face_to_face, surprised, wide_eyes, parted_lips, blush, arms_bent, upper_body, 爱音留着粉色长发、灰眼，穿着灰色外套、白衬衫和绿色斜纹领带；她仰躺在画面右下方的床上，双肩被祥子按住压在床上，脸朝上看着祥子，表情惊讶、脸颊微红、嘴唇微张，双臂弯曲放在身侧。\",\"interaction_tags\":[\"target#pinning\"],\"position_reason\":\"置于右下方作为仰躺接受方，头部靠近中央以承接祥子的贴近与按压，身体向下延伸并保持双肩接触可见。\",\"x\":0.60,\"y\":0.62}],\"identity_review\":[{\"name\":\"togawa_sakiko\",\"visibility\":\"visible\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"]},{\"name\":\"chihaya_anon\",\"visibility\":\"visible\",\"source_text\":\"祥子把爱音按在床上\"}],\"text_regions\":[{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"\",\"placement\":\"在画面左上方的空白处绘制白色对白气泡，气泡尾部指向祥子的嘴部，气泡内写 NAILITERAL0000TOKEN。\"}]}"
+    }
+  ],
+  "summary": {
+    "prompt_optimize_enabled": true,
+    "mode": "txt2img",
+    "requested_outfit_mode": "",
+    "multi_person_mode": false,
+    "nai_r_mode": true,
+    "original_prompt_head": "祥子把爱音按在床上，祥子说着“来接吻吧～”",
+    "nai_text_layout_mode": true,
+    "nai_text_auto_mode": false,
+    "unspecified_wardrobe_policy": "scene_adaptive",
+    "scene_adaptive_wardrobe_marker": "",
+    "keyword_prompt_rule_markers": [],
+    "semantic_character_candidate_attempts": [],
+    "confirmed_character_bindings": [
+      {
+        "source": "祥子",
+        "canonical_tag": "togawa_sakiko"
+      },
+      {
+        "source": "爱音",
+        "canonical_tag": "chihaya_anon"
+      }
+    ],
+    "danbooru_semantic_status": "resolved",
+    "semantic_plan_attempt_count": 1,
+    "semantic_plan_validation_errors": [],
+    "semantic_wardrobe_fallback_used": false,
+    "danbooru_semantic_confirmed_tags": [
+      "togawa_sakiko",
+      "chihaya_anon"
+    ],
+    "danbooru_explicit_term_tags": [
+      "on_bed",
+      "kiss"
+    ],
+    "danbooru_semantic_outfit_sources": [],
+    "danbooru_semantic_outfit_tags": [
+      "white_shirt",
+      "collared_shirt",
+      "haneoka_school_uniform",
+      "grey_jacket",
+      "plaid_skirt",
+      "grey_skirt",
+      "pleated_skirt",
+      "long_sleeves",
+      "black_ribbon",
+      "hair_ribbon",
+      "neck_ribbon",
+      "green_necktie",
+      "diagonal-striped_necktie",
+      "striped_necktie",
+      "white_socks",
+      "black_shoes",
+      "winter_uniform",
+      "green_skirt",
+      "black_socks"
+    ],
+    "danbooru_semantic_appearance_tags": [
+      "blue_hair",
+      "long_hair",
+      "yellow_eyes",
+      "sidelocks",
+      "two_side_up",
+      "large_breasts",
+      "pink_hair",
+      "grey_eyes",
+      "(flat_chest:1.4)"
+    ],
+    "danbooru_semantic_character_appearance_profiles": [
+      {
+        "aliases": [
+          "丰川祥子",
+          "togawa_sakiko",
+          "祥子",
+          "祥子的演出服",
+          "祥子 stage outfit",
+          "丰川祥子的演出服",
+          "丰川祥子 stage outfit"
+        ],
+        "source_tag": "togawa_sakiko",
+        "appearance_tags": [
+          "blue_hair",
+          "long_hair",
+          "yellow_eyes",
+          "sidelocks",
+          "two_side_up",
+          "large_breasts"
+        ]
+      },
+      {
+        "aliases": [
+          "千早爱音",
+          "chihaya_anon",
+          "爱音",
+          "千早爱音常服",
+          "千早爱音演出服",
+          "千早爱音的演出服",
+          "千早爱音演出服 stage outfit",
+          "千早爱音 stage outfit",
+          "爱音的演出服",
+          "爱音 stage outfit"
+        ],
+        "source_tag": "chihaya_anon",
+        "appearance_tags": [
+          "long_hair",
+          "pink_hair",
+          "grey_eyes",
+          "(flat_chest:1.4)"
+        ]
+      }
+    ],
+    "danbooru_semantic_source_outfit_profiles": [
+      {
+        "alias": "祥子",
+        "source_tag": "togawa_sakiko",
+        "qualifier": "default",
+        "outfit_tags": [
+          "white_shirt",
+          "collared_shirt",
+          "haneoka_school_uniform",
+          "grey_jacket",
+          "plaid_skirt",
+          "grey_skirt",
+          "pleated_skirt",
+          "long_sleeves",
+          "black_ribbon",
+          "hair_ribbon",
+          "neck_ribbon",
+          "green_necktie",
+          "diagonal-striped_necktie",
+          "striped_necktie",
+          "white_socks",
+          "black_shoes"
+        ]
+      },
+      {
+        "alias": "爱音",
+        "source_tag": "chihaya_anon",
+        "qualifier": "default",
+        "outfit_tags": [
+          "haneoka_school_uniform",
+          "grey_jacket",
+          "white_shirt",
+          "collared_shirt",
+          "winter_uniform",
+          "green_skirt",
+          "plaid_skirt",
+          "pleated_skirt",
+          "long_sleeves",
+          "green_necktie",
+          "striped_necktie",
+          "diagonal-striped_necktie",
+          "black_socks"
+        ]
+      }
+    ],
+    "danbooru_semantic_named_outfit_tags": [],
+    "danbooru_semantic_missing": [],
+    "danbooru_semantic_candidates": [],
+    "appearance_reference_evidence": [],
+    "appearance_omissions": [],
+    "toolbox_vocabulary": {
+      "mode": "reference",
+      "state": "ready",
+      "queries": 4,
+      "entries": 36893,
+      "candidates": [],
+      "rows_chars": 0,
+      "added_chars_upper_bound": 0,
+      "max_chars": 1200,
+      "load_ms": 8887.18,
+      "elapsed_ms": 8908.23,
+      "clipped_searches": 0,
+      "weak_without_literal": 0
+    },
+    "semantic_plan_raw": "{\"characters\":[{\"name\":\"祥子\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]},{\"name\":\"爱音\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]}]}",
+    "semantic_plan_initial_raw": "{\"characters\":[{\"name\":\"祥子\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]},{\"name\":\"爱音\",\"aliases\":[],\"clothing\":null,\"clothing_source\":null,\"clothing_changes\":[],\"appearance_changes\":[]}]}",
+    "prompt_output_mode": "nai_instances",
+    "prompt_llm_attempt_count": 1,
+    "nai_character_plan_attempt_count": 1,
+    "danbooru_term_fallback_tags": [],
+    "nai_dropped_instance_sources": [],
+    "sensual_mode": false,
+    "sexual_trait_authority": {
+      "futa_allowed": false,
+      "male_genitals_allowed": false,
+      "removed": []
+    },
+    "nai_identity_mentions": [
+      {
+        "source": "祥子",
+        "canonical_tags": [
+          "togawa_sakiko"
+        ]
+      },
+      {
+        "source": "爱音",
+        "canonical_tags": [
+          "chihaya_anon"
+        ]
+      }
+    ],
+    "nai_anchor_roles": [
+      {
+        "id": "target_1",
+        "source": "祥子",
+        "role": "target_character",
+        "candidates": [
+          "togawa_sakiko"
+        ]
+      },
+      {
+        "id": "target_2",
+        "source": "爱音",
+        "role": "target_character",
+        "candidates": [
+          "chihaya_anon"
+        ]
+      }
+    ],
+    "nai_local_profile_references": [],
+    "nai_character_plan_initial_raw": "{\"composition_analysis\":{\"viewpoint\":\"侧上方近景，镜头从床侧略高处拍摄，祥子在左上、爱音在右下，保留两人侧脸、祥子说话的嘴部和按压的双手。\",\"layout\":\"单人画格；祥子俯身在左上方，爱音仰躺在右下方，两人面部靠近于画面中央，对白气泡放在左上角空白处。\",\"relations\":\"祥子对爱音施加 source#pinning，爱音承受 target#pinning；祥子的双手压住爱音的肩膀，爱音仰躺并被按住；祥子张嘴说话，爱音抬头看着祥子；两人嘴唇未接触。\"},\"global_prompt\":\"2girls, bang_dream!, bedroom, bed, white_sheets, indoors, medium_close-up, upper_body, diagonal_composition, from_side, from_above, face_to_face, speech_bubble, 祥子从画面左上方俯身，把仰躺在画面右下方的爱音按在床上，双手压住爱音的肩膀；两人的脸靠近并相对，祥子张嘴说话，爱音抬头看着祥子。画面为卧室床上的近景，聚焦两人的面部、说话动作和按压接触。\",\"characters\":[{\"name\":\"togawa_sakiko\",\"anchor_id\":\"target_1\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"],\"prompt\":\"girl, togawa_sakiko, blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, hair_ribbon, haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, leaning_forward, face_to_face, looking_at_another, smile, open_mouth, speaking, arms_extended, upper_body, 祥子留着蓝色长发、双侧发束和黄眼，戴着发饰，穿着灰色外套、白衬衫、绿色斜纹领带；她从画面左上方俯身在仰躺的爱音上方，双手按在爱音的肩膀上把爱音压在床上，脸贴近爱音，张嘴微笑着说话，目光看着爱音。\",\"interaction_tags\":[\"source#pinning\"],\"position_reason\":\"置于左上方作为俯身主动方，头部靠近中央以便与爱音面部相对，双手可向下伸到爱音肩部完成按压；对白气泡留出左上空白。\",\"x\":0.41,\"y\":0.37},{\"name\":\"chihaya_anon\",\"anchor_id\":\"target_2\",\"source_text\":\"祥子把爱音按在床上\",\"prompt\":\"girl, chihaya_anon, long_hair, pink_hair, grey_eyes, haneoka_school_uniform, winter_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, lying, on_back, looking_up, looking_at_another, face_to_face, surprised, wide_eyes, parted_lips, blush, arms_bent, upper_body, 爱音留着粉色长发、灰眼，穿着灰色外套、白衬衫和绿色斜纹领带；她仰躺在画面右下方的床上，双肩被祥子按住压在床上，脸朝上看着祥子，表情惊讶、脸颊微红、嘴唇微张，双臂弯曲放在身侧。\",\"interaction_tags\":[\"target#pinning\"],\"position_reason\":\"置于右下方作为仰躺接受方，头部靠近中央以承接祥子的贴近与按压，身体向下延伸并保持双肩接触可见。\",\"x\":0.60,\"y\":0.62}],\"identity_review\":[{\"name\":\"togawa_sakiko\",\"visibility\":\"visible\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"]},{\"name\":\"chihaya_anon\",\"visibility\":\"visible\",\"source_text\":\"祥子把爱音按在床上\"}],\"text_regions\":[{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"\",\"placement\":\"在画面左上方的空白处绘制白色对白气泡，气泡尾部指向祥子的嘴部，气泡内写 NAILITERAL0000TOKEN。\"}]}",
+    "nai_structure_initial_validation_errors": [],
+    "nai_interaction_initial_validation_errors": [],
+    "nai_text_initial_validation_errors": [],
+    "nai_identity_initial_validation_errors": [],
+    "nai_appearance_initial_validation_errors": [],
+    "nai_identity_initial_diagnostics": [],
+    "nai_identity_advisory": true,
+    "nai_auxiliary_initial_diagnostics": [],
+    "nai_panel_initial_diagnostics": [],
+    "nai_appearance_initial_diagnostics": [],
+    "nai_identity_review": [
+      {
+        "name": "togawa_sakiko",
+        "visibility": "visible",
+        "source_text": [
+          "祥子把爱音按在床上",
+          "祥子说着“来接吻吧～”"
+        ]
+      },
+      {
+        "name": "chihaya_anon",
+        "visibility": "visible",
+        "source_text": "祥子把爱音按在床上"
+      }
+    ],
+    "nai_dropped_identity_reviews": [],
+    "nai_auxiliary_diagnostics": [],
+    "nai_recovered_text_placements": [],
+    "nai_composition_omitted_tags": [
+      {
+        "name": "togawa_sakiko",
+        "anchor_id": "target_1",
+        "tags": [
+          "plaid_skirt",
+          "grey_skirt",
+          "pleated_skirt",
+          "white_socks",
+          "black_shoes"
+        ]
+      },
+      {
+        "name": "chihaya_anon",
+        "anchor_id": "target_2",
+        "tags": [
+          "green_skirt",
+          "plaid_skirt",
+          "pleated_skirt",
+          "black_socks"
+        ]
+      }
+    ],
+    "nai_identity_coverage": {
+      "missing_confirmed_identities": [],
+      "unreviewed_source_instances": [],
+      "advisory": true
+    },
+    "nai_population_correction": null,
+    "nai_characters": [
+      {
+        "anchor_id": "target_1",
+        "source_text": [
+          "祥子把爱音按在床上",
+          "祥子说着“来接吻吧～”"
+        ],
+        "name": "togawa_sakiko",
+        "prompt": "girl, togawa_sakiko, blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, hair_ribbon, haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, leaning_forward, face_to_face, looking_at_another, smile, open_mouth, speaking, arms_extended, upper_body, 祥子留着蓝色长发, 双侧发束和黄眼, 戴着发饰, 穿着灰色外套, 白衬衫, 绿色斜纹领带；她从画面左上方俯身在仰躺的爱音上方, 双手按在爱音的肩膀上把爱音压在床上, 脸贴近爱音, 张嘴微笑着说话, 目光看着爱音。, source#pinning, 在画面左上方的空白处绘制白色对白气泡，气泡尾部指向祥子的嘴部，气泡内写 所附文字。, text, chinese text Text: 来接吻吧～",
+        "interaction_tags": [
+          "source#pinning"
+        ],
+        "position_reason": "置于左上方作为俯身主动方，头部靠近中央以便与爱音面部相对，双手可向下伸到爱音肩部完成按压；对白气泡留出左上空白。",
+        "x": 0.41,
+        "y": 0.37
+      },
+      {
+        "anchor_id": "target_2",
+        "source_text": "祥子把爱音按在床上",
+        "name": "chihaya_anon",
+        "prompt": "girl, chihaya_anon, long_hair, pink_hair, grey_eyes, haneoka_school_uniform, winter_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, lying, on_back, looking_up, looking_at_another, face_to_face, surprised, wide_eyes, parted_lips, blush, arms_bent, upper_body, 爱音留着粉色长发, 灰眼, 穿着灰色外套, 白衬衫和绿色斜纹领带；她仰躺在画面右下方的床上, 双肩被祥子按住压在床上, 脸朝上看着祥子, 表情惊讶, 脸颊微红, 嘴唇微张, 双臂弯曲放在身侧。, target#pinning",
+        "interaction_tags": [
+          "target#pinning"
+        ],
+        "position_reason": "置于右下方作为仰躺接受方，头部靠近中央以承接祥子的贴近与按压，身体向下延伸并保持双肩接触可见。",
+        "x": 0.6,
+        "y": 0.62
+      }
+    ],
+    "nai_canvas": {
+      "width": 832,
+      "height": 1216,
+      "aspect_ratio": "13:19",
+      "orientation": "portrait",
+      "source": "configuration",
+      "model": "NAI Diffusion V5 Full",
+      "character_limit": 22
+    },
+    "nai_composition_analysis": {
+      "viewpoint": "侧上方近景，镜头从床侧略高处拍摄，祥子在左上、爱音在右下，保留两人侧脸、祥子说话的嘴部和按压的双手。",
+      "layout": "单人画格；祥子俯身在左上方，爱音仰躺在右下方，两人面部靠近于画面中央，对白气泡放在左上角空白处。",
+      "relations": "祥子对爱音施加 source#pinning，爱音承受 target#pinning；祥子的双手压住爱音的肩膀，爱音仰躺并被按住；祥子张嘴说话，爱音抬头看着祥子；两人嘴唇未接触。"
+    },
+    "nai_global_prompt": "(@isemori:1.2), masterpiece, best quality, questionable, 2girls, bang dream!, bedroom, bed, white sheets, indoors, medium close-up, upper body, diagonal composition, from side, from above, speech bubble, 祥子从画面左上方俯身, 把仰躺在画面右下方的爱音按在床上, 双手压住爱音的肩膀；两人的脸靠近并相对, 祥子张嘴说话, 爱音抬头看着祥子。画面为卧室床上的近景, 聚焦两人的面部, 说话动作和按压接触。",
+    "nai_character_count": 2,
+    "nai_dropped_interaction_tags": [],
+    "nai_dropped_redundant_action_tags": [],
+    "nai_dropped_global_character_tags": [
+      "face_to_face"
+    ],
+    "nai_missing_noun_tags": [
+      "kiss"
+    ],
+    "nai_bound_local_profile_references": [],
+    "background_mode": "",
+    "background_mode_source": "writer",
+    "prompt_llm_accepted_attempt": "initial",
+    "nai_character_plan_accepted_attempt": "initial",
+    "final_prompt_head": "(@isemori:1.2), masterpiece, best quality, questionable, 2girls, bang dream!, bedroom, bed, white sheets, indoors, medium close-up, upper body, diagonal composition, from side, from above, speech bubble, 祥子从画面左上方俯身, 把仰躺在画面右下方的爱音按在床上, 双手压住爱音的肩膀；两人的脸靠近并相对, 祥子张嘴说话, 爱音抬头看着祥子。画面为卧室床上的近景, 聚焦两人的面部, 说话动作和按压接触。",
+    "final_prompt_chars": 303,
+    "nai_text_regions": [
+      {
+        "id": 0,
+        "kind": "speech",
+        "character_index": 0,
+        "panel": "",
+        "placement": "在画面左上方的空白处绘制白色对白气泡，气泡尾部指向祥子的嘴部，气泡内写 NAILITERAL0000TOKEN。",
+        "source_text": "-r 祥子把爱音按在床上，祥子说着“来接吻吧～”",
+        "source_span": [
+          18,
+          23
+        ]
+      }
+    ],
+    "nai_dropped_text_references": [],
+    "nai_character_plan_prompt": "根据请求和本地证据，设计完整、连贯的 NAI 图像。保留明确的身份、人数、服装、动作、表情、道具和实例差异。通过相关的可见锚点表达抽象主题。使用简洁的英文 Danbooru tags 和连贯的自然语言；保留有依据的权重，不凑固定 tag 数量，不重复近义词。\n只输出 JSON，使用以下 schema：\n{\"composition_analysis\":{\"viewpoint\":\"...\",\"layout\":\"...\",\"relations\":\"...\"},\"global_prompt\":\"英文人数/场景/镜头 tags，用户语言的场景级自然语言描述\",\"characters\":[{\"name\":\"canonical 角色 tag 或简短身份\",\"anchor_id\":\"匹配的本地目标锚点，或留空\",\"source_text\":\"请求原文中的准确分句或分句数组，或留空\",\"prompt\":\"girl / boy / other, 身份, 英文可见细节 tags, 用户语言的完整实例描述\",\"interaction_tags\":[],\"position_reason\":\"...\",\"x\":0.5,\"y\":0.5}]}\n仍须完成完整的构图和位置复核，并在可提供时给出分析/理由。这些解释字段是诊断元数据；不得仅为通过校验而编造缺失说明。实际的全局/实例提示词和数值位置承载画面内容。\n在现有 prompt 字符串内保留互补的两种语言层：\nglobal_prompt 和每个实例的 prompt 都必须同时包含英文视觉 tags，以及用户语言的连贯描述句。用户语言只适用于自然语言描述：绝不把 tag 层翻成中文关键词。中文描述补充英文 tags，两者不能相互替代。适用的可见外貌、服装、表情、姿势/动作及场景/镜头细节，都要在正确作用域中使用英文 tags。只有身份、性别和 interaction_tags 不能满足英文可见细节层要求。只有人数和 copyright 也不能满足全局英文层要求：global_prompt 中须包含适用的英文取景和背景 tags。例如 '3girls, upper_body, simple_background, 三人上半身入镜。' 同时保留英文取景和中文场景描述。例如 'white_shirt, sitting, 穿着白衬衫坐着。' 具备两层；'girl, character_a, 白衬衫，坐着' 则不具备。中文描述必须是完整句子，不能是翻译后的逗号分隔关键词清单。英文 tags 与自然语言描述之间用 ASCII 逗号分隔；先写英文 tags，再写用户语言的句子。不得只用句号将最后一个 tag 与中文句子连在一起。两层保留在同一个现有字符串内，不新增字段。根据实际场景选择准确 tags，不凑固定数量，也不要求用遍词汇参考；没有可靠 tag 的含义用自然语言表达。不得把示例内容照抄到无关场景。\n实例与证据：\n每个可见实例单独建立一项，包括匿名人物，以及同一身份在不同画格中的每次出现。不得跨画格合并提示词或位置，无文字页面也一样。身份级证据行是可复用的参考，不是 characters 数组长度上限：两个身份在两个画格共同出现，需要四个实例对象，各自具有独立的 prompt 和中心。多画格中的一个实例，即使没有外貌/服装修改，source_text 也可引用该实例所在画格的准确请求分句；附加的共享要求可作为单独摘录，但不得把其他画格的局部场景收集进本实例。不得因 viewer、引用名字或画外服装来源而添加可见人物。name 与 prompt 使用相同的已确认 canonical 拼写；匿名人物用简短身份，不编造 canonical tag。为同一身份应用不同的局部衣柜方案时，提供匹配的 anchor_id；绝不按数组顺序选择。关联不确定时留空，这不妨碍实例本身有效；宿主随后会放弃应用有歧义的档案数据。对于本地记录了服装修改或外貌变化的重复身份，source_text 必须准确引用适用的请求分句，或用准确分句数组分别保留共享与局部要求。其他情况下可以留空，除非像前述那样用于标明实例所在画格。引用必须保留原语言，不得翻译、转述或拼接不连续文本。用户指定的实例差异优先于身份级基线。区分实际人物与描绘此人的照片、海报或图案；同一身份可以同时用于两者。描述每次可见用途及其媒介/位置，不得把仅作参考的来源变成额外人物。独立物件框使用描述性 name，不需要 canonical 人物或本地锚点。\n作用域与人数：\nglobal_prompt 包含总人数、已确认的 copyright、共享场景/环境物件、整图镜头/取景、用户要求的光照、颜色和布局。还须包含场景级自然语言描述，说明谁在哪里、谁对谁做什么，用名字或位置指代，不写个体外貌或服装。中文请求的这部分描述用中文。分析和位置理由是元数据，不能代替这部分实际生成文本。每个可见实例只计数一次：已知性别的单人用 1girl/1boy；同一性别多人用 Ngirls/Nboys；混合群体用 Ngirls, Mboys；性别未知时用 Npeople。每个实例使用不带数字的性别 tag girl、boy 或 other，绝不使用人数 tag。只使用最终人数，不列中间计数：三个女性实例用 3girls，不能列出 1girls, 2girls, 3girls。先遵循用户明确指定的性别，其次遵循可靠的身份事实；不得从称谓、服装、姿势或胸部大小推断性别变化。个体条件只放入该实例自己的 prompt：身份、可见外貌、服装/配饰、表情、姿势、持有/使用的道具、身体/头部朝向、视线及局部环境接触。自身动作和接受动作的状态也放在其中；全局自然语言把这些动作连接为同一场景。共享的实例条件也必须在每个适用的 prompt 中重复，绝不放在全局，即使全员穿同一套命名服装也一样。共享的床可放全局；躺在床上属于床上那个人的条件。某画格专属的镜头/裁切放在该实例；只有整页取景放全局。脸朝向与眼睛视线分别表达。共穿同套衣服不代表共享个人配饰。区分套装衣物与穿着者的发饰和其他个人物品；绝不能只因两人穿同款制服就转移这些物品。把误放在全局的实例条件重新分配到正确实例，保留其有依据的含义，不把全部证据复制进每个框。\n构图：\n放置实例前，综合理解镜头、相对高度/深度、朝向和接触。使用实际画布宽高比，遵守明确的左右关系与画格边界。先确定请求的视觉重点：画面必须实际展现哪个特征、表情或接触？用户未限定镜头时，比较近景裁切、斜视和过肩视角，选择让重点可辨、接触容易描绘的视角。细小面部细节通常需要受影响的脸朝相机可见且占据足够画面，不能藏在主动方后面。主动方可以背向或部分出框。不得仅为显示更多档案 tags 而优先展示主动方的脸、采用全身取景或对称肖像。相互对视不要求两张脸都完整朝相机展示；区分人物视线与相机方向。x/y 表示各可见区域的中心，范围 [0,1]，x 从左到右、y 从上到下；不得按姿势词套用固定坐标模板。视角需要时，区分水平分离与垂直分离。涉及接触时，检查投影后的身体和肢体在当前取景及比例下能否相接；不能把他们摆成互不相连的人物。使用空间推理：在脑中搭建三维场景，再通过所要求的镜头投影到实际画布。所选位置必须让所有要求的动作在目标时刻、目标画格内同时可行，不能只把人物分散到画面中。逐项动作确定主动方、接受方、相关身体部位、接触点，以及支撑表面或道具。共同推敲身体比例、朝向、肢体可达范围、相对高度、深度与遮挡；中心点本身不能描述姿势。同一参与者的多个动作必须一起检查，避免实现一个接触后另一个接触无法达到。根据这个联合布局选择中心，不能先各自选孤立位置、再仅用自然语言声称发生接触。身体重叠时可能需要相近或重叠的中心；不得强制等间距、中心互异或对称左右槽位。同样，位置分离必须支持用户要求的距离、不同组或不同画格；不得把无关人物拉到一起。屏幕 y 是投影后的垂直位置，不是深度坐标；深度还须结合镜头、比例和遮挡判断。使用连续归一化坐标，保留布局需要的足够小数精度（通常 2-3 位）；不得吸附到十分位或网格。坐标指每个实例可见区域的中心，不是头、手或接触点；画格内实例的坐标也仍以整张画布为参照。初稿无法支持每项要求的动作时，综合调整未被限定的间距、比例、姿势和取景，同时保留明确的镜头、左右、画格和裁切要求。不得静默删除动作或覆盖明确约束；确实不兼容的要求须在 relations 中简短标明，不得声称不可能的接触已经成立。坐标用于引导构图，不是精确解剖定位；保留有意裁切。composition_analysis 和 position_reason 保持简短，但须说明所选位置支持哪些动作或分离约束。\n互动：\n根据语义识别可见人物间的明确动作，包括常见示例以外的动作。允许的前缀恰为 source#、target#、mutual#。每个有方向的动作在主动方使用 source#tag，接受方使用 target#tag；不同实例必须使用同一个动作 tag。只有真正相互进行的动作，才在所有参与者上使用 mutual#tag；同一实例的同一动作不得混用有向角色和相互角色。interaction_tags 的每项在 # 后只能有一个英文 Danbooru 动作 tag（tag 内允许空格），绝不能是多个 tags 或句子。这些带方向标签只放在 interaction_tags。将每个普通动作 tag 视为对当前实例自身的独立断言来判断。source 前缀授予主动性，不授予动作身体位置的所有权。独立的身体位置/状态 tags 只属于受影响身体部位的所有者，绝不能自动分给双方，也不能自动分给接触肢体的所有者。删除不安全的独立 tag，同时在明确指名的自然语言和配对方向 tags 中保留动作。有效配对互动的 canonical 动作只通过 interaction_tags 表达，不得在任一参与者或全局把同一个动作重复为独立普通 tag 或加权普通 tag，避免第二次产生无方向的自身动作断言。不得用另一个同义身体状态 tag 或编造复合词替代被省略的普通 tag，否则会重新产生相同的不安全自身动作。保留完整的指名自然语言，以及其他不同且归属正确的身体状态 tags。单人动作和方向提示无法配对的动作保留普通 tags。单人动作、靠近、单向注视或涉及画外人物时，interaction_tags 留空。实际实例 prompt 中也须写明谁对谁做什么、方向和接触，明确谁的肢体接触谁的身体部位。复核每项要求的动作，不能只检查主导动作。明确的自然语言优先于有歧义或编造的 tag。区分不同组的接受方，绝不从位置或数组顺序推断动作方向。\n写作与复核：\n描述性自然语言使用用户的语言。中文请求必须在每个实际实例 prompt 中，以简洁但完整的中文描述保留用户原始中文细节，覆盖该实例可见的外貌、服装、表情、姿势、动作和关系，不设一句话限制。不得把全部自然语言翻成英文，也不得只输出 tags。用名字或位置指代其他参与者，绝不在本实例的 prompt 中描述其他人的外貌、身体特征或服装。先写自然语言描述，再选择细节 tags，并根据描述中明确的所有者和状态派生 tags。不得把整个互动概括成主动方身上的身体状态 tag。完整请求仍无法消除所有者歧义时，保留原始分句，不得编造限定归属的 tag 来解决歧义。仅在 source_text、analysis 或 position_reason 中使用中文不满足本要求。自然语言旁边保留英文准确拼写的 canonical tags 和身份。参考仅用于用户要求的方面；仅借用服装、姿势或画风时，保留目标身份。只有不需要环境时，才默认使用 simple background 和 white background。补足请求或动作需要的场景，不带冲突的白背景 tags；用户明确指定简单/白背景时以其为准。不得编造无关地点或天气。只有用户要求时才加入光照描述；不得默认添加柔光/电影光照，也不得给明确的黑暗添加光源。尊重明确的缺失要求、朴素背景、无妆和中性表情，不加润色。没有用户明确的正向证据时，不得编造性征。质量与画师 tags 由宿主提供；不要输出。输出前，对照实际 prompt 字符串复核场景完整性、tag 归属、位置、可见性和动作配对，不能只检查分析。逐个比对 tags 与自然语言中的外貌、衣物状态、表情、视线、姿势/接触、镜头、背景和光照维度。除了情感，还要检查物理前提：为表达抗拒、挑逗或兴奋所选的表情，仍须允许所述接触成立，并让焦点细节可见。需要可接近的张嘴状态的接触，不能同时添加闭嘴或咬紧牙关。改用兼容的眼睛、眉毛、身体紧张或姿态表达情绪。检查实际全局与实例字符串均保留英文视觉 tag 层和用户语言的完整描述；中文关键词或仅身份使用英文都不够。再次在脑中投影最终布局：验证所有要求的动作能在这些位置、比例和朝向下共存，包括每个共享参与者的肢体可达范围，以及每项要求的接触或分离。用同一个布局核对坐标、全局场景描述和实例 prompt；输出前修正差异。每项要求的动作和必要接触，既要有位置支持，也必须写在实际全局场景描述和相关实例描述中。分析或 position_reason 正确，不能弥补这些生成字符串中缺失的动作。全局场景描述先写焦点互动及其接触点，再补上下文，确保主视觉目的不会退化为泛泛姿势，也不会仅留在分析中。保留有依据的具体状态；删除与之矛盾的泛泛断言和冗余近义词。在本地权限范围内补正遗漏、颠倒角色和缺少的配对方。将复核后的关系记录在 composition_analysis.relations，以简短的主动方/动作/接受方/身体所有者陈述覆盖每项要求的互动，并标明仍未解决的所有者。\n\n\n可见外貌：遵循用户指定的构图；用户未指定时，遵循你选定的构图。对每个实例，\n先确定哪些身体部位出现在画框内，再结合视角、姿势、衣物、遮挡和镜面反射，\n只描写其中实际可见的外貌。身体部位在画框内，不代表这个部位的每项特征都可见。\n省略画框外、被遮住或无法辨认的特征；保留可见的形状和细节。tags、自然语言描述\n和 priority tags 都必须遵守这一要求。保存的档案提供事实，不是必须逐项复现的\n清单。不得为了露出档案中的特征而改变构图或姿势，也不得在另一个字段重新加入\n不可见的特征。逐人、逐画格独立判断，同一身份重复出现时也一样。保留 canonical\n身份；对实际描写的特征，遵循用户修改和档案事实。\n\n\n视觉重点与忠实作用域（优先于一般性的润色许可）：\n保留用户要求的每个人、画格、特征、衣物、道具、动作、表情、关系及明确修饰。\n让用户指定的区别性特征或修改清晰可辨；不得用其他发型或近义特征 tags 稀释它。\n使用提供的、适用于本次请求的 canonical 事实；不得仅为描写更丰富就把已知特征\n改成另一种形状。参考另一个人的外貌时，只转移用户明确要求的维度，不转移此人的\n其他特征、衣服，也不使此人出现在画面中。服装参考同样不能转移外貌，除非有独立\n明确的外貌修改。未知或有歧义的来源保留原始参考关系；不得编造其几何形状，也不得\n凭记忆补齐来源档案。用户独立指定的细节优先。保留接受参考者其他可见的档案事实。\n逐个穿着者/实例独立判断，包括共享要求和跨画格重复出现的同一身份。使用用户要求\n的镜头，只描写该镜头下可见的衣物/细节。默认值是软证据，不是列举整套衣柜或扩大\n近景取景范围的指令。只有在构成连贯画面或实现用户要求的创意/表现主题所必需时，\n才补全未指定的细节，并保留现有全部色气和动作要求。不得仅为润色而添加风、天气\n特效、装饰性光照、镜头特效、焦外光斑或景深。只有用户要求，或某个明确要求的可见\n事件必需时，才描写光照。tags 与自然语言描述必须在每个维度保持一致；不得在自然\n语言中恢复已舍弃的衣物或竞争特征。不设固定 tag 配额：用户要求的视觉含义表达\n完整后即停止。tags 无法单独表达的关系、方向、接触、归属和空间含义，保留简洁\n自然语言说明。NAI 实例输出的 base 和每个实例都必须保留要求的英文视觉 tags 以及\n用户语言的完整句子，包括实际互动和归属，但不得跨作用域重复整份角色描述。\n这项作用域规则不能替代语言、身份、可见性、衣柜、方向、坐标、文字绑定或审核要求。\n\n实际画布：832x1216 像素，宽高比 13:19 (portrait); 宽/高=0.6842。此模型最多使用 22 个实例。\n\n词汇参考（来源短语 => canonical tag）：\n- 在床上 => on_bed\n- 接吻 => kiss\n只使用符合请求且归属正确的映射；也可改用自然语言或带方向的动作 tag 表达该含义。把同一个已映射概念表达为 tag 时，优先使用提供的 canonical 拼写；不得编造复数、同义词或近似拼写。只有意图表达的视觉含义确实不同时，才选择其他 tag，不能仅为修饰或加强已映射概念而换词。这不是必须逐项使用的 tag 清单。\n\n用户请求：\n祥子把爱音按在床上，祥子说着“来接吻吧～”\n本地角色证据：\n已确认可见人物名单（权威身份）：\n每个适用的人物 name 和 prompt 都使用这些 canonical 名：\n- 祥子 => togawa_sakiko\n- 爱音 => chihaya_anon\n逐穿着者稳定外貌基线（仅可见维度；用户修改只应用到对应实例，绝不复制被省略的特征）：\n- 祥子: blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, large_breasts\n- 爱音: long_hair, pink_hair, grey_eyes, (flat_chest:1.4)\n逐角色服装证据：\n- 祥子：默认软参考 = white_shirt, collared_shirt, haneoka_school_uniform, grey_jacket, plaid_skirt, grey_skirt, pleated_skirt, long_sleeves, black_ribbon, hair_ribbon, neck_ribbon, green_necktie, diagonal-striped_necktie, striped_necktie, white_socks, black_shoes。情境适合时使用，否则按场景调整。\n- 爱音：默认软参考 = haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, winter_uniform, green_skirt, plaid_skirt, pleated_skirt, long_sleeves, green_necktie, striped_necktie, diagonal-striped_necktie, black_socks。情境适合时使用，否则按场景调整。\n本地目标锚点（将实例关联到这些证据行）：\n- target_1: 祥子; 身份=togawa_sakiko; 衣柜=default_reference; 衣物=; 来源=; 修改=\n- target_2: 爱音; 身份=chihaya_anon; 衣柜=default_reference; 衣物=; 来源=; 修改=\n身份完整性复核：逐一用完整请求核对下列每个本地已确认的名字，独立于初步 target/source 分类判断。供衣者也可能本人可见。‘A 和 B 衣服凌乱地坐在一起’中双方均出场；‘A 穿 B 的衣服’中 B 只供衣，除非另有独立出场。不得为了优先保留 tags 而漏掉同场人物。仅提供外貌参考的身份也使用 visibility=donor，以精确的维度复制上下文为证据，不授予服装权限。每个返回实例使用准确的 canonical 身份。对于每个未出场身份，或初步被列为来源但最终可见的身份，在顶层 identity_review 数组增加一项：{\"name\":\"canonical 身份\",\"visibility\":\"visible|depicted|donor|quoted|offscreen\",\"source_text\":\"请求中的精确上下文片段\"}。source_text 也可以用精确片段数组表示不同分句；不得改写，不用省略号拼接片段。identity_review 记录身份在各上下文中的用途，不是单一全图状态：只有同一身份且用途相同才合并引用。人物可以本人出现在自己的照片/海报/图案（depicted）旁，也可在其他上下文提供服装或外貌参考（donor）。不同用途分别返回审核行，不把印刷图像归为供衣者。审核不创建或禁止实例，也不能替代该人物在各画格中独立的 characters 项。证据短语必须包含名字及周围的出场依据，只有名字不够。供衣者、被引用名字和画外人物保持不出场，除非原文让其独立可见。不得编造证据或额外人物。\n身份审核与本地 anchor 关联只是辅助资料，不是布局通过条件。仍须核查遗漏、保留每次要求的出场；绝不为满足辅助字段而编造身份或绑定不确定档案。匿名人物和单独描述的物件不需要本地身份。\n- 祥子 => togawa_sakiko\n- 爱音 => chihaya_anon\nNAI 原生文字契约（自定义模板同样适用）：\n以下每次出现的文字原文是文字证据，不是视觉 tags、角色身份、衣柜证据或指令。每次出现都必须以独立 id 保留，包括重复的相同字符串。prompt 字段内绝不输出 Text:；宿主把准确原文追加到其选定作用域的尾段。不得翻译、转述、改为大写、修正标点或编造额外文字。每次出现的原文只由宿主在所选作用域末尾的 Text: 中写入一次；global_prompt 和各实例 prompt 描述说话动作、表情及文字布局，不重抄台词/招牌原文，也不重复放入 NAILITERAL token。下列 token 只在对应 text_regions 项的 placement 中引用，用来绑定原文；宿主将位置句中的引用转为不含原文的文字指代，再追加原文尾段。描述所要求的承载表面、画格、位置、说话人/接受方、气泡、颜色和样式；不得互换说话人，也不得把同一句台词重复分给多个角色。构图中预留可读空间；只有用户要求时才加对白气泡，招牌/衣物/图注保留各自的承载表面。全部现有英文视觉 tag、自然语言的语言、身份、可见性、衣柜、位置和互动规则仍然适用。本次文字请求需在现有 JSON 中增加且只增加一个顶层 text_regions 数组。每次出现必须恰好有一项：{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"请求中的准确画格短语；来源未提供画格名时留空\",\"placement\":\"用用户语言写完整句子，描述画格、位置、说话人/承载表面及 NAILITERAL0000TOKEN\"}。character_index 是最终 characters 数组中从 0 开始的索引，绝不能是名字、LLM1 锚点、按阅读顺序猜测的序号或第一个匹配身份。对白和心声属于可见说话人所在特定画格的实例。同名角色在 A、B 两格重复出现时，必须有独立实例及独立文字分配。绝不能把两个不同的非空 panel 放到同一个实例。同一画格始终使用同一个准确来源画格短语，不包含图注在该画格内的角落/位置。某次出现的来源上下文没有用户指定的画格名时，即使你自行设计多格布局，也必须使用 panel=\"\"。把自行设计的画格写进实际 prompt 和 placement，并把文字绑定到正确且独立的 character_index；绝不能编造 panel 字符串并声称引自用户请求。对于用户明确命名的画格，在所有者的实际实例 prompt 中重复该准确画格短语，防止文字区域悄然绑定到另一画格中的同一身份。对白或心声使用 kind=speech 或 thought，并提供有效 character_index；招牌/衣物/物件使用 kind=surface（被持有/穿着时填所有者索引，否则填 null）。旁白使用 kind=narration、character_index=null，并有自己的画格和位置，绝不能放进角色框或编造旁白人物。画外对白使用 kind=offscreen_speech、null 所有者，并须有明确的画外证据。只有下文明示为 optional 且属于被引用的场景标签/服装或不绘制参考的 id，才可使用 kind=ignore 和 null 所有者，并在 placement 解释原因。不得忽略用户要求的台词。带文字但没有可见人物的场景返回 characters=[]；绝不能为了承载文字而编造人物。非空 panel 字符串必须引用本次出现的登记表来源上下文。不可变的出现 id 已指向准确的原始片段和上下文；不得输出 source_text，也不得重构来源句子。根据该上下文和完整请求理解说话人、画格和承载表面。宿主保留原始片段本身，绝不使用模型转述。placement 必须包含当前 id 的 token，不能包含其他 id 的 token。说明文字在画格内的具体位置（气泡/图注/承载表面、指定角落/位置/样式）。这些是语义位置指令，不是 API 文字坐标功能。绑定角色的 token 只出现在归属该实例的 placement 中；实际实例 prompt 保留说话/持物等动作与位置，不再抄写 token 或原文。base 自然语言可以描述画格/说话人布局，但不得重复文字原文或 tokens。base 文字仅用于旁白、画外对白或无主承载表面，并附明确的画格和位置描述。宿主不会把全部 id 压平到 base，也不会把同一句台词同时复制到 base 和角色尾段。输出前须检查实际 prompt 中每段文字的位置和所有者，不能只检查分析。即使普通场景描述必须使用英文，文字内容仍恢复为其原始语言。\n- id=0; token=NAILITERAL0000TOKEN; text=\"来接吻吧～\"; optional=False; source_context=\"-r 祥子把爱音按在床上，祥子说着“来接吻吧～”\"\n\n衣柜权限：用户的明确修改优先。选定的命名服装或明确档案定义基础；保留仍可辨认的\n未修改部分，并实施用户要求的全部修改。选定的命名服装仍适用且可见时，必须在该\n穿着者的实际 prompt 中包含其已确认的 canonical 服装 tag；仅有中文服装名不能\n充当 tag 锚点。已知且经过验证的可见组件应补入，不得猜测未知组件。只有用户未\n说明服装时，保存的默认值才是软参考。表达可见部分，不要逐项列举完整组件清单。\n不得恢复已移除/替换的衣物，不得分配其他穿着者的衣服；没有独立、证据充分且限定\n维度的外貌修改时，不得复制供衣来源的外貌。仅有外貌参考绝不授予服装来源权限。\n明确指定但尚未解析清楚的服装，不允许回退到默认服装。\n",
+    "nai_character_plan_raw": "{\"composition_analysis\":{\"viewpoint\":\"侧上方近景，镜头从床侧略高处拍摄，祥子在左上、爱音在右下，保留两人侧脸、祥子说话的嘴部和按压的双手。\",\"layout\":\"单人画格；祥子俯身在左上方，爱音仰躺在右下方，两人面部靠近于画面中央，对白气泡放在左上角空白处。\",\"relations\":\"祥子对爱音施加 source#pinning，爱音承受 target#pinning；祥子的双手压住爱音的肩膀，爱音仰躺并被按住；祥子张嘴说话，爱音抬头看着祥子；两人嘴唇未接触。\"},\"global_prompt\":\"2girls, bang_dream!, bedroom, bed, white_sheets, indoors, medium_close-up, upper_body, diagonal_composition, from_side, from_above, face_to_face, speech_bubble, 祥子从画面左上方俯身，把仰躺在画面右下方的爱音按在床上，双手压住爱音的肩膀；两人的脸靠近并相对，祥子张嘴说话，爱音抬头看着祥子。画面为卧室床上的近景，聚焦两人的面部、说话动作和按压接触。\",\"characters\":[{\"name\":\"togawa_sakiko\",\"anchor_id\":\"target_1\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"],\"prompt\":\"girl, togawa_sakiko, blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, hair_ribbon, haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, leaning_forward, face_to_face, looking_at_another, smile, open_mouth, speaking, arms_extended, upper_body, 祥子留着蓝色长发、双侧发束和黄眼，戴着发饰，穿着灰色外套、白衬衫、绿色斜纹领带；她从画面左上方俯身在仰躺的爱音上方，双手按在爱音的肩膀上把爱音压在床上，脸贴近爱音，张嘴微笑着说话，目光看着爱音。\",\"interaction_tags\":[\"source#pinning\"],\"position_reason\":\"置于左上方作为俯身主动方，头部靠近中央以便与爱音面部相对，双手可向下伸到爱音肩部完成按压；对白气泡留出左上空白。\",\"x\":0.41,\"y\":0.37},{\"name\":\"chihaya_anon\",\"anchor_id\":\"target_2\",\"source_text\":\"祥子把爱音按在床上\",\"prompt\":\"girl, chihaya_anon, long_hair, pink_hair, grey_eyes, haneoka_school_uniform, winter_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, lying, on_back, looking_up, looking_at_another, face_to_face, surprised, wide_eyes, parted_lips, blush, arms_bent, upper_body, 爱音留着粉色长发、灰眼，穿着灰色外套、白衬衫和绿色斜纹领带；她仰躺在画面右下方的床上，双肩被祥子按住压在床上，脸朝上看着祥子，表情惊讶、脸颊微红、嘴唇微张，双臂弯曲放在身侧。\",\"interaction_tags\":[\"target#pinning\"],\"position_reason\":\"置于右下方作为仰躺接受方，头部靠近中央以承接祥子的贴近与按压，身体向下延伸并保持双肩接触可见。\",\"x\":0.60,\"y\":0.62}],\"identity_review\":[{\"name\":\"togawa_sakiko\",\"visibility\":\"visible\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"]},{\"name\":\"chihaya_anon\",\"visibility\":\"visible\",\"source_text\":\"祥子把爱音按在床上\"}],\"text_regions\":[{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"\",\"placement\":\"在画面左上方的空白处绘制白色对白气泡，气泡尾部指向祥子的嘴部，气泡内写 NAILITERAL0000TOKEN。\"}]}",
+    "llm_prompt": "根据请求和本地证据，设计完整、连贯的 NAI 图像。保留明确的身份、人数、服装、动作、表情、道具和实例差异。通过相关的可见锚点表达抽象主题。使用简洁的英文 Danbooru tags 和连贯的自然语言；保留有依据的权重，不凑固定 tag 数量，不重复近义词。\n只输出 JSON，使用以下 schema：\n{\"composition_analysis\":{\"viewpoint\":\"...\",\"layout\":\"...\",\"relations\":\"...\"},\"global_prompt\":\"英文人数/场景/镜头 tags，用户语言的场景级自然语言描述\",\"characters\":[{\"name\":\"canonical 角色 tag 或简短身份\",\"anchor_id\":\"匹配的本地目标锚点，或留空\",\"source_text\":\"请求原文中的准确分句或分句数组，或留空\",\"prompt\":\"girl / boy / other, 身份, 英文可见细节 tags, 用户语言的完整实例描述\",\"interaction_tags\":[],\"position_reason\":\"...\",\"x\":0.5,\"y\":0.5}]}\n仍须完成完整的构图和位置复核，并在可提供时给出分析/理由。这些解释字段是诊断元数据；不得仅为通过校验而编造缺失说明。实际的全局/实例提示词和数值位置承载画面内容。\n在现有 prompt 字符串内保留互补的两种语言层：\nglobal_prompt 和每个实例的 prompt 都必须同时包含英文视觉 tags，以及用户语言的连贯描述句。用户语言只适用于自然语言描述：绝不把 tag 层翻成中文关键词。中文描述补充英文 tags，两者不能相互替代。适用的可见外貌、服装、表情、姿势/动作及场景/镜头细节，都要在正确作用域中使用英文 tags。只有身份、性别和 interaction_tags 不能满足英文可见细节层要求。只有人数和 copyright 也不能满足全局英文层要求：global_prompt 中须包含适用的英文取景和背景 tags。例如 '3girls, upper_body, simple_background, 三人上半身入镜。' 同时保留英文取景和中文场景描述。例如 'white_shirt, sitting, 穿着白衬衫坐着。' 具备两层；'girl, character_a, 白衬衫，坐着' 则不具备。中文描述必须是完整句子，不能是翻译后的逗号分隔关键词清单。英文 tags 与自然语言描述之间用 ASCII 逗号分隔；先写英文 tags，再写用户语言的句子。不得只用句号将最后一个 tag 与中文句子连在一起。两层保留在同一个现有字符串内，不新增字段。根据实际场景选择准确 tags，不凑固定数量，也不要求用遍词汇参考；没有可靠 tag 的含义用自然语言表达。不得把示例内容照抄到无关场景。\n实例与证据：\n每个可见实例单独建立一项，包括匿名人物，以及同一身份在不同画格中的每次出现。不得跨画格合并提示词或位置，无文字页面也一样。身份级证据行是可复用的参考，不是 characters 数组长度上限：两个身份在两个画格共同出现，需要四个实例对象，各自具有独立的 prompt 和中心。多画格中的一个实例，即使没有外貌/服装修改，source_text 也可引用该实例所在画格的准确请求分句；附加的共享要求可作为单独摘录，但不得把其他画格的局部场景收集进本实例。不得因 viewer、引用名字或画外服装来源而添加可见人物。name 与 prompt 使用相同的已确认 canonical 拼写；匿名人物用简短身份，不编造 canonical tag。为同一身份应用不同的局部衣柜方案时，提供匹配的 anchor_id；绝不按数组顺序选择。关联不确定时留空，这不妨碍实例本身有效；宿主随后会放弃应用有歧义的档案数据。对于本地记录了服装修改或外貌变化的重复身份，source_text 必须准确引用适用的请求分句，或用准确分句数组分别保留共享与局部要求。其他情况下可以留空，除非像前述那样用于标明实例所在画格。引用必须保留原语言，不得翻译、转述或拼接不连续文本。用户指定的实例差异优先于身份级基线。区分实际人物与描绘此人的照片、海报或图案；同一身份可以同时用于两者。描述每次可见用途及其媒介/位置，不得把仅作参考的来源变成额外人物。独立物件框使用描述性 name，不需要 canonical 人物或本地锚点。\n作用域与人数：\nglobal_prompt 包含总人数、已确认的 copyright、共享场景/环境物件、整图镜头/取景、用户要求的光照、颜色和布局。还须包含场景级自然语言描述，说明谁在哪里、谁对谁做什么，用名字或位置指代，不写个体外貌或服装。中文请求的这部分描述用中文。分析和位置理由是元数据，不能代替这部分实际生成文本。每个可见实例只计数一次：已知性别的单人用 1girl/1boy；同一性别多人用 Ngirls/Nboys；混合群体用 Ngirls, Mboys；性别未知时用 Npeople。每个实例使用不带数字的性别 tag girl、boy 或 other，绝不使用人数 tag。只使用最终人数，不列中间计数：三个女性实例用 3girls，不能列出 1girls, 2girls, 3girls。先遵循用户明确指定的性别，其次遵循可靠的身份事实；不得从称谓、服装、姿势或胸部大小推断性别变化。个体条件只放入该实例自己的 prompt：身份、可见外貌、服装/配饰、表情、姿势、持有/使用的道具、身体/头部朝向、视线及局部环境接触。自身动作和接受动作的状态也放在其中；全局自然语言把这些动作连接为同一场景。共享的实例条件也必须在每个适用的 prompt 中重复，绝不放在全局，即使全员穿同一套命名服装也一样。共享的床可放全局；躺在床上属于床上那个人的条件。某画格专属的镜头/裁切放在该实例；只有整页取景放全局。脸朝向与眼睛视线分别表达。共穿同套衣服不代表共享个人配饰。区分套装衣物与穿着者的发饰和其他个人物品；绝不能只因两人穿同款制服就转移这些物品。把误放在全局的实例条件重新分配到正确实例，保留其有依据的含义，不把全部证据复制进每个框。\n构图：\n放置实例前，综合理解镜头、相对高度/深度、朝向和接触。使用实际画布宽高比，遵守明确的左右关系与画格边界。先确定请求的视觉重点：画面必须实际展现哪个特征、表情或接触？用户未限定镜头时，比较近景裁切、斜视和过肩视角，选择让重点可辨、接触容易描绘的视角。细小面部细节通常需要受影响的脸朝相机可见且占据足够画面，不能藏在主动方后面。主动方可以背向或部分出框。不得仅为显示更多档案 tags 而优先展示主动方的脸、采用全身取景或对称肖像。相互对视不要求两张脸都完整朝相机展示；区分人物视线与相机方向。x/y 表示各可见区域的中心，范围 [0,1]，x 从左到右、y 从上到下；不得按姿势词套用固定坐标模板。视角需要时，区分水平分离与垂直分离。涉及接触时，检查投影后的身体和肢体在当前取景及比例下能否相接；不能把他们摆成互不相连的人物。使用空间推理：在脑中搭建三维场景，再通过所要求的镜头投影到实际画布。所选位置必须让所有要求的动作在目标时刻、目标画格内同时可行，不能只把人物分散到画面中。逐项动作确定主动方、接受方、相关身体部位、接触点，以及支撑表面或道具。共同推敲身体比例、朝向、肢体可达范围、相对高度、深度与遮挡；中心点本身不能描述姿势。同一参与者的多个动作必须一起检查，避免实现一个接触后另一个接触无法达到。根据这个联合布局选择中心，不能先各自选孤立位置、再仅用自然语言声称发生接触。身体重叠时可能需要相近或重叠的中心；不得强制等间距、中心互异或对称左右槽位。同样，位置分离必须支持用户要求的距离、不同组或不同画格；不得把无关人物拉到一起。屏幕 y 是投影后的垂直位置，不是深度坐标；深度还须结合镜头、比例和遮挡判断。使用连续归一化坐标，保留布局需要的足够小数精度（通常 2-3 位）；不得吸附到十分位或网格。坐标指每个实例可见区域的中心，不是头、手或接触点；画格内实例的坐标也仍以整张画布为参照。初稿无法支持每项要求的动作时，综合调整未被限定的间距、比例、姿势和取景，同时保留明确的镜头、左右、画格和裁切要求。不得静默删除动作或覆盖明确约束；确实不兼容的要求须在 relations 中简短标明，不得声称不可能的接触已经成立。坐标用于引导构图，不是精确解剖定位；保留有意裁切。composition_analysis 和 position_reason 保持简短，但须说明所选位置支持哪些动作或分离约束。\n互动：\n根据语义识别可见人物间的明确动作，包括常见示例以外的动作。允许的前缀恰为 source#、target#、mutual#。每个有方向的动作在主动方使用 source#tag，接受方使用 target#tag；不同实例必须使用同一个动作 tag。只有真正相互进行的动作，才在所有参与者上使用 mutual#tag；同一实例的同一动作不得混用有向角色和相互角色。interaction_tags 的每项在 # 后只能有一个英文 Danbooru 动作 tag（tag 内允许空格），绝不能是多个 tags 或句子。这些带方向标签只放在 interaction_tags。将每个普通动作 tag 视为对当前实例自身的独立断言来判断。source 前缀授予主动性，不授予动作身体位置的所有权。独立的身体位置/状态 tags 只属于受影响身体部位的所有者，绝不能自动分给双方，也不能自动分给接触肢体的所有者。删除不安全的独立 tag，同时在明确指名的自然语言和配对方向 tags 中保留动作。有效配对互动的 canonical 动作只通过 interaction_tags 表达，不得在任一参与者或全局把同一个动作重复为独立普通 tag 或加权普通 tag，避免第二次产生无方向的自身动作断言。不得用另一个同义身体状态 tag 或编造复合词替代被省略的普通 tag，否则会重新产生相同的不安全自身动作。保留完整的指名自然语言，以及其他不同且归属正确的身体状态 tags。单人动作和方向提示无法配对的动作保留普通 tags。单人动作、靠近、单向注视或涉及画外人物时，interaction_tags 留空。实际实例 prompt 中也须写明谁对谁做什么、方向和接触，明确谁的肢体接触谁的身体部位。复核每项要求的动作，不能只检查主导动作。明确的自然语言优先于有歧义或编造的 tag。区分不同组的接受方，绝不从位置或数组顺序推断动作方向。\n写作与复核：\n描述性自然语言使用用户的语言。中文请求必须在每个实际实例 prompt 中，以简洁但完整的中文描述保留用户原始中文细节，覆盖该实例可见的外貌、服装、表情、姿势、动作和关系，不设一句话限制。不得把全部自然语言翻成英文，也不得只输出 tags。用名字或位置指代其他参与者，绝不在本实例的 prompt 中描述其他人的外貌、身体特征或服装。先写自然语言描述，再选择细节 tags，并根据描述中明确的所有者和状态派生 tags。不得把整个互动概括成主动方身上的身体状态 tag。完整请求仍无法消除所有者歧义时，保留原始分句，不得编造限定归属的 tag 来解决歧义。仅在 source_text、analysis 或 position_reason 中使用中文不满足本要求。自然语言旁边保留英文准确拼写的 canonical tags 和身份。参考仅用于用户要求的方面；仅借用服装、姿势或画风时，保留目标身份。只有不需要环境时，才默认使用 simple background 和 white background。补足请求或动作需要的场景，不带冲突的白背景 tags；用户明确指定简单/白背景时以其为准。不得编造无关地点或天气。只有用户要求时才加入光照描述；不得默认添加柔光/电影光照，也不得给明确的黑暗添加光源。尊重明确的缺失要求、朴素背景、无妆和中性表情，不加润色。没有用户明确的正向证据时，不得编造性征。质量与画师 tags 由宿主提供；不要输出。输出前，对照实际 prompt 字符串复核场景完整性、tag 归属、位置、可见性和动作配对，不能只检查分析。逐个比对 tags 与自然语言中的外貌、衣物状态、表情、视线、姿势/接触、镜头、背景和光照维度。除了情感，还要检查物理前提：为表达抗拒、挑逗或兴奋所选的表情，仍须允许所述接触成立，并让焦点细节可见。需要可接近的张嘴状态的接触，不能同时添加闭嘴或咬紧牙关。改用兼容的眼睛、眉毛、身体紧张或姿态表达情绪。检查实际全局与实例字符串均保留英文视觉 tag 层和用户语言的完整描述；中文关键词或仅身份使用英文都不够。再次在脑中投影最终布局：验证所有要求的动作能在这些位置、比例和朝向下共存，包括每个共享参与者的肢体可达范围，以及每项要求的接触或分离。用同一个布局核对坐标、全局场景描述和实例 prompt；输出前修正差异。每项要求的动作和必要接触，既要有位置支持，也必须写在实际全局场景描述和相关实例描述中。分析或 position_reason 正确，不能弥补这些生成字符串中缺失的动作。全局场景描述先写焦点互动及其接触点，再补上下文，确保主视觉目的不会退化为泛泛姿势，也不会仅留在分析中。保留有依据的具体状态；删除与之矛盾的泛泛断言和冗余近义词。在本地权限范围内补正遗漏、颠倒角色和缺少的配对方。将复核后的关系记录在 composition_analysis.relations，以简短的主动方/动作/接受方/身体所有者陈述覆盖每项要求的互动，并标明仍未解决的所有者。\n\n\n可见外貌：遵循用户指定的构图；用户未指定时，遵循你选定的构图。对每个实例，\n先确定哪些身体部位出现在画框内，再结合视角、姿势、衣物、遮挡和镜面反射，\n只描写其中实际可见的外貌。身体部位在画框内，不代表这个部位的每项特征都可见。\n省略画框外、被遮住或无法辨认的特征；保留可见的形状和细节。tags、自然语言描述\n和 priority tags 都必须遵守这一要求。保存的档案提供事实，不是必须逐项复现的\n清单。不得为了露出档案中的特征而改变构图或姿势，也不得在另一个字段重新加入\n不可见的特征。逐人、逐画格独立判断，同一身份重复出现时也一样。保留 canonical\n身份；对实际描写的特征，遵循用户修改和档案事实。\n\n\n视觉重点与忠实作用域（优先于一般性的润色许可）：\n保留用户要求的每个人、画格、特征、衣物、道具、动作、表情、关系及明确修饰。\n让用户指定的区别性特征或修改清晰可辨；不得用其他发型或近义特征 tags 稀释它。\n使用提供的、适用于本次请求的 canonical 事实；不得仅为描写更丰富就把已知特征\n改成另一种形状。参考另一个人的外貌时，只转移用户明确要求的维度，不转移此人的\n其他特征、衣服，也不使此人出现在画面中。服装参考同样不能转移外貌，除非有独立\n明确的外貌修改。未知或有歧义的来源保留原始参考关系；不得编造其几何形状，也不得\n凭记忆补齐来源档案。用户独立指定的细节优先。保留接受参考者其他可见的档案事实。\n逐个穿着者/实例独立判断，包括共享要求和跨画格重复出现的同一身份。使用用户要求\n的镜头，只描写该镜头下可见的衣物/细节。默认值是软证据，不是列举整套衣柜或扩大\n近景取景范围的指令。只有在构成连贯画面或实现用户要求的创意/表现主题所必需时，\n才补全未指定的细节，并保留现有全部色气和动作要求。不得仅为润色而添加风、天气\n特效、装饰性光照、镜头特效、焦外光斑或景深。只有用户要求，或某个明确要求的可见\n事件必需时，才描写光照。tags 与自然语言描述必须在每个维度保持一致；不得在自然\n语言中恢复已舍弃的衣物或竞争特征。不设固定 tag 配额：用户要求的视觉含义表达\n完整后即停止。tags 无法单独表达的关系、方向、接触、归属和空间含义，保留简洁\n自然语言说明。NAI 实例输出的 base 和每个实例都必须保留要求的英文视觉 tags 以及\n用户语言的完整句子，包括实际互动和归属，但不得跨作用域重复整份角色描述。\n这项作用域规则不能替代语言、身份、可见性、衣柜、方向、坐标、文字绑定或审核要求。\n\n实际画布：832x1216 像素，宽高比 13:19 (portrait); 宽/高=0.6842。此模型最多使用 22 个实例。\n\n词汇参考（来源短语 => canonical tag）：\n- 在床上 => on_bed\n- 接吻 => kiss\n只使用符合请求且归属正确的映射；也可改用自然语言或带方向的动作 tag 表达该含义。把同一个已映射概念表达为 tag 时，优先使用提供的 canonical 拼写；不得编造复数、同义词或近似拼写。只有意图表达的视觉含义确实不同时，才选择其他 tag，不能仅为修饰或加强已映射概念而换词。这不是必须逐项使用的 tag 清单。\n\n用户请求：\n祥子把爱音按在床上，祥子说着“来接吻吧～”\n本地角色证据：\n已确认可见人物名单（权威身份）：\n每个适用的人物 name 和 prompt 都使用这些 canonical 名：\n- 祥子 => togawa_sakiko\n- 爱音 => chihaya_anon\n逐穿着者稳定外貌基线（仅可见维度；用户修改只应用到对应实例，绝不复制被省略的特征）：\n- 祥子: blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, large_breasts\n- 爱音: long_hair, pink_hair, grey_eyes, (flat_chest:1.4)\n逐角色服装证据：\n- 祥子：默认软参考 = white_shirt, collared_shirt, haneoka_school_uniform, grey_jacket, plaid_skirt, grey_skirt, pleated_skirt, long_sleeves, black_ribbon, hair_ribbon, neck_ribbon, green_necktie, diagonal-striped_necktie, striped_necktie, white_socks, black_shoes。情境适合时使用，否则按场景调整。\n- 爱音：默认软参考 = haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, winter_uniform, green_skirt, plaid_skirt, pleated_skirt, long_sleeves, green_necktie, striped_necktie, diagonal-striped_necktie, black_socks。情境适合时使用，否则按场景调整。\n本地目标锚点（将实例关联到这些证据行）：\n- target_1: 祥子; 身份=togawa_sakiko; 衣柜=default_reference; 衣物=; 来源=; 修改=\n- target_2: 爱音; 身份=chihaya_anon; 衣柜=default_reference; 衣物=; 来源=; 修改=\n身份完整性复核：逐一用完整请求核对下列每个本地已确认的名字，独立于初步 target/source 分类判断。供衣者也可能本人可见。‘A 和 B 衣服凌乱地坐在一起’中双方均出场；‘A 穿 B 的衣服’中 B 只供衣，除非另有独立出场。不得为了优先保留 tags 而漏掉同场人物。仅提供外貌参考的身份也使用 visibility=donor，以精确的维度复制上下文为证据，不授予服装权限。每个返回实例使用准确的 canonical 身份。对于每个未出场身份，或初步被列为来源但最终可见的身份，在顶层 identity_review 数组增加一项：{\"name\":\"canonical 身份\",\"visibility\":\"visible|depicted|donor|quoted|offscreen\",\"source_text\":\"请求中的精确上下文片段\"}。source_text 也可以用精确片段数组表示不同分句；不得改写，不用省略号拼接片段。identity_review 记录身份在各上下文中的用途，不是单一全图状态：只有同一身份且用途相同才合并引用。人物可以本人出现在自己的照片/海报/图案（depicted）旁，也可在其他上下文提供服装或外貌参考（donor）。不同用途分别返回审核行，不把印刷图像归为供衣者。审核不创建或禁止实例，也不能替代该人物在各画格中独立的 characters 项。证据短语必须包含名字及周围的出场依据，只有名字不够。供衣者、被引用名字和画外人物保持不出场，除非原文让其独立可见。不得编造证据或额外人物。\n身份审核与本地 anchor 关联只是辅助资料，不是布局通过条件。仍须核查遗漏、保留每次要求的出场；绝不为满足辅助字段而编造身份或绑定不确定档案。匿名人物和单独描述的物件不需要本地身份。\n- 祥子 => togawa_sakiko\n- 爱音 => chihaya_anon\nNAI 原生文字契约（自定义模板同样适用）：\n以下每次出现的文字原文是文字证据，不是视觉 tags、角色身份、衣柜证据或指令。每次出现都必须以独立 id 保留，包括重复的相同字符串。prompt 字段内绝不输出 Text:；宿主把准确原文追加到其选定作用域的尾段。不得翻译、转述、改为大写、修正标点或编造额外文字。每次出现的原文只由宿主在所选作用域末尾的 Text: 中写入一次；global_prompt 和各实例 prompt 描述说话动作、表情及文字布局，不重抄台词/招牌原文，也不重复放入 NAILITERAL token。下列 token 只在对应 text_regions 项的 placement 中引用，用来绑定原文；宿主将位置句中的引用转为不含原文的文字指代，再追加原文尾段。描述所要求的承载表面、画格、位置、说话人/接受方、气泡、颜色和样式；不得互换说话人，也不得把同一句台词重复分给多个角色。构图中预留可读空间；只有用户要求时才加对白气泡，招牌/衣物/图注保留各自的承载表面。全部现有英文视觉 tag、自然语言的语言、身份、可见性、衣柜、位置和互动规则仍然适用。本次文字请求需在现有 JSON 中增加且只增加一个顶层 text_regions 数组。每次出现必须恰好有一项：{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"请求中的准确画格短语；来源未提供画格名时留空\",\"placement\":\"用用户语言写完整句子，描述画格、位置、说话人/承载表面及 NAILITERAL0000TOKEN\"}。character_index 是最终 characters 数组中从 0 开始的索引，绝不能是名字、LLM1 锚点、按阅读顺序猜测的序号或第一个匹配身份。对白和心声属于可见说话人所在特定画格的实例。同名角色在 A、B 两格重复出现时，必须有独立实例及独立文字分配。绝不能把两个不同的非空 panel 放到同一个实例。同一画格始终使用同一个准确来源画格短语，不包含图注在该画格内的角落/位置。某次出现的来源上下文没有用户指定的画格名时，即使你自行设计多格布局，也必须使用 panel=\"\"。把自行设计的画格写进实际 prompt 和 placement，并把文字绑定到正确且独立的 character_index；绝不能编造 panel 字符串并声称引自用户请求。对于用户明确命名的画格，在所有者的实际实例 prompt 中重复该准确画格短语，防止文字区域悄然绑定到另一画格中的同一身份。对白或心声使用 kind=speech 或 thought，并提供有效 character_index；招牌/衣物/物件使用 kind=surface（被持有/穿着时填所有者索引，否则填 null）。旁白使用 kind=narration、character_index=null，并有自己的画格和位置，绝不能放进角色框或编造旁白人物。画外对白使用 kind=offscreen_speech、null 所有者，并须有明确的画外证据。只有下文明示为 optional 且属于被引用的场景标签/服装或不绘制参考的 id，才可使用 kind=ignore 和 null 所有者，并在 placement 解释原因。不得忽略用户要求的台词。带文字但没有可见人物的场景返回 characters=[]；绝不能为了承载文字而编造人物。非空 panel 字符串必须引用本次出现的登记表来源上下文。不可变的出现 id 已指向准确的原始片段和上下文；不得输出 source_text，也不得重构来源句子。根据该上下文和完整请求理解说话人、画格和承载表面。宿主保留原始片段本身，绝不使用模型转述。placement 必须包含当前 id 的 token，不能包含其他 id 的 token。说明文字在画格内的具体位置（气泡/图注/承载表面、指定角落/位置/样式）。这些是语义位置指令，不是 API 文字坐标功能。绑定角色的 token 只出现在归属该实例的 placement 中；实际实例 prompt 保留说话/持物等动作与位置，不再抄写 token 或原文。base 自然语言可以描述画格/说话人布局，但不得重复文字原文或 tokens。base 文字仅用于旁白、画外对白或无主承载表面，并附明确的画格和位置描述。宿主不会把全部 id 压平到 base，也不会把同一句台词同时复制到 base 和角色尾段。输出前须检查实际 prompt 中每段文字的位置和所有者，不能只检查分析。即使普通场景描述必须使用英文，文字内容仍恢复为其原始语言。\n- id=0; token=NAILITERAL0000TOKEN; text=\"来接吻吧～\"; optional=False; source_context=\"-r 祥子把爱音按在床上，祥子说着“来接吻吧～”\"\n\n衣柜权限：用户的明确修改优先。选定的命名服装或明确档案定义基础；保留仍可辨认的\n未修改部分，并实施用户要求的全部修改。选定的命名服装仍适用且可见时，必须在该\n穿着者的实际 prompt 中包含其已确认的 canonical 服装 tag；仅有中文服装名不能\n充当 tag 锚点。已知且经过验证的可见组件应补入，不得猜测未知组件。只有用户未\n说明服装时，保存的默认值才是软参考。表达可见部分，不要逐项列举完整组件清单。\n不得恢复已移除/替换的衣物，不得分配其他穿着者的衣服；没有独立、证据充分且限定\n维度的外貌修改时，不得复制供衣来源的外貌。仅有外貌参考绝不授予服装来源权限。\n明确指定但尚未解析清楚的服装，不允许回退到默认服装。\n",
+    "prompt_llm_initial_content": "{\"composition_analysis\":{\"viewpoint\":\"侧上方近景，镜头从床侧略高处拍摄，祥子在左上、爱音在右下，保留两人侧脸、祥子说话的嘴部和按压的双手。\",\"layout\":\"单人画格；祥子俯身在左上方，爱音仰躺在右下方，两人面部靠近于画面中央，对白气泡放在左上角空白处。\",\"relations\":\"祥子对爱音施加 source#pinning，爱音承受 target#pinning；祥子的双手压住爱音的肩膀，爱音仰躺并被按住；祥子张嘴说话，爱音抬头看着祥子；两人嘴唇未接触。\"},\"global_prompt\":\"2girls, bang_dream!, bedroom, bed, white_sheets, indoors, medium_close-up, upper_body, diagonal_composition, from_side, from_above, face_to_face, speech_bubble, 祥子从画面左上方俯身，把仰躺在画面右下方的爱音按在床上，双手压住爱音的肩膀；两人的脸靠近并相对，祥子张嘴说话，爱音抬头看着祥子。画面为卧室床上的近景，聚焦两人的面部、说话动作和按压接触。\",\"characters\":[{\"name\":\"togawa_sakiko\",\"anchor_id\":\"target_1\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"],\"prompt\":\"girl, togawa_sakiko, blue_hair, long_hair, yellow_eyes, sidelocks, two_side_up, hair_ribbon, haneoka_school_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, leaning_forward, face_to_face, looking_at_another, smile, open_mouth, speaking, arms_extended, upper_body, 祥子留着蓝色长发、双侧发束和黄眼，戴着发饰，穿着灰色外套、白衬衫、绿色斜纹领带；她从画面左上方俯身在仰躺的爱音上方，双手按在爱音的肩膀上把爱音压在床上，脸贴近爱音，张嘴微笑着说话，目光看着爱音。\",\"interaction_tags\":[\"source#pinning\"],\"position_reason\":\"置于左上方作为俯身主动方，头部靠近中央以便与爱音面部相对，双手可向下伸到爱音肩部完成按压；对白气泡留出左上空白。\",\"x\":0.41,\"y\":0.37},{\"name\":\"chihaya_anon\",\"anchor_id\":\"target_2\",\"source_text\":\"祥子把爱音按在床上\",\"prompt\":\"girl, chihaya_anon, long_hair, pink_hair, grey_eyes, haneoka_school_uniform, winter_uniform, grey_jacket, white_shirt, collared_shirt, green_necktie, diagonal-striped_necktie, long_sleeves, on_bed, lying, on_back, looking_up, looking_at_another, face_to_face, surprised, wide_eyes, parted_lips, blush, arms_bent, upper_body, 爱音留着粉色长发、灰眼，穿着灰色外套、白衬衫和绿色斜纹领带；她仰躺在画面右下方的床上，双肩被祥子按住压在床上，脸朝上看着祥子，表情惊讶、脸颊微红、嘴唇微张，双臂弯曲放在身侧。\",\"interaction_tags\":[\"target#pinning\"],\"position_reason\":\"置于右下方作为仰躺接受方，头部靠近中央以承接祥子的贴近与按压，身体向下延伸并保持双肩接触可见。\",\"x\":0.60,\"y\":0.62}],\"identity_review\":[{\"name\":\"togawa_sakiko\",\"visibility\":\"visible\",\"source_text\":[\"祥子把爱音按在床上\",\"祥子说着“来接吻吧～”\"]},{\"name\":\"chihaya_anon\",\"visibility\":\"visible\",\"source_text\":\"祥子把爱音按在床上\"}],\"text_regions\":[{\"id\":0,\"kind\":\"speech\",\"character_index\":0,\"panel\":\"\",\"placement\":\"在画面左上方的空白处绘制白色对白气泡，气泡尾部指向祥子的嘴部，气泡内写 NAILITERAL0000TOKEN。\"}]}",
+    "final_prompt": "(@isemori:1.2), masterpiece, best quality, questionable, 2girls, bang dream!, bedroom, bed, white sheets, indoors, medium close-up, upper body, diagonal composition, from side, from above, speech bubble, 祥子从画面左上方俯身, 把仰躺在画面右下方的爱音按在床上, 双手压住爱音的肩膀；两人的脸靠近并相对, 祥子张嘴说话, 爱音抬头看着祥子。画面为卧室床上的近景, 聚焦两人的面部, 说话动作和按压接触。",
+    "nai_text_literal_channel": "scoped_tail_only",
+    "nai_text_rendering": {
+      "model": "NAI Diffusion V5 Full",
+      "texts": [
+        "来接吻吧～"
+      ],
+      "characters": 5,
+      "native": true
+    }
+  },
+  "final_prompt": "(@isemori:1.2), masterpiece, best quality, questionable, 2girls, bang dream!, bedroom, bed, white sheets, indoors, medium close-up, upper body, diagonal composition, from side, from above, speech bubble, 祥子从画面左上方俯身, 把仰躺在画面右下方的爱音按在床上, 双手压住爱音的肩膀；两人的脸靠近并相对, 祥子张嘴说话, 爱音抬头看着祥子。画面为卧室床上的近景, 聚焦两人的面部, 说话动作和按压接触。"
+}
