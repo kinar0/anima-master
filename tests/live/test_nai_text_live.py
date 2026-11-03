@@ -37,7 +37,7 @@ def test_live_native_text(live_pipeline, tmp_path, case, prompt, texts):
     assert payload == (texts[0] if case == 'sign' else None)
     assert 'NAILITERAL' not in result.final_prompt
     if texts:
-        writer = next(call for call in calls if 'NAI native lettering contract' in call['prompt'])
+        writer = next(call for call in calls if 'NAI 原生文字契约' in call['prompt'])
         # Exact quoted originals are also protected before visual filtering.
         for index, text in enumerate(texts):
             assert f'NAILITERAL{index:04d}TOKEN' in writer['response'] or text in writer['response']

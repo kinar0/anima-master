@@ -48,47 +48,47 @@ def build_constraint_plan_prompt(
         Prompt instructing the LLM to return only a structured JSON plan.
     """
     fixed_note = (
-        f"The selected fixed character is {fixed_character_name}. "
-        "If the user explicitly requests a body part, accessory, pose, or "
-        "action, that explicit request overrides generic character-tag stripping."
+        f"当前选定的固定角色是 {fixed_character_name}。"
+        "如果用户明确要求某个身体部位、配饰、姿态或动作，"
+        "该明确要求优先于通用的角色 tag 剥离规则。"
         if fixed_character_name
-        else "No fixed character is selected."
+        else "当前未选定固定角色。"
     )
-    return f"""You are a visual prompt constraint planner for anime image generation.
+    return f"""你是动漫图像生成的视觉提示词约束规划器。
 
-Your job is to inspect the user's original request and the candidate Danbooru-style tags, then decide whether the request contains explicit visual constraints that must be protected from dilution.
+你的任务是检查用户原始要求和候选 Danbooru 风格 tags，判断请求中是否存在必须保护、不能被稀释的明确视觉约束。
 
-Do not use generic keyword matching. Reason from the user's intent.
-Do not invent a new scene. Only preserve constraints that are explicitly requested or directly necessary for the requested action/object relationship.
+不要使用通用关键词匹配，要根据用户意图推理。
+不要编造新场景。只保留用户明确要求的约束，或表达所要求的动作／对象关系直接必需的约束。
 {fixed_note}
 {APPEARANCE_VISIBILITY_POLICY}
 
-Return JSON only, with this exact shape:
+只输出 JSON，严格使用以下结构：
 {{
-  "has_constraints": true or false,
-  "style_tags": ["unweighted English tags that express a visual medium, rendering method, or art style explicitly requested by the user"],
-  "priority_tags": ["English Danbooru-style tags or short English visual phrases to place at the front"],
-  "remove_tags": ["candidate tags that conflict with or dilute the user's explicit constraints"],
-  "max_content_tags": 0 or an integer from 20 to 80,
-  "reason": "short reason"
+  "has_constraints": true 或 false,
+  "style_tags": ["不带权重的英文 tags，表达用户明确要求的视觉媒介、渲染方法或美术风格"],
+  "priority_tags": ["放在最前面的英文 Danbooru 风格 tags 或简短英文视觉短语"],
+  "remove_tags": ["与用户明确约束冲突或会稀释这些约束的候选 tags"],
+  "max_content_tags": 0 或 20 至 80 之间的整数,
+  "reason": "简短原因"
 }}
 
-Rules:
-- If there is no explicit constraint, return has_constraints=false and empty arrays.
-- If the user explicitly requests a visual medium, rendering method, or art style, put only those style concepts in style_tags. Do not put clothing, mood, pose, character identity, or scene content there.
-- style_tags must be plain, unweighted English tags. The caller applies Anima weights.
-- priority_tags should be concise and visual. Put action-object relationships first when the user asks for one.
-- remove_tags must target candidate tags that are contradictory, distracting, or likely to cause the model to ignore the constraint.
-- Use max_content_tags when the candidate is too long for a low-CFG workflow; otherwise use 0.
-- Output only JSON. No Markdown.
+规则：
+- 没有明确约束时，返回 has_constraints=false，所有数组为空。
+- 用户明确要求视觉媒介、渲染方法或美术风格时，只把这些风格概念写入 style_tags。不要在其中放入服装、情绪、姿态、角色身份或场景内容。
+- style_tags 必须是普通、不带权重的英文 tags。调用方会施加 Anima 权重。
+- priority_tags 应当简短且可见。用户要求动作与对象的关系时，将该关系放在最前面。
+- remove_tags 必须针对相互矛盾、分散注意力或容易让模型忽视约束的候选 tags。
+- 候选内容对低 CFG 工作流来说过长时，使用 max_content_tags；否则使用 0。
+- 只输出 JSON，不要 Markdown。
 
-User request:
+用户要求：
 {user_prompt}
 
-Candidate tags:
+候选 tags：
 {llm_content}
 
-Final character descriptions (visibility context, not extra priority tags):
+最终角色描述（仅作可见性上下文，不是额外的优先 tags）：
 {visible_character_context}
 """
 

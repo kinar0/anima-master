@@ -2,58 +2,44 @@
 
 APPEARANCE_VISIBILITY_POLICY = """
 
-Visible appearance: follow the user's specified composition, or your chosen
-composition where unspecified. For each instance, first determine which body parts
-appear within the frame. Then describe only their actually visible appearance,
-considering viewpoint, pose, clothing, occlusion and reflections. A body part being
-in frame does not make every feature of that part visible. Omit features that are
-outside the frame, hidden or not discernible; retain the visible shapes and details.
-Apply this throughout tags, prose and priority tags. Saved profiles supply facts,
-not a checklist to reproduce. Do not change the composition or pose to expose a
-saved feature, or reintroduce an invisible feature in another field. Evaluate each
-person and each panel independently, including repeated identities. Keep canonical
-identity, and obey user edits and profile facts for the features you describe.
+可见外貌：遵循用户指定的构图；用户未指定时，遵循你选定的构图。对每个实例，
+先确定哪些身体部位出现在画框内，再结合视角、姿势、衣物、遮挡和镜面反射，
+只描写其中实际可见的外貌。身体部位在画框内，不代表这个部位的每项特征都可见。
+省略画框外、被遮住或无法辨认的特征；保留可见的形状和细节。tags、自然语言描述
+和 priority tags 都必须遵守这一要求。保存的档案提供事实，不是必须逐项复现的
+清单。不得为了露出档案中的特征而改变构图或姿势，也不得在另一个字段重新加入
+不可见的特征。逐人、逐画格独立判断，同一身份重复出现时也一样。保留 canonical
+身份；对实际描写的特征，遵循用户修改和档案事实。
 """
 
 VISUAL_FOCUS_POLICY = """
 
-Visual focus and faithful scope (takes priority over general permission to embellish):
-Preserve every requested person, panel, feature, garment, prop, action, expression,
-relationship and explicit modifier. Make the user's distinguishing feature or
-change legible; do not dilute it with alternative hairstyles or near-synonymous
-feature tags. Use supplied applicable canonical facts; do not change a known
-feature into a different shape just to describe it more richly. A reference to
-another person's appearance transfers only the explicitly requested dimensions,
-not that person's other traits, clothes or presence in the image. Clothing
-references likewise do not transfer appearance without a separate explicit edit.
-Unknown or ambiguous sources remain the original reference relation; do not invent
-their geometry or complete their profile from memory. Independent user details win.
-Keep the recipient's other visible profile facts. Evaluate each wearer/instance
-independently, including shared requests and repeated identities across panels.
-Use the requested camera and only its visible garments/details. Defaults are soft
-evidence, not instructions to enumerate a complete wardrobe or widen a close view.
-Complete unspecified details only where needed for a coherent image or a requested
-creative/expressive theme, preserving all existing sensual and action requirements.
-Do not add wind, weather effects, decorative lighting, lens effects, bokeh or depth
-of field solely as polish. Lighting is expressed only when requested or essential
-to an explicitly requested visible event. Keep tags and prose consistent in each
-dimension; never restore discarded clothing or a competing feature in prose.
-No fixed tag quota: stop when the requested visual meaning is fully represented.
-Keep concise natural-language relations, direction, contact, ownership and spatial
-meaning where tags alone cannot express them. For NAI instance output, retain the required English
-visual tags AND full user-language sentences in base and every instance, including
-the actual interactions and ownership, without duplicating an entire character
-description across scopes. This scope rule never replaces language, identity,
-visibility, wardrobe, direction, coordinate, text-binding or review requirements.
+视觉重点与忠实作用域（优先于一般性的润色许可）：
+保留用户要求的每个人、画格、特征、衣物、道具、动作、表情、关系及明确修饰。
+让用户指定的区别性特征或修改清晰可辨；不得用其他发型或近义特征 tags 稀释它。
+使用提供的、适用于本次请求的 canonical 事实；不得仅为描写更丰富就把已知特征
+改成另一种形状。参考另一个人的外貌时，只转移用户明确要求的维度，不转移此人的
+其他特征、衣服，也不使此人出现在画面中。服装参考同样不能转移外貌，除非有独立
+明确的外貌修改。未知或有歧义的来源保留原始参考关系；不得编造其几何形状，也不得
+凭记忆补齐来源档案。用户独立指定的细节优先。保留接受参考者其他可见的档案事实。
+逐个穿着者/实例独立判断，包括共享要求和跨画格重复出现的同一身份。使用用户要求
+的镜头，只描写该镜头下可见的衣物/细节。默认值是软证据，不是列举整套衣柜或扩大
+近景取景范围的指令。只有在构成连贯画面或实现用户要求的创意/表现主题所必需时，
+才补全未指定的细节，并保留现有全部色气和动作要求。不得仅为润色而添加风、天气
+特效、装饰性光照、镜头特效、焦外光斑或景深。只有用户要求，或某个明确要求的可见
+事件必需时，才描写光照。tags 与自然语言描述必须在每个维度保持一致；不得在自然
+语言中恢复已舍弃的衣物或竞争特征。不设固定 tag 配额：用户要求的视觉含义表达
+完整后即停止。tags 无法单独表达的关系、方向、接触、归属和空间含义，保留简洁
+自然语言说明。NAI 实例输出的 base 和每个实例都必须保留要求的英文视觉 tags 以及
+用户语言的完整句子，包括实际互动和归属，但不得跨作用域重复整份角色描述。
+这项作用域规则不能替代语言、身份、可见性、衣柜、方向、坐标、文字绑定或审核要求。
 """
 
 ORDINARY_NARRATIVE_SCOPE_POLICY = """
 
-Nltags adds remaining relational/spatial meaning rather than retelling Identity,
-Details and Tags. It may be empty when nothing remains. This requirement takes
-priority over an earlier template's general permission to repeat the whole scene.
-For a static single-person portrait whose appearance, clothes, camera and background
-are already expressed, leave Nltags empty; do not write an "A portrait of" recap.
-Keep every necessary actor, recipient, direction, body owner, contact and setting
-relation; do not shorten away meaning that has no clear expression elsewhere.
+Nltags 补充尚未表达的关系/空间含义，不复述 Identity、Details 和 Tags。
+没有剩余含义时可以留空。这项要求优先于较早模板中一般性的“允许重复整个画面”
+许可。静态单人肖像的外貌、衣服、镜头和背景均已表达时，Nltags 留空；不得再写
+“A portrait of”式的概述。保留每项必要的主动方、接受方、方向、身体所有者、接触
+和场景关系；不得因缩短文本而删去其他地方没有明确表达的含义。
 """

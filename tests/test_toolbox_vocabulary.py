@@ -161,7 +161,7 @@ def test_nai_wrapper_is_included_in_actual_increment_budget(tmp_path):
     original=build_nai_character_plan_prompt('俯视，牛仔构图','',canvas)
     enhanced=build_nai_character_plan_prompt('俯视，牛仔构图','',canvas,vocabulary_context=p.rows)
     assert 0 < len(enhanced)-len(original) <= 1200
-    assert 'This is not a required tag checklist' in enhanced
+    assert '这不是必须逐项使用的 tag 清单' in enhanced
 
 
 @pytest.mark.parametrize('source', [

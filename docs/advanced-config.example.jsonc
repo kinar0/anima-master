@@ -70,7 +70,7 @@
   "prompt_builder_provider_id": "",
 
   // LLM1 只抽取逐角色原文意图；本地匹配发生在其后。留空时使用插件内置系统提示词。
-  "danbooru_semantic_system_prompt": "Extract only what the user said about each visible character. Copy phrases exactly, preserve the user's complete visible-character roster without merging or omitting anyone, use null for unknown clothing, never guess tags or lore, and return JSON only.",
+  "danbooru_semantic_system_prompt": "只提取用户对每个可见角色明确说出的信息。逐字复制原文短语，完整保留用户的可见角色名单，不得合并或遗漏任何人；未知服装使用 null，绝不猜测 tag 或背景设定，只返回 JSON。",
 
   // 提示词优化模型的输出控制。
   "prompt_builder_max_tokens": 1000,

@@ -149,7 +149,7 @@ def test_appearance_source_cannot_select_clothing_even_when_repair_fails():
         dimension="hair_style", operation="replace", source_text=prompt, reference_character="角色乙")])
     row["clothing_source"] = "角色乙"
     raw = json.dumps(dict(characters=[row]), ensure_ascii=False)
-    assert any("clothing_source requires" in issue for issue in semantic_plan_validation_issues(raw, prompt))
+    assert any("clothing_source 必须有独立的衣物短语依据" in issue for issue in semantic_plan_validation_issues(raw, prompt))
     anchors = parse_semantic_plan(raw, prompt)
     assert all(anchor.role != "outfit_source" for anchor in anchors)
     assert parse_semantic_character_plans(raw, prompt, anchors)[0].wardrobe.kind == "none"
@@ -173,7 +173,7 @@ def test_reference_name_elsewhere_does_not_grant_appearance_transfer():
     prompt = "角色甲改成卷发，角色乙在旁边站立"
     raw = json.dumps(dict(characters=[semantic_character("角色甲", changes=[dict(
         dimension="hair_style", operation="replace", source_text="改成卷发", reference_character="角色乙")])]), ensure_ascii=False)
-    assert any("reference_character must occur" in issue for issue in semantic_plan_validation_issues(raw, prompt))
+    assert any("reference_character 必须出现在" in issue for issue in semantic_plan_validation_issues(raw, prompt))
     assert not parse_semantic_appearance_changes(raw, prompt)[0].reference_character
 
 
@@ -218,7 +218,7 @@ def test_reference_copyright_is_scoped_without_dropping_independently_visible_ow
 def test_writer_receives_focus_rules_even_with_custom_template(custom):
     prompt = build_llm_prompt("角色甲采用角色乙的发型", prompt_builder_template=custom)
     assert VISUAL_FOCUS_POLICY in prompt
-    assert "Nltags adds" in prompt and "every requested person" in prompt
+    assert "Nltags 补充尚未表达的关系/空间含义" in prompt and "保留用户要求的每个人" in prompt
 
 
 class ReferenceResolver(Resolver):
@@ -316,7 +316,7 @@ def test_source_only_mentions_do_not_become_required_people_but_independent_occu
         dimension="eye_color", operation="replace", source_text="采用角色乙的瞳色", reference_character="角色乙")])
     raw = json.dumps(dict(characters=[first, semantic_character("角色乙")]), ensure_ascii=False)
     issues = semantic_plan_validation_issues(raw, prompt)
-    assert any("without an independent visible occurrence" in issue for issue in issues) != independently_visible
+    assert any("没有独立可见出场" in issue for issue in issues) != independently_visible
     anchors = parse_semantic_plan(raw, prompt)
     assert any(anchor.role == "target_character" and anchor.source_text == "角色乙" for anchor in anchors) == independently_visible
 
@@ -365,7 +365,7 @@ def test_invalid_recipient_evidence_does_not_promote_a_reference_only_person(def
         dimension="eye_color", operation="replace", source_text=prompt, reference_character="角色乙",
     )]), semantic_character("角色乙", changes=[] if defect == "no_edit" else [change])]
     raw = json.dumps(dict(characters=rows), ensure_ascii=False)
-    assert any("without an independent visible occurrence" in issue
+    assert any("没有独立可见出场" in issue
                for issue in semantic_plan_validation_issues(raw, prompt))
     assert not any(a.role == "target_character" and a.source_text == "角色乙"
                    for a in parse_semantic_plan(raw, prompt))

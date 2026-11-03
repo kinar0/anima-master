@@ -111,7 +111,7 @@ def test_regional_pipeline_preserves_text_after_all_visual_filters():
     assert 'no text' not in visual
     assert 'NAILITERAL' not in result.final_prompt
     assert len(calls) == 2
-    assert 'NAI native lettering contract' in calls[1]['prompt']
+    assert 'NAI 原生文字契约' in calls[1]['prompt']
     graph = custom_t2i_workflow({'custom_workflow_path': 'nai_api.json'}, result.final_prompt,
                               'lowres, text, chinese text, bad anatomy', 1024, 1024, 28, 6, 1,
                               nai_characters=result.summary.get('nai_characters'))
@@ -382,12 +382,12 @@ def test_without_r_keeps_seven_fields_with_or_without_lettering(kind):
     assert result.summary['prompt_output_mode'] == 'seven_fields'
     assert 'nai_characters' not in result.summary and 'nai_text_regions' not in result.summary
     assert result.summary['prompt_llm_initial_content'] == writer
-    assert 'Design a complete, coherent NAI image' not in calls[1]['prompt']
+    assert '设计完整、连贯的 NAI 图像' not in calls[1]['prompt']
     visual, payload = split_nai_text_tail(result.final_prompt)
     assert payload == (None if kind == 'plain' else '你好，C#！')
     assert 'NAILITERAL' not in result.final_prompt
     if kind != 'plain':
-        assert 'ordinary seven-field output' in calls[1]['prompt']
+        assert '普通七字段输出的 NAI 原生文字契约' in calls[1]['prompt']
         assert 'no text' not in visual
         assert ('sign' if kind == 'sign' else 'speech bubble') in visual
     graph = custom_t2i_workflow({'custom_workflow_path': 'nai_api.json'}, result.final_prompt,

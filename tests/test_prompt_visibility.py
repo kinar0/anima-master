@@ -206,7 +206,7 @@ def test_low_cfg_writer_sees_final_viewpoint_without_treating_it_as_priority_tag
     prompt = build_constraint_plan_prompt("a portrait", "medium shot",
                                           visible_character_context=context)
     assert context in prompt
-    assert "visibility context, not extra priority tags" in prompt
+    assert "仅作可见性上下文，不是额外的优先 tags" in prompt
 
 
 @pytest.mark.parametrize("visible", [

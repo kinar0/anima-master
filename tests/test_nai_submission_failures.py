@@ -52,7 +52,7 @@ def test_structure_uses_one_shared_repair_and_preserves_the_original_error(defec
     assert s["nai_character_plan_attempt_count"] == 2
     assert s["nai_structure_initial_validation_errors"] == ["nai_character_plan_" + error]
     assert s["nai_character_plan_initial_raw"] == broken
-    assert "numeric x/y" in calls[-1]["prompt"] and "Previous JSON:" in calls[-1]["prompt"]
+    assert "数字 x/y" in calls[-1]["prompt"] and "上次 JSON：" in calls[-1]["prompt"]
     if repair_succeeds:
         assert result.final_prompt, s
         assert s["nai_structure_retry_validation_errors"] == []

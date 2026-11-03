@@ -50,5 +50,5 @@ def test_live_source_panel_contract(live_pipeline, tmp_path, named):
     assert all("NAILITERAL" not in row["prompt"] for row in rows)
     assert all(any("\u4e00" <= ch <= "\u9fff" for ch in row["prompt"]) for row in rows)
     for call in calls:
-        if "NAI native lettering contract" in call["prompt"]:
-            assert "no requested panel name" in call["prompt"]
+        if "NAI 原生文字契约" in call["prompt"]:
+            assert "没有指定画格名" in call["prompt"]

@@ -162,14 +162,14 @@ def test_direct_writer_reviews_composition_tag_ownership_and_directions_in_one_c
         "A feeds B", "local identity evidence",
         {"width": 1216, "height": 832, "aspect_ratio": "19:13", "orientation": "landscape"},
     )
-    assert "Before output, review scene completeness" in instruction
+    assert "输出前，对照实际 prompt 字符串复核场景完整性" in instruction
     assert "source#tag" in instruction and "target#tag" in instruction and "mutual#tag" in instruction
-    assert "same action tag" in instruction
-    assert "Reassign misplaced global instance conditions" in instruction
-    assert "actual canvas" in instruction and "panel boundaries" in instruction
-    assert "coherent natural language" in instruction
-    assert "seven-field" not in instruction and "same writing call" not in instruction
-    assert "seven semantic responsibilities" not in instruction
+    assert "不同实例必须使用同一个动作 tag" in instruction
+    assert "把误放在全局的实例条件重新分配到正确实例" in instruction
+    assert "实际画布" in instruction and "画格边界" in instruction
+    assert "连贯的自然语言" in instruction
+    assert "七字段" not in instruction and "同一次写作调用" not in instruction
+    assert "七项语义职责" not in instruction
 
 
 
@@ -178,38 +178,38 @@ def test_nai_writer_contract_separates_counts_and_requires_chinese_prompt_prose(
         "书生角色甲站立", "角色甲 => character_a",
         {"width": 832, "height": 1216, "aspect_ratio": "13:19", "orientation": "portrait"},
     )
-    assert "unnumbered gender tag girl, boy, or other" in instruction
-    assert "Ngirls, Mboys for a mixed group" in instruction
-    assert "do not infer a gender change from titles" in instruction
-    assert "retain the user's original Chinese" in instruction
-    assert "Chinese prose supplements English tags; neither replaces the other" in instruction
-    assert "never translate the tag layer into Chinese keywords" in instruction
-    assert "Identity, gender and interaction_tags alone do not satisfy" in instruction
-    assert "Chinese prose must be complete sentences" in instruction
-    assert "three female instances use 3girls, not a list" in instruction
-    assert "inside each actual instance prompt" in instruction
-    assert "Do not translate all prose into English or output tags alone" in instruction
-    assert "without a one-sentence limit" in instruction
-    assert "Refer to other participants by name or position" in instruction
-    assert "Chinese only in source_text, analysis or position_reason does not satisfy" in instruction
-    assert "whose limb contacts whose body part" in instruction
-    assert "A source prefix grants agency, not ownership" in instruction
-    assert "only to the owner of the affected body part" in instruction
-    assert "without repeating the same action as a bare or weighted" in instruction
-    assert "A shared outfit does not imply shared personal accessories" in instruction
-    assert "First identify the visual focus" in instruction
-    assert "compare close cropping, an oblique view and an over-shoulder" in instruction
-    assert "closed or clenched mouth" in instruction
-    assert "Include scene-level prose stating who is where" in instruction
-    assert "For a Chinese request this prose is Chinese" in instruction
-    assert "Add lighting descriptions only when requested" in instruction
-    assert "Compare tags with prose for each expressed appearance" in instruction
-    assert "even when everyone wears the same named outfit" in instruction
-    assert "source_text must quote the exact applicable request clause" in instruction
-    assert "Otherwise it may be empty unless used to identify the instance's panel" in instruction
-    assert "original language, without translation" in instruction
-    assert "Write all prompt strings in English" not in instruction
-    assert "artist tags, quality" not in instruction
+    assert "不带数字的性别 tag girl、boy 或 other" in instruction
+    assert "混合群体用 Ngirls, Mboys" in instruction
+    assert "不得从称谓、服装、姿势或胸部大小推断性别变化" in instruction
+    assert "保留用户原始中文细节" in instruction
+    assert "中文描述补充英文 tags，两者不能相互替代" in instruction
+    assert "绝不把 tag 层翻成中文关键词" in instruction
+    assert "只有身份、性别和 interaction_tags 不能满足" in instruction
+    assert "中文描述必须是完整句子" in instruction
+    assert "三个女性实例用 3girls，不能列出" in instruction
+    assert "在每个实际实例 prompt 中" in instruction
+    assert "不得把全部自然语言翻成英文，也不得只输出 tags" in instruction
+    assert "不设一句话限制" in instruction
+    assert "用名字或位置指代其他参与者" in instruction
+    assert "仅在 source_text、analysis 或 position_reason 中使用中文不满足" in instruction
+    assert "明确谁的肢体接触谁的身体部位" in instruction
+    assert "source 前缀授予主动性，不授予动作身体位置的所有权" in instruction
+    assert "只属于受影响身体部位的所有者" in instruction
+    assert "不得在任一参与者或全局把同一个动作重复为独立普通 tag 或加权普通 tag" in instruction
+    assert "共穿同套衣服不代表共享个人配饰" in instruction
+    assert "先确定请求的视觉重点" in instruction
+    assert "比较近景裁切、斜视和过肩视角" in instruction
+    assert "闭嘴或咬紧牙关" in instruction
+    assert "场景级自然语言描述，说明谁在哪里、谁对谁做什么" in instruction
+    assert "中文请求的这部分描述用中文" in instruction
+    assert "只有用户要求时才加入光照描述" in instruction
+    assert "逐个比对 tags 与自然语言中的外貌" in instruction
+    assert "即使全员穿同一套命名服装也一样" in instruction
+    assert "source_text 必须准确引用适用的请求分句" in instruction
+    assert "其他情况下可以留空，除非像前述那样用于标明实例所在画格" in instruction
+    assert "引用必须保留原语言，不得翻译" in instruction
+    assert "所有 prompt 字符串均使用英文" not in instruction
+    assert "画师 tags、质量" not in instruction
 
 
 @pytest.mark.parametrize("tag,expected", [("1girl", "girl"), ("1boy", "boy"), ("2girls", "girl"), ("1person", "other")])
@@ -234,8 +234,8 @@ def test_nai_noun_coverage_diagnostic_tracks_standalone_character_scope() -> Non
         noun_mappings=(("巨乳", "large_breasts"),),
     )
     assert "巨乳 => large_breasts" in instruction
-    assert "not a required tag checklist" in instruction
-    assert "does not replace the standalone tag" not in instruction
+    assert "这不是必须逐项使用的 tag 清单" in instruction
+    assert "不能替代独立 tag" not in instruction
     plan = {
         "global_prompt": "1girl, white background, large breasts",
         "characters": [{"name": "girl", "prompt": "girl has large breasts"}],
@@ -562,15 +562,15 @@ def test_nai_position_prompt_requires_per_character_gaze_assignment():
         "两人的脸朝向viewer，但爱音看向祥子的胸口", "2girls, looking at viewer", canvas
     )
 
-    assert "Put individual conditions only in its prompt" in instruction
-    assert "every applicable prompt" in instruction
+    assert "个体条件只放入该实例自己的 prompt" in instruction
+    assert "在每个适用的 prompt 中重复" in instruction
     assert "gaze toward the viewer" not in instruction
     assert "2girls, looking at viewer" in instruction
-    assert "Keep face direction separate from eye gaze" in instruction
-    assert "held/used props" in instruction and "local environment contact" in instruction
-    assert "A shared bed can stay global" in instruction
-    assert "lying on that bed belongs to its occupant" in instruction
-    assert "panel-specific camera/crop belongs to its instance" in instruction
+    assert "脸朝向与眼睛视线分别表达" in instruction
+    assert "持有/使用的道具" in instruction and "局部环境接触" in instruction
+    assert "共享的床可放全局" in instruction
+    assert "躺在床上属于床上那个人的条件" in instruction
+    assert "某画格专属的镜头/裁切放在该实例" in instruction
 
 
 
@@ -635,7 +635,7 @@ def test_nai_ordinary_four_panel_request_omits_directional_tags():
     canvas = {"width": 832, "height": 1216, "aspect_ratio": "13:19", "orientation": "portrait"}
     instruction = build_nai_character_plan_prompt(request, "2girls", canvas)
     assert '"interaction_tags":[]' in instruction
-    assert "Leave interaction_tags empty" in instruction
+    assert "interaction_tags 留空" in instruction
     plan = parse_nai_character_plan(json.dumps({
         "composition_analysis": {"viewpoint": "front", "layout": "four panels", "relations": "walking"},
         "global_prompt": "2girls, restaurant",
@@ -652,7 +652,7 @@ def test_nai_unlisted_interaction_is_not_blocked_by_a_trigger_word_list():
     request = "A踢了B，B摔倒在地"
     canvas = {"width": 832, "height": 1216, "aspect_ratio": "13:19", "orientation": "portrait"}
     instruction = build_nai_character_plan_prompt(request, "2girls", canvas)
-    assert "actions beyond common examples" in instruction
+    assert "包括常见示例以外的动作" in instruction
     assert request in instruction
     plan = parse_nai_character_plan(json.dumps({
         "composition_analysis": {"viewpoint": "front", "layout": "pair", "relations": "A kicks B"},
@@ -704,7 +704,7 @@ def test_nai_r_uses_v4_model_limit_even_with_explicit_canvas(tmp_path):
         (832, 1216), explicit_size=True,
     )
     assert canvas["character_limit"] == 6
-    assert "at most 6 instances" in build_nai_character_plan_prompt("six girls", "6girls", canvas)
+    assert "最多使用 6 个实例" in build_nai_character_plan_prompt("six girls", "6girls", canvas)
     characters = [{"name": "girl", "prompt": "girl", "x": .5, "y": .5} for _ in range(7)]
     with pytest.raises(SystemExit, match="nai_character_plan_character_count"):
         custom_t2i_workflow(
@@ -726,21 +726,21 @@ def test_nai_complex_side_view_preserves_model_layout(chair, floor):
         plugin_root=PLUGIN_DIR,
     )
     instruction = build_nai_character_plan_prompt(source, "2girls, side view", canvas)
-    assert "Interpret camera, relative height/depth" in instruction
-    assert "horizontal and vertical separation" in instruction
-    assert "do not use a fixed coordinate template" in instruction
-    assert "Use spatial reasoning" in instruction
-    assert "ALL requested actions" in instruction
-    assert "simultaneously feasible" in instruction
-    assert "a participant's multiple actions together" in instruction
-    assert "do not snap to tenths or a grid" in instruction
-    assert "panel coordinates still refer to the whole canvas" in instruction
-    assert "do not pull unrelated people together" in instruction
-    assert "Leave interaction_tags empty" in instruction
+    assert "综合理解镜头、相对高度/深度" in instruction
+    assert "区分水平分离与垂直分离" in instruction
+    assert "不得按姿势词套用固定坐标模板" in instruction
+    assert "使用空间推理" in instruction
+    assert "所有要求的动作" in instruction
+    assert "同时可行" in instruction
+    assert "同一参与者的多个动作必须一起检查" in instruction
+    assert "不得吸附到十分位或网格" in instruction
+    assert "画格内实例的坐标也仍以整张画布为参照" in instruction
+    assert "不得把无关人物拉到一起" in instruction
+    assert "interaction_tags 留空" in instruction
     directed = build_nai_character_plan_prompt("A 拥抱 B", "2girls", canvas)
     assert "source#tag" in directed and "target#tag" in directed
     assert "mutual#tag" in directed
-    assert "Actual canvas: 1024x1536 pixels, aspect ratio 2:3 (portrait)" in instruction
+    assert "实际画布：1024x1536 像素，宽高比 2:3 (portrait)" in instruction
     plan = parse_nai_character_plan(json.dumps({
         "composition_analysis": {
             "viewpoint": "side view",

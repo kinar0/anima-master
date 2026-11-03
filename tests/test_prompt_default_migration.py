@@ -9,7 +9,10 @@ if str(PLUGIN_DIR) not in sys.path:
     sys.path.insert(0, str(PLUGIN_DIR))
 
 from config_defaults import migrate_block_rule_groups, migrate_prompt_defaults  # noqa: E402
-from danbooru_semantic import DEFAULT_SEMANTIC_PLAN_SYSTEM_PROMPT  # noqa: E402
+from danbooru_semantic import (  # noqa: E402
+    DEFAULT_SEMANTIC_PLAN_SYSTEM_PROMPT,
+    LEGACY_SEMANTIC_PLAN_SYSTEM_PROMPTS,
+)
 from prompt_templates import DEFAULT_LLM_PROMPT_TEMPLATE, build_llm_prompt  # noqa: E402
 
 
@@ -85,20 +88,36 @@ def test_builtin_writing_instructions_omit_viewer_gaze_guidance() -> None:
 
 
 def test_stored_legacy_semantic_prompt_migrates_to_intent_only_default() -> None:
-    migrated = migrate_prompt_defaults(
-        {
-            "danbooru_semantic_system_prompt": (
-                "You extract semantic lookup anchors for a local Danbooru index. "
-                "Return valid JSON only. Never claim that a candidate is verified."
-            ),
-            "prompt_builder_template": "我的自定义模板：{theme}",
-        }
-    )
+    for previous in LEGACY_SEMANTIC_PLAN_SYSTEM_PROMPTS:
+        migrated = migrate_prompt_defaults(
+            {
+                "danbooru_semantic_system_prompt": previous,
+                "prompt_builder_template": "我的自定义模板：{theme}",
+            }
+        )
 
-    assert (
-        migrated["danbooru_semantic_system_prompt"]
-        == DEFAULT_SEMANTIC_PLAN_SYSTEM_PROMPT
+        assert (
+            migrated["danbooru_semantic_system_prompt"]
+            == DEFAULT_SEMANTIC_PLAN_SYSTEM_PROMPT
+        )
+
+
+def test_semantic_chinese_default_matches_schema_and_preserves_custom_text() -> None:
+    schema = json.loads((PLUGIN_DIR / "_conf_schema.json").read_text(encoding="utf-8"))
+    assert schema["anima_master_prompting"]["items"][
+        "danbooru_semantic_system_prompt"
+    ]["default"] == DEFAULT_SEMANTIC_PLAN_SYSTEM_PROMPT
+    previous_english = (
+        "Extract only what the user said about each visible character. Copy phrases "
+        "exactly, preserve the user's complete visible-character roster without "
+        "merging or omitting anyone, use null for unknown clothing, never guess tags "
+        "or lore, and return JSON only."
     )
+    assert previous_english in LEGACY_SEMANTIC_PLAN_SYSTEM_PROMPTS
+    custom = previous_english + " Additional custom instruction."
+    assert migrate_prompt_defaults({"danbooru_semantic_system_prompt": custom})[
+        "danbooru_semantic_system_prompt"
+    ] == custom
 
 
 def test_custom_prompt_template_and_limit_are_preserved() -> None:

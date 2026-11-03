@@ -109,17 +109,17 @@ def test_restored_scene_responsibilities_stay_inside_the_direct_nai_writer():
     assert len(calls) == 2
     writer = calls[1]
     assert '"global_prompt"' in writer["prompt"]
-    assert "Before output, review scene completeness" in writer["prompt"]
-    assert "tag ownership, positions" in writer["prompt"]
+    assert "对照实际 prompt 字符串复核场景完整性" in writer["prompt"]
+    assert "tag 归属、位置" in writer["prompt"]
     assert "source#tag" in writer["prompt"] and "target#tag" in writer["prompt"]
     assert "mutual#tag" in writer["prompt"]
-    assert "Actual canvas: 1024x1536" in writer["prompt"]
+    assert "实际画布：1024x1536" in writer["prompt"]
     assert "CUSTOM SEVEN FIELD WRITER" not in writer["prompt"]
     assert "Anima" not in writer["system_prompt"]
-    assert "Chinese requests require Chinese" in writer["system_prompt"]
-    assert "Chinese prose AND English detail tags" in writer["system_prompt"]
-    assert "Never translate the tag layer into Chinese keywords" in writer["system_prompt"]
-    assert "Lighting is opt-in" in writer["system_prompt"]
+    assert "中文请求必须有中文完整描述" in writer["system_prompt"]
+    assert "中文完整描述及英文细节 tags" in writer["system_prompt"]
+    assert "绝不把 tag 层翻成中文关键词" in writer["system_prompt"]
+    assert "照明按需启用" in writer["system_prompt"]
     assert "seven-field" not in writer["prompt"]
     assert writer["prompt"].count("角色甲用勺子喂角色乙") == 1
     # Character count is not a semantic contract or a reason to drop duties.
@@ -410,9 +410,9 @@ def test_two_stages_keep_wearer_appearance_omission_and_distinct_clothes():
     assert len(calls) == 2
     assert '"characters"' in calls[0]["prompt"]
     assert '"global_prompt"' in calls[1]["prompt"]
-    assert "Characters, Identity, Details and Nltags" not in calls[1]["prompt"]
+    assert "Characters、Identity、Details 与 Nltags" not in calls[1]["prompt"]
     assert "preserve white dress" in calls[1]["prompt"]
-    assert "Actual canvas: 1024x1536" in calls[1]["prompt"]
+    assert "实际画布：1024x1536" in calls[1]["prompt"]
     first, second = result.summary["nai_characters"]
     assert "grey eyes" not in first["prompt"] and "grey_eyes" not in first["prompt"]
     assert "no visible eyes" in first["prompt"] and "white dress" in first["prompt"]
@@ -456,7 +456,7 @@ def test_reference_futa_traits_do_not_authorize_target_traits_or_futa_policy():
     )
     assert result.final_prompt, result.summary
     assert NAI_FUTA_INSTANCE_POLICY not in calls[1]["prompt"]
-    assert "Original user request (background and trait authority):" in calls[1]["prompt"]
+    assert "用户原始请求（背景与特征权限依据）：" in calls[1]["prompt"]
     assert original.removeprefix("-r ") in calls[1]["prompt"]
     assert "参考图视觉反推 tags：futanari" in calls[1]["prompt"]
     assert result.summary["sexual_trait_authority"]["futa_allowed"] is False
@@ -486,9 +486,9 @@ def test_nai_and_seven_field_share_sensual_policy_and_config(config, user_text, 
     assert prompt.count(SENSUAL_EXPRESSION_POLICY) == int(enabled)
     assert prompt.count(NAI_WARDROBE_POLICY) == 1
     assert prompt.endswith(NAI_WARDROBE_POLICY)
-    assert "Saved defaults are soft references" in prompt
-    assert "selected named outfit or" in prompt
-    assert "Unresolved explicit clothing does not permit default fallback" in prompt
+    assert "保存的默认值才是软参考" in prompt
+    assert "选定的命名服装或明确档案" in prompt
+    assert "明确指定但尚未解析清楚的服装，不允许回退到默认服装" in prompt
     if enabled:
         assert prompt.index(SENSUAL_EXPRESSION_POLICY) < prompt.index(NAI_WARDROBE_POLICY)
 
@@ -532,10 +532,10 @@ def test_partial_planner_keeps_all_local_profiles_without_fixed_character_hints(
     prompt = calls[1]["prompt"]
     assert "角色乙 => character_b; stable appearance: blue_hair, yellow_eyes" in prompt
     assert "角色丙 => character_c; stable appearance: green_hair, green_eyes" in prompt
-    assert "角色乙: default reference = blue_dress" in prompt
-    assert "角色丙: default reference = black_coat" in prompt
-    assert "not a mandatory visible roster" in prompt
-    assert "Other confirmed non-wardrobe hard tags: character_b" not in prompt
+    assert "角色乙：默认软参考 = blue_dress" in prompt
+    assert "角色丙：默认软参考 = black_coat" in prompt
+    assert "不是强制出场名单" in prompt
+    assert "其他已确认的非衣柜硬标签： character_b" not in prompt
     assert len(result.summary["nai_bound_local_profile_references"]) == 2
     a, b, c = result.summary["nai_characters"]
     assert "blue_hair" in b["prompt"] and "yellow_eyes" in b["prompt"]
@@ -566,7 +566,7 @@ def test_unplanned_reference_is_optional_and_explicit_clothing_never_loads_defau
     assert len(result.summary["nai_characters"]) == 1
     assert result.summary["nai_bound_local_profile_references"] == []
     assert len(result.summary["nai_local_profile_references"]) == 1
-    assert "角色乙: default reference =" not in calls[1]["prompt"]
+    assert "角色乙：默认软参考 =" not in calls[1]["prompt"]
     assert "new ceremonial robe" in result.summary["nai_characters"][0]["prompt"]
 
 
@@ -597,8 +597,8 @@ def test_unplanned_wardrobe_only_reference_keeps_its_own_components():
         resolver=WardrobeOnly(),
     )
     assert result.final_prompt, result.summary
-    assert "角色乙: default reference = blue_dress." in calls[1]["prompt"]
-    assert "角色乙: default reference = white_shirt" not in calls[1]["prompt"]
+    assert "角色乙：默认软参考 = blue_dress。" in calls[1]["prompt"]
+    assert "角色乙：默认软参考 = white_shirt" not in calls[1]["prompt"]
     assert "blue_dress" not in result.summary["nai_characters"][1]["prompt"]
 
 

@@ -47,12 +47,12 @@ def test_semantic_prompt_prioritizes_multi_character_wardrobe_binding() -> None:
     assert '"appearance_changes"' in prompt
     assert '"aliases"' in prompt
     assert "爱音cosplay黑魔导，祥子cosplay黑魔导女孩" in prompt
-    assert "never translate, guess tags" in prompt
+    assert "绝不翻译、猜测 tags" in prompt
     assert "A cosplay C" in prompt
     assert "clothing_source" in prompt
-    assert "operation (replace, additive, or omit)" in prompt
-    assert "only the exact entity mention" in prompt
-    assert "operation MUST be one of remove" in prompt
+    assert "operation（replace、additive 或 omit）" in prompt
+    assert "只填写原文中可见角色实体的准确提及" in prompt
+    assert "operation 必须是 remove" in prompt
     assert "face_accessory.mask" in prompt
     assert "footwear" in prompt
 
@@ -79,17 +79,17 @@ def test_llm1_six_character_contract_rejects_an_incomplete_roster() -> None:
         ensure_ascii=False,
     )
 
-    assert "explicitly requires exactly 6 visible characters" in instruction
+    assert "请求明确要求恰好 6 名可见角色" in instruction
     assert semantic_plan_validation_issues(incomplete, user_prompt) == (
-        "characters must contain exactly 6 visible characters; got 4",
+        "characters 必须恰好包含 6 名可见角色；实际为 4 名",
     )
     repair = build_semantic_plan_repair_prompt(
         user_prompt,
         incomplete,
         semantic_plan_validation_issues(incomplete, user_prompt),
     )
-    assert "characters must contain exactly 6 visible characters; got 4" in repair
-    assert "corrected complete JSON object" in repair
+    assert "characters 必须恰好包含 6 名可见角色；实际为 4 名" in repair
+    assert "修正后的完整 JSON 对象" in repair
 
 
 def test_llm1_preserves_all_six_characters_after_normalization() -> None:
@@ -130,7 +130,7 @@ def test_llm1_count_contract_sums_explicit_gender_counts() -> None:
         "4girls and 2boys pose together: A, B, C, D, E, F"
     )
 
-    assert "explicitly requires exactly 6 visible characters" in instruction
+    assert "请求明确要求恰好 6 名可见角色" in instruction
 
 
 def test_llm1_past_tense_operations_and_plain_slots_are_not_discarded() -> None:
@@ -335,7 +335,7 @@ def test_wrong_appearance_dimension_requests_repair_but_keeps_grounded_omission(
         }],
     }]}, ensure_ascii=False)
 
-    assert any("dimension must be a supported appearance dimension" in issue
+    assert any("dimension 必须为受支持的外貌维度" in issue
                for issue in semantic_plan_validation_issues(raw, prompt))
     assert parse_semantic_appearance_changes(raw, prompt)[0].operation == "omit"
     assert parse_semantic_appearance_changes(raw, prompt)[0].dimensions == ("eye_color",)
@@ -409,7 +409,7 @@ def test_semantic_plan_requires_explicit_appearance_operation() -> None:
     )
 
     assert semantic_plan_validation_issues(raw, prompt) == (
-        "characters[1].appearance_changes[1].operation must be replace, additive, or omit",
+        "characters[1].appearance_changes[1].operation 必须为 replace、additive 或 omit",
     )
 
 
@@ -668,9 +668,9 @@ def test_missing_outfit_source_reference_requests_llm_repair_without_guessing() 
     repair = build_semantic_plan_repair_prompt(prompt, raw, issues)
 
     assert issues == (
-        "character_plans[1].wardrobe.anchor_id is required when kind is outfit_source",
+        "kind 为 outfit_source 时，character_plans[1].wardrobe.anchor_id 必填",
     )
-    assert "anchor_id is required" in repair
+    assert "wardrobe.anchor_id 必填" in repair
     assert '"source_text": "重音teto"' in repair
     assert '"operation": "damage"' in repair
 
@@ -740,8 +740,7 @@ def test_compact_semantic_plan_only_repairs_missing_source_relationship() -> Non
     )
 
     assert semantic_plan_validation_issues(raw, prompt) == (
-        "characters[1].wardrobe.source must exactly match one wardrobe lookup "
-        "from the request",
+        "characters[1].wardrobe.source 必须准确匹配一条来自请求的 wardrobe lookup",
     )
 
 
@@ -815,7 +814,7 @@ def test_compact_shared_source_with_conflicting_wardrobe_kinds_is_rejected() -> 
     issues = semantic_plan_validation_issues(raw, prompt)
 
     assert len(issues) == 2
-    assert all("conflicting wardrobe roles" in issue for issue in issues)
+    assert all("互相冲突的 wardrobe roles" in issue for issue in issues)
 
 
 def test_compact_validation_ignores_unreferenced_optional_lookup_noise() -> None:
@@ -951,7 +950,7 @@ def test_semantic_plan_keeps_torn_garment_as_damage_not_removal() -> None:
 
     assert plans[0].directives[0].operation == "damage"
     assert "clothing_changes" in build_semantic_plan_prompt(prompt)
-    assert "damaged clothing is a change, not removal" in build_semantic_plan_prompt(prompt)
+    assert "撕裂或破损属于修改，不是移除" in build_semantic_plan_prompt(prompt)
 
 
 def test_multi_target_outfit_directive_requires_a_valid_target_anchor() -> None:
@@ -1041,7 +1040,7 @@ def test_anonymous_character_feature_translation_cannot_be_its_alias() -> None:
     )
 
     assert parse_semantic_character_aliases(raw, prompt) == ()
-    assert any("explicit A (B) pair" in issue for issue in semantic_plan_validation_issues(raw, prompt))
+    assert any("明确构成同一 A (B) 括号对" in issue for issue in semantic_plan_validation_issues(raw, prompt))
 
 
 def test_non_character_parentheses_stay_outside_character_flow() -> None:
@@ -3738,10 +3737,10 @@ def test_modified_cached_outfit_uses_effective_tags_without_hard_source_anchor()
         removed_outfit_tags=("red_shirt",),
     )
 
-    assert "confirmed hard tags: bang_dream!" in context
-    assert "context only; do not emit as a hard tag" in context
+    assert "已确认的 hard tags：bang_dream!" in context
+    assert "仅作上下文；不得作为 hard tag 输出" in context
     assert "pink_shirt, black_skirt" in context
-    assert "never restore: red_shirt" in context
+    assert "绝不能恢复：red_shirt" in context
 
 
 def test_parenthesized_character_alias_preserves_canonical_punctuation():

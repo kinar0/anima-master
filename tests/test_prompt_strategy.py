@@ -395,8 +395,8 @@ def test_semantic_planner_migrates_legacy_builtin_system_prompt() -> None:
         call["system_prompt"] not in old_builtins for call in context.calls
     )
     assert all(
-        "Extract only what the user said" in call["system_prompt"]
-        and "never guess tags" in call["system_prompt"]
+        "只提取用户对每个可见角色明确说出的信息" in call["system_prompt"]
+        and "绝不猜测 tag" in call["system_prompt"]
         for call in context.calls
     )
 
@@ -695,7 +695,7 @@ def test_prompt_pipeline_uses_default_creative_generation():
     assert len(context.calls) == 2
     assert "只输出七个单行花括号字段" in context.calls[0]["prompt"]
     assert "wardrobe.kind" not in context.calls[0]["prompt"]
-    assert "Count must contain an exact Danbooru people-count tag" in context.calls[0]["system_prompt"]
+    assert "Count 必须包含准确的 Danbooru 人数 tag" in context.calls[0]["system_prompt"]
     assert "场景类Tag门控" not in context.calls[0]["system_prompt"]
     assert "看向观众" not in context.calls[0]["prompt"]
     assert "looking at viewer" not in context.calls[0]["prompt"]
@@ -782,7 +782,7 @@ def test_prompt_pipeline_retries_incomplete_structured_parenthesized_character()
     assert result.summary["prompt_llm_attempt_count"] == 2
     assert result.summary["prompt_llm_accepted_attempt"] == "retry"
     assert result.summary["structured_initial_validation_errors"] == [
-        "missing fields: details"
+        "缺少字段：details"
     ]
     assert result.summary["structured_retry_validation_errors"] == []
     assert "{Characters: revenant_(elden_ring)}" in result.summary[
@@ -791,8 +791,8 @@ def test_prompt_pipeline_retries_incomplete_structured_parenthesized_character()
     assert "{Characters: togawa_sakiko}" in result.summary[
         "prompt_llm_retry_content"
     ]
-    assert "missing fields: details" in context.calls[1]["prompt"]
-    assert "Previous response:" in context.calls[1]["prompt"]
+    assert "缺少字段：details" in context.calls[1]["prompt"]
+    assert "上次回复：" in context.calls[1]["prompt"]
     assert result.summary["structured_copyright_tags"] == ["bang_dream!"]
     assert "1girl, solo,\ntogawa sakiko" in result.final_prompt
     assert "bang dream!" in result.final_prompt
@@ -923,7 +923,7 @@ def test_semantic_outfit_source_is_kept_separate_from_target_character() -> None
         pipeline.build(event, "穿着oblivionis服装的千早爱音")
     )
 
-    assert "explicit clothing unresolved" in context.calls[1]["prompt"]
+    assert "明确服装尚未解析" in context.calls[1]["prompt"]
     assert "stage costume" in result.final_prompt
     assert result.summary["wardrobe_source"] == "explicit_but_unresolved"
     assert result.summary["wardrobe_resolution_states"] == {
@@ -1057,7 +1057,7 @@ def test_configured_character_anchors_enter_first_round_semantic_lookup() -> Non
         "revenant_(elden_ring)",
         "elden_ring",
     ]
-    assert "confirmed visible character roster (authoritative)" in context.calls[1][
+    assert "已确认可见人物名单（权威身份）" in context.calls[1][
         "prompt"
     ]
     assert "revenant_(elden_ring_nightreign)" not in result.final_prompt
@@ -1202,7 +1202,7 @@ def test_unresolved_localized_character_is_refined_and_exactly_rechecked() -> No
     )
 
     assert len(resolver.semantic_calls) == 2
-    assert "Known work/copyright scope hints: elden_ring" in context.calls[1][
+    assert "已知作品/copyright 作用域参考：elden_ring" in context.calls[1][
         "prompt"
     ]
     assert "tracker" not in result.final_prompt
@@ -4111,12 +4111,12 @@ def test_pipeline_binds_natural_stage_request_to_character_stage_profile() -> No
     assert outfit["effective_tags"] == [
         "blue_jacket", "cropped_jacket", "white_skirt"
     ]
-    assert "explicit stage wardrobe = blue_jacket" in context.calls[1]["prompt"]
+    assert "明确指定的 stage 衣柜 = blue_jacket" in context.calls[1]["prompt"]
     assert "haneoka_school_uniform" not in context.calls[1]["prompt"]
     writer_prompt = context.calls[1]["prompt"]
     assert "本地角色身份/稳定外貌" not in writer_prompt
-    assert writer_prompt.count("Stable appearance facts by wearer") == 1
-    assert "confirmed hard tags: chihaya_anon" not in writer_prompt
+    assert writer_prompt.count("逐穿着者稳定外貌事实") == 1
+    assert "已确认的 hard tags：chihaya_anon" not in writer_prompt
 
 
 def test_nai_position_planner_console_trace_follows_prompt_debug_switch() -> None:
@@ -4304,7 +4304,7 @@ def test_nai_r_noun_coverage_never_retries_or_blocks_valid_layout(
         assert result.summary["danbooru_explicit_term_tags"] == []
     else:
         assert f"{alias} => {tag}" in context.prompts[0]
-        assert "not a required tag checklist" in context.prompts[0]
+        assert "这不是必须逐项使用的 tag 清单" in context.prompts[0]
     if invalid:
         assert result.final_prompt == ""
         assert result.summary["skipped_reason"] == "nai_character_plan_failed"
@@ -4664,7 +4664,7 @@ def test_structured_pipeline_filters_conflicts_without_injecting_wardrobes() -> 
     assert result.summary["structured_character_count"] == 3
     assert "- 丰川祥子: CREATIVE WARDROBE" not in context.calls[1]["prompt"]
     assert "- 千早爱音: CREATIVE WARDROBE" not in context.calls[1]["prompt"]
-    assert "- 若叶睦: verified clothing anchors" in context.calls[1]["prompt"]
+    assert "- 若叶睦：已核实服装锚点" in context.calls[1]["prompt"]
 
 
 def test_user_visible_prompt_keeps_writer_outfit_without_profile_injection() -> None:
@@ -4852,7 +4852,7 @@ def test_user_outfit_override_replaces_cached_color_across_pipeline() -> None:
             self.calls.append(kwargs)
             prompt = kwargs.get("prompt", "")
             response = _Response()
-            if "List each visible character" not in prompt:
+            if "每个可见角色只列一次" not in prompt:
                 if "面具没有戴" in prompt:
                     response.completion_text = (
                         "{Count: 1girl, solo}\n"
@@ -5123,9 +5123,9 @@ def test_user_outfit_override_replaces_cached_color_across_pipeline() -> None:
 
     llm2_prompt = removed_accessories_context.calls[1]["prompt"]
     assert "remove face_accessory.mask" in llm2_prompt
-    assert "user evidence: 她的面具没有戴" in llm2_prompt
+    assert "用户原文依据：她的面具没有戴" in llm2_prompt
     assert "remove footwear" in llm2_prompt
-    assert "user evidence: 丰川祥子的靴子被脱了下来丢在一边" in llm2_prompt
+    assert "用户原文依据：丰川祥子的靴子被脱了下来丢在一边" in llm2_prompt
     assert set(removed_accessories.summary["outfit_removed_tags"]) == {
         "mask", "black_mask", "masquerade_mask", "black_boots"
     }
@@ -5194,7 +5194,7 @@ def test_noun_translations_reach_writer_without_forcing_output_during_outfit_tra
 
         async def llm_generate(self, **kwargs):
             self.calls.append(kwargs)
-            if "List each visible character" not in kwargs.get("prompt", ""):
+            if "每个可见角色只列一次" not in kwargs.get("prompt", ""):
                 return _Response()
             response = _Response()
             response.completion_text = (
@@ -6022,7 +6022,7 @@ def test_structured_parser_collapses_only_identical_repeated_blocks() -> None:
 
     assert repeated.validation_errors == ()
     assert len(repeated.characters) == 2
-    assert conflicting.validation_errors == ("duplicate fields: details",)
+    assert conflicting.validation_errors == ("字段值重复且冲突：details",)
 
 
 def test_unrequested_futa_and_male_genitals_are_removed_from_structured_output() -> None:

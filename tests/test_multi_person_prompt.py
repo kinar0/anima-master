@@ -191,11 +191,11 @@ def test_plan_prompt_marks_fixed_character_tags_as_authoritative() -> None:
     )
 
     assert '"狐莉": "white hair, red eyes, fox ears"' in prompt
-    assert 'Leave "appearance" empty' in prompt
-    assert "Never use top_left" in prompt
-    assert "order characters by semantic role" in prompt
-    assert "Describe it from both sides" in prompt
-    assert "bare symmetric word such as embrace" in prompt
+    assert '将 "appearance" 留空' in prompt
+    assert "绝不能使用 top_left" in prompt
+    assert "按语义角色排列 characters" in prompt
+    assert "从双方角度描述" in prompt
+    assert "只用 embrace、cuddling 或 hug 这样的对称词" in prompt
     assert "gaze toward the viewer" not in prompt
     assert "looking at viewer" not in prompt
 

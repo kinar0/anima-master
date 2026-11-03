@@ -107,22 +107,22 @@ def build_multi_person_plan_prompt(
     """
     fixed_characters = dict(fixed_characters or {})
     fixed_note = (
-        "Locally saved characters explicitly mentioned by the user:\n"
+        "用户明确提到的本地存档角色：\n"
         + json.dumps(fixed_characters, ensure_ascii=False, indent=2)
         if fixed_characters
-        else "No locally saved character name was detected."
+        else "未检测到本地存档角色名。"
     )
-    return f"""Plan one coherent Anima image containing 2 to 4 people.
+    return f"""为 Anima 规划一幅包含 2 至 4 人、完整协调的图像。
 
-Use the user's requested identities, count, clothing, expressions, props, positions, and relationships. Decide background_mode only from the Original user text below. Reference-image tags, quoted spell tags, and search context in the Expanded request do not count as an explicit background request. Do not invent a scene when the user leaves the background open.
+采用用户要求的身份、人数、服装、表情、道具、位置与人物关系。只根据下方的“用户原文”决定 background_mode。“扩展请求”中的参考图 tags、引用法术 tags 与搜索上下文都不算用户明确要求的背景。用户未限定背景时，不要自行编造场景。
 
-Separate every person into an independent semantic block. Position slots are bookkeeping only and must never describe separate regions, panels, views, or sides of the image. Prefer one shared central group. Use explicit positions only when the user directly asks for left/right or foreground/background placement. Never use top_left, top_right, bottom_left, bottom_right, upper, lower, panel, or "side of the image".
+将每个人分成独立的语义块。位置 slot 只用于记录，绝不能用来描述图像中彼此分离的区域、画格、视图或画面侧边。优先将所有人组成一个位于中央的共同群组。只有用户直接要求左右或前后景位置时，才使用明确的位置。绝不能使用 top_left、top_right、bottom_left、bottom_right、upper、lower、panel 或 "side of the image"。
 
-For an existing named character, preserve the user's written name in "name" and provide the most likely Danbooru character tag in "danbooru_candidate". For an original or generic person, leave "danbooru_candidate" empty.
+对于已有的命名角色，在 "name" 中保留用户写出的名字，在 "danbooru_candidate" 中提供最可能的 Danbooru 角色 tag。对于原创或泛指人物，将 "danbooru_candidate" 留空。
 
-When a person matches one of the locally saved characters below, their saved tags are authoritative. Leave "appearance" empty and do not restate or alter their hair, eyes, species, ears, tail, body type, age, or fixed accessories. Only plan mutable clothing, expression, pose, and props.
+当某人与下方的本地存档角色匹配时，其存档 tags 是权威依据。将 "appearance" 留空，不要重述或改动其头发、眼睛、种族、耳朵、尾巴、体型、年龄或固定配饰。只规划可变的服装、表情、姿态和道具。
 
-Return JSON only with this exact shape:
+只输出 JSON，严格使用以下结构：
 {APPEARANCE_VISIBILITY_POLICY}
 {{
   "count_tags": ["2girls"],
@@ -130,26 +130,26 @@ Return JSON only with this exact shape:
   "characters": [
     {{
       "slot": "left",
-      "name": "character name from the user",
+      "name": "用户写出的角色名",
       "danbooru_candidate": "romanized_character_tag",
-      "role": "short semantic role such as rider or supporting girl",
-      "visual_label": "distinctive visible label such as white-haired fox girl",
-      "identity_anchors": ["3 to 6 short appearance tags"],
-      "emphasized_anchors": ["0 to 3 explicitly requested unusual traits"],
-      "appearance": "Visible identity traits for a non-fixed character only; empty for a locally saved character.",
-      "clothing": "One concise English clothing phrase.",
-      "expression": "One concise English expression phrase.",
-      "pose": "One concise English body pose that does not repeat the interaction.",
-      "props": ["visible prop held or worn by this person"]
+      "role": "简短的英文语义角色，例如 rider 或 supporting girl",
+      "visual_label": "有辨识度的英文可见特征标签，例如 white-haired fox girl",
+      "identity_anchors": ["3 至 6 个简短的英文外貌 tags"],
+      "emphasized_anchors": ["0 至 3 个用户明确要求的少见特征"],
+      "appearance": "仅为非固定角色填写可见身份特征的英文描述；本地存档角色留空。",
+      "clothing": "一句简洁的英文服装短语。",
+      "expression": "一句简洁的英文表情短语。",
+      "pose": "一句简洁的英文身体姿态描述，不重复互动关系。",
+      "props": ["此人手持或佩戴的可见道具（英文）"]
     }},
     {{
       "slot": "right",
-      "name": "second character name from the user",
+      "name": "用户写出的第二个角色名",
       "danbooru_candidate": "romanized_character_tag",
       "appearance": "",
-      "clothing": "One concise English clothing phrase.",
-      "expression": "One concise English expression phrase.",
-      "pose": "One concise English body pose.",
+      "clothing": "一句简洁的英文服装短语。",
+      "expression": "一句简洁的英文表情短语。",
+      "pose": "一句简洁的英文身体姿态描述。",
       "props": []
     }}
   ],
@@ -162,39 +162,39 @@ Return JSON only with this exact shape:
   "composition": "A single unified full-frame composition using one camera view."
 }}
 
-Rules:
-- Include exactly 2 to 4 character objects.
-- count_tags must agree with the number and genders requested by the user. Anima counts a futa inside the girls count: one female plus one futa is ["2girls", "futa with female"], two females plus one futa is ["3girls", "futa with female"], a lone futa is ["1girl", "futanari"], and one futa plus one male is ["futa with male"]. Never write "futanari" without a matching girls count.
-- common_tags contain only shared scene, framing, camera, lighting, atmosphere, and count tags.
-- background_mode must be explicit_scene only when the user explicitly requests a location, environment, weather scene, or background. Otherwise it must be default_portrait and common_tags must use full body, centered, simple background, and white background without inventing a location.
-- relationship_tag is one short Danbooru-style relationship or action tag and appears immediately after the count tags in the final prompt.
-- Do not put character names or character-specific appearance in common_tags.
-- role is optional semantic bookkeeping and is not used to identify a person in the final interaction sentence.
-- visual_label must be a unique 2 to 6 word visible description derived from identity_anchors, such as "white-haired fox girl" or "silver-haired vampire girl". Do not use names, ordinal labels, rider, supporter, top, bottom, left, or right as visual_label.
-- identity_anchors must contain at most 6 concise visible identity traits, or be empty when no defining trait is visible. For locally saved characters, select them only from the saved defining tags; they are facts, not a mandatory checklist.
-- emphasized_anchors may contain at most 3 identity_anchors that the user explicitly requested and that are unusual, contrastive, or likely to be confused between people. Never invent emphasis.
-- For locally saved characters, appearance must be empty and saved defining tags must never be contradicted.
-- Do not output quality tags, safety tags, artist tags, Markdown, or explanations.
-- Keep character fields and relationships visually concrete.
-- Preserve the user's explicit interaction direction and gaze direction; when the request describes people looking at each other, keep that relation between them.
-- When the interaction is directed, order characters by semantic role: put the actor, holder, carrier, or supporter before the recipient. Do not reorder them merely because the recipient was named first in a sentence.
-- Put the complete directed relationship in exactly one interactions entry. Describe it from both sides in that entry: state the actor's concrete action and arm/body placement first, then state that the recipient is being held, supported, carried, or otherwise acted upon. Repeat the names as Character aliases where useful for binding. Character pose fields must not repeat the relationship, but must retain each person's independent posture (for example sitting upright versus lying against the other person's chest).
-- Do not rely on an unbound phrase such as `in Character A's arms`, or on a bare symmetric word such as embrace, cuddling, or hug, to encode who acts on whom.
-- Refer to people inside interactions exclusively as Character A, Character B, Character C, or Character D. Never use their names, translated names, or Danbooru tags there.
-- spatial_mode must be shared_contact for physical interaction, shared_scene for a non-contact group, or explicit_positions only when the user explicitly requests relative positions.
-- Prefer a single coherent moment rather than multiple competing actions.
-- composition must use affirmative language to request one unified full-frame camera view.
+规则：
+- 必须包含 2 至 4 个角色对象。
+- count_tags 必须与用户要求的人数和性别一致。Anima 将扶她计入 girls 总数：一名女性加一名扶她写 ["2girls", "futa with female"]，两名女性加一名扶她写 ["3girls", "futa with female"]，单名扶她写 ["1girl", "futanari"]，一名扶她加一名男性写 ["futa with male"]。绝不能在没有对应 girls 人数的情况下写 "futanari"。
+- common_tags 只包含共享场景、取景范围、镜头、光照、氛围和人数 tags。
+- 只有用户明确要求地点、环境、天气场景或背景时，background_mode 才必须为 explicit_scene。否则必须为 default_portrait，并且 common_tags 必须使用 full body、centered、simple background 和 white background，不得自行编造地点。
+- relationship_tag 是一个简短的 Danbooru 风格关系或动作 tag，在最终提示词中紧接人数 tags。
+- 不要把角色名或某个角色独有的外貌写入 common_tags。
+- role 是可选的语义记录，不用于在最终互动句中指代人物。
+- visual_label 必须是从 identity_anchors 得出的、由 2 至 6 个英文单词组成且彼此唯一的可见特征描述，例如 "white-haired fox girl" 或 "silver-haired vampire girl"。不得将人名、序数标签、rider、supporter、top、bottom、left 或 right 用作 visual_label。
+- identity_anchors 最多包含 6 个简短的可见身份特征；没有可见的辨识性特征时可以为空。对于本地存档角色，只能从存档的定义性 tags 中选取；这些是事实，不是必须补全的清单。
+- emphasized_anchors 最多包含 3 个 identity_anchors，且必须是用户明确要求、少见、有对比性或容易在人物间混淆的特征。绝不能自行编造强调项。
+- 本地存档角色的 appearance 必须为空，绝不能与存档的定义性 tags 矛盾。
+- 不要输出质量 tags、安全 tags、画师 tags、Markdown 或解释。
+- 角色字段和人物关系都必须是具体可见的内容。
+- 保留用户明确要求的互动方向和视线方向；原文描述人物互相注视时，保留两人之间的这一关系。
+- 互动有方向时，按语义角色排列 characters：行动者、抓握者、抱持或背负者、支撑者必须排在接受动作的人之前。不要仅因接受动作的人在原句中先被点名就改变该顺序。
+- 将完整的有向关系写入且仅写入一条 interactions。在这一条中从双方角度描述：先写行动者的具体动作及手臂／身体位置，再写接受者正被抓握、支撑、抱持、背负或受到的其他动作。需要加强绑定时，重复使用 Character 别名来指代人物。各角色的 pose 字段不能重复互动关系，但必须保留各自独立的姿态（例如端坐与躺靠在对方胸前的区别）。
+- 不要依赖未明确绑定的短语（例如 `in Character A's arms`），也不要只用 embrace、cuddling 或 hug 这样的对称词，来表达谁对谁做了什么。
+- interactions 中只能用 Character A、Character B、Character C 或 Character D 指代人物。绝不能在其中使用角色原名、译名或 Danbooru tags。
+- 身体互动时 spatial_mode 必须为 shared_contact；无接触群组时必须为 shared_scene；只有用户明确要求相对位置时才能使用 explicit_positions。
+- 优先表达一个协调的瞬间，不要安排多个相互争抢表现重点的动作。
+- composition 必须使用肯定措辞，要求一个统一的、覆盖整幅画面的单一镜头视图。
 
 {fixed_note}
 
-Bound outfit instructions from the semantic planner:
-{outfit_constraints or "None."}
-Each instruction applies only to the named person. Do not transfer it to another character.
+语义规划器已绑定的服装指令：
+{outfit_constraints or "无。"}
+每条指令只适用于其中点名的人物，不得转移给其他角色。
 
-Original user text for background intent:
+用户原文（用于判断背景意图）：
 {str(original_user_prompt or user_prompt).strip()}
 
-Expanded request for all other visual details:
+扩展请求（用于其他所有视觉细节）：
 {user_prompt}
 """
 

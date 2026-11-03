@@ -1,0 +1,26 @@
+[
+  {
+    "case": "ordinary",
+    "call_count": 2,
+    "same_final_prompt_and_instances": true,
+    "same_provider_controls": true
+  },
+  {
+    "case": "ordinary_repair",
+    "call_count": 3,
+    "same_final_prompt_and_instances": true,
+    "same_provider_controls": true
+  },
+  {
+    "case": "nai",
+    "call_count": 2,
+    "same_final_prompt_and_instances": true,
+    "same_provider_controls": true
+  },
+  {
+    "case": "nai_repair",
+    "call_count": 3,
+    "same_final_prompt_and_instances": true,
+    "same_provider_controls": true
+  }
+]

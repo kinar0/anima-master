@@ -513,7 +513,7 @@ def validate_confirmed_character_roster(
     errors = list(parsed.validation_errors)
     if missing:
         errors.append(
-            "Characters is missing confirmed visible identities: " + ", ".join(sorted(missing))
+            "Characters 缺少已确认的可见身份：" + ", ".join(sorted(missing))
         )
     return replace(
         parsed, characters=characters, nltags=nltags, validation_errors=tuple(errors)
@@ -931,9 +931,9 @@ def _parse_structured_prompt(text: str) -> StructuredPromptParseResult:
     )
     validation_errors: list[str] = []
     if missing:
-        validation_errors.append("missing fields: " + ", ".join(missing))
+        validation_errors.append("缺少字段：" + ", ".join(missing))
     if duplicates:
-        validation_errors.append("duplicate fields: " + ", ".join(duplicates))
+        validation_errors.append("字段值重复且冲突：" + ", ".join(duplicates))
     if validation_errors:
         return StructuredPromptParseResult(
             (), (), (), raw, "", tuple(validation_errors)
@@ -977,8 +977,7 @@ def _parse_structured_prompt(text: str) -> StructuredPromptParseResult:
     )
     if not has_count_tag:
         validation_errors.append(
-            "Count must include a valid people-count tag such as 1girl, "
-            "2girls, 1boy, Npeople, or no humans"
+            "Count 必须包含有效人数 tag，例如 1girl、2girls、1boy、Npeople 或 no humans"
         )
     if validation_errors:
         return StructuredPromptParseResult(
@@ -4560,90 +4559,79 @@ def character_wardrobe_authority_context(
     """
     if not plans:
         return ""
-    lines = ["Per-character clothing evidence:"]
+    lines = ["逐角色服装证据："]
     for plan in plans:
         mutations = "; ".join(
-            f"{patch.operation} {patch.slot} (user evidence: {patch.evidence})"
+            f"{patch.operation} {patch.slot}（用户原文依据：{patch.evidence}）"
             for patch in plan.effective.patches
             if patch.operation and patch.slot
         )
         mutation_rule = (
-            f" Changes: {mutations}."
+            f" 修改：{mutations}。"
             if mutations
             else ""
         )
         crop_rule = (
-            " Saved profile components outside the requested framing were omitted; "
-            "do not restore them."
+            " 已省略请求取景范围以外的存档组件，不得恢复。"
             if plan.composition_omitted_tags
             else ""
         )
         if plan.resolution_state == "explicit_but_unresolved":
             evidence = " | ".join(plan.unresolved_evidence) or (
-                "the request has explicit wardrobe intent but no accepted binding"
+                "请求有明确服装意图，但尚未取得可接受的归属绑定"
             )
             lines.append(
-                f"- {plan.target_source_text}: explicit clothing unresolved; infer only "
-                f"from the user request, never restore defaults. Evidence: {evidence}"
+                f"- {plan.target_source_text}：明确服装尚未解析；只能根据用户请求推断，绝不恢复默认衣柜。依据：{evidence}"
             )
         elif plan.wardrobe_kind == "default_reference":
             tags = ", ".join(plan.effective.effective_tags) or (
-                "no saved garments visible at this framing; do not invent out-of-frame clothing"
-                if plan.composition_omitted_tags else "creative fallback"
+                "该取景下没有可见的存档衣物，不得编造画外服装"
+                if plan.composition_omitted_tags else "交由创作补全"
             )
             lines.append(
-                f"- {plan.target_source_text}: default reference = {tags}. Use when "
-                f"context fits; otherwise adapt to the scene.{mutation_rule}{crop_rule}"
+                f"- {plan.target_source_text}：默认软参考 = {tags}。情境适合时使用，否则按场景调整。{mutation_rule}{crop_rule}"
             )
         elif plan.resolution_state == "unspecified":
             lines.append(
-                f"- {plan.target_source_text}: clothing unstated; choose from context."
+                f"- {plan.target_source_text}：未说明衣物，根据上下文选择。"
             )
         elif plan.wardrobe_kind == "creative_fallback":
             lines.append(
-                f"- {plan.target_source_text}: explicit ordinary clothing; complete its "
-                "visible details without inventing a named uniform."
+                f"- {plan.target_source_text}：明确指定普通衣物；补全可见细节，但不得编造命名制服。"
                 f"{mutation_rule}{crop_rule}"
             )
         elif plan.wardrobe_kind == "named_outfit" and plan.complete_named_profile:
-            tags = ", ".join(plan.effective.effective_tags) or "no grounded garments"
+            tags = ", ".join(plan.effective.effective_tags) or "没有已证实衣物"
             lines.append(
-                f"- {plan.target_source_text}: named outfit base = {tags}. Keep its "
-                "recognizable unmodified components; apply every user-requested "
-                "change to the base even when a saved component conflicts. Do not "
-                "substitute another outfit."
+                f"- {plan.target_source_text}：命名服装基础 = {tags}。保留可辨认的未修改组件；"
+                "将用户要求的每项修改应用到基础服装，即使与存档组件冲突也以用户修改为准。不得换成另一套衣服。"
                 f"{mutation_rule}{crop_rule}"
             )
         elif plan.wardrobe_kind == "outfit_source":
-            tags = ", ".join(plan.effective.effective_tags) or "no verified garments"
-            source = plan.wardrobe_tag or "unresolved source"
+            tags = ", ".join(plan.effective.effective_tags) or "没有已核实衣物"
+            source = plan.wardrobe_tag or "尚未解析的来源"
             lines.append(
-                f"- {plan.target_source_text}: cosplay source = {source}; "
-                f"verified outfit anchors = {tags}. "
-                "Complete recognizable source clothing only; keep the wearer's own face, "
-                "hair, body and identity."
-                " Keep the confirmed source canonical tag as a standalone tag in this "
-                "wearer's Details (NAI: actual instance prompt), including ordinary "
-                "borrowing without a cosplay verb and modified source clothes. It "
-                "conditions the costume, not an extra visible person; never add the "
-                "donor to Characters/count or copy their appearance. User component "
-                "removals, recolors and tailoring still take priority over the source."
+                f"- {plan.target_source_text}：cosplay/借衣来源 = {source}；已核实服装锚点 = {tags}。"
+                "只补全可辨认的来源服装，保持穿着者自己的脸、头发、身体和身份。"
+                "已确认的来源 canonical tag 要作为独立 tag 保留在该穿着者的 Details（NAI 为实际实例 prompt）中，"
+                "包括没有 cosplay 动词的普通借衣，以及经过修改的来源服装。该 tag 约束服装，不代表额外可见人物；"
+                "绝不把供衣者加入 Characters/人数，也不复制其外貌。用户删除组件、换色和剪裁始终优先于来源。"
                 f"{mutation_rule}{crop_rule}"
             )
         elif plan.wardrobe_kind in CHARACTER_PROFILE_WARDROBE_KINDS - {
             "default_reference"
         }:
-            tags = ", ".join(plan.effective.effective_tags) or "no grounded garments"
+            tags = ", ".join(plan.effective.effective_tags) or "没有已证实衣物"
             qualifier = WARDROBE_PROFILE_QUALIFIERS[plan.wardrobe_kind]
-            label = f"EXPLICIT {qualifier.upper()} WARDROBE"
+            label = f"明确指定的 {qualifier.upper()} 衣柜"
             lines.append(
                 f"- {plan.target_source_text}: {label.lower()} = {tags}."
                 f"{mutation_rule}{crop_rule}"
             )
         else:
-            tags = ", ".join(plan.effective.effective_tags) or "no grounded garments"
+            tags = ", ".join(plan.effective.effective_tags) or "没有已证实衣物"
             lines.append(
-                f"- {plan.target_source_text}: verified clothing anchors = {tags}."
+                f"- {plan.target_source_text}：已核实服装锚点 = {tags}。"
                 f"{mutation_rule}{crop_rule}"
             )
     return "\n".join(lines)
@@ -4770,14 +4758,11 @@ class PromptPipeline:
             Provider completion text normalized across supported response shapes.
         """
         sexual_trait_rule = (
-            " When the user explicitly requests a futa character, count that "
-            "character inside the girls total: a lone futa is `1girl, futanari`; "
-            "one futa plus one female is `2girls, futa with female`; one futa "
-            "plus one male is `futa with male`."
+            " 用户明确要求扶她角色时，将其计入女生总数：单独一名扶她用 `1girl, futanari`；"
+            "一名扶她加一名女性用 `2girls, futa with female`；一名扶她加一名男性用 `futa with male`。"
             if allow_futa
-            else " Never invent sex characteristics or genital anatomy that the "
-            "user did not positively request; erotic acts and masturbation are "
-            "not evidence for them, and explicitly negated traits are forbidden."
+            else " 绝不凭空添加用户未正向要求的性征或生殖器结构；色情动作和自慰不能作为"
+            "这些特征的依据，用户明确否定的特征禁止出现。"
         )
         kwargs: dict[str, Any] = {
             "chat_provider_id": provider_id,
@@ -4789,11 +4774,9 @@ class PromptPipeline:
                 "不要解释，不要 Markdown，不要输出质量词或画师词。"
                 "背景按原文完整语义判断：默认简单白底，明确或隐含需要环境时补足场景。"
                 "背景控制标记只用于诊断；自行避免场景与白底冲突。"
-                "Follow the user prompt's seven-brace-block response format exactly. "
-                "Count must contain an exact Danbooru people-count tag; never write "
-                "a bare number, omit Count, or merge it into Characters. Characters "
-                "contains names only. Every character appears exactly once in both "
-                "Identity and Details; keep its clothing in its own Details clause."
+                "严格遵守用户任务书规定的七个花括号字段格式。Count 必须包含准确的 Danbooru 人数 tag；"
+                "不得只写裸数字、遗漏 Count，或把它并入 Characters。Characters 只放人物名字。"
+                "每个人物在 Identity 和 Details 中分别恰好出现一次；衣服放在该人物自己的 Details 分句中。"
                 + sexual_trait_rule
                 + " 用户的具体修改优先于常见角色造型和装饰性扩写。已提供的适用 canonical "
                 "外貌特征必须带归属写入接收者自己的 Identity/Details，不能只写在共享 Tags。"
@@ -4884,33 +4867,22 @@ class PromptPipeline:
         if diagnostics is not None:
             diagnostics.append(diagnostic)
         candidate_prompt = (
-            "Extract the explicitly named existing anime/game character from "
-            "the user request and propose up to 6 possible canonical Danbooru "
-            "character tags. Preserve the exact source-language name and infer "
-            "the work/copyright separately. Candidate tags must use lowercase "
-            "ASCII and underscores. Preserve a disambiguation/persona suffix "
-            "only when it belongs to the actual canonical tag; knowing the work "
-            "does NOT mean the character tag needs a work suffix. Do not invent "
-            "a suffix by appending the copyright. Preserve explicit character "
-            "versions/personas from the request, and do not substitute their "
-            "base character. Every candidate must name that same requested "
-            "version/persona; do not include the base character as an extra "
-            "alternative. Canonical punctuation such as ! and : is valid.\n\n"
-            'Return JSON only: {"source_name":"原文中的名字",'
-            '"copyright":"work name","tag_candidates":["canonical_character_tag"]}.\n'
-            "The source_name must be an exact substring of the user request. "
-            "When Target name is specified, resolve ONLY that exact entity and "
-            "copy Target name exactly into source_name; other named characters "
-            "are context, not alternative targets. "
-            "Do not invent a character when none is explicitly named. A localized "
-            "class/title may be the official localized name of a character: recover "
-            "that character's official English or romanized proper name instead of "
-            "literally translating it as a generic noun.\n\n"
-            f"Target name: {target_name or 'not separately specified'}\n"
-            "Known work/copyright scope hints: "
-            f"{', '.join(copyright_hints) or 'none'}\n"
-            f"User request: {user_prompt}\n"
-            f"Initial character tags to cross-check: "
+            "从用户请求中提取明确点名的现有动画/游戏角色，提出最多 6 个可能的 canonical Danbooru 角色 tag。"
+            "原文语言的角色名必须精确保留，作品/copyright 单独推断。候选 tag 使用小写 ASCII 与下划线。"
+            "只有实际 canonical tag 本就带消歧或人格后缀时才保留该后缀；知道作品并不意味着角色 tag 需要作品后缀。"
+            "不得通过追加 copyright 编造后缀。请求明确的角色版本/人格必须保留，不能替换成基础角色；"
+            "每个候选都必须是用户要求的同一版本/人格，不要把基础角色作为额外候选。! 和 : 等 canonical 标点合法。\n\n"
+            '只返回 JSON：{"source_name":"原文中的名字",'
+            '"copyright":"作品名","tag_candidates":["canonical_character_tag"]}。\n'
+            "source_name 必须是用户请求的精确子串。指定了目标名字时，只解析该确切实体，"
+            "将目标名字原样复制到 source_name；其他已点名角色仅作上下文，不能替换为其他目标。"
+            "用户没有明确点名时不得编造角色。本地化职业/称号可能是角色的官方译名：应找回该角色的"
+            "官方英文或罗马字专名，不能把它逐字翻成普通名词。\n\n"
+            f"目标名字：{target_name or '未单独指定'}\n"
+            "已知作品/copyright 作用域参考："
+            f"{', '.join(copyright_hints) or '无'}\n"
+            f"用户请求：{user_prompt}\n"
+            f"需要交叉核对的初始角色 tags："
             f"{self._shorten(rejected_content, 500)}"
         )
         try:
@@ -4919,9 +4891,8 @@ class PromptPipeline:
                 chat_provider_id=provider_id,
                 prompt=candidate_prompt,
                 system_prompt=(
-                    "You resolve named anime and game characters to candidate Danbooru "
-                    "tags. Return valid JSON only. Your candidates are search hints, "
-                    "not authoritative answers."
+                    "你负责把已点名的动画和游戏角色转换为 Danbooru 候选 tags。只返回合法 JSON。"
+                    "这些候选仅供检索参考，不是已经确认的权威结论。"
                 ),
                 max_tokens=350,
                 thinking={"type": "disabled"},
@@ -5154,8 +5125,7 @@ class PromptPipeline:
             chat_provider_id=provider_id,
             prompt=plan_prompt,
             system_prompt=(
-                "You are a strict JSON planner for anime image prompt constraints. "
-                "Return only valid JSON. Do not output Markdown or explanations."
+                "你是动漫图像提示词约束的严格 JSON 规划器。只返回合法 JSON，不输出 Markdown 或解释。"
             ),
             max_tokens=450,
             thinking={"type": "disabled"},
@@ -5184,9 +5154,8 @@ class PromptPipeline:
             "chat_provider_id": provider_id,
             "prompt": plan_prompt,
             "system_prompt": (
-                "You plan multi-character Anima illustrations. "
-                "Return only valid JSON matching the requested schema. "
-                "Keep every character's identity and attributes in its own block."
+                "你负责规划 Anima 多人物插画。只返回符合所要求 schema 的合法 JSON。"
+                "每个人物的身份与属性都必须保留在其自己的块中。"
             ),
             "max_tokens": min(self._int("prompt_builder_max_tokens", 700), 900),
             "thinking": {
@@ -5308,9 +5277,8 @@ class PromptPipeline:
             if attempt == 0:
                 planner_retry_count = 1
                 plan_prompt += (
-                    "\nThe previous response was invalid. Return corrected JSON only. "
-                    "Keep 2 to 4 characters, reference only defined Character aliases "
-                    "inside interactions, and preserve one coherent shared scene."
+                    "\n上次回复无效。只返回修正后的 JSON，保留 2–4 人，互动中只引用已定义的 Character 别名，"
+                    "并保持同一个连贯的共享场景。"
                 )
         if plan is None:
             self.logger.warning(
@@ -6014,30 +5982,28 @@ class PromptPipeline:
             )
             if original_prompt and original_prompt.strip() != prompt.strip():
                 plan_prompt += (
-                    "\nOriginal user request (background and trait authority):\n" + original_prompt
+                    "\n用户原始请求（背景与特征权限依据）：\n" + original_prompt
                 )
             if target_outfits:
                 clothing_text = {anchor.anchor_id: anchor.source_text for anchor in anchors}
-                plan_prompt += "\nLocal target anchors (bind instances to these evidence rows):\n"
+                plan_prompt += "\n本地目标锚点（将实例关联到这些证据行）：\n"
                 plan_prompt += "\n".join(
                     f"- {item.target_anchor_id}: {item.target_source_text}; "
-                    f"identity={', '.join(item.target_candidates)}; wardrobe={item.wardrobe_kind}; "
-                    f"clothing={clothing_text.get(item.clothing_anchor_id, '')}; "
-                    f"source={item.wardrobe_tag}; changes="
+                    f"身份={', '.join(item.target_candidates)}; 衣柜={item.wardrobe_kind}; "
+                    f"衣物={clothing_text.get(item.clothing_anchor_id, '')}; "
+                    f"来源={item.wardrobe_tag}; 修改="
                     + "; ".join(patch.evidence for patch in item.effective.patches)
                     for item in target_outfits
                 )
             if local_references:
                 plan_prompt += (
-                    "\nAdditional locally confirmed identities mentioned in the request "
-                    "(conditional references, not a mandatory visible roster):\n"
-                    "Determine visibility from the full request and use each reference "
-                    "only for its visible instances; donors, quoted names and off-screen "
-                    "people do not become extra instances.\n"
+                    "\n请求中另有本地已确认的身份（条件参考，不是强制出场名单）：\n"
+                    "按完整请求判断是否可见，每份参考只供该身份实际可见的实例使用；"
+                    "供衣者、引用的名字及画外人物不会因此成为额外实例。\n"
                 )
                 plan_prompt += "\n".join(
                     f"- {item.target_anchor_id}: {item.target_source_text} => "
-                    f"{', '.join(item.target_candidates)}; stable appearance: "
+                    f"{', '.join(item.target_candidates)}; 稳定外貌："
                     f"{', '.join(item.appearance_tags)}"
                     for item in local_references
                 )
@@ -6048,34 +6014,22 @@ class PromptPipeline:
             ]
             if identity_mentions:
                 plan_prompt += (
-                    "\nIdentity completeness review: reconcile EVERY locally confirmed name below "
-                    "against the full request, independently of the preliminary target/source roles. "
-                    "A clothing donor can also be visibly present. In 'A and B have rumpled clothes "
-                    "and sit together', both are visible; in 'A wears B's clothes', B is only a donor "
-                    "unless separately present. Do not drop co-present people to prioritize tags. "
-                    "An identity used only as an appearance reference also uses visibility=donor, "
-                    "with the exact dimension-copying context as evidence; it grants no clothes. "
-                    "Use the exact canonical identity for every returned instance. "
-                    "For each absent identity, or any preliminary source returned as visible, add "
-                    "a top-level identity_review array entry: "
-                    '{"name":"canonical identity","visibility":"visible|depicted|donor|quoted|offscreen",'
-                    '"source_text":"exact contextual phrase from the request"}. '
-                    "source_text may instead be an array of exact excerpts for separate clauses; "
-                    "do not paraphrase or join excerpts with ellipses. "
-                    "identity_review records contextual uses of identities, not one global status: "
-                    "combine excerpts only for the same identity and use. A person may be visible "
-                    "beside their own photo/poster/pattern (depicted), and may also supply clothing "
-                    "or appearance reference (donor) in another context. Return separate review "
-                    "entries for these uses; do not classify a printed depiction as a donor. "
-                    "A review does not create or forbid an instance and does not "
-                    "replace the separate characters entries for that person's panel appearances. "
-                    "The phrase must include the name and the surrounding visibility evidence; "
-                    "a bare name is insufficient. Donors, quoted names and off-screen people stay "
-                    "absent unless independently visible. Do not invent evidence or extra people.\n"
-                    "Identity reviews and local anchor links are advisory metadata, not layout "
-                    "acceptance conditions. Still check omissions and preserve every requested "
-                    "appearance; never invent an identity or bind an uncertain profile to satisfy "
-                    "metadata. Anonymous people and separately described objects need no local identity.\n"
+                    "\n身份完整性复核：逐一用完整请求核对下列每个本地已确认的名字，独立于初步 target/source 分类判断。"
+                    "供衣者也可能本人可见。‘A 和 B 衣服凌乱地坐在一起’中双方均出场；"
+                    "‘A 穿 B 的衣服’中 B 只供衣，除非另有独立出场。不得为了优先保留 tags 而漏掉同场人物。"
+                    "仅提供外貌参考的身份也使用 visibility=donor，以精确的维度复制上下文为证据，不授予服装权限。"
+                    "每个返回实例使用准确的 canonical 身份。对于每个未出场身份，或初步被列为来源但最终可见的身份，"
+                    "在顶层 identity_review 数组增加一项："
+                    '{"name":"canonical 身份","visibility":"visible|depicted|donor|quoted|offscreen",'
+                    '"source_text":"请求中的精确上下文片段"}。'
+                    "source_text 也可以用精确片段数组表示不同分句；不得改写，不用省略号拼接片段。"
+                    "identity_review 记录身份在各上下文中的用途，不是单一全图状态：只有同一身份且用途相同才合并引用。"
+                    "人物可以本人出现在自己的照片/海报/图案（depicted）旁，也可在其他上下文提供服装或外貌参考（donor）。"
+                    "不同用途分别返回审核行，不把印刷图像归为供衣者。审核不创建或禁止实例，也不能替代"
+                    "该人物在各画格中独立的 characters 项。证据短语必须包含名字及周围的出场依据，只有名字不够。"
+                    "供衣者、被引用名字和画外人物保持不出场，除非原文让其独立可见。不得编造证据或额外人物。\n"
+                    "身份审核与本地 anchor 关联只是辅助资料，不是布局通过条件。仍须核查遗漏、保留每次要求的出场；"
+                    "绝不为满足辅助字段而编造身份或绑定不确定档案。匿名人物和单独描述的物件不需要本地身份。\n"
                 )
                 plan_prompt += "\n".join(
                     f"- {item.source_text} => {', '.join(item.candidates)}" for item in identity_mentions
@@ -6083,9 +6037,8 @@ class PromptPipeline:
             plan_prompt += build_keyword_rule_block(tuple(keyword_rules))
             plan_prompt += text_request.writer_rule()
             if mode == "img2img":
-                plan_prompt += ("\nThis is image editing: retain the original composition, pose and "
-                                "background unless the user changes them. A replacement identity "
-                                "supersedes the old subject's appearance.")
+                plan_prompt += ("\n这是图像编辑：除非用户要求改变，否则保留原图构图、姿势和背景。"
+                                "替换身份时，新身份覆盖原主体的外貌。")
             if sensual_mode:
                 plan_prompt += SENSUAL_EXPRESSION_POLICY
             plan_prompt += build_nai_futa_policy(trait_request)
@@ -6095,72 +6048,35 @@ class PromptPipeline:
                 self.logger.info("[comfyui_agent] NAI -r direct writer canvas:\n%s", canvas)
                 self.logger.info("[comfyui_agent] NAI -r direct writer prompt:\n%s", plan_prompt)
             writer_system_prompt = (
-                "Write only the requested NAI JSON. Both actual global and instance "
-                "prompts MUST combine English visual tags AND user-language descriptive sentences. "
-                "Chinese requests require Chinese prose AND English detail tags; neither "
-                "replaces the other. Never translate the tag layer into Chinese keywords. "
-                "English identity, gender and direction tags alone are insufficient: "
-                "include applicable English clothing, expression, pose and scene/camera tags. "
-                "global_prompt needs English framing/background tags, not only population "
-                "and copyright before Chinese. In each prompt serialize English tags first, "
-                "then the user-language sentences. "
-                "Each characters object is ONE visible appearance in ONE panel, even with "
-                "no lettering. Repeat canonical names and applicable anchors in separate "
-                "objects across panels; never summarize several panels in one object with "
-                "one centre. Count visible appearances, not unique names or panel count. "
-                "A bare body-state tag applies to the affected body part's owner, "
-                "not automatically to an action's source or both participants. "
-                "For example, A puts A's hand inside B's mouth: "
-                "A uses source#hand_in_mouth and named prose, "
-                "B uses target#hand_in_mouth and named prose; neither repeats bare "
-                "hand_in_mouth when the paired directions carry that action. "
-                "Do not substitute a synonymous bare body-state tag or an "
-                "invented compound that recreates the same self-action. "
-                "Distinct ordinary body states still follow their body owner. "
-                "Do not clone personal accessories across wearers of a shared outfit. "
-                "For the same mapped concept, use the supplied canonical tag spelling "
-                "rather than inventing plural or synonymous tags. "
-                "For a known dimension-scoped appearance reference, put the supplied "
-                "canonical source facts in that recipient's actual prompt. Unknown or "
-                "ambiguous references preserve the user's relation without invented "
-                "source geometry; never complete a source profile from guesses. "
-                "Require confirmed canonical identity and still-applicable named-outfit tags "
-                "in each wearer's actual prompt; Chinese names alone are not tag anchors. "
-                "Decide who is visibly present from the original request BEFORE consulting "
-                "preliminary target/source classifications. Local canonical identities and "
-                "appearance facts are authoritative; an inferred clothing-source role is not "
-                "proof that its owner is absent. Independently present people must keep their "
-                "own boxes even if a preliminary wardrobe row calls them a source. "
-                "A和B衣服凌乱地坐在一起 describes A and B sitting together, not A wearing "
-                "B's clothes. Only a real borrowing/reference relationship permits donor-only "
-                "exclusion; shared clothes or actions alone do not. This visibility review "
-                "does not relax canonical tags, explicit user edits or per-instance authority. "
-                "Lighting is opt-in: never add default soft/cinematic/fill lighting. "
-                "Explicit darkness and other stated absences override embellishment. "
-                "Use spatial reasoning to choose positions, scale and orientation "
-                "that make every requested action simultaneously feasible in its "
-                "intended panel, "
-                "around the request's visible focal detail/contact, not around "
-                "displaying every character profile. With no fixed camera, consider "
-                "close crops and over-shoulder views that reveal the affected body "
-                "part; the actor may be rear-facing or partly cropped. "
-                "Choose compatible expressions that do not obstruct the contact. "
-                "Preserve explicit layout/camera constraints; "
-                "continuous centres must agree with actual scene and instance prose. "
-                "State every requested action/contact in actual global and relevant "
-                "instance prose, starting global prose with the focal interaction; "
-                "correct analysis alone does not reach the image model. "
-                "Follow the supplied schema, user edits and local authority."
+                "只输出所要求的 NAI JSON。实际的全局与实例 prompt 都必须同时包含英文视觉 tags 和用户语言的描述句。"
+                "中文请求必须有中文完整描述及英文细节 tags，二者不能互相替代，绝不把 tag 层翻成中文关键词。"
+                "只有英文身份、性别和方向 tags 不够：还须包含本图适用的英文衣物、表情、姿态及场景/镜头 tags。"
+                "global_prompt 也需要英文取景/背景 tags，不能只在人口和 copyright 后加中文。每个 prompt 先写英文 tags，再写用户语言句子。"
+                "即使没有文字，每个 characters 对象也只表示一个画格中的一次可见出场。同一人物跨格时，在独立对象中重复 canonical 名和适用 anchor；"
+                "绝不将多个画格合成一个对象与一个中心。统计可见出场次数，不按唯一名字数或画格数计人。"
+                "独立的身体状态 tag 属于受影响身体部位的所有者，不自动属于动作主动方，也不自动分给双方。"
+                "例如 A 把自己的手伸进 B 的嘴里：A 使用 source#hand_in_mouth，并在描述句中点名动作双方、写清关系；"
+                "B 使用 target#hand_in_mouth，并在描述句中点名动作双方、写清关系；"
+                "配对方向已表达该动作时，双方都不重复独立 hand_in_mouth。不得用同义的独立身体状态 tag 或自造复合 tag 重新引入相同的自身动作。"
+                "其他不同的普通身体状态仍归身体所有者。共穿同一套服装的人不能互相复制个人配饰。"
+                "同一映射概念采用已提供的 canonical tag 拼写，不自行造复数或同义 tag。"
+                "已知且按维度限定的外貌参考，须把提供的 canonical 来源事实写入接收者实际 prompt。未知或歧义参考只保留用户关系，"
+                "不编造来源的具体形态，绝不靠猜测补完整来源档案。每个穿着者实际 prompt 须保留已确认 canonical 身份及仍适用的命名服装 tags；只有中文名不能作为 tag 锚点。"
+                "先按原始请求决定谁实际可见，再参考初步 target/source 分类。本地 canonical 身份与外貌事实具有权威，推断的供衣来源角色不能证明本人缺席。"
+                "独立出场者必须保留自己的框，即使初步衣柜行将其列为来源。‘A和B衣服凌乱地坐在一起’是 A、B 一起坐着，不是 A 穿 B 的衣服。"
+                "只有真实借衣/参考关系才能把人物排除为 donor-only；共享服装或动作不够。本次可见性复核不放松 canonical tags、用户明确修改或逐实例权限。"
+                "照明按需启用：不得默认增加柔光、电影光或补光。明确黑暗及其他明确缺席状态优先于润色。"
+                "用空间推理选择位置、尺度和朝向，使每项动作在相应画格中同时成立；围绕本图需要看清的特征/接触点安排，不为展示每份角色档案而构图。"
+                "没有固定镜头时，考虑能显示受影响部位的局部近景与过肩视角；主动方可以背向或部分出框。"
+                "选择不妨碍接触的兼容表情。保留明确布局/镜头约束；连续中心坐标须与实际全局及实例描述一致。"
+                "每项要求的动作/接触必须进入实际全局及相关实例描述，全局描述从核心互动写起；只有分析正确不能把内容传给图像模型。"
+                "遵守提供的 schema、用户修改和本地权限。"
             )
             if text_request.texts:
                 writer_system_prompt += (
-                    " Lettering requires text_regions with one record per immutable literal id. "
-                    "The locally confirmed roster lists UNIQUE IDENTITIES, not the number of "
-                    "visible panel instances. Repeat the same canonical name in separate "
-                    "characters objects whenever it appears in different panels, even with "
-                    "identical clothing. Assign speech to the final array's zero-based "
-                    "instance index; narration has null owner. Never merge a character's "
-                    "different panels into one prompt, centre or lettering scope."
+                    " 文字请求必须有 text_regions，每个不可变原文 id 对应一条记录。本地确认名单列的是唯一身份，不是可见画格实例数。"
+                    "同一人物出现在不同格时，即使衣服相同，也要在独立 characters 对象中重复 canonical 名。"
+                    "对白按最终数组从零开始的实例索引分配；旁白的 owner 为 null。绝不把同一角色在不同格中的 prompt、中心或文字作用域合并。"
                 )
             response = await self._llm_diagnostics.generate(
                 self.context, stage="nai_direct_writer",
@@ -6234,41 +6150,27 @@ class PromptPipeline:
 
             nai_plan, issues = validate_plan(plan_raw, "initial")
             if issues:
-                repair_prompt = (plan_prompt + "\nThe previous allocation failed structure/text ownership review:\n"
-                                 + "\n".join(issues) + "\nPrevious JSON:\n" + plan_raw
-                                 + "\nRecheck the original request and both participants. Repair the "
-                                 "complete JSON once, preserving valid identities, wardrobe and layout. "
-                                 "Return valid JSON with the exact schema keys. Retain composition_analysis "
-                                 "and position_reason explanations when available; their omission is "
-                                 "diagnostic and must not make you invent explanations. Each "
-                                 "character requires name, prompt and numeric x/y "
-                                 "in [0,1]. Do not translate or rename keys, close character objects "
-                                 "before their remaining fields, or guess coordinates on the host. "
-                                 "Use matching action tags for directed pairs; remove invented roles "
-                                 "instead of inventing an extra participant. Repair missing/duplicate lettering "
-                                 "ids, panel/instance ownership and placement tokens. Literal source spans "
-                                 "already belong to immutable registry ids; do not reconstruct text-registry source_text. "
-                                 "Keep identity_review evidence separate from the lettering registry: "
-                                 "use exact contextual source_text for visible/depicted/donor/quoted/offscreen "
-                                 "uses, allowing different uses of the same identity. Review missing "
-                                 "people against the original request; do not add a donor unless independently "
-                                 "visible. Uncertain identity/profile links are advisory and must not be "
-                                 "invented to pass repair. "
-                                 "For cross-panel-instance errors, SPLIT that character object into "
-                                 "separate panel instances with their own prompts/centres, then update "
-                                 "all affected zero-based character_index values. The unique-identity "
-                                 "roster does not forbid repeated names in the characters array. "
-                                 "If the original occurrence context has no requested panel name, "
-                                 "use panel=\"\"; keep any writer-designed panel placement in the "
-                                 "actual prompt and placement, and bind text by character_index. "
-                                 "Do not present a writer-invented panel label as a source quote. "
-                                 "never flatten an unresolved line into base or ignore a requested line.")
+                repair_prompt = (plan_prompt + "\n上次布局未通过结构/文字归属检查：\n"
+                                 + "\n".join(issues) + "\n上次 JSON：\n" + plan_raw
+                                 + "\n重新核对原始请求和动作双方，只修复完整 JSON 一次，保留有效身份、衣柜与布局。"
+                                 "返回合法 JSON，严格使用 schema 中的原键名。有说明时保留 composition_analysis 和 position_reason；"
+                                 "缺少这些说明只作诊断，不能因此编造解释。每个人物必须有 name、prompt，以及 [0,1] 内的数字 x/y。"
+                                 "不得翻译或改名字段，不要在尚有字段未写完时提前关闭人物对象，也不让主机猜坐标。"
+                                 "有向动作双方使用匹配的动作 tags；删去编造的角色类别，不得为凑配对而编造额外人物。"
+                                 "修复遗漏/重复文字 id、画格/实例归属和 placement token。原文字符范围已绑定不可变登记 id，"
+                                 "不得重建文字登记表的 source_text。identity_review 证据与文字登记表分开："
+                                 "visible/depicted/donor/quoted/offscreen 用途使用精确上下文 source_text，同一身份允许不同用途。"
+                                 "按原文核查缺人；供衣者没有独立可见出场时不得加入。身份/档案关联不确定只作辅助资料，不能为通过修复而编造。"
+                                 "遇到跨格实例错误时，将该人物对象拆成各格独立实例，各有 prompt/中心，并更新全部受影响的零基 character_index。"
+                                 "唯一身份名单不禁止 characters 数组中重复名字。原始出现上下文没有指定画格名时，使用 panel=\"\"；"
+                                 "写作者自创的分镜位置保留在实际 prompt 和 placement 中，以 character_index 绑定文字。"
+                                 "不得把自创画格标签当作原文引用，绝不把未解决的台词压平塞进 base，也不忽略用户要求的台词。")
                 summary["nai_character_plan_attempt_count"] = 2
                 summary["prompt_llm_attempt_count"] = 2
                 response = await self._llm_diagnostics.generate(
                     self.context, stage="nai_direct_writer", attempt="repair",
                     chat_provider_id=provider_id, prompt=repair_prompt,
-                    system_prompt=writer_system_prompt + " Repair the reported errors while preserving valid content.",
+                    system_prompt=writer_system_prompt + " 保留有效内容，修复报告的问题。",
                     max_tokens=max(1200, min(7200, max(
                         self._int("prompt_builder_max_tokens", 1800),
                         1200 + 260 * canvas["character_limit"],
@@ -7589,17 +7491,17 @@ class PromptPipeline:
             )
             if extra_hard_tags:
                 context_lines.append(
-                    "Other confirmed non-wardrobe hard tags: "
+                    "其他已确认的非衣柜硬标签："
                     + ", ".join(extra_hard_tags)
                 )
             if visible_roster:
                 bindings = tuple(summary["confirmed_character_bindings"])
                 context_lines.extend(
                     (
-                        "confirmed visible character roster (authoritative):",
-                        ("Use these canonical names in every applicable character name and prompt:"
+                        "已确认可见人物名单（权威身份）：",
+                        ("每个适用的人物 name 和 prompt 都使用这些 canonical 名："
                          if nai_r_mode else
-                         "Use these canonical names in Characters, Identity, Details and Nltags:"),
+                         "Characters、Identity、Details 与 Nltags 使用这些 canonical 名："),
                         *(
                             f"- {item['source']} => {item['canonical_tag']}"
                             for item in bindings
@@ -7615,9 +7517,8 @@ class PromptPipeline:
             )
             if appearance_plans:
                 context_lines.append(
-                    "Stable appearance baseline by wearer (visible dimensions only; "
-                    "apply user changes to the indicated instance, never copy omitted features):"
-                    if nai_r_mode else "Stable appearance facts by wearer (express visible features only; user edits take priority):"
+                    "逐穿着者稳定外貌基线（仅可见维度；用户修改只应用到对应实例，绝不复制被省略的特征）："
+                    if nai_r_mode else "逐穿着者稳定外貌事实（只表达可见特征；用户修改优先）："
                 )
                 context_lines.extend(
                     f"- {item.target_source_text}: "
@@ -7642,7 +7543,7 @@ class PromptPipeline:
                         change.source_text
                         + (
                             f" ({', '.join(change.dimensions)}; "
-                            f"operation={change.operation})"
+                            f"操作={change.operation})"
                             if change.dimensions
                             else ""
                         )
@@ -7653,42 +7554,34 @@ class PromptPipeline:
                     )
                 if advisory_change_lines:
                     context_lines.append(
-                        "Explicit user appearance changes by wearer; never assign "
-                        "one person's change to another:"
+                        "用户逐穿着者明确的外貌修改；绝不把一人的修改分给另一人："
                     )
                     context_lines.extend(advisory_change_lines)
                     context_lines.append(
-                        "Follow each change operation exactly: additive keeps the "
-                        "compatible baseline value and also states the new visible "
-                        "value; replace supersedes only that dimension; omit "
-                        "means the feature is not visible and its saved color or "
-                        "shape must not be mentioned anywhere."
+                        "严格执行每项操作：additive 保留兼容的基线值，并同时表达新增的可见值；"
+                        "replace 只替换对应维度；omit 表示该特征不可见，任何位置都不能提及其存档颜色或形状。"
                     )
             if semantic_result.missing_descriptions:
                 context_lines.append(
-                    "unresolved concepts; express only when assigned by the character plan: "
+                    "未解析概念；只有角色计划已分配归属时才表达："
                     + "; ".join(semantic_result.missing_descriptions)
                 )
             semantic_context = "\n".join(line for line in context_lines if line.rstrip(": "))
         if reference_evidence:
             semantic_context += (
-                "\nAppearance references by recipient (only the listed dimensions are copied; "
-                "these do not select clothes or add visible people):\n"
+                "\n逐接收者外貌参考（只复制列出的维度，不选择衣服，不增加可见人物）：\n"
                 + "\n".join(
                     f"- {row['character']} <= {row['reference']} ({row['canonical_reference']}): "
-                    f"dimensions={', '.join(row['dimensions'])}; "
-                    f"known facts={', '.join(row['tags']) or 'none supplied; preserve the original reference relation without inventing source features'}; "
-                    f"optional visible hair accessories={', '.join(row['optional_accessories']) or 'none supplied'}; "
-                    f"user evidence={row['source_text']}"
+                    f"维度={', '.join(row['dimensions'])}; "
+                    f"已知事实={', '.join(row['tags']) or '未提供；保留原参考关系，不编造来源特征'}; "
+                    f"可选的可见发饰={', '.join(row['optional_accessories']) or '未提供'}; "
+                    f"用户原文依据={row['source_text']}"
                     for row in reference_evidence
                 )
-                + "\nUse an applicable supplied canonical fact instead of inventing a competing "
-                "hairstyle/feature. Write the applicable canonical facts in that recipient's "
-                "own Identity/Details (or actual NAI instance prompt), not only in shared Tags "
-                "or analysis. Keep other dimensions of the recipient. Source clothes and "
-                "unrequested source colors/body traits are not transferred. Accessories are optional "
-                "writer choices, never a checklist. Source-only copyright metadata is not the "
-                "recipient's copyright. Explicit edits/removals and visibility win."
+                + "\n使用适用且已提供的 canonical 事实，不编造竞争的发型/特征。适用事实须写入接收者自己的 Identity/Details"
+                "（或 NAI 实际实例 prompt），不能只留在共享 Tags 或分析中。保留接收者其他维度；"
+                "不转移来源衣服或未要求的来源颜色/身体特征。配饰是写作者可选设计，不是必须补齐的清单。"
+                "仅属于来源的 copyright 元数据不是接收者所属作品。明确修改/删除和可见性优先。"
             )
         unresolved_references = tuple(change for change in semantic_appearance_changes
                                       if change.reference_character and change.operation != "omit"
@@ -7698,12 +7591,11 @@ class PromptPipeline:
                                                   for row in reference_evidence))
         if unresolved_references:
             semantic_context += (
-                "\nUnresolved appearance references: no unique local source facts are available. "
-                "Keep these original relations in the recipient's text. Do not invent a "
-                "specific source shape, geometry, color, accessory or outfit from memory. "
-                "Retain independently stated user details and unmodified recipient facts:\n"
+                "\n尚未解析的外貌参考：没有唯一的本地来源事实。接收者描述保留这些原始关系，"
+                "不得凭记忆编造来源的具体形状、结构、颜色、配饰或衣服。"
+                "保留用户独立说明的细节及接收者未修改的事实：\n"
                 + "\n".join(f"- {change.character_name}: {change.source_text} "
-                            f"(source={change.reference_character}; dimensions={', '.join(change.dimensions)})"
+                            f"（来源={change.reference_character}; 维度={', '.join(change.dimensions)}）"
                             for change in unresolved_references)
             )
         # Optional vocabulary has no path into semantic/wardrobe authority. Only
@@ -7967,20 +7859,17 @@ class PromptPipeline:
             has_structured_fields or "_(" not in llm_content
         ):
             validation_reasons = structured_parse.validation_errors or (
-                "response did not contain a complete valid seven-field envelope",
+                "回复不包含完整且合法的七字段外壳",
             )
             strict_format_prompt = (
                 llm_prompt
-                + "\n\nYour previous response was invalid for these exact reasons:\n- "
+                + "\n\n上次回复无效，具体原因如下：\n- "
                 + "\n- ".join(validation_reasons)
-                + "\n\nPrevious response:\n"
+                + "\n\n上次回复：\n"
                 + initial_llm_content
-                + "\n\nReturn exactly the seven "
-                "brace blocks {Count: ...} {Characters: ...} {Copyright: ...} "
-                "{Identity: ...} {Details: ...} {Tags: ...} {Nltags: ...}; Count "
-                "must include an exact people-count tag, Copyright must contain "
-                "only work/IP tags, and every named character must appear once "
-                "in both Identity and Details."
+                + "\n\n必须恰好返回七个花括号块："
+                "{Count: ...} {Characters: ...} {Copyright: ...} {Identity: ...} {Details: ...} {Tags: ...} {Nltags: ...}；"
+                "Count 必须有准确的人数 tag；Copyright 只能放作品/IP tags；每个命名角色必须在 Identity 与 Details 中分别出现一次。"
             )
             try:
                 retry_llm_content = await self._generate_prompt_tags_with_llm(

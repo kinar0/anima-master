@@ -34,10 +34,9 @@ from typing import Any
 
 
 DEFAULT_SEMANTIC_PLAN_SYSTEM_PROMPT = (
-    "Extract only what the user said about each visible character. Copy phrases "
-    "exactly, preserve the user's complete visible-character roster without "
-    "merging or omitting anyone, use null for unknown clothing, never guess tags "
-    "or lore, and return JSON only."
+    "只提取用户对每个可见角色明确说出的信息。逐字复制原文短语，"
+    "完整保留用户的可见角色名单，不得合并或遗漏任何人；"
+    "未知服装使用 null，绝不猜测 tag 或背景设定，只返回 JSON。"
 )
 
 MAX_SEMANTIC_CHARACTERS = 22
@@ -93,6 +92,10 @@ def _explicit_visible_character_count(user_prompt: str) -> int | None:
     return total if 1 <= total <= MAX_SEMANTIC_CHARACTERS else None
 
 LEGACY_SEMANTIC_PLAN_SYSTEM_PROMPTS = frozenset({
+    "Extract only what the user said about each visible character. Copy phrases "
+    "exactly, preserve the user's complete visible-character roster without "
+    "merging or omitting anyone, use null for unknown clothing, never guess tags "
+    "or lore, and return JSON only.",
     "You extract semantic lookup anchors for a local Danbooru index. "
     "Return valid JSON only. Never claim that a candidate is verified.",
     "You build a character-to-wardrobe relation graph and bounded lookup anchors "
@@ -277,8 +280,8 @@ class SemanticLookupResult:
         ):
             return ""
         lines = [
-            "Local Danbooru validation (authoritative for hard tags):",
-            "Use confirmed tags exactly. Do not transliterate missing concepts into invented tags.",
+            "本地 Danbooru 验证（hard tags 的权威依据）：",
+            "必须使用已确认 tag 的准确拼写。不得把未匹配概念音译成虚构 tag。",
         ]
         confirmed = tuple(
             tag
@@ -286,7 +289,7 @@ class SemanticLookupResult:
             if include_outfit_source_anchor or tag not in self.outfit_source_tags
         )
         if confirmed:
-            lines.append("confirmed hard tags: " + ", ".join(confirmed))
+            lines.append("已确认的 hard tags：" + ", ".join(confirmed))
         anchor_tag_map = dict(self.anchor_tags)
         confirmed_characters = tuple(
             (anchor.source_text, anchor_tag_map.get(anchor.anchor_id, ""))
@@ -295,29 +298,28 @@ class SemanticLookupResult:
             and anchor_tag_map.get(anchor.anchor_id, "")
         )
         if confirmed_characters:
-            lines.append("confirmed visible character roster (authoritative):")
+            lines.append("已确认的可见角色名单（权威依据）：")
             lines.extend(
                 f"- {source}: {tag}" for source, tag in confirmed_characters
             )
             lines.append(
-                "Characters must use these exact canonical tags. Do not rename, "
-                "translate, re-scope, or independently guess them."
+                "Characters 必须使用这些准确的 canonical tags。不得改名、"
+                "翻译、改变作品/身份作用域，或自行猜测。"
             )
         if self.outfit_source_tags:
             if include_outfit_source_anchor:
                 lines.append(
-                    "costume/cosplay source anchors (not extra visible people): "
+                    "服装/cosplay 来源锚点（不额外增加可见人物）："
                     + ", ".join(self.outfit_source_tags)
                 )
                 if not self.outfit_profile_tags:
                     lines.append(
-                        "The source anchor must still appear in Tags. It is sufficient "
-                        "on its own: do not invent or infer clothing attributes when no "
-                        "post-derived outfit profile is available."
+                        "来源锚点仍必须出现在 Tags 中。该锚点本身已足够："
+                        "没有来自帖子证据的服装档案时，不得编造或推断服装属性。"
                     )
             else:
                 lines.append(
-                    "costume source identity (context only; do not emit as a hard tag): "
+                    "服装来源身份（仅作上下文；不得作为 hard tag 输出）："
                     + ", ".join(self.outfit_source_tags)
                 )
         visible_outfit_tags = (
@@ -327,25 +329,24 @@ class SemanticLookupResult:
         )
         if visible_outfit_tags:
             lines.append(
-                "authoritative visible outfit tags for this request: "
+                "本次请求的权威可见服装 tags："
                 + ", ".join(visible_outfit_tags)
             )
             lines.append(
-                "Do not add clothing outside this authoritative list. Explicit user "
-                "changes have already been applied to it."
+                "不得添加这份权威清单以外的衣物。用户的明确修改已经应用到清单中。"
             )
         if self.appearance_profile_tags:
             lines.append(
-                "authoritative recurring appearance tags for this character: "
+                "该角色的权威稳定外貌 tags："
                 + ", ".join(self.appearance_profile_tags)
             )
         if self.character_appearance_profiles:
-            lines.append("Character-scoped stable appearance profiles:")
+            lines.append("按角色划分的稳定外貌档案：")
             for aliases, source_tag, tags in self.character_appearance_profiles:
                 label = aliases[0] if aliases else source_tag
                 lines.append(f"- {label} / {source_tag}: " + ", ".join(tags))
         if self.source_outfit_profiles:
-            lines.append("Character-scoped outfit-source profiles (never mix them):")
+            lines.append("按角色划分的服装来源档案（绝不能混用）：")
             for alias, source_tag, tags, qualifier in self.source_outfit_profiles:
                 label = f"{alias} [{qualifier}]" if qualifier != "default" else alias
                 lines.append(
@@ -353,26 +354,25 @@ class SemanticLookupResult:
                 )
         if self.named_outfit_tags:
             lines.append(
-                "user-requested named outfit-set hard tags: "
+                "用户要求的命名服装套组 hard tags："
                 + ", ".join(self.named_outfit_tags)
             )
             lines.append(
-                "Keep each named outfit set on the character explicitly wearing it."
+                "每套命名服装只能保留在明确穿着它的角色身上。"
             )
             lines.append(
-                "A named outfit-set tag is complete on its own. Do not infer or add "
-                "component garments such as shirt, jacket, skirt, pleated_skirt, "
-                "necktie, hosiery, or shoes unless the user explicitly modifies them "
-                "or an authoritative visible outfit profile lists them."
+                "命名服装套组 tag 本身就是完整的服装锚点。不得推断或添加 "
+                "shirt、jacket、skirt、pleated_skirt、necktie、hosiery 或 shoes "
+                "等组成衣物，除非用户明确修改这些组件，或权威可见服装档案列出了它们。"
             )
         if removed_outfit_tags:
             lines.append(
-                "outfit tags explicitly replaced or removed by the user; never restore: "
+                "用户明确替换或移除的服装 tags，绝不能恢复："
                 + ", ".join(removed_outfit_tags)
             )
         if self.missing_descriptions:
             lines.append(
-                "unresolved concepts; express these only in Nltags: "
+                "未解析概念，只能在 Nltags 中表达："
                 + "; ".join(self.missing_descriptions)
             )
         return "\n".join(lines)
@@ -401,79 +401,64 @@ def build_semantic_plan_prompt(user_prompt: str) -> str:
     """
     expected_count = _explicit_visible_character_count(user_prompt)
     count_contract = (
-        f"The request explicitly requires exactly {expected_count} visible "
-        f"characters. The characters array MUST contain exactly {expected_count} "
-        "items. Do not merge, summarize, sample, or omit characters. "
+        f"请求明确要求恰好 {expected_count} 名可见角色。characters 数组必须恰好包含 "
+        f"{expected_count} 项。不得合并、概括、抽样或遗漏角色。"
         if expected_count is not None else
-        "Preserve the complete visible-character roster. Do not merge, summarize, "
-        "sample, or omit characters. "
+        "完整保留可见角色名单。不得合并、概括、抽样或遗漏角色。"
     )
     return (
-        "List each visible character once. " + count_contract +
-        "A character used only as an appearance, cosplay or "
-        "clothing reference is not visible. Copy all text values exactly from the "
-        "request; never translate, guess tags, or fill missing clothes.\n\n"
-        "Return only:\n"
-        '{"characters":[{"name":"exact visible entity mention","aliases":[],'
+        "每个可见角色只列一次。" + count_contract +
+        "仅作为外貌、cosplay 或服装参考的角色不算可见角色。"
+        "所有文本值必须逐字复制自请求；绝不翻译、猜测 tags 或补全未说明的衣服。\n\n"
+        "只返回：\n"
+        '{"characters":[{"name":"原文中可见角色实体的准确提及","aliases":[],'
         '"clothing":null,'
         '"clothing_source":null,"clothing_changes":[],'
         '"appearance_changes":[]}]}\n\n'
-        "name = only the exact entity mention for the visible character, never a "
-        "whole descriptive clause. aliases = exact alternate names explicitly "
-        "paired with that same entity in A (B), otherwise []. For example, "
-        "复仇者（revenant） uses name=复仇者 and aliases=[revenant], while "
-        "巨乳（huge breasts）的粉发美少女 uses name=粉发美少女 and aliases=[]; "
-        "appearance, clothing, pose, action, and translation glosses are not "
-        "character aliases.\n"
-        "clothing = the exact stated garment/set phrase, or null when unstated.\n"
-        "clothing_source = the exact character/persona whose outfit is copied, or "
-        "null. For A cosplay C or A wearing C's clothes (including A穿C衣服 "
-        "without 的), A is the wearer and C is clothing_source; clothing still "
-        "copies the full original garment/source phrase. A clothing donor is not "
-        "a visible instance unless independently present in the scene. A reference "
-        "to someone's hair, eyes, body feature or other appearance is NOT clothing: "
-        "keep clothing and clothing_source null unless clothes are independently "
-        "requested. Never put a hair/appearance phrase into clothing.\n"
-        "clothing_changes = explicit changes only. Every item MUST be an object "
-        "with operation, slots, color, source_text; source_text must be exact. "
-        "operation MUST be one of remove, damage, modify, replace_color, recolor_all, add, "
-        "keep_only. slots MUST use only upper_body.primary, lower_body.skirt, "
-        "one_piece.dress, outerwear, headwear, face_accessory.mask, handwear, "
-        "legwear, footwear, lower_body.all, misc. If an item does not clearly fit "
-        "a named slot, ALWAYS use misc instead of inventing another slot. Use "
-        "remove (never removed/removal) for an item the character no longer wears; "
-        "use damage for torn/ripped clothing, not remove. Torn or damaged clothing "
-        "is a change, not removal. Use [] only when there is no explicit clothing "
-        "change. Use modify for local tailoring, cutouts or reshaping of a garment; "
-        "preserve the other garments and copy the exact alteration in source_text. "
-        "keep_only means the character wears ONLY the listed whole garment slots "
-        "and removes ALL other clothing. It MUST NOT represent retaining only part "
-        "of one garment: '裙子只留下侧面的部分' is modify lower_body.skirt, not "
-        "keep_only, and must not remove the shirt, gloves or legwear. Explicit "
-        "accessory absence such as 没有面具/不戴帽子 belongs in remove for that "
-        "slot, including when it is parenthesized inside the clothing phrase.\n"
-        "appearance_changes = explicit request phrases only. Prefer objects with "
-        "dimension (eye_color, hair_color, hair_length, hair_style, skin_color, "
-        "chest_size, animal_ears, tail, horns, age_presentation, or "
-        "gender_presentation), operation (replace, additive, or omit), and exact "
-        "source_text, plus reference_character (the exact name of the person whose "
-        "feature is copied, otherwise null); do not output tags. Copying B's "
-        "hairstyle/eye color/horns onto A changes only the stated dimension of A. "
-        "B is an appearance reference, not an outfit donor or an additional visible "
-        "person unless independently present. Clothing and appearance references "
-        "may differ in the same request. Do not infer unstated source features or "
-        "accessories. Use omit when the user says a visible "
-        "feature must not be drawn or must be completely hidden (for example, "
-        "no visible eyes); this suppresses that dimension's saved profile. "
-        "Do not use omit for missing highlights, a dull gaze, closed eyes, "
-        "or a changed eye color. operation=replace means the new value "
-        "supersedes the old value; operation=additive means both remain visibly "
-        "present. A trait immediately before a name belongs only to that "
-        "person (扶她千早爱音 means only 千早爱音 is futanari); futanari is not "
-        "chest_size. Shared "
-        "words such as both/all/双方/两人/都 must be copied onto every affected "
-        "character.\n\n"
-        f"User request: {user_prompt}"
+        "name = 只填写原文中可见角色实体的准确提及，绝不能填写整个描述分句。"
+        "aliases = 在 A (B) 中与同一实体明确配对的准确别名；没有则为 []。例如，"
+        "复仇者（revenant）应使用 name=复仇者、aliases=[revenant]；"
+        "巨乳（huge breasts）的粉发美少女应使用 name=粉发美少女、aliases=[]。"
+        "外貌、衣物、姿势、动作及其翻译注解都不是角色别名。\n"
+        "clothing = 原文明示的衣物/套组准确短语；未说明则为 null。\n"
+        "clothing_source = 被借用服装的角色/人格的准确原文名称；没有则为 null。"
+        "对于 A cosplay C 或 A 穿 C 的衣服（包括省略“的”的 A穿C衣服），"
+        "A 是穿着者，C 是 clothing_source；clothing 仍须复制完整的原始衣物/来源短语。"
+        "供衣者不算可见实例，除非其在场景中另有独立出场。"
+        "引用某人的头发、眼睛、身体特征或其他外貌不属于服装："
+        "除非另有独立服装要求，否则 clothing 和 clothing_source 都保持 null。"
+        "绝不能把头发/外貌短语放入 clothing。\n"
+        "clothing_changes = 只填写明确的修改。每一项都必须是含有 "
+        "operation、slots、color、source_text 的对象；source_text 必须准确复制原文。"
+        "operation 必须是 remove、damage、modify、replace_color、recolor_all、add、"
+        "keep_only 之一。slots 只能使用 upper_body.primary、lower_body.skirt、"
+        "one_piece.dress、outerwear、headwear、face_accessory.mask、handwear、"
+        "legwear、footwear、lower_body.all、misc。某项无法明确归入已列槽位时，"
+        "始终使用 misc，不得自造其他槽位。角色不再穿戴某件衣物时使用 remove"
+        "（绝不能写 removed/removal）；衣物撕裂/破损使用 damage，不用 remove。"
+        "撕裂或破损属于修改，不是移除。只有没有明确服装修改时才使用 []。"
+        "对一件衣物的局部剪裁、镂空或形状调整使用 modify；保留其他衣物，"
+        "并在 source_text 中准确复制该修改。keep_only 表示角色全身只穿所列完整衣物槽位，"
+        "并移除所有其他衣物。绝不能用它表示只保留一件衣物的部分区域："
+        "“裙子只留下侧面的部分”应为 modify lower_body.skirt，不能用 keep_only，"
+        "也不得移除衬衫、手套或腿部衣物。没有面具/不戴帽子等明确配饰缺席要求"
+        "属于相应槽位的 remove，即使它位于衣物短语内部的括号中也必须处理。\n"
+        "appearance_changes = 只填写用户明确要求的原文短语。优先使用包含 "
+        "dimension（eye_color、hair_color、hair_length、hair_style、skin_color、"
+        "chest_size、animal_ears、tail、horns、age_presentation 或 "
+        "gender_presentation）、operation（replace、additive 或 omit）、准确 "
+        "source_text，以及 reference_character 的对象。reference_character "
+        "填写被借用特征之人的准确原文名称，否则为 null；不得输出 tags。"
+        "把 B 的发型/瞳色/角借给 A，只修改 A 被明确指定的维度。"
+        "B 是外貌参考，不是供衣者，也不增加一个可见人物，除非其另有独立出场。"
+        "同一请求的服装参考与外貌参考可以不同。不得推断未说明的来源特征或配饰。"
+        "用户要求某个可见特征不能画出或必须完全隐藏时使用 omit（例如 no visible eyes）；"
+        "它会禁止该维度的已保存档案生效。没有高光、眼神无光、闭眼或改变瞳色"
+        "都不能使用 omit。operation=replace 表示新值替代旧值；"
+        "operation=additive 表示新旧值都保持可见。紧贴姓名之前的特征只属于该人"
+        "（扶她千早爱音只表示千早爱音是 futanari）；futanari 不属于 chest_size。"
+        "both/all/双方/两人/都 等共享范围词的要求必须复制到每个受影响角色。\n\n"
+        f"用户请求：{user_prompt}"
     )
 
 
@@ -1298,11 +1283,11 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
     """
     raw_data = _raw_semantic_json(raw)
     if not raw_data:
-        return ("response is not a valid JSON object",)
+        return ("回复不是有效的 JSON 对象",)
     if "characters" in raw_data and "lookups" not in raw_data:
         characters = raw_data.get("characters")
         if not isinstance(characters, list):
-            return ("characters must be an array",)
+            return ("characters 必须是数组",)
         readable_intent = any(
             isinstance(item, dict)
             and any(
@@ -1318,14 +1303,14 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
         issues: list[str] = []
         if len(characters) > MAX_SEMANTIC_CHARACTERS:
             issues.append(
-                f"characters must not exceed {MAX_SEMANTIC_CHARACTERS} visible "
-                f"characters; got {len(characters)}"
+                f"characters 不得超过 {MAX_SEMANTIC_CHARACTERS} 名可见角色；"
+                f"实际为 {len(characters)} 名"
             )
         expected_count = _explicit_visible_character_count(user_prompt)
         if expected_count is not None and len(characters) != expected_count:
             issues.append(
-                "characters must contain exactly "
-                f"{expected_count} visible characters; got {len(characters)}"
+                f"characters 必须恰好包含 {expected_count} 名可见角色；"
+                f"实际为 {len(characters)} 名"
             )
         request_has_parentheses = bool(re.search(r"[（(][^（）()]{1,120}[）)]", user_prompt))
         reference_only = _appearance_reference_only_names(characters, user_prompt) if readable_intent else frozenset()
@@ -1334,32 +1319,31 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
             characters[:MAX_SEMANTIC_CHARACTERS], start=1
         ):
             if not isinstance(item, dict):
-                issues.append(f"characters[{index}] must be an object")
+                issues.append(f"characters[{index}] 必须是对象")
                 continue
             name = str(item.get("name") or "").strip()
             if name.casefold() in clothing_only:
                 issues.append(
-                    f"characters[{index}]: {name} occurs only inside another person's "
-                    "clothing phrase. Keep it as clothing_source, not a visible character."
+                    f"characters[{index}]：{name} 只出现在另一人的衣物短语中。"
+                    "应将其保留为 clothing_source，不能列为可见角色。"
                 )
             if name.casefold() in reference_only:
                 issues.append(
-                    f"characters[{index}]: {name} occurs only inside another person's "
-                    "appearance reference, without an independent visible occurrence. "
-                    "Keep it as reference_character, not a mandatory visible character."
+                    f"characters[{index}]：{name} 只出现在另一人的外貌参考中，"
+                    "没有独立可见出场。应将其保留为 reference_character，不能列为必须出场的可见角色。"
                 )
             if not name or (
                 name not in user_prompt and name.lower() not in user_prompt.lower()
             ):
                 issues.append(
-                    f"characters[{index}].name must be an exact phrase from the request"
+                    f"characters[{index}].name 必须是请求中的准确原文短语"
                 )
             if readable_intent:
                 aliases = item.get("aliases")
                 if aliases is None and request_has_parentheses:
-                    issues.append(f"characters[{index}].aliases must be an array")
+                    issues.append(f"characters[{index}].aliases 必须是数组")
                 elif aliases is not None and not isinstance(aliases, list):
-                    issues.append(f"characters[{index}].aliases must be an array")
+                    issues.append(f"characters[{index}].aliases 必须是数组")
                 elif isinstance(aliases, list):
                     for alias_index, alias_value in enumerate(aliases[:4], start=1):
                         alias = str(alias_value or "").strip()
@@ -1367,8 +1351,8 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                             user_prompt, name, alias
                         ):
                             issues.append(
-                                f"characters[{index}].aliases[{alias_index}] must "
-                                "form an explicit A (B) pair with that character name"
+                                f"characters[{index}].aliases[{alias_index}] 必须与"
+                                "该角色名称明确构成同一 A (B) 括号对"
                             )
                 for field in ("clothing", "clothing_source"):
                     value = item.get(field)
@@ -1380,19 +1364,18 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                         and text.lower() not in user_prompt.lower()
                     ):
                         issues.append(
-                            f"characters[{index}].{field} must be null or an exact "
-                            "phrase from the request"
+                            f"characters[{index}].{field} 必须为 null 或请求中的准确原文短语"
                         )
                 if item.get("clothing_source") and not item.get("clothing"):
                     issues.append(
-                        f"characters[{index}].clothing_source requires an independent "
-                        "clothing phrase; appearance references belong in "
+                        f"characters[{index}].clothing_source 必须有独立的衣物短语依据；"
+                        "外貌参考应放在 "
                         "appearance_changes[].reference_character"
                     )
                 for field in ("clothing_changes", "appearance_changes"):
                     value = item.get(field, [])
                     if not isinstance(value, list):
-                        issues.append(f"characters[{index}].{field} must be an array")
+                        issues.append(f"characters[{index}].{field} 必须是数组")
                         continue
                     if field == "clothing_changes":
                         for change_index, change in enumerate(value[:8], start=1):
@@ -1402,8 +1385,8 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                             ):
                                 issues.append(
                                     f"characters[{index}].clothing_changes[{change_index}]: "
-                                    "keep_only removes ALL other clothing; partial garment "
-                                    "retention must use modify with the affected garment slot."
+                                    "keep_only 会移除所有其他衣物；只保留一件衣物的局部区域"
+                                    "必须使用 modify 并填写受影响的衣物槽位。"
                                 )
                             if _parse_outfit_directive_item(
                                 change,
@@ -1412,23 +1395,22 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                             ) is None:
                                 issues.append(
                                     f"characters[{index}].clothing_changes"
-                                    f"[{change_index}] must use a supported grounded "
-                                    "operation, slot, color, and exact source_text"
+                                    f"[{change_index}] 必须使用有原文依据且受支持的 "
+                                    "operation、slot、color，以及准确的 source_text"
                                 )
                     else:
                         for change_index, change in enumerate(value[:8], start=1):
                             if not isinstance(change, dict):
                                 issues.append(
                                     f"characters[{index}].appearance_changes"
-                                    f"[{change_index}] must be an object"
+                                    f"[{change_index}] 必须是对象"
                                 )
                                 continue
                             operation = str(change.get("operation") or "").lower()
                             if operation not in {"replace", "additive", "omit"}:
                                 issues.append(
                                     f"characters[{index}].appearance_changes"
-                                    f"[{change_index}].operation must be replace, "
-                                    "additive, or omit"
+                                    f"[{change_index}].operation 必须为 replace、additive 或 omit"
                                 )
                             dimension_values = change.get(
                                 "dimensions", change.get("dimension", ())
@@ -1442,8 +1424,7 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                             ):
                                 issues.append(
                                     f"characters[{index}].appearance_changes"
-                                    f"[{change_index}].dimension must be a supported "
-                                    "appearance dimension"
+                                    f"[{change_index}].dimension 必须为受支持的外貌维度"
                                 )
                             elif operation == "omit" and not any(
                                 str(value or "").strip().lower()
@@ -1452,39 +1433,36 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                             ):
                                 issues.append(
                                     f"characters[{index}].appearance_changes"
-                                    f"[{change_index}].omit requires a visible "
-                                    "appearance dimension"
+                                    f"[{change_index}].omit 必须指定一个可见外貌维度"
                                 )
                             source_text = str(change.get("source_text") or "").strip()
                             reference = str(change.get("reference_character") or "").strip()
                             if reference and reference.casefold() not in source_text.casefold():
                                 issues.append(
                                     f"characters[{index}].appearance_changes"
-                                    f"[{change_index}].reference_character must occur "
-                                    "inside that change's source_text"
+                                    f"[{change_index}].reference_character 必须出现在"
+                                    "该修改自己的 source_text 中"
                                 )
                             if source_text and str(item.get("clothing") or "").casefold() == source_text.casefold():
                                 issues.append(
-                                    f"characters[{index}].clothing must not reuse "
-                                    "an appearance-only change as garment evidence; "
-                                    "separate the independently requested clothes"
+                                    f"characters[{index}].clothing 不得把仅涉及外貌的修改"
+                                    "复用为衣物证据；必须单独提取独立要求的衣服"
                                 )
                             if not _appearance_source_is_grounded(
                                 source_text, user_prompt, name
                             ):
                                 issues.append(
                                     f"characters[{index}].appearance_changes"
-                                    f"[{change_index}].source_text must align with "
-                                    "the request"
+                                    f"[{change_index}].source_text 必须能与请求原文对齐"
                                 )
                 continue
             wardrobe = item.get("wardrobe")
             if not isinstance(wardrobe, dict):
-                issues.append(f"characters[{index}].wardrobe must be an object")
+                issues.append(f"characters[{index}].wardrobe 必须是对象")
                 continue
             kind = str(wardrobe.get("kind") or "none").strip().lower()
             if kind not in _WARDROBE_KINDS:
-                issues.append(f"characters[{index}].wardrobe.kind is invalid")
+                issues.append(f"characters[{index}].wardrobe.kind 无效")
                 continue
             source = str(wardrobe.get("source") or "").strip()
             grounded = bool(
@@ -1494,25 +1472,24 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
             if kind in {"named_outfit", "outfit_source", "creative_fallback"}:
                 if not grounded:
                     issues.append(
-                        f"characters[{index}].wardrobe.source must be an exact phrase "
-                        "from the request"
+                        f"characters[{index}].wardrobe.source 必须是请求中的准确原文短语"
                     )
             elif source and not grounded:
                 issues.append(
-                    f"characters[{index}].wardrobe.source must be empty or grounded"
+                    f"characters[{index}].wardrobe.source 必须为空或有原文依据"
                 )
         return tuple(dict.fromkeys(issues))
     if "characters" in raw_data or "lookups" in raw_data:
         characters = raw_data.get("characters")
         lookups = raw_data.get("lookups")
         if not isinstance(characters, list) or not isinstance(lookups, list):
-            return ("characters and lookups must both be arrays",)
+            return ("characters 和 lookups 都必须是数组",)
         lookup_rows = [item for item in lookups[:8] if isinstance(item, dict)]
         issues: list[str] = []
         if len(characters) > MAX_SEMANTIC_CHARACTERS:
             issues.append(
-                f"characters must not exceed {MAX_SEMANTIC_CHARACTERS} visible "
-                f"characters; got {len(characters)}"
+                f"characters 不得超过 {MAX_SEMANTIC_CHARACTERS} 名可见角色；"
+                f"实际为 {len(characters)} 名"
             )
         wardrobe_demands: dict[str, set[str]] = {}
         for item in characters[:MAX_SEMANTIC_CHARACTERS]:
@@ -1530,14 +1507,14 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
         expected_count = _explicit_visible_character_count(user_prompt)
         if expected_count is not None and len(characters) != expected_count:
             issues.append(
-                "characters must contain exactly "
-                f"{expected_count} visible characters; got {len(characters)}"
+                f"characters 必须恰好包含 {expected_count} 名可见角色；"
+                f"实际为 {len(characters)} 名"
             )
         for index, item in enumerate(
             characters[:MAX_SEMANTIC_CHARACTERS], start=1
         ):
             if not isinstance(item, dict):
-                issues.append(f"characters[{index}] must be an object")
+                issues.append(f"characters[{index}] 必须是对象")
                 continue
             name = str(item.get("name") or "").strip()
             candidates = _candidate_values(item)
@@ -1545,19 +1522,19 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
                 name not in user_prompt and name.lower() not in user_prompt.lower()
             ):
                 issues.append(
-                    f"characters[{index}].name must be an exact phrase from the request"
+                    f"characters[{index}].name 必须是请求中的准确原文短语"
                 )
             if not candidates:
-                issues.append(f"characters[{index}].candidates must not be empty")
+                issues.append(f"characters[{index}].candidates 不得为空")
             wardrobe = item.get("wardrobe")
             if wardrobe is None:
                 wardrobe = {"kind": "none"}
             if not isinstance(wardrobe, dict):
-                issues.append(f"characters[{index}].wardrobe must be an object")
+                issues.append(f"characters[{index}].wardrobe 必须是对象")
                 continue
             kind = str(wardrobe.get("kind") or "none").strip().lower()
             if kind not in _WARDROBE_KINDS:
-                issues.append(f"characters[{index}].wardrobe.kind is invalid")
+                issues.append(f"characters[{index}].wardrobe.kind 无效")
                 continue
             if kind not in {"named_outfit", "outfit_source"}:
                 continue
@@ -1579,18 +1556,18 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
             )
             if not grounded or len(matches) != 1:
                 issues.append(
-                    f"characters[{index}].wardrobe.source must exactly match one "
-                    "wardrobe lookup from the request"
+                    f"characters[{index}].wardrobe.source 必须准确匹配一条来自请求的 "
+                    "wardrobe lookup"
                 )
             elif len(wardrobe_demands.get(source_key, set())) != 1:
                 issues.append(
-                    f"characters[{index}].wardrobe.source has conflicting wardrobe roles"
+                    f"characters[{index}].wardrobe.source 存在互相冲突的 wardrobe roles"
                 )
         return tuple(dict.fromkeys(issues))
 
     data = _semantic_json(raw, user_prompt)
     if not data:
-        return ("response is not a valid JSON object",)
+        return ("回复不是有效的 JSON 对象",)
     anchors = parse_semantic_plan(raw, user_prompt)
     by_id = {anchor.anchor_id.lower(): anchor for anchor in anchors}
     target_ids = [
@@ -1612,49 +1589,46 @@ def semantic_plan_validation_issues(raw: str, user_prompt: str) -> tuple[str, ..
             raw_plans[:MAX_SEMANTIC_CHARACTERS], start=1
         ):
             if not isinstance(item, dict):
-                issues.append(f"character_plans[{index}] is not an object")
+                issues.append(f"character_plans[{index}] 不是对象")
                 continue
             target_id = str(item.get("target_anchor_id") or "").strip().lower()
             target = by_id.get(target_id)
             if target is None or target.role != "target_character":
                 issues.append(
-                    f"character_plans[{index}].target_anchor_id does not reference "
-                    "one target_character anchor"
+                    f"character_plans[{index}].target_anchor_id 未引用一个 "
+                    "target_character anchor"
                 )
             else:
                 seen_targets.append(target_id)
             wardrobe = item.get("wardrobe")
             if not isinstance(wardrobe, dict):
-                issues.append(f"character_plans[{index}].wardrobe must be an object")
+                issues.append(f"character_plans[{index}].wardrobe 必须是对象")
                 continue
             kind = str(wardrobe.get("kind") or "").strip().lower()
             anchor_id = str(wardrobe.get("anchor_id") or "").strip().lower()
             if kind not in _WARDROBE_KINDS:
-                issues.append(f"character_plans[{index}].wardrobe.kind is invalid")
+                issues.append(f"character_plans[{index}].wardrobe.kind 无效")
             elif kind in {"named_outfit", "outfit_source"}:
                 expected = "outfit" if kind == "named_outfit" else "outfit_source"
                 wardrobe_anchor = by_id.get(anchor_id)
                 if not anchor_id:
                     issues.append(
-                        f"character_plans[{index}].wardrobe.anchor_id is required "
-                        f"when kind is {kind}"
+                        f"kind 为 {kind} 时，character_plans[{index}].wardrobe.anchor_id 必填"
                     )
                 elif wardrobe_anchor is None or wardrobe_anchor.role != expected:
                     issues.append(
-                        f"character_plans[{index}].wardrobe.anchor_id must reference "
-                        f"one {expected} anchor"
+                        f"character_plans[{index}].wardrobe.anchor_id 必须引用一个 {expected} anchor"
                     )
             elif anchor_id:
                 issues.append(
-                    f"character_plans[{index}].wardrobe.anchor_id must be omitted "
-                    f"when kind is {kind}"
+                    f"kind 为 {kind} 时，必须省略 character_plans[{index}].wardrobe.anchor_id"
                 )
         for target_id in target_ids:
             count = seen_targets.count(target_id)
             if count == 0:
-                issues.append(f"target_character {target_id} has no character_plans item")
+                issues.append(f"target_character {target_id} 没有对应的 character_plans 项")
             elif count > 1:
-                issues.append(f"target_character {target_id} has duplicate character_plans items")
+                issues.append(f"target_character {target_id} 有重复的 character_plans 项")
     return tuple(dict.fromkeys(issues))
 
 
@@ -1665,13 +1639,12 @@ def build_semantic_plan_repair_prompt(
     issue_lines = "\n".join(f"- {issue}" for issue in issues)
     return (
         build_semantic_plan_prompt(user_prompt)
-        + "\n\nYour previous response failed structural validation:\n"
+        + "\n\n你的上一份回复未通过结构校验：\n"
         + issue_lines
-        + "\nRepair the complete intent JSON object. Preserve every correctly "
-        "understood character, clothing change, and appearance request. Do not "
-        "invent tags, candidates, lookups, IDs, or unstated facts. Every name and "
-        "source_text must be copied from the request. Return the corrected complete "
-        "JSON object only.\n\nPrevious response:\n"
+        + "\n修复完整的意图 JSON 对象。保留每个已经正确理解的角色、服装修改和外貌要求。"
+        "不得编造 tags、candidates、lookups、ID 或未说明的事实。"
+        "每个 name 和 source_text 都必须复制自请求。只返回修正后的完整 JSON 对象。"
+        "\n\n上一份回复：\n"
         + str(previous_raw or "")
     )
 
