@@ -1,5 +1,9 @@
 {
   "pages": {
+    "wardrobe_artists": {
+      "title": "画师组管理",
+      "description": "编辑正负面 tags、切换插件默认组并预览本地示例图。"
+    },
     "wardrobe_toolbox": {
       "title": "Toolbox 词库",
       "description": "翻阅分类、查看释义并维护本地别名与易混词。"

@@ -66,7 +66,8 @@ def generate_payload(
     seed = int(args.seed if args.seed is not None else random.randint(1, 2**32 - 1))
     negative_prompt = str(
         args.negative_prompt
-        or config.get("negative_prompt", defaults["negative_prompt"])
+        if args.negative_prompt is not None
+        else config.get("negative_prompt", defaults["negative_prompt"])
     )
     nai_characters = None
     if getattr(args, "nai_characters", None):
@@ -136,7 +137,13 @@ def generate_payload(
             "prompt_id": prompt_id,
             "status": status_payload,
         }
-    outputs, raw_image_count = _save_history_images(config, image_outputs, history)
+    sample_output = getattr(args, "sample_output", None)
+    if sample_output is not None:
+        outputs, raw_image_count = ComfyUIHistoryRunner(config, image_outputs).save_sample(
+            history, sample_output
+        )
+    else:
+        outputs, raw_image_count = _save_history_images(config, image_outputs, history)
     return {
         "ok": bool(outputs),
         "operation": "comfyui_generate",

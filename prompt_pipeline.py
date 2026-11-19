@@ -95,6 +95,7 @@ try:
         parse_constraint_plan,
     )
     from .prompt_presets import (
+        active_negative_prompt,
         active_artist_tags,
         apply_config_preset,
         extract_artist_preset_switch,
@@ -192,6 +193,7 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
         parse_constraint_plan,
     )
     from prompt_presets import (
+        active_negative_prompt,
         active_artist_tags,
         apply_config_preset,
         extract_artist_preset_switch,
@@ -6526,6 +6528,9 @@ class PromptPipeline:
         if switch_error is not None:
             preset_index = None
             summary["artist_preset_switch_error"] = switch_error
+        summary["negative_prompt"] = active_negative_prompt(preset_config, preset_index)
+        if not raw_mode:
+            raw_mode, raw_prompt = strip_raw_prefix(prompt)
         if not self._bool("prompt_optimize_enabled", True):
             if nai_r_mode:
                 summary["skipped_reason"] = "nai_character_mode_requires_optimization"

@@ -11,6 +11,7 @@ from typing import Any
 from astrbot.api import AstrBotConfig, logger
 from astrbot.api.event import AstrMessageEvent, filter
 from astrbot.api.event.filter import EventMessageType
+from astrbot.api.message_components import Image, Node, Nodes, Plain
 from astrbot.api.star import Context, Star
 from astrbot.api.web import error_response, json_response, request
 from astrbot.core.star.filter.command import GreedyStr
@@ -22,7 +23,9 @@ try:
     from .vocabulary_review import VocabularyReview
     from .agent_tools.comfyui_sizes import MAX_NON_WHITELIST_EXPLICIT_PIXELS
     from .autofilter_settings import AutofilterSettings
-    from .artist_session_settings import ArtistSessionSettings
+    from .artist_gallery import ArtistGallery, GalleryRows, preview_base64
+    from .artist_management import edit as edit_artist_groups, snapshot as artist_group_snapshot
+    from .artist_session_settings import ArtistSessionSettings, artist_session_key
     from .command_router import parse_hard_route
     from .config_defaults import (
         flatten_config,
@@ -31,6 +34,7 @@ try:
         maybe_reset_to_defaults,
         migrate_block_rule_groups,
         migrate_prompt_defaults,
+        persist_flat_config_key,
     )
     from .prompt_presets import (
         apply_config_preset,
@@ -53,7 +57,9 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
     from vocabulary_review import VocabularyReview
     from agent_tools.comfyui_sizes import MAX_NON_WHITELIST_EXPLICIT_PIXELS
     from autofilter_settings import AutofilterSettings
-    from artist_session_settings import ArtistSessionSettings
+    from artist_gallery import ArtistGallery, GalleryRows, preview_base64
+    from artist_management import edit as edit_artist_groups, snapshot as artist_group_snapshot
+    from artist_session_settings import ArtistSessionSettings, artist_session_key
     from command_router import parse_hard_route
     from config_defaults import (
         flatten_config,
@@ -62,6 +68,7 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
         maybe_reset_to_defaults,
         migrate_block_rule_groups,
         migrate_prompt_defaults,
+        persist_flat_config_key,
     )
     from prompt_presets import (
         apply_config_preset,
@@ -117,6 +124,8 @@ class ComfyUIAgentPlugin(Star):
         self._noun_translation_lock = asyncio.Lock()
         self._noun_web_job: dict[str, Any] = {"state": "idle", "message": ""}
         self._noun_web_task: asyncio.Task | None = None
+        self._artist_web_task: asyncio.Task | None = None
+        self._artist_web_job: dict[str, Any] = {"state": "idle", "message": ""}
         self._noun_snapshot_lock = threading.RLock()
         self._noun_snapshot_cache = None
         self._vocabulary_review = VocabularyReview(
@@ -142,6 +151,7 @@ class ComfyUIAgentPlugin(Star):
         self._artist_session_settings = ArtistSessionSettings(
             plugin_data_path / "artist_sessions.json"
         )
+        self._artist_gallery = ArtistGallery(plugin_data_path / "artist_gallery", logger)
         self._danbooru_tag_cache: dict[str, Any] = {}
         self._last_prompt_summary: ContextVar[dict[str, Any]] = ContextVar(
             f"anima_prompt_summary_{id(self)}",
@@ -181,6 +191,8 @@ class ComfyUIAgentPlugin(Star):
         self._generation_task = self._services.generation_task
         self._action_handler = self._services.action_handler
         self._action_handler.artist_session_settings = self._artist_session_settings
+        self._action_handler.show_artist_gallery = self._show_artist_gallery
+        self._action_handler.generate_artist_samples = self._generate_artist_samples
         self._llm_tool_bridge = self._services.llm_tool_bridge
         context.register_web_api(
             "/astrbot_plugin_anima_master/wardrobe",
@@ -199,6 +211,11 @@ class ComfyUIAgentPlugin(Star):
             "保存 Anima 服装词库",
         )
         for path, handler, methods, label in (
+            ("artist-groups", self.get_artist_groups, ["GET"], "查看画师组"),
+            ("artist-groups/save", self.save_artist_groups, ["POST"], "维护画师组"),
+            ("artist-groups/preview", self.get_artist_group_preview, ["GET"], "查看画师组示例图"),
+            ("artist-groups/render", self.render_artist_group_previews, ["POST"], "重新生成画师组示例图"),
+            ("artist-groups/render-status", self.get_artist_render_status, ["GET"], "查看示例图生成进度"),
             ("toolbox/library", self.get_toolbox_library, ["GET"], "翻阅 Toolbox 词库"),
             ("toolbox/entry", self.get_toolbox_entry, ["GET"], "查看 Toolbox 词条"),
             ("toolbox/save", self.save_toolbox_entry, ["POST"], "维护 Toolbox 词条"),
@@ -227,7 +244,94 @@ class ComfyUIAgentPlugin(Star):
             "保存会话图片打码设置",
         )
 
+    def _artist_group_dashboard_snapshot(self):
+        return {
+            **artist_group_snapshot(self.config),
+            "previews": list(self._artist_gallery.available_previews(self.config)),
+        }
+
+    async def get_artist_groups(self):
+        async def operation():
+            return self._artist_group_dashboard_snapshot()
+
+        return await self._dashboard_library_api(operation)
+
+    async def save_artist_groups(self):
+        async def operation():
+            payload = await request.json(default={})
+            updates, removed = edit_artist_groups(self.config, payload)
+            if self._config_store is not None:
+                stored = deepcopy(dict(self._config_store))
+                for key, value in updates.items():
+                    persist_flat_config_key(stored, self._schema_path, key, value)
+                self._config_store.save_config(replace_config=stored)
+            self.config.update(updates)
+            if removed:
+                self._artist_session_settings.remove_preset(removed)
+            return self._artist_group_dashboard_snapshot()
+
+        return await self._dashboard_library_api(operation)
+
+    async def get_artist_group_preview(self):
+        async def operation():
+            image = await self._artist_gallery.dashboard_preview(
+                self.config, request.query.get("name", "")
+            )
+            return {"image": image}
+
+        return await self._dashboard_library_api(operation)
+
+    async def get_artist_render_status(self):
+        async def operation():
+            return {
+                "job": self._artist_web_job,
+                "previews": list(self._artist_gallery.available_previews(self.config)),
+            }
+
+        return await self._dashboard_library_api(operation)
+
+    async def render_artist_group_previews(self):
+        async def operation():
+            payload = await request.json(default={})
+            if not isinstance(payload, dict) or "name" not in payload:
+                raise ValueError("请选择重跑全部或单个画师组。")
+            name = payload["name"]
+            if name is not None and (not isinstance(name, str) or len(name) > 100):
+                raise ValueError("画师组名称无效。")
+            if payload.get("revision") != artist_group_snapshot(self.config)["revision"]:
+                raise ValueError("配置已变化，请刷新后重试。")
+            if self._artist_web_task is not None and not self._artist_web_task.done():
+                return self._artist_web_job
+            self._artist_web_job = {"state": "running", "message": "正在检查 ComfyUI…"}
+            self._artist_web_task = asyncio.create_task(self._run_artist_web_job(name, dict(self.config)))
+            return self._artist_web_job
+
+        return await self._dashboard_library_api(operation)
+
+    async def _run_artist_web_job(self, name: str | None, config: dict[str, Any]) -> None:
+        async def notify(message: str) -> None:
+            self._artist_web_job = {"state": "running", "message": message}
+
+        def progress(completed: int, total: int, updated: int, label: str) -> None:
+            self._artist_web_job = {
+                "state": "running", "message": f"正在生成 {label}（{completed + 1}/{total}，已发布 {updated} 张）",
+                "completed": completed, "total": total, "updated": updated,
+            }
+
+        try:
+            message = await self._artist_gallery.regenerate(
+                config, name=name, ensure_ready=lambda: self._ensure_comfyui_ready(None),
+                run_tool=self._run_tool, notify=notify, progress=progress,
+            )
+        except Exception:
+            logger.exception("画师组示例图任务失败")
+            message = "示例图任务未完成，请查看 AstrBot 日志。"
+        self._artist_web_job = {"state": "done", "message": message}
+
     async def _toolbox_api(self, operation):
+        return await self._dashboard_library_api(operation)
+
+    async def _dashboard_library_api(self, operation):
         try:
             self._ensure_dashboard_user()
             return json_response(await operation())
@@ -236,8 +340,8 @@ class ComfyUIAgentPlugin(Star):
         except (ValueError, TypeError) as exc:
             return error_response(str(exc), status_code=409 if "刷新" in str(exc) else 400)
         except OSError:
-            logger.exception("Toolbox 本地词库操作失败")
-            return error_response("无法读取或保存词库，请检查本地文件。", status_code=500)
+            logger.exception("插件管理面板的本地文件操作失败")
+            return error_response("无法读取或保存数据，请检查本地文件。", status_code=500)
 
     def _toolbox_directory(self):
         return str(self.config.get("toolbox_vocabulary_path", ""))
@@ -364,6 +468,10 @@ class ComfyUIAgentPlugin(Star):
         )
 
     async def terminate(self):
+        task = self._artist_web_task
+        if task is not None and not task.done():
+            task.cancel()
+            await asyncio.gather(task, return_exceptions=True)
         await self._opus_monitor.close()
 
     def _bool(self, key: str, default: bool) -> bool:
@@ -518,7 +626,7 @@ class ComfyUIAgentPlugin(Star):
         self._last_prompt_summary.set(dict(result.summary))
         return result.final_prompt
 
-    async def _ensure_comfyui_ready(self, event: AstrMessageEvent) -> dict[str, Any]:
+    async def _ensure_comfyui_ready(self, event: AstrMessageEvent | None) -> dict[str, Any]:
         return await self._runtime.ensure_ready(event)
 
     async def _send_payload(
@@ -718,6 +826,52 @@ class ComfyUIAgentPlugin(Star):
         self, event: AstrMessageEvent, action: str, prompt: str
     ) -> str | None:
         return await self._action_handler.handle_action(event, action, prompt)
+
+    async def _show_artist_gallery(
+        self, event: AstrMessageEvent, active: str
+    ) -> str | None:
+        if event.get_platform_name() != "aiocqhttp":
+            return "查看画师组示例图需要支持合并转发的 QQ OneBot 会话。"
+
+        async def send(rows: GalleryRows) -> None:
+            def encode():
+                return [preview_base64(path) if path else "" for _, path in rows]
+
+            previews = await asyncio.to_thread(encode)
+            nodes = []
+            for (label, _), preview in zip(rows, previews, strict=True):
+                content = [Plain(label if preview else f"{label}\n示例图待更新")]
+                if preview:
+                    content.append(Image.fromBase64(preview))
+                nodes.append(Node(name="画师组示例", uin=event.get_self_id(), content=content))
+            try:
+                await event.send(event.chain_result([Nodes(nodes)]))
+            except Exception as exc:
+                reason = str(exc) if type(exc).__name__ == "NetworkError" else type(exc).__name__
+                logger.warning(
+                    "[artist_gallery] OneBot forward failed: nodes=%d image_base64_bytes=%d reason=%s",
+                    len(nodes), sum(map(len, previews)), reason[:160],
+                )
+                raise
+
+        return await self._artist_gallery.show(
+            artist_session_key(event), self.config, active, send
+        )
+
+    async def _generate_artist_samples(self, event: AstrMessageEvent, name: str = "") -> str:
+        if not event.is_admin():
+            return "只有管理员可以生成画师组示例图。"
+
+        async def notify(message: str) -> None:
+            await event.send(event.plain_result(message))
+
+        return await self._artist_gallery.regenerate(
+            self.config,
+            name=name or None,
+            ensure_ready=lambda: self._ensure_comfyui_ready(event),
+            run_tool=self._run_tool,
+            notify=notify,
+        )
 
     @filter.command_group("anm", alias={"comfyui", "anima"})
     def comfyui_group(self):
@@ -1264,9 +1418,14 @@ class ComfyUIAgentPlugin(Star):
     @comfyui_group.command("list_artist", alias={"查看画师组"})
     async def cmd_list_artist_presets(self, event: AstrMessageEvent):
         event.stop_event()
-        yield event.plain_result(
-            await self._handle_action(event, "list_artist_presets", "")
-        )
+        message = await self._handle_action(event, "list_artist_presets", "")
+        if message:
+            yield event.plain_result(message)
+
+    @comfyui_group.command("generate_artist_samples", alias={"生成画师组示例图"})
+    async def cmd_generate_artist_samples(self, event: AstrMessageEvent, name: GreedyStr = ""):
+        event.stop_event()
+        yield event.plain_result(await self._handle_action(event, "generate_artist_samples", name))
 
     @comfyui_group.command("delete_artist", alias={"删除画师组"})
     async def cmd_delete_artist_preset(

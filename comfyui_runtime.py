@@ -115,6 +115,11 @@ class ComfyUIRuntime:
             proc.kill()
             await proc.wait()
             return {"ok": False, "error": f"local_wait_timeout_after_{timeout}s"}
+        except asyncio.CancelledError:
+            if proc.returncode is None:
+                proc.kill()
+                await proc.wait()
+            raise
 
         out_text = stdout.decode("utf-8", errors="replace").strip()
         err_text = stderr.decode("utf-8", errors="replace").strip()

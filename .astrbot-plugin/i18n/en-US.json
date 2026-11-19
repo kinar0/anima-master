@@ -1,5 +1,9 @@
 {
   "pages": {
+    "wardrobe_artists": {
+      "title": "Artist Groups",
+      "description": "Edit artist presets and preview locally cached samples."
+    },
     "wardrobe_toolbox": {
       "title": "Toolbox Vocabulary",
       "description": "Browse general tags and maintain local aliases and definitions."

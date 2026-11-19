@@ -114,6 +114,8 @@ class CommandActionHandler:
         self._bool = get_bool
         self._shorten = shorten
         self.artist_session_settings = None
+        self.show_artist_gallery = None
+        self.generate_artist_samples = None
         self._generation_usage_text = generation_usage_text
 
     def _active_artist(self, event: Any = None) -> str:
@@ -264,7 +266,7 @@ class CommandActionHandler:
         else:
             for name in sorted(presets):
                 marker = "（当前）" if name == active else ""
-                lines.append(f"- {name}{marker}：{self._shorten(presets[name], 120)}")
+                lines.append(f"- {name}{marker}")
         lines.extend(
             [
                 "",
@@ -431,7 +433,13 @@ class CommandActionHandler:
         if action == "use_artist_preset":
             return self.use_artist_preset(prompt, event)
         if action == "list_artist_presets":
+            if self.show_artist_gallery is not None:
+                return await self.show_artist_gallery(event, self._active_artist(event))
             return self.list_artist_presets(event)
+        if action == "generate_artist_samples":
+            if self.generate_artist_samples is None:
+                return "画师组示例图功能暂不可用。"
+            return await self.generate_artist_samples(event, str(prompt or "").strip())
         if action == "delete_artist_preset":
             return self.delete_artist_preset(prompt, event)
         if action == "add_fixed_character":

@@ -6,8 +6,8 @@ try:
     from .prompt_constraints import PromptConstraintPlan, apply_prompt_constraints
     from .prompt_presets import (
         DEFAULT_CHARACTER_TAGS,
-        DEFAULT_QUALITY_TAGS,
         active_artist_tags,
+        active_quality_tags,
         active_style_tags,
         apply_config_preset,
         extract_artist_preset_switch,
@@ -27,8 +27,8 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
     from prompt_constraints import PromptConstraintPlan, apply_prompt_constraints
     from prompt_presets import (
         DEFAULT_CHARACTER_TAGS,
-        DEFAULT_QUALITY_TAGS,
         active_artist_tags,
+        active_quality_tags,
         active_style_tags,
         apply_config_preset,
         extract_artist_preset_switch,
@@ -121,12 +121,7 @@ def build_final_prompt(
     style_tags = active_style_tags(config).strip()
     use_style = wants_default_style(user_prompt, bool(artist.strip() or style_tags))
     use_sensual = wants_sensual_mode(user_prompt, config)
-    # `preset_suppress_quality` lets a preset ask for no quality prefix at all.
-    # Without it an empty `quality_prefix` would fall back to the default tags.
-    if config.get("preset_suppress_quality"):
-        quality = ""
-    else:
-        quality = str(config.get("quality_prefix") or DEFAULT_QUALITY_TAGS)
+    quality = active_quality_tags(config)
     character_name = ""
     if fixed_character is not None:
         character_name, character = fixed_character

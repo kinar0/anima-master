@@ -9,9 +9,13 @@ from typing import Any
 try:
     from .comic_dialogue import ComicDialogueError, extract_comic_dialogue
     from .nai_text import split_nai_text_tail, join_nai_text_tail
+    from .multi_person_prompt import MULTI_PERSON_NEGATIVE_TAGS
+    from .tag_cleaner import join_prompt_parts
 except ImportError:  # pragma: no cover - direct module tests.
     from comic_dialogue import ComicDialogueError, extract_comic_dialogue
     from nai_text import split_nai_text_tail, join_nai_text_tail
+    from multi_person_prompt import MULTI_PERSON_NEGATIVE_TAGS
+    from tag_cleaner import join_prompt_parts
 
 
 def split_manual_prompt_suffix(user_prompt: str) -> tuple[str, str]:
@@ -346,7 +350,13 @@ class GenerationTaskRunner:
             args.extend(["--steps", str(int(steps))])
         if cfg:
             args.extend(["--cfg", str(float(cfg))])
-        if negative_prompt:
+        if negative_prompt is None:
+            negative_prompt = prompt_summary.get("negative_prompt")
+            if multi_person and negative_prompt is not None:
+                negative_prompt = join_prompt_parts(
+                    [negative_prompt, ", ".join(MULTI_PERSON_NEGATIVE_TAGS)]
+                )
+        if negative_prompt is not None:
             args.extend(["--negative-prompt", str(negative_prompt)])
         payload = await self._run_tool(args)
         payload["task_id"] = task["task_id"]

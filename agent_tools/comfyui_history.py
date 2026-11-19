@@ -3,6 +3,7 @@ from __future__ import annotations
 import time
 import uuid
 from datetime import datetime
+from io import BytesIO
 from pathlib import Path
 from typing import Any
 
@@ -51,6 +52,20 @@ class ComfyUIHistoryRunner:
             self.download_image(image, idx) for idx, image in enumerate(images, start=1)
         ]
         return outputs, len(images)
+
+    def save_sample(self, history: dict[str, Any], destination: Path) -> tuple[list[Path], int]:
+        from PIL import Image
+
+        images = output_images(history)
+        if not images:
+            return [], 0
+        content = self.client.view_image_bytes(images[0], timeout=120)
+        with Image.open(BytesIO(content)) as image:
+            preview = image.convert("RGB")
+            preview.info.clear()
+            with destination.open("xb") as output:
+                preview.save(output, format="PNG")
+        return [destination], len(images)
 
     def download_image(self, image: dict[str, Any], index: int) -> Path:
         """Download a single ComfyUI output image."""

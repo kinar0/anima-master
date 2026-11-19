@@ -116,6 +116,7 @@ COMMAND_ENTRIES: tuple[CommandEntry, ...] = (
         True,
     ),
     CommandEntry("list_artist_presets", ("查看画师组", "列出画师组", "画师组列表")),
+    CommandEntry("generate_artist_samples", ("生成画师组示例图",)),
     CommandEntry(
         "use_artist_preset",
         ("使用画师组", "启用画师组", "切换画师组", "选择画师组"),
@@ -208,7 +209,7 @@ def build_help_text(img2img_enabled: bool = False) -> str:
             "图片：附图或引用图片后用 /anm 解析法术、/anm 反推；/anm 改图 <要求> 需在配置中开启",
             "状态：/anm 状态｜/anm 诊断｜/anm 调试状态",
             "次数：/anm 生图统计（全体今日总次数、总上限和个人次数）",
-            "画师组：/anm 查看画师组｜/anm 创建画师组 <名称>=<tags>｜/anm 切换画师组 <名称>｜/anm 删除画师组 <名称>",
+            "画师组：/anm 查看画师组（示例图，每会话 24 小时一次）｜/anm 生成画师组示例图 [组名]（管理员）｜/anm 创建画师组 <名称>=<tags>｜/anm 切换画师组 <名称>｜/anm 删除画师组 <名称>",
             "固定角色：/anm 添加角色 <名称>=<tags>",
             "同义前缀：/anima、/comfyui",
         )

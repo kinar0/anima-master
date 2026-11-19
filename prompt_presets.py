@@ -510,6 +510,34 @@ def active_artist_preset_name(config: dict[str, Any]) -> str:
     return ""
 
 
+def active_quality_tags(config: dict[str, Any]) -> str:
+    """Return the effective positive quality prefix for the active preset."""
+    if config.get("preset_suppress_quality"):
+        return ""
+    return str(config.get("quality_prefix") or DEFAULT_QUALITY_TAGS)
+
+
+def active_negative_prompt(
+    config: dict[str, Any], preset_index: int | None = None
+) -> str:
+    """Select a group's complete negative prompt, falling back to the default."""
+    name = active_artist_preset_name(config)
+    if preset_index is not None:
+        entries = artist_preset_list(config)
+        if not 1 <= preset_index <= len(entries):
+            name = ""
+        elif str(config.get("default_artist_tags") or "").strip() and preset_index == 1:
+            name = ""
+        else:
+            name = entries[preset_index - 1][0]
+    negatives = artist_presets(
+        {"artist_presets": config.get("artist_negative_prompts")}
+    )
+    if name in negatives:
+        return negatives[name]
+    return str(config.get("negative_prompt", DEFAULT_NEGATIVE_PROMPT))
+
+
 def artist_preset_list(config: dict[str, Any]) -> list[tuple[str, str]]:
     """Return ordered artist entries matching the display list order.
 

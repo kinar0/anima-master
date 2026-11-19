@@ -51,6 +51,7 @@ CONFIG_FIELD_GROUPS: dict[str, tuple[str, ...]] = {
     "character_style": (
         "fixed_characters",
         "artist_presets",
+        "artist_negative_prompts",
         "active_artist_preset",
         "default_artist_tags",
     ),

@@ -682,6 +682,23 @@
           "type": "string"
         }
       },
+      "artist_negative_prompts": {
+        "description": "画师组负面 tags",
+        "type": "list",
+        "default": [],
+        "hint": "每行格式：画师组名称=负面 tags，名称须与已保存的画师组一致。选中该组时整组替换默认负面提示词；未配置或右侧留空时使用默认负面提示词。会话选择与单次 -sN 均生效。示例：柔光=blurry, low quality",
+        "collapsed": true,
+        "items": {
+          "type": "string"
+        }
+      },
+      "artist_sample_prompt": {
+        "description": "画师组示例共用提示词",
+        "type": "string",
+        "default": "",
+        "hint": "只用于生成画师组示例图，直接使用英文 tags 或英文提示词，不经过 LLM。留空使用内置场景；修改后需重新生成示例图。",
+        "collapsed": true
+      },
       "active_artist_preset": {
         "description": "启用的画师组",
         "type": "string",

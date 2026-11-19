@@ -237,7 +237,7 @@ class ComfyUIStartupManager:
             return {"ok": True, "status": status}
         if not self._bool("auto_start", False):
             return {"ok": False, "error": "comfyui_offline", "status": status}
-        if not self.is_auto_start_allowed(event):
+        if event is None or not self.is_auto_start_allowed(event):
             return {"ok": False, "error": "auto_start_not_permitted", "status": status}
 
         async with self._lock:
