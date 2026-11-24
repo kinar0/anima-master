@@ -16,10 +16,8 @@ try:
     )
     from .config_defaults import persist_flat_config_key
     from .deployment_diagnostics import compact_status_text, diagnostic_text
-    from .multi_person_prompt import MULTI_PERSON_NEGATIVE_TAGS
     from .prompt_block_rules import blocked_prompt_message
     from .prompt_presets import (
-        DEFAULT_NEGATIVE_PROMPT,
         active_artist_preset_name,
         apply_config_preset,
         artist_presets,
@@ -39,10 +37,8 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
     )
     from config_defaults import persist_flat_config_key
     from deployment_diagnostics import compact_status_text, diagnostic_text
-    from multi_person_prompt import MULTI_PERSON_NEGATIVE_TAGS
     from prompt_block_rules import blocked_prompt_message
     from prompt_presets import (
-        DEFAULT_NEGATIVE_PROMPT,
         active_artist_preset_name,
         apply_config_preset,
         artist_presets,
@@ -561,15 +557,6 @@ class CommandActionHandler:
                 prompt,
                 width=size[0] if size else None,
                 height=size[1] if size else None,
-                negative_prompt=join_prompt_parts(
-                    [
-                        str(
-                            self.config.get("negative_prompt")
-                            or DEFAULT_NEGATIVE_PROMPT
-                        ),
-                        ", ".join(MULTI_PERSON_NEGATIVE_TAGS),
-                    ]
-                ),
                 multi_person=True,
                 size_explicit=size_explicit,
             )
