@@ -36,6 +36,31 @@ def test_browse_detail_pagination_and_search_cover_full_catalog(tmp_path):
     assert 'fake_character' not in {r['tag'] for r in lib.list(path)['rows']}
 
 
+def test_colloquial_search_ranks_specific_and_general_tags(tmp_path):
+    lib, path, _ = library(tmp_path)
+    source = path / 'tags_index_v2.json'
+    data = json.loads(source.read_text(encoding='utf-8'))
+    data['general'].extend([
+        dict(tag='clothes_pull', count=100, zh=['拉扯衣服', '拽衣服', '拉扯衣物', '拉衣服']),
+        dict(tag='pulling_own_clothes', count=10, zh=['拉自己的衣服']),
+        dict(tag='collar_pull', count=5, zh=['拉领口']),
+        dict(tag='clothes', count=10000, zh=['衣服']),
+    ])
+    source.write_text(json.dumps(data, ensure_ascii=False), encoding='utf-8')
+
+    def tags(query):
+        return [row['tag'] for row in lib.list(path, query=query)['rows']]
+
+    for query in ('clothes pull', '拉着衣服', '拉着衣服和胸罩', '拉着衬衫'):
+        assert tags(query)[0] == 'clothes_pull'
+    assert tags('拉着自己的衣服')[:2] == ['pulling_own_clothes', 'clothes_pull']
+    assert tags('拉着领口')[:2] == ['collar_pull', 'clothes_pull']
+    assert tags('衣服湿透了')[0] == 'wet_clothes'
+    assert 'clothes_pull' not in tags('衣服脏了')
+    assert 'clothes_pull' not in tags('领口')
+    assert 'clothes' not in tags('拉着衬衫')
+
+
 def test_alias_edit_replaces_old_triggers_and_reindexes_shared_generation_cache(tmp_path):
     lib,path,service=library(tmp_path)
     before=(path/'tags_index_v2.json').read_bytes()
