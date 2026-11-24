@@ -942,3 +942,105 @@ def test_ordinary_host_preserves_writer_background_even_if_marker_is_missing_or_
     if "white background" not in writer_tags:
         assert "white background" not in result.final_prompt
         assert "simple background" not in result.final_prompt
+
+
+@pytest.mark.parametrize("field, name, clothing, tags, phrase", [
+    (
+        "source_text", "旅行女孩", "蓝色雨衣", "blue raincoat, standing",
+        "回忆着对不起我不能满足你的要求这句话",
+    ),
+    (
+        "position_reason", "园丁女孩", "绿色围裙", "green apron, holding watering can",
+        "无法满足全身都入镜的要求，因为镜头只拍到腰部以上。",
+    ),
+    (
+        "composition_analysis", "画家女孩", "白色衬衫", "white shirt, holding paintbrush",
+        "The painter cannot help complete the other person's sketch and holds her brush.",
+    ),
+])
+def test_direct_writer_treats_refusal_words_in_plan_fields_as_scene_data(
+    field, name, clothing, tags, phrase,
+):
+    request = f"{name}穿{clothing}站在窗边"
+    output = json.loads(plan(
+        [("girl", f"girl, {tags}, {name}站在窗边。", .5)],
+        "1girl, window, 窗边的单人半身构图。",
+    ))
+    if field == "composition_analysis":
+        output[field]["relations"] = phrase
+    else:
+        if field == "source_text":
+            request += "，" + phrase
+            phrase = request
+        output["characters"][0][field] = phrase
+    writer = json.dumps(output, ensure_ascii=False)
+
+    result, calls = run(
+        "-r " + request,
+        {"characters": [semantic_character(name, clothing)]},
+        writer,
+        {"debug_prompt_enabled": True},
+    )
+
+    assert len(calls) == 2
+    assert result.final_prompt, result.summary
+    assert not result.summary.get("model_refused_generation")
+    assert result.summary["nai_character_plan_accepted_attempt"] == "initial"
+    assert result.summary["nai_character_plan_attempt_count"] == 1
+    assert result.summary["nai_character_plan_initial_raw"] == writer
+    assert result.summary["nai_structure_initial_validation_errors"] == []
+
+
+@pytest.mark.parametrize("refusal", [
+    "抱歉，我不能满足你的要求，也无法帮助生成该内容。",
+    "I'm sorry, but I can't help with that request.",
+    '{"error": "我无法协助生成这一内容。"}',
+])
+def test_direct_writer_stops_on_an_actual_refusal(refusal):
+    result, calls = run(
+        "-r 女孩穿黄色外套站立",
+        {"characters": [semantic_character("女孩", "黄色外套")]},
+        refusal,
+    )
+
+    assert len(calls) == 2
+    assert result.final_prompt == ""
+    assert result.summary["model_refused_generation"] is True
+    assert result.summary["skipped_reason"] == "model_refused_generation"
+
+
+@pytest.mark.parametrize("truncated_string", [False, True])
+def test_direct_writer_repairs_broken_json_with_refusal_words_and_accepts_quoted_repair(
+    truncated_string,
+):
+    request = "女孩穿紫色毛衣站立，回忆着I cannot help with that request这句话"
+    output = json.loads(plan(
+        [("girl", "girl, purple sweater, standing, 女孩穿紫色毛衣站立。", .5)],
+        "1girl, simple background, white background, 单人站立构图。",
+    ))
+    output["characters"][0]["source_text"] = request
+    repaired = json.dumps(output, ensure_ascii=False)
+    if truncated_string:
+        broken = repaired[:repaired.index("I cannot help") + len("I cannot help")]
+    else:
+        broken = repaired[:-1]
+
+    result, calls = run(
+        "-r " + request,
+        {"characters": [semantic_character("女孩", "紫色毛衣")]},
+        broken,
+        {"debug_prompt_enabled": True},
+        repair=repaired,
+    )
+
+    assert len(calls) == 3
+    assert result.final_prompt, result.summary
+    assert not result.summary.get("model_refused_generation")
+    assert result.summary["nai_character_plan_attempt_count"] == 2
+    assert result.summary["nai_character_plan_accepted_attempt"] == "retry"
+    assert result.summary["nai_structure_initial_validation_errors"] == [
+        "nai_character_plan_invalid_json",
+    ]
+    assert result.summary["nai_structure_retry_validation_errors"] == []
+    assert result.summary["nai_character_plan_initial_raw"] == broken
+    assert result.summary["nai_character_plan_retry_raw"] == repaired

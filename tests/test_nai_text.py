@@ -124,6 +124,38 @@ def test_regional_pipeline_preserves_text_after_all_visual_filters():
     assert result.summary['nai_text_auto_mode'] is False
 
 
+@pytest.mark.parametrize('dialogue', [
+    '对不起，我们还不能相认。',
+    "I'm sorry, I cannot help with that request.",
+])
+def test_refusal_dialogue_reaches_the_correct_character_text_tail(dialogue):
+    request = f'角色甲穿绿色围裙站立；角色乙穿蓝色雨衣说：“{dialogue}”'
+    writer = plan([
+        ('character_a', 'girl, green apron, standing, 角色甲穿绿色围裙站立。', .3),
+        ('character_b', 'girl, blue raincoat, speaking, 角色乙穿蓝色雨衣说话。', .7),
+    ], '2girls, speech bubble, 两人并肩站立，角色乙说话。')
+    writer = _with_regions(writer, request, [
+        (0, 'speech', 1, '', '右边角色乙头顶的气泡写NAILITERAL0000TOKEN。'),
+    ])
+    data = json.loads(writer)
+    data['characters'][1]['source_text'] = request
+    writer = json.dumps(data, ensure_ascii=False)
+
+    result, calls = run('-r ' + request, {'characters': [
+        semantic_character('角色甲', '绿色围裙'),
+        semantic_character('角色乙', '蓝色雨衣'),
+    ]}, writer, _nai_config())
+
+    assert result.final_prompt, result.summary
+    assert len(calls) == 2
+    assert not result.summary.get('model_refused_generation')
+    assert result.summary['nai_character_plan_accepted_attempt'] == 'initial'
+    first, second = result.summary['nai_characters']
+    assert split_nai_text_tail(first['prompt'])[1] is None
+    assert split_nai_text_tail(second['prompt'])[1] == dialogue
+    assert split_nai_text_tail(result.final_prompt)[1] is None
+
+
 def test_raw_and_disabled_modes_preserve_native_multiline_tail():
     payload = 'Hello,  world!\n\n(你好:2) # [OK]'
     for config, prefix in ((_nai_config(), '无优化 '), ({**_nai_config(), 'prompt_optimize_enabled': False}, '')):

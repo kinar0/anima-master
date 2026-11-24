@@ -589,7 +589,47 @@ def is_chinese_model_refusal(text: str) -> bool:
     The historical public name is retained for compatibility with tests and
     external imports, although providers may answer the Chinese task in English.
     """
-    response = re.sub(r"\s+", " ", str(text or "")).strip()
+    response = str(text or "").strip()
+    # Prompt fields contain scene descriptions, source quotations and dialogue.
+    # Refusal wording inside those fields is data, even when a later structural
+    # check needs to repair the response. Keep any assistant prose outside them.
+    response = re.sub(
+        r"\{\s*(?:Count|Characters|Copyright|Identity|Details|Tags|Nltags)"
+        r"\s*:\s*[^{}]*(?:\}|$)",
+        " ", response, flags=re.I | re.S,
+    )
+    prompt_keys = {
+        "composition_analysis", "global_prompt", "characters", "identity_review",
+        "text_regions", "count_tags", "common_tags", "interactions",
+        "relationship_tag", "spatial_mode", "background_mode", "composition",
+    }
+    prompt_json = re.search(r'\{\s*"', response)
+    if prompt_json:
+        start = prompt_json.start()
+        try:
+            data, end = json.JSONDecoder().raw_decode(response, start)
+        except ValueError:
+            # Truncated/malformed JSON still belongs to the structure-repair
+            # path. Find its boundary without interpreting field values.
+            if re.search(r'"(?:' + "|".join(prompt_keys) + r')"\s*:', response[start:]):
+                depth = 0
+                end = len(response)
+                for token in re.finditer(r'"(?:\\.|[^"\\])*(?:"|$)|[{}]', response[start:]):
+                    if token.group() == "{":
+                        depth += 1
+                    elif token.group() == "}":
+                        depth -= 1
+                        if depth == 0:
+                            end = start + token.end()
+                            break
+                response = response[:start] + " " + response[end:]
+        else:
+            if isinstance(data, dict) and prompt_keys.intersection(data):
+                refusal_metadata = " ".join(
+                    str(data.get(key) or "") for key in ("error", "refusal")
+                )
+                response = response[:start] + " " + refusal_metadata + " " + response[end:]
+    response = re.sub(r"\s+", " ", response).strip()
     refusal_patterns = (
         r"(?:抱歉|对不起|很遗憾).{0,48}(?:不能|无法|不可以|没法|不便)",
         r"(?:不能|无法|不可以|没法|不便).{0,36}"
@@ -4695,6 +4735,8 @@ class PromptPipeline:
         summary.update(
             {
                 "model_refused_generation": True,
+                "llm_failed": True,
+                "llm_error": "model_refused_generation",
                 "model_refusal_head": self._shorten(response, 300),
                 "skipped_reason": "model_refused_generation",
                 "final_prompt_head": "",
@@ -7754,8 +7796,6 @@ class PromptPipeline:
                     llm_error = str(retry_exc)
                     llm_content = ""
 
-        if is_chinese_model_refusal(llm_content):
-            return self._model_refusal_result(summary, llm_content)
         # An empty completion is not a usable prompt.  Reasoning models often
         # spend the whole token budget on the chain of thought and return no
         # visible tags, and AstrBot may surface the text in a non-standard
@@ -7801,6 +7841,9 @@ class PromptPipeline:
                 }
             )
             return PromptPipelineResult("", summary)
+
+        if is_chinese_model_refusal(llm_content):
+            return self._model_refusal_result(summary, llm_content)
 
         initial_llm_content = llm_content
         retry_llm_content = ""

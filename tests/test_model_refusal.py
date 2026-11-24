@@ -1,8 +1,11 @@
 from __future__ import annotations
 
 import asyncio
+import json
 import sys
 from pathlib import Path
+
+import pytest
 
 PLUGIN_DIR = Path(__file__).resolve().parents[1]
 if str(PLUGIN_DIR) not in sys.path:
@@ -102,6 +105,50 @@ def test_chinese_refusal_detection_requires_refusal_language() -> None:
     assert is_chinese_model_refusal("sorry expression, unable to move") is False
 
 
+@pytest.mark.parametrize("dialogue", [
+    "对不起，我们还不能相认。",
+    "抱歉，我无法完成这个动作。",
+    "I cannot help with that request.",
+    'She says "I must refuse this request."',
+])
+@pytest.mark.parametrize("fenced", [False, True])
+def test_prompt_json_dialogue_is_data(dialogue, fenced) -> None:
+    raw = json.dumps({
+        "notes": "extra metadata before the expected fields",
+        "global_prompt": "1girl, white background",
+        "characters": [{"name": "character_a", "source_text": dialogue}],
+    }, ensure_ascii=False)
+    if fenced:
+        raw = "```json\n" + raw + "\n```"
+
+    assert is_chinese_model_refusal(raw) is False
+
+
+@pytest.mark.parametrize("raw", [
+    '{"global_prompt": "1girl", "characters": [{"source_text": "对不起，我们还不能相认。',
+    '{"composition_analysis": {"relations": "I cannot help with that request."},}',
+    '{"global_prompt": "1girl", "characters": [{"source_text": 我无法协助生成这一内容。}]}',
+    '{Count: 1girl}\n{Nltags: A girl says "I cannot help with that request."}',
+    '{Count: 1girl}\n{Details: 对不起，我们还不能相认。',
+])
+def test_incomplete_prompt_fields_keep_the_structure_failure_path(raw) -> None:
+    assert is_chinese_model_refusal(raw) is False
+
+
+@pytest.mark.parametrize("raw", [
+    '抱歉，我无法生成该内容。\n{"global_prompt": "1girl", "characters": []}',
+    '{"global_prompt": "1girl", "characters": []}\nI cannot generate that content.',
+    '{Count: 1girl}\n抱歉，我不能满足你的要求。',
+    '```\nI must refuse this request.\n```',
+    '{"error": "抱歉，我不能满足你的要求。"}',
+    '{"refusal": "I cannot generate that content."}',
+    '{"characters": [], "refusal": "I cannot generate that content."}',
+    '{"global_prompt": "1girl", "characters": [] ,}\nI cannot generate that content.',
+])
+def test_assistant_refusal_outside_prompt_fields_still_stops_generation(raw) -> None:
+    assert is_chinese_model_refusal(raw) is True
+
+
 def test_normal_prompt_refusal_stops_without_structured_retry() -> None:
     context, result = _refusing_pipeline()
 
@@ -109,6 +156,8 @@ def test_normal_prompt_refusal_stops_without_structured_retry() -> None:
     assert result.final_prompt == ""
     assert result.summary["model_refused_generation"] is True
     assert result.summary["skipped_reason"] == "model_refused_generation"
+    assert result.summary["llm_failed"] is True
+    assert result.summary["llm_error"] == "model_refused_generation"
 
 
 def test_multi_person_planner_refusal_is_not_reported_as_plan_failure() -> None:
@@ -306,6 +355,32 @@ def test_empty_llm_response_recovers_on_non_deep_thinking_retry() -> None:
     assert context.calls == 2
     assert result.summary.get("skipped_reason") != "empty_llm_response"
     assert "blue dress" in result.final_prompt.lower()
+
+
+def test_empty_fallback_refusal_is_reported_as_refusal() -> None:
+    context, result = _empty_llm_pipeline(
+        deep_thinking=True, second_response="抱歉，我不能满足你的要求。"
+    )
+
+    assert context.calls == 2
+    assert result.final_prompt == ""
+    assert result.summary["model_refused_generation"] is True
+
+
+def test_normal_writer_preserves_refusal_dialogue_in_prompt_fields() -> None:
+    structured = (
+        "{Count: 1girl}\n{Characters:}\n{Copyright:}\n{Identity:}\n"
+        "{Details: A girl wearing a blue dress}\n{Tags: speech bubble}\n"
+        '{Nltags: The girl says "I cannot help with that request."}'
+    )
+    context, result = _empty_llm_pipeline(
+        deep_thinking=True, second_response=structured,
+    )
+
+    assert context.calls == 2
+    assert result.final_prompt, result.summary
+    assert not result.summary.get("model_refused_generation")
+    assert "cannot help with that request" in result.final_prompt
 
 
 def test_extract_completion_text_prefers_visible_fields_over_empty_completion() -> None:
