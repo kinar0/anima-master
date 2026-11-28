@@ -188,6 +188,10 @@ NAI 两次调用、并发隔离及取消，不调用收费模型或生图；历�
 
 最终原文正确但图片错字属于生成结果问题；当前没有 OCR 验字或自动生图重试。真实模型提示词测试也不能证明字形和气泡位置正确。详见 [NAI 原生文字生成](NAI原生文字生成.md)。
 
+## 多项互动的 source/target 被统一到同一人（2026-11-28）
+
+先对照 `nai_character_plan_initial_raw` / 修复稿、原文和最终 `nai_characters[].interaction_tags`，逐项动作核对。若 raw 已把 A 所有动作写为 target、B 全为 source，但原文的两项施受关系相反，这是 writer 的逐动作语义错误；配对完整不会进入 `nai_dropped_interaction_tags`。宿主本身按动作分组，没有人物级统一方向规则。现补充按每项动作独立判断、同人跨动作换向及同次复核，含坐腿/手部接触、喂食/拥抱与同向反例；保留原有一次结构/文字修复及非阻断方向降级。详见 [逐动作方向规则](prompting.md#nai--r-的方向按动作独立分配2026-11-28)。须重载插件；测试通过不保证模型每次语义或图片肢体正确。
+
 ## NAI 自定义工作流
 
 互动方向诊断的 `nai_interaction_initial_validation_errors` / `nai_interaction_retry_validation_errors` 保留历史键名，现只表示对应模型回复中发现并降级的方向标签问题；非空不等于本次失败。`nai_dropped_interaction_tags` 保存最终采用回复中移除的方向项。文字绑定分别记录在 `nai_text_initial_validation_errors` / `nai_text_retry_validation_errors`，仍可触发一次修复和失败停止。只按精确动作名确认配对，因此官方 `source#pointing at another` / `target#pointing` 这类不同名写法会降级为已有自然语言关系，不猜测或强改动作。更新后须重载插件。
