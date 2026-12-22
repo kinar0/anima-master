@@ -14,11 +14,11 @@ except ImportError:
     from nai_text import NaiTextRequest
 
 try:
-    from .tag_cleaner import split_tags, display_tag_text, normalize_tag_key
-    from .prompt_visibility import APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY
+    from .tag_cleaner import split_tags, join_prompt_parts, transform_prompt_tags, normalize_tag_key
+    from .prompt_visibility import GAZE_POLICY, APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY
 except ImportError:  # pragma: no cover - direct script-style imports.
-    from tag_cleaner import split_tags, display_tag_text, normalize_tag_key
-    from prompt_visibility import APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY
+    from tag_cleaner import split_tags, join_prompt_parts, transform_prompt_tags, normalize_tag_key
+    from prompt_visibility import GAZE_POLICY, APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY
 
 
 _R_SWITCH = re.compile(r"(?<!\S)-r(?=$|[\s,，;；])", re.I)
@@ -124,7 +124,7 @@ def strip_nai_character_switch(prompt: str) -> tuple[bool, str]:
     enabled = bool(_R_SWITCH.search(text))
     if enabled:
         text = _R_SWITCH.sub(" ", text)
-        return True, re.sub(r"\s+", " ", text).strip(" ,，;；")
+        return True, text.strip()
     return False, text.strip()
 
 
@@ -350,7 +350,7 @@ def build_nai_character_plan_prompt(
         "中的该动作 source/target 对照；双方配对齐全仍可能方向颠倒，不能只凭配对通过就结束"
         "复核。尤其检查同一角色在不同动作中角色互换的情况；只纠正写反的动作，保留其他"
         "动作的正确方向，不把整个人物的方向标签一起翻转。\n"
-        + APPEARANCE_VISIBILITY_POLICY + VISUAL_FOCUS_POLICY
+        + APPEARANCE_VISIBILITY_POLICY + VISUAL_FOCUS_POLICY + GAZE_POLICY
         + f"\n实际画布：{width}x{height} 像素，宽高比 "
         f"{canvas['aspect_ratio']} ({canvas['orientation']}); "
         f"宽/高={width / height:.4f}。"
@@ -385,9 +385,10 @@ def reconcile_nai_instance_population(plan: dict[str, Any]) -> dict[str, Any] | 
             previous.append(part)
         else:
             retained.append(part)
-    plan["global_prompt"] = ", ".join((*population, *retained))
     if [normalize_tag_key(part) for part in previous] == population:
         return None
+    retained_text = transform_prompt_tags(plan["global_prompt"], lambda part: part if part in retained else None)
+    plan["global_prompt"] = join_prompt_parts([", ".join(population), retained_text])
     return {"previous": previous, "current": population, "instance_count": len(genders)}
 
 
@@ -442,8 +443,8 @@ def downgrade_nai_interaction_tags(plan: dict[str, Any]) -> tuple[str, ...]:
         ]
         # Exact emitted items only: ordinary action tags, Chinese relationships,
         # immutable lettering tokens and weighted syntax stay untouched.
-        character["prompt"] = ", ".join(
-            part for part in split_tags(character["prompt"]) if part not in dropped
+        character["prompt"] = transform_prompt_tags(
+            character["prompt"], lambda part: None if part in dropped else part
         )
         plan["dropped_interaction_tags"].extend(dropped)
     _remove_redundant_nai_action_tags(plan)
@@ -472,7 +473,7 @@ def _remove_redundant_nai_action_tags(plan: dict[str, Any]) -> None:
                 dropped.append({"character_index": index, "tag": part})
             else:
                 retained.append(part)
-        character["prompt"] = ", ".join(retained)
+        character["prompt"] = transform_prompt_tags(character["prompt"], lambda part: part if part in retained else None)
     retained_global = []
     for part in split_tags(plan["global_prompt"]):
         if key(part) in all_actions:
@@ -480,7 +481,7 @@ def _remove_redundant_nai_action_tags(plan: dict[str, Any]) -> None:
             plan["dropped_global_character_tags"].append(part)
         else:
             retained_global.append(part)
-    plan["global_prompt"] = ", ".join(retained_global)
+    plan["global_prompt"] = transform_prompt_tags(plan["global_prompt"], lambda part: part if part in retained_global else None)
 
 
 def missing_nai_noun_tags(
@@ -585,18 +586,17 @@ def parse_nai_character_plan(
         character_prompt = text_request.protect(prompt.strip())
         # Only the explicit array can supply direction tags. Strip copies from
         # the prose field so an empty array really means no interaction tag.
-        prompt_parts = []
-        for part in split_tags(character_prompt):
+        def instance_tag(part):
             if re.match(r"^(?:source|target|mutual)#", part, re.I):
                 if part not in interaction_tags:
                     dropped_interaction_tags.append(part[:80])
-            else:
-                count = re.fullmatch(r"\d+\s*(girls?|boys?|others?|people|persons?)", part.strip(), re.I)
-                if count:
-                    gender = count.group(1).casefold()
-                    part = "girl" if gender.startswith("girl") else "boy" if gender.startswith("boy") else "other"
-                prompt_parts.append(part)
-        character_prompt = ", ".join(prompt_parts)
+                return None
+            count = re.fullmatch(r"\d+\s*(girls?|boys?|others?|people|persons?)", part, re.I)
+            if count:
+                gender = count.group(1).casefold()
+                return "girl" if gender.startswith("girl") else "boy" if gender.startswith("boy") else "other"
+            return part
+        character_prompt = transform_prompt_tags(character_prompt, instance_tag)
         if name.casefold() not in character_prompt.casefold():
             character_prompt = f"{name.strip()}, {character_prompt}"
         if interaction_tags:
@@ -640,7 +640,7 @@ def parse_nai_character_plan(
         if re.sub(r"[\s_]+", "", part.casefold()) not in names
         and not re.match(r"^(?:source|target|mutual)#", part, re.I)
     ]
-    global_clean = ", ".join(part for part in global_parts if part)
+    global_clean = transform_prompt_tags(global_prompt, lambda part: part if part in global_parts else None)
     if not global_clean:
         raise ValueError("nai_character_plan_missing_global_prompt")
     result = {
@@ -672,21 +672,5 @@ def parse_nai_character_plan(
 
 
 def preserve_nai_global_artist_tags(global_prompt: str, artist_tags: str) -> str:
-    """Restore configured artist anchors after the NAI layout LLM rewrites globals."""
-    configured = split_tags(artist_tags)
-    if not configured:
-        return global_prompt
-
-    def artist_key(value: str) -> str:
-        # Ignore punctuation, escaping, separators and a trailing weight so a
-        # model's malformed copy of the same artist can be replaced.
-        value = value.strip().replace("\\", "")
-        value = re.sub(r":\s*[-+]?(?:\d+(?:\.\d*)?|\.\d+)\)?$", "", value)
-        return re.sub(r"[^a-z0-9]+", "", value.casefold())
-
-    configured_keys = {artist_key(tag) for tag in configured}
-    retained = [
-        part for part in split_tags(global_prompt)
-        if artist_key(part) not in configured_keys
-    ]
-    return ", ".join([*(display_tag_text(tag) for tag in configured), *retained])
+    """Append supplied artist text without matching, rewriting or deduplicating."""
+    return join_prompt_parts([artist_tags, global_prompt])

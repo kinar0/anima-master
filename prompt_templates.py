@@ -9,11 +9,11 @@ try:
         EXPLICIT_SCENE_MARKER,
     )
     from .prompt_keyword_rules import MatchedPromptRule, build_keyword_rule_block
-    from .prompt_visibility import APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY, ORDINARY_NARRATIVE_SCOPE_POLICY
+    from .prompt_visibility import GAZE_POLICY, APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY, ORDINARY_NARRATIVE_SCOPE_POLICY
 except ImportError:  # pragma: no cover - fallback for direct script-style imports.
     from prompt_background import DEFAULT_PORTRAIT_MARKER, EXPLICIT_SCENE_MARKER
     from prompt_keyword_rules import MatchedPromptRule, build_keyword_rule_block
-    from prompt_visibility import APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY, ORDINARY_NARRATIVE_SCOPE_POLICY
+    from prompt_visibility import GAZE_POLICY, APPEARANCE_VISIBILITY_POLICY, VISUAL_FOCUS_POLICY, ORDINARY_NARRATIVE_SCOPE_POLICY
 
 DEFAULT_LLM_PROMPT_TEMPLATE = """你是为 Anima 图像生成模型编写正面提示词的 AI 画师。
 
@@ -285,6 +285,7 @@ def build_llm_prompt(
     # Keep the single wardrobe authority block last so legacy/custom templates,
     # sensual guidance, and background rules cannot accidentally override it.
     prompt += VISUAL_FOCUS_POLICY
+    prompt += GAZE_POLICY
     prompt += ORDINARY_NARRATIVE_SCOPE_POLICY
     prompt += WARDROBE_AUTHORITY_POLICY
     # Outside template expansion: genuine custom templates receive it too.

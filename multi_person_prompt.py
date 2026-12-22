@@ -6,9 +6,9 @@ from dataclasses import dataclass
 from typing import Any
 
 try:
-    from .prompt_visibility import APPEARANCE_VISIBILITY_POLICY
+    from .prompt_visibility import GAZE_POLICY, APPEARANCE_VISIBILITY_POLICY
 except ImportError:  # Direct script-style imports.
-    from prompt_visibility import APPEARANCE_VISIBILITY_POLICY
+    from prompt_visibility import GAZE_POLICY, APPEARANCE_VISIBILITY_POLICY
 
 
 @dataclass(frozen=True)
@@ -124,6 +124,7 @@ def build_multi_person_plan_prompt(
 
 只输出 JSON，严格使用以下结构：
 {APPEARANCE_VISIBILITY_POLICY}
+{GAZE_POLICY}
 {{
   "count_tags": ["2girls"],
   "common_tags": ["medium shot", "outdoors"],
@@ -354,7 +355,7 @@ def _string_tuple(value: Any, limit: int, item_limit: int) -> tuple[str, ...]:
 
 
 def _clean_text(value: Any, limit: int) -> str:
-    text = re.sub(r"\s+", " ", str(value or "")).strip()
+    text = str(value or "").strip()
     return text[:limit].rstrip()
 
 

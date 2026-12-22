@@ -1,6 +1,8 @@
 from __future__ import annotations
 
 import re
+from collections import Counter
+from collections.abc import Callable
 
 DEFAULT_MAX_CONTENT_TAGS = 65
 
@@ -155,52 +157,6 @@ NON_VISUAL_TAGS = {
     "holding nothing",
 }
 
-EXCLUSIVE_TAG_GROUPS = {
-    "looking at viewer": "gaze_target",
-    "looking away": "gaze_target",
-    "light rays": "light_beams",
-    "sun rays": "light_beams",
-    "sunbeams": "light_beams",
-    "sunlight rays": "light_beams",
-    "glowing": "light_intensity",
-    "illuminated": "light_intensity",
-    "bright": "light_intensity",
-    "luminous": "light_intensity",
-    "radiant": "light_intensity",
-    "backlight": "backlighting",
-    "backlighting": "backlighting",
-    "rim light": "rim_lighting",
-    "rim lighting": "rim_lighting",
-    "soft light": "soft_lighting",
-    "soft lighting": "soft_lighting",
-    "floating particles": "light_particles",
-    "light particles": "light_particles",
-    "glowing particles": "light_particles",
-    "flowing dress": "flowing_dress",
-    "dress flowing": "flowing_dress",
-    "hair blowing": "wind_in_hair",
-    "wind in hair": "wind_in_hair",
-    "sad expression": "sad_expression",
-    "sorrowful expression": "sad_expression",
-    "teary eyes": "tearful_eyes",
-    "watery eyes": "tearful_eyes",
-    "wet eyes": "tearful_eyes",
-}
-
-TAG_GROUP_LIMITS = {
-    "light_intensity": 2,
-}
-
-ARTIST_FUNCTION_RE = re.compile(
-    r"^artist\s*:\s*(?P<name>[^:=(){}[\]]+?)\s*(?:[:=]\s*[-+]?(?:\d+(?:\.\d+)?|\.\d+)\s*)?$",
-    re.I,
-)
-
-ANIMA_WEIGHTED_TAG_RE = re.compile(
-    r"(?<!\\)\((?P<body>[^()\r\n]+):"
-    r"(?P<weight>[-+]?(?:\d+(?:\.\d*)?|\.\d+))\)"
-)
-ANIMA_LITERAL_SYNTAX_CHARS = frozenset(":()[]")
 NAI_EMPHASIS_TOKEN_RE = re.compile(
     r"(?<![\\\w.])(?P<weight>[-+]?(?:\d+(?:\.\d*)?|\.\d+))::|(?<!\\)::"
 )
@@ -251,14 +207,7 @@ def split_tags(text: str) -> list[str]:
     )
     parts = []
     for fragment in split_outside_nai_emphasis(cleaned, r"[,，、;\n]"):
-        part = fragment.strip(" \t\r\n,;")
-        # A final :: closes NovelAI numeric emphasis. Generic punctuation
-        # trimming used to erase it before the prompt reached ComfyUI.
-        if not _nai_emphasis_spans(part):
-            part = part.strip(".:：")
-        else:
-            # A leading decimal point belongs to weights such as .5::...::.
-            part = part.rstrip(".")
+        part = fragment.strip()
         parts.append(part)
     return [part for part in parts if part]
 
@@ -274,8 +223,8 @@ def normalize_tag_key(tag: str) -> str:
     ):
         value = value[1:-1].strip()
     value = re.sub(r":\s*[\d.]+$", "", value)
-    # ComfyUI-facing output renders Danbooru underscores as spaces.  Treat the
-    # two spellings as identical before deduplication as well.
+    # Matching may treat underscores and spaces alike; this key is never
+    # rendered back into the supplied prompt text.
     value = value.replace("_", " ")
     value = re.sub(r"\s+", " ", value)
     return value
@@ -295,130 +244,14 @@ def _strip_wrapping_brackets(text: str) -> str:
     return value
 
 
-def normalize_anima_artist_tag(tag: str) -> str:
-    """Normalize NAI/WebUI-style artist function tags for Anima.
-
-    Examples:
-        `(artist:ningen_mame:0.9)` -> `@ningen mame`
-        `artist:ningen_mame` -> `@ningen mame`
-    """
-    raw = str(tag or "").strip()
-    if not raw:
-        return ""
-    if raw.startswith("@"):
-        name = raw[1:].strip().replace("_", " ")
-        name = re.sub(r"\s+", " ", name).strip()
-        return f"@{name}" if name else raw
-    inner = _strip_wrapping_brackets(raw)
-    match = ARTIST_FUNCTION_RE.fullmatch(inner)
-    if not match:
-        return raw
-    name = match.group("name").strip()
-    if name.startswith("@"):
-        name = name[1:].strip()
-    name = name.replace("_", " ")
-    name = re.sub(r"\s+", " ", name).strip()
-    return f"@{name}" if name else raw
-
-
 def canonical_tag_text(tag: str) -> str:
-    """Return the canonical spelling for a few high-impact tags."""
-    tag = re.sub(r"^and\s+", "", str(tag or "").strip(), flags=re.I)
-    artist_tag = normalize_anima_artist_tag(tag)
-    if artist_tag.startswith("@"):
-        return artist_tag
-    key = normalize_tag_key(tag)
-    if key == "1 girl":
-        return "1girl"
-    if key == "punis":
-        return "penis"
-    if key in {
-        "point a sword at the audience",
-        "point a sword at viewer",
-        "point sword at the audience",
-        "point sword at viewer",
-    }:
-        return "sword pointed at viewer"
-    return str(tag or "").strip()
+    """Compatibility entry point: preserve supplied spelling and syntax."""
+    return str(tag or "")
 
 
 def display_tag_text(tag: str) -> str:
-    """Return the ComfyUI-facing spelling of one validated tag.
-
-    Args:
-        tag: Canonical tag retained by the internal prompt pipeline.
-
-    Returns:
-        The tag with Danbooru word separators rendered as spaces and literal
-        Anima/ComfyUI attention syntax escaped. Weight expressions such as
-        ``(watercolor:2)`` keep their intentional syntax, including when they
-        occur inside a longer character description.
-    """
-    original = re.sub(r"\s+", " ", str(tag or "")).strip()
-    # Protect complete numeric scopes before literal formatting. They may
-    # contain commas, nested weights, or sit inside <artist>/<style> wrappers.
-    spans = _nai_emphasis_spans(original)
-    if spans:
-        rendered: list[str] = []
-        previous_end = 0
-        for start, end in spans:
-            # Keep boundary spaces when formatting the surrounding literals.
-            prefix = original[previous_end:start]
-            rendered.append(_display_literal_tag_text(prefix))
-            rendered.append(original[start:end])
-            previous_end = end
-        rendered.append(_display_literal_tag_text(original[previous_end:]))
-        return "".join(rendered)
-    return _display_literal_tag_text(original)
-
-
-def _display_literal_tag_text(original: str) -> str:
-    """Format a fragment outside protected NAI numeric emphasis."""
-    # A weighted Danbooru artist can itself have a parenthesized qualifier.
-    # Preserve that complete configured expression: replacing underscores or
-    # escaping its inner parentheses changes the artist tag's meaning.
-    nested_weight = re.fullmatch(
-        r"\((.+):([-+]?(?:\d+(?:\.\d*)?|\.\d+))\)", original
-    )
-    if nested_weight and "(" in nested_weight.group(1) and ")" in nested_weight.group(1):
-        body = nested_weight.group(1)
-        if body.count("(") == body.count(")"):
-            return original
-    value = original.replace("_", " ")
-    rendered: list[str] = []
-    previous_end = 0
-    for weighted in ANIMA_WEIGHTED_TAG_RE.finditer(value):
-        rendered.append(
-            _escape_anima_literal_syntax(value[previous_end : weighted.start()])
-        )
-        body = _escape_anima_literal_syntax(weighted.group("body"))
-        rendered.append(f"({body}:{weighted.group('weight')})")
-        previous_end = weighted.end()
-    rendered.append(_escape_anima_literal_syntax(value[previous_end:]))
-    return "".join(rendered)
-
-
-def _escape_anima_literal_syntax(text: str) -> str:
-    """Escape literal attention characters once without double escaping."""
-    escaped: list[str] = []
-    index = 0
-    value = str(text or "")
-    while index < len(value):
-        char = value[index]
-        if char == "\\" and index + 1 < len(value):
-            escaped.extend((char, value[index + 1]))
-            index += 2
-            continue
-        if char in ANIMA_LITERAL_SYNTAX_CHARS:
-            escaped.append("\\")
-        escaped.append(char)
-        index += 1
-    return "".join(escaped)
-
-
-def normalize_artist_tags_text(text: str) -> str:
-    """Normalize artist function tags inside a comma-separated tag stream."""
-    return join_prompt_parts([str(text or "")])
+    """Preserve supplied text; rendering must not rewrite prompt syntax."""
+    return str(tag or "")
 
 
 def is_character_identity_tag(key: str) -> bool:
@@ -443,11 +276,10 @@ def clean_content_tags(
 
     A valid seven-field response has already separated roster, identity,
     character details, shared tags, and narrative.  In that trusted structured
-    path we only remove reserved quality/artist tags and exact duplicates; the
+    path we only remove reserved quality/artist tags; the
     host must not reinterpret or truncate the writer's visual choices.
     """
     tags = split_tags(text)
-    seen: set[str] = set()
     cleaned: list[str] = []
     artist_re = re.compile(r"^@\S+")
     protected = {normalize_tag_key(tag) for tag in protected_core_tags}
@@ -459,8 +291,6 @@ def clean_content_tags(
         tag = canonical_tag_text(tag)
         key = normalize_tag_key(tag)
         if not key:
-            continue
-        if key in seen:
             continue
         if key in QUALITY_BLOCKLIST:
             continue
@@ -493,67 +323,88 @@ def clean_content_tags(
             continue
         if not trusted_structured and len(tag) > 80:
             continue
-        seen.add(key)
         cleaned.append(tag)
 
     if trusted_structured:
-        return ", ".join(cleaned)
+        return _retain_content_fragments(text, cleaned)
 
     semantic_keys = [
         normalize_tag_key(_strip_wrapping_brackets(tag)) for tag in cleaned
     ]
-    specificity_roots = ("shirt", "skirt", "dress", "thighhighs", "stockings")
-    specific_roots = {
-        root
-        for root in specificity_roots
-        if any(
-            key != root and key.endswith(" " + root)
-            for key in semantic_keys
-        )
-    }
-    full_nudity_key = "nude" if "nude" in semantic_keys else "naked"
-    has_full_nudity = full_nudity_key in semantic_keys
-    has_specific_mist = "morning mist" in semantic_keys
     has_closed_eyes = any(
         key in {"closed eyes", "eyes closed"} for key in semantic_keys
     )
-    has_sheer_fabric = "sheer fabric" in semantic_keys
-    group_counts: dict[str, int] = {}
     semantic_cleaned: list[str] = []
     for tag, key in zip(cleaned, semantic_keys, strict=True):
-        if key in specific_roots:
-            continue
         if key in NON_VISUAL_TAGS:
-            continue
-        if has_full_nudity and key in {"nude", "naked", "topless", "bottomless"}:
-            if key != full_nudity_key:
-                continue
-        if has_specific_mist and key == "mist":
             continue
         if has_closed_eyes and "looking" in key and "viewer" in key:
             continue
-        if has_sheer_fabric and key == "translucent fabric":
-            continue
-        group = EXCLUSIVE_TAG_GROUPS.get(key.replace("_", " "))
-        if group:
-            count = group_counts.get(group, 0)
-            if count >= TAG_GROUP_LIMITS.get(group, 1):
-                continue
-            group_counts[group] = count + 1
         semantic_cleaned.append(tag)
-    return ", ".join(semantic_cleaned[:max_tags])
+    return _retain_content_fragments(text, semantic_cleaned[:max_tags])
 
 
-def join_prompt_parts(parts: list[str]) -> str:
-    """Join prompt fragments while preserving first occurrence order."""
-    tags: list[str] = []
-    seen: set[str] = set()
+def transform_prompt_tags(text: str, transform: Callable[[str], str | None]) -> str:
+    """Apply semantic removals/replacements without reformatting other text.
+
+    Splitting and normalized keys are for decisions only. Unchanged fragments,
+    their punctuation, whitespace and repeats retain the original spelling.
+    """
+    value = str(text or "")
+    fragments = split_outside_nai_emphasis(value, r"[,，、;\n]")
+    result: list[str] = []
+    offset = 0
+    changed = False
+    previous_separator = ""
+    for fragment in fragments:
+        key = fragment.strip()
+        replacement = transform(key) if key else key
+        if replacement is None:
+            changed = True
+        else:
+            rendered = fragment
+            if replacement != key:
+                changed = True
+                start = len(fragment) - len(fragment.lstrip())
+                rendered = fragment[:start] + replacement + fragment[len(fragment.rstrip()):]
+            if result:
+                result.append(previous_separator)
+            result.append(rendered)
+        offset += len(fragment)
+        previous_separator = value[offset:offset + 1]
+        offset += len(previous_separator)
+    return "".join(result).strip() if changed else value
+
+
+def _retain_content_fragments(text: str, retained: list[str]) -> str:
+    remaining = Counter(retained)
+
+    def keep(tag: str) -> str | None:
+        if remaining[tag]:
+            remaining[tag] -= 1
+            return tag
+        return None
+    return transform_prompt_tags(text, keep)
+
+
+def join_prompt_parts(parts: list[str], separator: str = ", ") -> str:
+    """Append opaque prompt blocks, adding only a missing boundary delimiter."""
+    result = ""
     for part in parts:
-        for tag in split_tags(part):
-            tag = canonical_tag_text(tag)
-            key = normalize_tag_key(tag)
-            if not key or key in seen:
-                continue
-            seen.add(key)
-            tags.append(display_tag_text(tag))
-    return ", ".join(tags)
+        value = str(part or "")
+        if not value.strip():
+            continue
+        if not result:
+            result = value
+            continue
+        if result.rstrip().endswith((",", "，", ";", "；")):
+            if "\n" in separator:
+                glue = "\n"
+            else:
+                glue = "" if result[-1].isspace() or value[0].isspace() else " "
+        elif value.lstrip().startswith((",", "，", ";", "；")):
+            glue = ""
+        else:
+            glue = separator
+        result += glue + value
+    return result

@@ -222,7 +222,7 @@ def test_nai_instance_population_tags_are_normalized_keeping_chinese_content(tag
     }, ensure_ascii=False)
     parsed = parse_nai_character_plan(raw)
     character = parsed["characters"][0]
-    assert character["prompt"] == "character_a, " + expected + ", 身穿道袍, 抬手作揖"
+    assert character["prompt"] == "character_a, " + expected + ", 身穿道袍，抬手作揖"
     assert character["source_text"] == "角色甲身穿道袍"
     assert parsed["global_prompt"] == "1girl, 白色背景"
 
@@ -334,10 +334,10 @@ def test_nai_global_restores_exact_configured_artist_tags():
     malformed = preserve_nai_global_artist_tags(
         r"2girls, \(yd \(orange maru\)\:1.1\), bedroom", artists
     )
-    assert malformed == missing
+    assert malformed == artists + r", 2girls, \(yd \(orange maru\)\:1.1\), bedroom"
     assert preserve_nai_global_artist_tags(
         r"2girls, \(yd \(orange maru\)\):1.1, bedroom", artists
-    ) == missing
+    ) == artists + r", 2girls, \(yd \(orange maru\)\):1.1, bedroom"
 
 
 def test_nai_global_restores_numeric_emphasis_artist_tags():
@@ -348,14 +348,14 @@ def test_nai_global_restores_numeric_emphasis_artist_tags():
     )
 
 
-def test_nai_global_restores_wrapped_multi_tag_emphasis_without_duplicates():
+def test_nai_global_appends_wrapped_multi_tag_emphasis_without_deduplication():
     artists = (
         "<artist> 1.2::artist:alpha, artist:beta_(scope):: </artist>, "
         "<style> -2::yellow themed, orange themed:: </style>"
     )
     expected = f"{artists}, 2girls, bedroom"
     assert preserve_nai_global_artist_tags("2girls, bedroom", artists) == expected
-    assert preserve_nai_global_artist_tags(expected, artists) == expected
+    assert preserve_nai_global_artist_tags(expected, artists) == f"{artists}, {expected}"
 
 
 def nai_graph() -> dict:

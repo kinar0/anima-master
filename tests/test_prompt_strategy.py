@@ -698,7 +698,8 @@ def test_prompt_pipeline_uses_default_creative_generation():
     assert "Count 必须包含准确的 Danbooru 人数 tag" in context.calls[0]["system_prompt"]
     assert "场景类Tag门控" not in context.calls[0]["system_prompt"]
     assert "看向观众" not in context.calls[0]["prompt"]
-    assert "looking at viewer" not in context.calls[0]["prompt"]
+    from prompt_visibility import GAZE_POLICY
+    assert context.calls[0]["prompt"].count(GAZE_POLICY) == 1
 
 
 def test_prompt_pipeline_retries_incomplete_structured_parenthesized_character() -> None:
@@ -1061,7 +1062,7 @@ def test_configured_character_anchors_enter_first_round_semantic_lookup() -> Non
         "prompt"
     ]
     assert "revenant_(elden_ring_nightreign)" not in result.final_prompt
-    assert r"revenant \(elden ring\)" in result.final_prompt
+    assert r"revenant (elden ring)" in result.final_prompt
     assert resolver.second_round_resolution_calls == 0
     assert result.summary["character_resolution_statuses"][0]["status"] == (
         "semantic_confirmed"
@@ -1206,7 +1207,7 @@ def test_unresolved_localized_character_is_refined_and_exactly_rechecked() -> No
         "prompt"
     ]
     assert "tracker" not in result.final_prompt
-    assert r"wylder \(elden ring\)" in result.final_prompt
+    assert r"wylder (elden ring)" in result.final_prompt
     assert result.summary["danbooru_semantic_confirmed_tags"] == [
         "wylder_(elden_ring)",
         "elden_ring",
@@ -2264,7 +2265,7 @@ def test_explicit_cosplay_tag_requires_wearer_source_and_intent(
             structured_tag_tags=tags,
             preserve_structured_order=True,
         )
-        assert "hatsune miku \\(cosplay\\)" in built.final_prompt
+        assert "hatsune miku (cosplay)" in built.final_prompt
 
 
 def test_explicit_cosplay_tag_requires_confirmed_character_source() -> None:
@@ -2328,7 +2329,7 @@ def test_explicit_cosplay_tag_does_not_spread_to_another_wearer() -> None:
         "角色甲cosplay初音未来，角色乙穿初音未来的衣服",
     )
     assert nai_plan["global_prompt"] == "best quality"
-    assert "hatsune miku \\(cosplay\\)" in nai_plan["characters"][0]["prompt"]
+    assert "hatsune miku (cosplay)" in nai_plan["characters"][0]["prompt"]
     assert "cosplay" not in nai_plan["characters"][1]["prompt"]
 
 
@@ -5065,7 +5066,7 @@ def test_user_outfit_override_replaces_cached_color_across_pipeline() -> None:
     assert "red shirt" not in result.final_prompt
     assert "blue jacket" in result.final_prompt
     assert "black skirt" in result.final_prompt
-    assert r"oblivionis \(bang dream!\)" in result.final_prompt
+    assert r"oblivionis (bang dream!)" in result.final_prompt
     assert result.summary["outfit_transfer"] is False
     assert result.summary["outfit_removed_tags"] == ["red_shirt"]
     assert result.summary["outfit_added_tags"] == ["pink_shirt"]
@@ -5097,7 +5098,7 @@ def test_user_outfit_override_replaces_cached_color_across_pipeline() -> None:
     assert "black pantyhose" in no_skirt.final_prompt
     assert "bottomless" not in no_skirt.final_prompt
     assert "without a skirt" in no_skirt.final_prompt
-    assert r"oblivionis \(bang dream!\)" in no_skirt.final_prompt
+    assert r"oblivionis (bang dream!)" in no_skirt.final_prompt
     assert no_skirt.summary["outfit_removed_tags"] == ["black_skirt"]
 
     removed_accessories_context = _Context()
@@ -5672,7 +5673,7 @@ def test_named_character_uses_evidence_candidate_and_stable_anchors():
         "blue eyes",
         "long hair",
     ]
-    assert r"correct name \(example work\)" in result.final_prompt
+    assert r"correct name (example work)" in result.final_prompt
     assert "blue hair" in result.final_prompt
     assert "blue eyes" in result.final_prompt
     assert "black hair" not in result.final_prompt
@@ -6319,14 +6320,14 @@ def test_structured_relationship_survives_missing_role_detail() -> None:
     assert nltags == "Togawa Sakiko holds Chihaya Anon."
 
 
-def test_structured_nltags_uses_roster_display_names() -> None:
+def test_structured_nltags_preserves_spelling_without_adding_roster_names() -> None:
     nltags = normalize_structured_nltags(
         "togawa_sakiko poses with a friend.",
         ("togawa_sakiko", "chihaya_anon"),
     )
 
-    assert nltags == "chihaya anon. togawa sakiko poses with a friend."
-    assert "_" not in nltags
+    assert nltags == "togawa_sakiko poses with a friend."
+    assert "_" in nltags
 
 
 def test_prompt_pipeline_marks_missing_provider_as_llm_failure() -> None:

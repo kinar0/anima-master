@@ -269,8 +269,8 @@ def test_writer_visibility_is_retained_per_wearer_in_both_modes(nai, face, eyes)
     if nai:
         a_text, b_text = (item["prompt"] for item in result.summary["nai_characters"])
     else:
-        a_text = re.search(r"character a (?:has|is) ([^;\n]+)", result.final_prompt).group(1)
-        b_text = re.search(r"character b has ([^;\n]+)", result.final_prompt).group(1)
+        a_text = re.search(r"character_a (?:has|is) ([^;\n]+)", result.final_prompt).group(1)
+        b_text = re.search(r"character_b has ([^;\n]+)", result.final_prompt).group(1)
     assert ("grey" in a_text) == bool(eyes)
     assert ("pink" in a_text) == visible_hair
     assert "yellow" in b_text

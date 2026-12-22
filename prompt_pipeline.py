@@ -11,11 +11,15 @@ try:
     from .llm_diagnostics import LLMDiagnostics
     from .nai_text import NaiTextRequest, extract_nai_text_request
     from .nai_reference import nai_reference_config
+    from .scene_shortcuts import expand_scene
+    from .scene_direct import direct_plan, has_direct_flag, has_mode_conflict
 except ImportError:
     from toolbox_vocabulary import ToolboxVocabulary
     from llm_diagnostics import LLMDiagnostics
     from nai_text import NaiTextRequest, extract_nai_text_request
     from nai_reference import nai_reference_config
+    from scene_shortcuts import expand_scene
+    from scene_direct import direct_plan, has_direct_flag, has_mode_conflict
 
 try:
     from .danbooru_resolver import DanbooruResolveOutcome, DanbooruResolver
@@ -52,7 +56,6 @@ try:
         downgrade_nai_interaction_tags,
         missing_nai_noun_tags,
         parse_nai_character_plan,
-        preserve_nai_global_artist_tags,
         reconcile_nai_instance_population,
         resolve_nai_canvas,
         strip_nai_character_switch,
@@ -114,7 +117,7 @@ try:
         build_llm_prompt, build_nai_futa_policy, has_positive_futa_request,
         SENSUAL_EXPRESSION_POLICY,
     )
-    from .tag_cleaner import clean_content_tags, display_tag_text, normalize_tag_key, split_tags
+    from .tag_cleaner import clean_content_tags, display_tag_text, join_prompt_parts, transform_prompt_tags, normalize_tag_key, split_tags
 except ImportError:  # pragma: no cover - fallback for direct script-style imports.
     from danbooru_resolver import DanbooruResolveOutcome, DanbooruResolver
     from danbooru_semantic import (
@@ -150,7 +153,6 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
         downgrade_nai_interaction_tags,
         missing_nai_noun_tags,
         parse_nai_character_plan,
-        preserve_nai_global_artist_tags,
         reconcile_nai_instance_population,
         resolve_nai_canvas,
         strip_nai_character_switch,
@@ -212,7 +214,7 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
         build_llm_prompt, build_nai_futa_policy, has_positive_futa_request,
         SENSUAL_EXPRESSION_POLICY,
     )
-    from tag_cleaner import clean_content_tags, display_tag_text, normalize_tag_key, split_tags
+    from tag_cleaner import clean_content_tags, display_tag_text, join_prompt_parts, transform_prompt_tags, normalize_tag_key, split_tags
 
 
 def _extract_completion_text(response: Any) -> str:
@@ -580,7 +582,7 @@ def filter_unbound_directional_tags(tag_text: str) -> tuple[str, tuple[str, ...]
             removed.append(tag)
         else:
             kept.append(tag)
-    return ", ".join(kept), tuple(removed)
+    return (", ".join(kept) if removed else str(text or "")), tuple(removed)
 
 
 def is_chinese_model_refusal(text: str) -> bool:
@@ -879,7 +881,7 @@ def _strip_unrequested_sexual_trait_text(
             removed.append(fragment)
         if cleaned:
             kept.append(cleaned)
-    return ", ".join(kept), tuple(removed)
+    return (", ".join(kept) if removed else str(text or "")), tuple(removed)
 
 
 def enforce_structured_sexual_trait_authority(
@@ -1161,44 +1163,15 @@ def extract_nltags(text: str) -> tuple[str, str]:
     if not match:
         return raw, ""
     tags = raw[: match.start()].strip(" \t\r\n,;")
-    nltags = " ".join(raw[match.end() :].split()).strip(" ,;:")
+    nltags = raw[match.end() :]
     return tags, nltags
 
 
 def normalize_structured_nltags(
     nltags: str, character_names: tuple[str, ...]
 ) -> str:
-    """Align structured Nltags names with the ComfyUI-facing character names.
-
-    Args:
-        nltags: Natural-language text produced by the LLM.
-        character_names: Character roster labels before display normalization.
-
-    Returns:
-        Nltags containing every roster name with underscores rendered as spaces.
-    """
-    normalized_names = tuple(
-        re.sub(r"\s+", " ", name.replace("_", " ")).strip()
-        for name in character_names
-        if name.strip()
-    )
-    result = str(nltags or "").strip()
-    for source, display in zip(character_names, normalized_names, strict=True):
-        result = re.sub(
-            rf"(?<!\w){re.escape(source)}(?!\w)",
-            display,
-            result,
-            flags=re.IGNORECASE,
-        )
-    missing = [
-        name
-        for name in normalized_names
-        if not re.search(rf"(?<!\w){re.escape(name)}(?!\w)", result, re.I)
-    ]
-    if missing:
-        prefix = ", ".join(missing)
-        result = f"{prefix}. {result}".strip() if result else prefix
-    return result
+    """Keep writer spelling; roster binding is validated separately."""
+    return str(nltags or "")
 
 
 _OUTFIT_NARRATIVE_RE = re.compile(
@@ -1725,6 +1698,8 @@ def filter_character_appearance_prose(
         if dimension not in locked_dimensions:
             continue
         result = _sub_appearance_dimension(dimension, retain_matching_span, result)
+    if result == str(text or ""):
+        return result
     result = re.sub(r"\s+,", ",", result)
     result = re.sub(r",\s*(?=,|;|$)", "", result)
     result = re.sub(r"\s+and\s+(?=,|;|$)", "", result, flags=re.I)
@@ -1971,32 +1946,8 @@ def strip_structured_block_duplicates_from_nltags(
     identity_blocks: tuple[str, ...],
     detail_blocks: tuple[str, ...],
 ) -> str:
-    """Keep Nltags narrative that is not already present in protected blocks."""
-
-    def comparable(text: str) -> str:
-        return re.sub(
-            r"[^\w]+", " ", str(text or "").lower().replace("_", " ")
-        ).strip()
-
-    protected = tuple(
-        key
-        for block in (*identity_blocks, *detail_blocks)
-        for clause in re.split(r"\s*;\s*", str(block or ""))
-        if (key := comparable(clause))
-    )
-    kept: list[str] = []
-    for sentence in re.split(r"(?<=[.!?])\s+", " ".join(str(nltags or "").split())):
-        sentence = sentence.strip()
-        key = comparable(sentence)
-        if not key:
-            continue
-        # A shorter Nltags sentence is also redundant when it is simply one
-        # clause copied from a richer Identity/Details block.
-        if any(key == block_key or key in block_key for block_key in protected):
-            continue
-        if sentence not in kept:
-            kept.append(sentence)
-    return " ".join(kept)
+    """Keep repeated writer prose; this layer does not deduplicate text."""
+    return str(nltags or "")
 
 
 def strip_writer_guessed_identity_from_nltags(nltags: str) -> str:
@@ -2137,7 +2088,7 @@ class WardrobeAuthority:
             for tag in (*self.stale_cached_tags, *self.removed_tags)
         }
         selected = {self._key(tag) for tag in self.selected_tags}
-        return tuple(dict.fromkeys(
+        return tuple(
             tag
             for tag in tags
             if self._key(tag) not in stale
@@ -2145,10 +2096,11 @@ class WardrobeAuthority:
                  or any(self._matches_slot(tag, slot) and color in normalize_tag_key(tag).split()
                         for slot, color in self.replacement_colors)
                  or not any(self._matches_slot(tag, slot) for slot in self.removed_slots))
-        ))
+        )
 
     def filter_tag_text(self, text: str) -> str:
-        return ", ".join(self.filter_tags(tuple(split_tags(text))))
+        retained = self.filter_tags(tuple(split_tags(text)))
+        return transform_prompt_tags(text, lambda part: part if part in retained else None)
 
     def filter_character_tags(self, text: str, plan: CharacterEffectiveOutfit) -> str:
         authority = self.for_character(plan)
@@ -2156,10 +2108,11 @@ class WardrobeAuthority:
                     if owner == plan.target_anchor_id for tag in tags}
         other_keys = {self._key(tag) for owner, tags in authority.character_selected_tags
                       if owner != plan.target_anchor_id for tag in tags} - own_keys
-        return ", ".join(authority.filter_tags(tuple(
+        retained = authority.filter_tags(tuple(
             part for part in split_tags(text) if self._key(part) not in other_keys
             or outfit_tag_slot(part) in plan.appearance_accessory_slots
-        )))
+        ))
+        return transform_prompt_tags(text, lambda part: part if part in retained else None)
 
     def filter_prose(self, text: str, *, protected_tags: tuple[str, ...] = ()) -> str:
         result = str(text or "")
@@ -2169,6 +2122,8 @@ class WardrobeAuthority:
             reverse=True,
         ):
             result = self._remove_prose_tag(result, tag, protected_tags=protected_tags)
+        if result == str(text or ""):
+            return result
         result = re.sub(r"\bwears?\s*(?=,|;|\band\b|$)", "", result, flags=re.I)
         result = re.sub(r"\s+,", ",", result)
         return re.sub(r"\s{2,}", " ", result).strip(" ,;")
@@ -2195,6 +2150,8 @@ class WardrobeAuthority:
         )
         for tag in sorted(other_tags, key=len, reverse=True):
             result = self._remove_prose_tag(result, tag, protected_tags=tuple(own_keys))
+        if result == str(text or ""):
+            return result
         result = re.sub(r"\s+and\s+(?=(?:is|are)\b)", " ", result, flags=re.I)
         return re.sub(r"\s{2,}", " ", result).strip(" ,;")
 
@@ -4455,7 +4412,11 @@ def _without_omitted_appearance(
     result = str(text or "")
     for dimension in dimensions:
         result = _sub_appearance_dimension(dimension, "", result)
+    if result == str(text or ""):
+        return result
     result = re.sub(r"\b(?:and|with)\s*(?=[,;]|$)", "", result, flags=re.I)
+    if result == str(text or ""):
+        return result
     result = re.sub(r"\s+,", ",", result)
     result = re.sub(r",\s*(?=,|;|$)", "", result)
     result = re.sub(r"\s{2,}", " ", result)
@@ -4514,9 +4475,8 @@ def _enforce_nai_cosplay_tags(
             ):
                 character["prompt"] += f", {rendered}"
     if assigned:
-        retained = ", ".join(
-            part for part in split_tags(nai_plan["global_prompt"])
-            if tag_key(part) not in assigned
+        retained = transform_prompt_tags(
+            nai_plan["global_prompt"], lambda part: None if tag_key(part) in assigned else part
         )
         if retained:
             nai_plan["global_prompt"] = retained
@@ -4588,7 +4548,7 @@ def controlled_character_outfit_detail(
         result = " ".join(str(detail or "").split()).strip(" ,;")
         result = re.sub(r"\b(?:and\s+)?(?:is|are)\s*(?=$|[,;.])", "", result, flags=re.I)
         return re.sub(r"\s{2,}", " ", result).strip(" ,;") or character_name
-    return " ".join(str(detail or "").split()).strip(" ,;")
+    return str(detail or "")
 
 
 def character_wardrobe_authority_context(
@@ -6376,12 +6336,6 @@ class PromptPipeline:
                 force_multi_character=True, background_from_writer=True,
             )
             nai_plan["global_prompt"] = built.final_prompt
-            if built.used_default_style:
-                nai_plan["global_prompt"] = preserve_nai_global_artist_tags(
-                    nai_plan["global_prompt"], active_artist_tags(
-                        prompt_config, prompt_config.get("_artist_preset_index")
-                    ),
-                )
             summary.update(
                 nai_characters=nai_plan["characters"], nai_canvas=canvas,
                 nai_composition_analysis=nai_plan["composition_analysis"],
@@ -6424,10 +6378,26 @@ class PromptPipeline:
         canvas_size: tuple[int, int] | None = None,
         canvas_size_explicit: bool = False,
         nai_reference: bool = False,
+        studio_actors: list[dict[str, Any]] | None = None,
     ) -> PromptPipelineResult:
         """Keep native NAI lettering outside the visual prompt pipeline."""
-        diagnostic_run_id = self._llm_diagnostics.start_run()
         config = apply_config_preset(dict(self.config))
+        if has_mode_conflict(user_prompt or ""):
+            return PromptPipelineResult("", {"skipped_reason": "scene_mode_conflict"})
+        if has_direct_flag(user_prompt or ""):
+            if mode != "txt2img" or nai_reference or multi_person:
+                return PromptPipelineResult("", {"skipped_reason": "scene_direct_syntax"})
+            settings = getattr(self, "artist_session_settings", None)
+            if settings is not None:
+                chosen = settings.get(str(getattr(event, "unified_msg_origin", "") or "").strip())
+                if chosen is not None:
+                    config["active_artist_preset"] = chosen
+            try:
+                final, summary = direct_plan(user_prompt, config, studio_actors=studio_actors)
+            except ValueError as exc:
+                return PromptPipelineResult("", {"skipped_reason": str(exc)})
+            return PromptPipelineResult(final, summary)
+        diagnostic_run_id = self._llm_diagnostics.start_run()
         if nai_reference:
             config = nai_reference_config(config)
         canvas = resolve_nai_canvas(
@@ -6459,12 +6429,31 @@ class PromptPipeline:
                     text_request.validate(canvas["model"])
                 except ValueError as exc:
                     return PromptPipelineResult("", {"skipped_reason": str(exc).split(":")[0], "llm_error": str(exc)})
+        # Expand only the user's visual text, never a quoted spell or reference.
+        scene = None
+        use_instances, body = strip_nai_character_switch(original)
+        if (mode == "txt2img" and self._bool("prompt_optimize_enabled", True)
+                and not strip_raw_prefix(body)[0] and original and visual.startswith(original)):
+            try:
+                scene = expand_scene(original, nai=use_instances)
+            except ValueError as exc:
+                return PromptPipelineResult("", {"skipped_reason": str(exc)})
+            visual = scene.text + visual[len(original):]
+            original = scene.text
         result = await self._build_visual_prompt(
             event, visual, mode, multi_person=multi_person,
             original_user_prompt=original, canvas_size=canvas_size,
             canvas_size_explicit=canvas_size_explicit, text_request=text_request,
             **({"nai_reference": True} if nai_reference else {}),
         )
+        if scene and result.final_prompt and (scene.outfits or scene.pins):
+            result.summary["scene_outfits"] = sorted(scene.outfits)
+            result.summary["scene_positions"] = scene.pins
+            if use_instances:
+                try:
+                    scene.apply(result.summary.get("nai_characters", []))
+                except ValueError as exc:
+                    return PromptPipelineResult("", {**result.summary, "skipped_reason": str(exc)})
         if diagnostic_run_id:
             result.summary["llm_diagnostics_run_id"] = diagnostic_run_id
         if result.final_prompt and text_request.texts:
@@ -6543,9 +6532,6 @@ class PromptPipeline:
             re.IGNORECASE,
         )
         prompt = legacy_creative_flag_re.sub(" ", original_prompt).strip()
-        prompt = re.sub(r"^[\s,，;；:：]+|[\s,，;；:：]+$", "", prompt)
-        prompt = re.sub(r"([,，;；])\s*[,，;；]+", r"\1", prompt)
-        prompt = re.sub(r"\s+", " ", prompt)
         requested_outfit_mode = requested_wardrobe_mode(prompt)
         casual_life_requested = requested_outfit_mode == "casual_profile"
         creative_private_requested = requested_outfit_mode == "creative_fallback"
@@ -6572,6 +6558,12 @@ class PromptPipeline:
         if switch_error is not None:
             preset_index = None
             summary["artist_preset_switch_error"] = switch_error
+        try:
+            from .artist_cfg import active_artist_cfg, active_artist_sampling
+        except ImportError:
+            from artist_cfg import active_artist_cfg, active_artist_sampling
+        summary["artist_cfg"] = active_artist_cfg(preset_config, preset_index)
+        summary["artist_sampling"] = active_artist_sampling(preset_config, preset_index)
         summary["negative_prompt"] = active_negative_prompt(preset_config, preset_index)
         if not raw_mode:
             raw_mode, raw_prompt = strip_raw_prefix(prompt)
@@ -8283,13 +8275,9 @@ class PromptPipeline:
                         "identity_tags": list(identity_tags),
                     }
                 )
-            structured_identity_blocks = tuple(
-                dict.fromkeys(
-                    block for block in effective_identity_blocks if block
-                )
-            )
+            structured_identity_blocks = tuple(block for block in effective_identity_blocks if block)
             structured_detail_blocks = tuple(
-                dict.fromkeys(block for block in effective_detail_blocks if block)
+                block for block in effective_detail_blocks if block
             )
             if profile_fallback_overridden_tags:
                 overridden_keys = {

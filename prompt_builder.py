@@ -19,7 +19,6 @@ try:
     from .tag_cleaner import (
         DEFAULT_MAX_CONTENT_TAGS,
         clean_content_tags,
-        display_tag_text,
         join_prompt_parts,
     )
 except ImportError:  # pragma: no cover - fallback for direct script-style imports.
@@ -40,7 +39,6 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
     from tag_cleaner import (
         DEFAULT_MAX_CONTENT_TAGS,
         clean_content_tags,
-        display_tag_text,
         join_prompt_parts,
     )
 
@@ -98,7 +96,7 @@ def build_final_prompt(
         preset_index = int(preset_index)
     raw_mode, raw_prompt = strip_raw_prefix(user_prompt)
     if raw_mode:
-        final = join_prompt_parts([raw_prompt])
+        final = raw_prompt
         return PromptBuildResult(
             final_prompt=final,
             content_tags=final,
@@ -118,7 +116,7 @@ def build_final_prompt(
     )
     use_character = fixed_character is not None
     artist = active_artist_tags(config, preset_index)
-    style_tags = active_style_tags(config).strip()
+    style_tags = active_style_tags(config)
     use_style = wants_default_style(user_prompt, bool(artist.strip() or style_tags))
     use_sensual = wants_sensual_mode(user_prompt, config)
     quality = active_quality_tags(config)
@@ -177,8 +175,7 @@ def build_final_prompt(
         max_tags=max_content_tags,
         # Structured Identity/Details are prose sections, not a reliable set of
         # Danbooru equivalents.  Do not erase appearance tags merely because a
-        # structured character exists; exact tag deduplication still happens in
-        # clean_content_tags and join_prompt_parts.
+        # structured character exists. Preserve writer spelling and repeats.
         strip_character_tags=(
             not preserve_structured_order
             and (use_character or bool(required_core_tags))
@@ -230,7 +227,7 @@ def build_final_prompt(
             ordered_sections.append(copyright_section)
         for blocks in (structured_identity_blocks, structured_detail_blocks):
             section = "; ".join(
-                display_tag_text(str(block).strip())
+                str(block)
                 for block in blocks
                 if str(block or "").strip()
             )
@@ -254,9 +251,7 @@ def build_final_prompt(
         # A newline is visual formatting only.  ComfyUI still needs the comma
         # delimiter between semantic sections, so render block boundaries as
         # `,\n` rather than replacing the delimiter with a bare newline.
-        final_prompt = ",\n".join(
-            section for section in ordered_sections if section
-        )
+        final_prompt = join_prompt_parts(ordered_sections, separator=",\n")
     else:
         if required_count_tags:
             parts.append(", ".join(required_count_tags))
@@ -274,19 +269,17 @@ def build_final_prompt(
         parts.append(content or (user_prompt if fallback_to_user_prompt else ""))
         final_prompt = join_prompt_parts(parts)
     narrative = tuple(
-        str(block or "").strip()
+        str(block or "")
         for block in narrative_blocks
         if str(block or "").strip()
     )
     if narrative:
         separator = ",\n" if preserve_structured_order else ", "
-        final_prompt += separator + ", ".join(
-            display_tag_text(block) for block in narrative
-        )
-    nltags = " ".join(str(nltags or "").split()).strip(" ,;:")
+        final_prompt = join_prompt_parts([final_prompt, *narrative], separator=separator)
+    nltags = str(nltags or "")
     if nltags:
         separator = ",\n" if preserve_structured_order else ", "
-        final_prompt += f"{separator}Nltags: {display_tag_text(nltags)}"
+        final_prompt = join_prompt_parts([final_prompt, f"Nltags: {nltags}"], separator=separator)
     return PromptBuildResult(
         final_prompt=final_prompt,
         content_tags=content,

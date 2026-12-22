@@ -483,6 +483,8 @@ def extract_background_mode(text: str) -> tuple[str, str]:
         for marker in (DEFAULT_PORTRAIT_MARKER, EXPLICIT_SCENE_MARKER)
         if re.search(rf"(?<![\w]){re.escape(marker)}(?![\w])", raw, flags=re.I)
     }
+    if not found:
+        return str(text or ""), ""
     cleaned = raw
     for marker in (DEFAULT_PORTRAIT_MARKER, EXPLICIT_SCENE_MARKER):
         cleaned = re.sub(

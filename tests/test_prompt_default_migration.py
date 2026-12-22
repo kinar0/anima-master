@@ -14,6 +14,7 @@ from danbooru_semantic import (  # noqa: E402
     LEGACY_SEMANTIC_PLAN_SYSTEM_PROMPTS,
 )
 from prompt_templates import DEFAULT_LLM_PROMPT_TEMPLATE, build_llm_prompt  # noqa: E402
+from prompt_visibility import GAZE_POLICY
 
 
 def test_fixed_block_groups_migrate_to_repeatable_rule_once() -> None:
@@ -68,21 +69,24 @@ def test_stored_viewer_guidance_builtin_migrates_to_current_default() -> None:
     migrated = migrate_prompt_defaults({"prompt_builder_template": previous})
 
     assert migrated["prompt_builder_template"] == DEFAULT_LLM_PROMPT_TEMPLATE
-    assert "看向观众" not in build_llm_prompt(
+    assert GAZE_POLICY in build_llm_prompt(
         "女孩在读书", prompt_builder_template=previous
     )
 
 
-def test_builtin_writing_instructions_omit_viewer_gaze_guidance() -> None:
+def test_builtin_and_custom_writers_receive_action_based_gaze_guidance() -> None:
     for mode in ("txt2img", "img2img"):
         for sensual_mode in (False, True):
             prompt = build_llm_prompt(
                 "女孩在读书", mode=mode, sensual_mode=sensual_mode
             )
-            for phrase in ("looking at viewer", "looking_at_viewer", "看向观众"):
-                assert phrase not in prompt
+            assert prompt.count(GAZE_POLICY) == 1
+            custom = build_llm_prompt("女孩在读书", mode=mode, sensual_mode=sensual_mode,
+                                      prompt_builder_template="CUSTOM {theme}")
+            assert custom.startswith("CUSTOM 女孩在读书")
+            assert custom.count(GAZE_POLICY) == 1
 
-    # This is instruction cleanup, not a ban on explicitly requested content.
+    # Gaze design must not erase explicitly requested content.
     requested = "1girl, looking at viewer"
     assert requested in build_llm_prompt(requested)
 

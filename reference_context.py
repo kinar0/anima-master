@@ -25,6 +25,7 @@ class ReferenceContextBuilder:
         get_int: Callable[[str, int], int],
         shorten: Callable[[str, int], str],
         get_bool: Callable[[str, bool], bool] | None = None,
+        get_str: Callable[[str, str], str] | None = None,
     ):
         """Create a reference context builder.
 
@@ -43,11 +44,20 @@ class ReferenceContextBuilder:
         self._logger = logger
         self._get_int = get_int
         self._shorten = shorten
+        self._get_str = get_str or (lambda _key, default: default)
         self._llm_diagnostics = LLMDiagnostics(logger, get_bool or (lambda _key, default: default))
         self._last_summary: ContextVar[dict[str, Any]] = ContextVar(
             f"anima_reference_summary_{id(self)}",
             default={},
         )
+        self._reverse_summary: ContextVar[dict[str, Any]] = ContextVar(
+            f"anima_reverse_summary_{id(self)}", default={},
+        )
+
+    @property
+    def last_reverse_summary(self) -> dict[str, Any]:
+        """Non-secret result of the current request's vision call."""
+        return dict(self._reverse_summary.get())
 
     @property
     def last_summary(self) -> dict[str, Any]:
@@ -64,6 +74,9 @@ class ReferenceContextBuilder:
         self._last_summary.set(dict(value))
 
     async def _image_caption_provider_id(self, event: AstrMessageEvent) -> str:
+        configured = self._get_str("reverse_provider_id", "").strip()
+        if configured:
+            return configured
         return await image_provider_id(self._context, event)
 
     async def image_spell_payload(
@@ -101,11 +114,16 @@ class ReferenceContextBuilder:
         Returns:
             English danbooru tags, or an empty string when unavailable.
         """
+        self._reverse_summary.set({"error": "", "provider_id": ""})
         image_input = image_input or await self._event_image_input(event)
         if not image_input:
+            self._reverse_summary.set({"error": "image_not_found", "provider_id": ""})
             return ""
         provider_id = await self._image_caption_provider_id(event)
+        summary = {"error": "", "provider_id": provider_id}
+        self._reverse_summary.set(summary)
         if not provider_id:
+            self._reverse_summary.set({**summary, "error": "no_image_provider"})
             return ""
         prompt = (
             "请反推这张二次元图片的生图提示词。"
@@ -122,9 +140,18 @@ class ReferenceContextBuilder:
                 image_urls=[image_input],
                 max_tokens=self._get_int("prompt_builder_max_tokens", 700),
             )
-            return str(getattr(response, "completion_text", "") or "").strip()
+            tags = str(getattr(response, "completion_text", "") or "").strip()
+            if not tags:
+                self._reverse_summary.set({**summary, "error": "empty_image_response"})
+            return tags
         except Exception as exc:
-            self._logger.warning("[comfyui_agent] reverse image tags failed: %s", exc)
+            self._reverse_summary.set({
+                **summary, "error": "image_provider_failed", "error_type": type(exc).__name__,
+            })
+            self._logger.warning(
+                "[comfyui_agent] reverse image tags failed: provider=%s error_type=%s",
+                provider_id, type(exc).__name__,
+            )
             return ""
 
     async def reference_prompt_context(

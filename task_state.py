@@ -324,7 +324,7 @@ class TaskRecorder:
         config = apply_config_preset(dict(config or {}))
         prompt_config = config
         characters = sorted(fixed_character_tags(prompt_config).keys())
-        presets = sorted(artist_presets(prompt_config).keys())
+        presets = list(artist_presets(prompt_config).keys())
         active_artist = active_artist_preset_name(prompt_config)
         last_task = self.read()
         prompt_template = _str(config, "prompt_builder_template", "").strip()

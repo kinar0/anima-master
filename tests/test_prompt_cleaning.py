@@ -153,15 +153,15 @@ def test_structured_sections_keep_seven_block_order_and_hard_tags() -> None:
 
     assert result.final_prompt.splitlines() == [
         "masterpiece, best quality, 1girl, solo,",
-        "togawa sakiko,",
-        "bang dream!, @configured artist,",
-        "togawa sakiko has blue hair,",
-        "togawa sakiko wears black pantyhose,",
-        "blue hair, black pantyhose, full body, white background,",
-        "Nltags: togawa sakiko stands against a white wall.",
+        "togawa_sakiko,",
+        "bang_dream!, @configured artist,",
+        "togawa_sakiko has blue_hair,",
+        "togawa_sakiko wears black_pantyhose,",
+        "blue_hair, black_pantyhose, full_body, white_background,",
+        "Nltags: togawa_sakiko stands against a white wall.",
     ]
-    assert result.final_prompt.count("blue hair") == 2
-    assert result.final_prompt.count("black pantyhose") == 2
+    assert result.final_prompt.count("blue_hair") == 2
+    assert result.final_prompt.count("black_pantyhose") == 2
     assert result.final_prompt.count("Nltags:") == 1
     assert "has blue hair" not in result.final_prompt.split("Nltags:", 1)[1]
 
@@ -246,12 +246,12 @@ def test_existing_hard_tags_and_nltags_prevent_chinese_fallback() -> None:
         nltags="exactly two feet visible. bottom of the feet / soles.",
     )
 
-    assert "black pantyhose" in result.final_prompt
+    assert "black_pantyhose" in result.final_prompt
     assert "Nltags: exactly two feet visible" in result.final_prompt
     assert "无角色" not in result.final_prompt
 
 
-def test_final_prompt_uses_spaces_for_danbooru_word_separators() -> None:
+def test_final_prompt_preserves_danbooru_word_separators() -> None:
     result = build_final_prompt(
         user_prompt="character",
         llm_content="hair_ornament, black_dress",
@@ -260,13 +260,13 @@ def test_final_prompt_uses_spaces_for_danbooru_word_separators() -> None:
         nltags="togawa_sakiko wears a black_dress.",
     )
 
-    assert "_" not in result.final_prompt
-    assert r"togawa sakiko \(bang dream!\)" in result.final_prompt
-    assert "hair ornament" in result.final_prompt
-    assert "black dress" in result.final_prompt
+    assert "_" in result.final_prompt
+    assert "togawa_sakiko_(bang_dream!)" in result.final_prompt
+    assert "hair_ornament" in result.final_prompt
+    assert "black_dress" in result.final_prompt
 
 
-def test_final_prompt_escapes_literal_anima_syntax_in_danbooru_names() -> None:
+def test_final_prompt_does_not_add_backslashes_to_danbooru_names() -> None:
     result = build_final_prompt(
         user_prompt="character",
         llm_content="standing",
@@ -274,21 +274,47 @@ def test_final_prompt_escapes_literal_anima_syntax_in_danbooru_names() -> None:
         required_core_tags=("s:p_little_knight", "character_(series)"),
     )
 
-    assert r"s\:p little knight" in result.final_prompt
-    assert r"character \(series\)" in result.final_prompt
+    assert "s:p_little_knight" in result.final_prompt
+    assert "character_(series)" in result.final_prompt
 
 
-def test_anima_syntax_escaping_is_idempotent_and_preserves_weights() -> None:
-    assert display_tag_text(r"s\:p_little_knight") == r"s\:p little knight"
+def test_display_preserves_existing_backslashes_and_weights() -> None:
+    assert display_tag_text(r"s\:p_little_knight") == r"s\:p_little_knight"
     assert display_tag_text("(watercolor:2)") == "(watercolor:2)"
     assert display_tag_text("(s:p_little_knight:1.2)") == (
-        r"(s\:p little knight:1.2)"
+        "(s:p_little_knight:1.2)"
     )
     assert display_tag_text(
         "chihaya_anon has (flat_chest:1.4) and grey_eyes"
-    ) == "chihaya anon has (flat chest:1.4) and grey eyes"
+    ) == "chihaya_anon has (flat_chest:1.4) and grey_eyes"
     assert display_tag_text("(yd_(orange_maru):1.1)") == "(yd_(orange_maru):1.1)"
     assert display_tag_text("(sho_(sho_lwlw):0.95)") == "(sho_(sho_lwlw):0.95)"
+
+
+@pytest.mark.parametrize("structured", [False, True])
+def test_all_prompt_sections_and_nai_artist_restore_do_not_add_backslashes(structured):
+    from nai_character_mode import preserve_nai_global_artist_tags
+
+    artists = "@alpha (scope), @beta[variant], artist:gamma (scope), (delta:1.2)"
+    config = _config()
+    config.update(artist_presets=[f"plain={artists}"], active_artist_preset="plain")
+    result = build_final_prompt(
+        user_prompt="a girl", llm_content="standing, [detail]",
+        config=config, required_core_tags=("s:p_knight", "character_(series)"),
+        structured_character_tags=("s:p_knight", "character_(series)"),
+        structured_identity_blocks=("character has [feature] (visible)",),
+        structured_detail_blocks=("character holds object:blue",),
+        narrative_blocks=("object [label] (nearby)",),
+        nltags="character: [detail] (visible)", preserve_structured_order=structured,
+    )
+    assert "\\" not in result.final_prompt
+    assert "@alpha (scope)" in result.final_prompt
+    assert "@beta[variant]" in result.final_prompt
+    assert "(delta:1.2)" in result.final_prompt
+    restored = preserve_nai_global_artist_tags("1girl, white background", artists)
+    assert "\\" not in restored
+    assert "@alpha (scope)" in restored
+    assert preserve_nai_global_artist_tags(restored, artists).count("@alpha (scope)") == 2
 
 
 def test_nai_numeric_artist_weights_survive_final_assembly() -> None:
@@ -337,9 +363,9 @@ def test_nai_scope_preserves_internal_delimiters_and_duplicates():
     assert split_tags(f"{group}, flat color") == [group, "flat color"]
     assert join_prompt_parts([group, "flat color"]) == f"{group}, flat color"
     assert display_tag_text(f"s:p_knight {group} character_(series)") == (
-        rf"s\:p knight {group} character \(series\)"
+        f"s:p_knight {group} character_(series)"
     )
-    assert split_tags("Tags: standing:, sitting：") == ["standing", "sitting"]
+    assert split_tags("Tags: standing:, sitting：") == ["standing:", "sitting："]
     assert display_tag_text(r"1.2\:\:literal") == r"1.2\:\:literal"
 
 
@@ -367,7 +393,7 @@ def test_structured_identity_keeps_embedded_anima_weight_syntax() -> None:
         preserve_structured_order=True,
     )
 
-    assert "(flat chest:1.4)" in result.final_prompt
+    assert "(flat_chest:1.4)" in result.final_prompt
     assert r"\(flat chest\:1.4\)" not in result.final_prompt
 
 
@@ -384,7 +410,7 @@ def test_raw_mode_does_not_apply_content_tag_limit() -> None:
     assert len(result.content_tags.split(", ")) == 120
 
 
-def test_content_cleaner_removes_high_confidence_semantic_conflicts() -> None:
+def test_content_cleaner_keeps_synonyms_without_spelling_rewrites() -> None:
     cleaned = clean_content_tags(
         "{{holding sword}}, Point a sword at the audience, looking away, "
         "looking at viewer, nude, naked, topless, bottomless, holding nothing, "
@@ -393,47 +419,46 @@ def test_content_cleaner_removes_high_confidence_semantic_conflicts() -> None:
         strip_character_tags=False,
     )
 
-    assert "sword pointed at viewer" in cleaned
+    assert "Point a sword at the audience" in cleaned
     assert "holding sword" in cleaned
     assert "looking away" in cleaned
-    assert "looking at viewer" not in cleaned
+    assert "looking at viewer" in cleaned
     assert "nude" in cleaned
-    assert "naked" not in cleaned
-    assert "topless" not in cleaned
-    assert "bottomless" not in cleaned
+    assert "naked" in cleaned
+    assert "topless" in cleaned
+    assert "bottomless" in cleaned
     assert "holding nothing" not in cleaned
     assert "morning mist" in cleaned
-    assert ", mist," not in f", {cleaned},"
+    assert ", mist," in f", {cleaned},"
     assert "pear blossoms" in cleaned
-    assert "penis" in cleaned
-    assert "punis" not in cleaned
+    assert "punis" in cleaned
     assert "sheer fabric" in cleaned
-    assert "translucent fabric" not in cleaned
+    assert "translucent fabric" in cleaned
 
 
-def test_dangling_english_conjunction_is_removed_from_tag_fragment() -> None:
+def test_english_conjunction_is_not_rewritten_in_tag_fragment() -> None:
     result = build_final_prompt(
         user_prompt="测试角色",
         llm_content="and large breasts, full body",
         config=_config(),
     )
 
-    assert "and large breasts" not in result.final_prompt
+    assert "and large breasts" in result.final_prompt
     assert "large breasts, full body" in result.final_prompt
 
 
-def test_specific_clothing_tags_replace_low_information_roots() -> None:
+def test_specific_clothing_tags_do_not_delete_generic_roots() -> None:
     cleaned = clean_content_tags(
         "shirt, grey shirt, skirt, pleated skirt, thighhighs, black thighhighs",
         strip_character_tags=False,
     )
 
-    assert cleaned == "grey shirt, pleated skirt, black thighhighs"
+    assert cleaned == "shirt, grey shirt, skirt, pleated skirt, thighhighs, black thighhighs"
 
 
-def test_underscore_and_space_spellings_are_deduplicated() -> None:
+def test_underscore_and_space_spellings_and_duplicates_are_preserved() -> None:
     assert join_prompt_parts(["black_thighhighs, black thighhighs"]) == (
-        "black thighhighs"
+        "black_thighhighs, black thighhighs"
     )
 
 
@@ -483,7 +508,7 @@ def test_all_structured_count_tags_bypass_content_cleaning() -> None:
         )
 
         assert result.required_count_tags == count_tags
-        final_head = result.final_prompt.split("togawa sakiko", 1)[0]
+        final_head = result.final_prompt.split("togawa_sakiko", 1)[0]
         assert all(tag.replace("_", " ") in final_head for tag in count_tags)
 
 
@@ -507,7 +532,7 @@ def test_fixed_character_cleaning_preserves_explicit_hair_details() -> None:
     assert cleaned == "lotus hair ornament, floating hair, braid, pubic hair"
 
 
-def test_content_cleaner_limits_synonyms_without_removing_distinct_light_roles() -> (
+def test_content_cleaner_preserves_synonyms_and_distinct_light_roles() -> (
     None
 ):
     cleaned = clean_content_tags(
@@ -518,6 +543,7 @@ def test_content_cleaner_limits_synonyms_without_removing_distinct_light_roles()
     )
 
     assert cleaned == (
-        "light rays, glowing, illuminated, backlighting, rim lighting, "
-        "cast shadows, floating particles, flowing dress, embroidered hem"
+        "light rays, sunbeams, glowing, illuminated, bright, luminous, radiant, "
+        "backlighting, rim lighting, cast shadows, floating particles, "
+        "light particles, flowing dress, dress flowing, embroidered hem"
     )

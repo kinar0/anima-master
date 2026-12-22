@@ -197,7 +197,8 @@ def test_plan_prompt_marks_fixed_character_tags_as_authoritative() -> None:
     assert "从双方角度描述" in prompt
     assert "只用 embrace、cuddling 或 hug 这样的对称词" in prompt
     assert "gaze toward the viewer" not in prompt
-    assert "looking at viewer" not in prompt
+    from prompt_visibility import GAZE_POLICY
+    assert prompt.count(GAZE_POLICY) == 1
 
 
 def test_multi_person_pipeline_builds_hybrid_prompt_and_resolves_each_character():
@@ -275,7 +276,7 @@ def test_multi_person_pipeline_builds_hybrid_prompt_and_resolves_each_character(
     assert result.summary["interaction_count"] == 1
     assert result.summary["hybrid_prompt"] is True
     assert "2girls" in result.final_prompt
-    assert r"green-eyed girl\:" in result.final_prompt
+    assert r"green-eyed girl:" in result.final_prompt
     assert "(green eyes:1.3)" in result.final_prompt
     assert "On the left" not in result.final_prompt
     assert "On the right" not in result.final_prompt
@@ -453,8 +454,8 @@ def test_close_contact_uses_one_group_and_aliases_without_forbidden_concepts():
     assert result.summary["grouped_contact"] is True
     assert result.summary["interaction_aliases_normalized"] is True
     assert result.summary["composition_source"] == "deterministic"
-    assert r"white-haired fox girl\: fox ears, white hair" in result.final_prompt
-    assert r"silver-haired vampire girl\: silver hair, red eyes" in (
+    assert r"white-haired fox girl: fox ears, white hair" in result.final_prompt
+    assert r"silver-haired vampire girl: silver hair, red eyes" in (
         result.final_prompt
     )
     assert "leaning forward" in result.final_prompt
