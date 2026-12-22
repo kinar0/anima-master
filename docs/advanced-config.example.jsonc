@@ -13,6 +13,21 @@
   // turbo 使用 Turbo LoRA 工作流、10 步、CFG 1、euler/simple 与低 CFG 提示词约束。
   "chiyo_preset": "",
 
+  // 画师组 CFG：-1 沿用原参数；0–30 统一覆盖，逐组项优先（例如 ["柔光=5.5"]）。
+  // NAI/非 NAI 均支持，单独覆盖 CFG，不要求开启自定义工作流全参数覆盖。
+  "artist_cfg": -1.0,
+  "artist_cfg_scales": [],
+  // 填好统一值后打开并保存重载，一次性清空逐组 CFG，执行后自动关闭。
+  "artist_cfg_apply_all": false,
+  // 可按组绑定采样器+调度器，例如 ["画师组A=k_euler_ancestral"] / ["画师组A=karras"]。
+  // 默认留空沿用原工作流；NAI k_euler_ancestral 与非 NAI euler_ancestral 自动对应。
+  "artist_sampler": "",
+  "artist_samplers": [],
+  "artist_scheduler": "",
+  "artist_schedulers": [],
+  // 打开并保存重载，一次清空逐组采样器和调度器，统一继承上方值；CFG 独立。
+  "artist_sampling_apply_all": false,
+
   // AstrBot 能访问到的 ComfyUI 地址。
   "comfyui_base_url": "http://127.0.0.1:8188",
 
