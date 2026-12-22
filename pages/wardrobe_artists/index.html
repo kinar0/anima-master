@@ -35,6 +35,16 @@
         <label for="positive">画师 / 正面 tags</label><textarea id="positive" rows="5" maxlength="16000"></textarea>
         <label for="negative">负面 tags</label><textarea id="negative" rows="4" maxlength="16000"></textarea>
         <p id="negative-help"></p>
+        <label for="cfg">CFG</label><input id="cfg" type="number" min="0" max="30" step="any" placeholder="留空继承">
+        <p id="cfg-help"></p>
+        <label for="sampler">采样器</label><input id="sampler" placeholder="例如 k_euler_ancestral；留空继承" pattern="[a-z0-9_]*" maxlength="100" list="sampler-options">
+        <datalist id="sampler-options"><option value="k_euler_ancestral"><option value="k_euler"><option value="k_dpmpp_2m"><option value="euler_ancestral"><option value="euler"></datalist>
+        <label for="scheduler">调度器</label><input id="scheduler" placeholder="例如 karras；留空继承" pattern="[a-z0-9_]*" maxlength="100" list="scheduler-options">
+        <datalist id="scheduler-options"><option value="karras"><option value="exponential"><option value="polyexponential"><option value="native"><option value="normal"><option value="simple"></datalist>
+        <p>默认画师一栏设置统一值，单组留空继承；统一值留空沿用工作流。k_euler_ancestral 在非 NAI 自动对应 euler_ancestral；其他名称须由当前节点支持。</p>
+        <button id="sampling-all" type="button">将此采样器和调度器统一到全部组</button>
+        <p>立即保存两项并清除全部单组采样器与调度器覆盖；CFG 独立保留，其他未保存字段将放弃。</p>
+        <button id="cfg-all" type="button">将此 CFG 一键统一到全部组</button><p>立即保存此 CFG 并清除全部单组 CFG；其他未保存字段将放弃。留空统一则恢复原采样参数。</p>
         <div class="actions">
           <button type="submit" class="primary">保存</button><button id="discard" type="button">放弃修改</button>
           <button id="activate" type="button">设为插件默认</button><button id="delete" type="button" class="danger">删除</button>
@@ -59,7 +69,7 @@
       <p id="render-status" role="status" aria-live="polite"></p>
       <p id="preview-note">点选画师组查看已缓存的示例。</p>
       <img id="image" alt="所选画师组的示例图" hidden>
-      <p>保存 tags 不会触发生图。管理员可在聊天执行 <code>/anm 生成画师组示例图</code> 更新全部，或在命令后加完整组名单独更新。成功的图片会逐张发布。</p>
+      <p>示例图保留最近一次成功生成的结果；修改 tags、CFG、采样设置或共用提示词不会取消绑定，旧图可能与新配置不同。新图成功后才替换，失败保留旧图。保存 tags 不会触发生图。管理员可在聊天执行 <code>/anm 生成画师组示例图</code> 更新全部，或在命令后加完整组名单独更新。成功的图片会逐张发布。</p>
     </section>
   </main>
   <script type="module" src="./app.js"></script>

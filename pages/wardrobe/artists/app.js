@@ -1,6 +1,6 @@
 const bridge = window.AstrBotPluginPage;
 const $ = id => document.getElementById(id);
-const fields = ['name', 'positive', 'negative'];
+const fields = ['name', 'positive', 'negative', 'cfg', 'sampler', 'scheduler'];
 let state, selected = '', dirty = false, busy = false, previewRequest = 0;
 let renderJob = { state: 'idle' }, renderTimer, renderTarget;
 
@@ -48,6 +48,8 @@ function renderList() {
     label.textContent = [
       row.name === state.active ? '插件默认' : '',
       state.previews.includes(row.name) ? '有示例' : '暂无示例',
+      `CFG ${row.cfg ?? state.cfg ?? '沿用工作流'}`,
+      [row.sampler || state.sampler, row.scheduler || state.scheduler].filter(Boolean).join(' / '),
     ].filter(Boolean).join(' · ');
     button.append(label);
     button.onclick = () => { if (navigate()) select(row.name); };
@@ -59,7 +61,7 @@ async function showPreview(name) {
   const version = ++previewRequest;
   $('image').hidden = true;
   $('image').removeAttribute('src');
-  $('preview-note').textContent = '暂无匹配当前配置的缓存图。';
+  $('preview-note').textContent = '此画师组尚无已绑定的示例图。';
   if (name === null || !state.previews.includes(name)) return;
   $('preview-note').textContent = '正在读取本地示例…';
   try {
@@ -69,7 +71,7 @@ async function showPreview(name) {
       $('image').src = `data:image/jpeg;base64,${image}`;
       $('image').hidden = false;
     }
-    $('preview-note').textContent = image ? '' : '暂无匹配当前配置的缓存图。';
+    $('preview-note').textContent = image ? '' : '此画师组尚无已绑定的示例图。';
   } catch (error) {
     if (version === previewRequest) $('preview-note').textContent = `预览读取失败：${error.message || error}`;
   }
@@ -84,7 +86,8 @@ function select(name) {
   $('sample-editor').hidden = true;
   $('editor').hidden = false;
   $('title').textContent = row?.name || (name === null ? '新建画师组' : '默认画师');
-  for (const field of fields) $(field).value = row?.[field] || '';
+  for (const field of fields) $(field).value = (['cfg', 'sampler', 'scheduler'].includes(field) && name === '' ? state[field] : row?.[field]) ?? '';
+  $('cfg-help').textContent = name === '' ? '统一 CFG；留空沿用原工作流，单组值优先。' : `留空继承统一 CFG（${state.cfg ?? '原工作流'}）。范围 0–30，支持 NAI。`;
   $('name').readOnly = name !== null;
   $('name').required = name === null;
   $('positive').required = name !== '';
@@ -178,7 +181,7 @@ async function save(action) {
   try {
     state = await bridge.apiPost('artist-groups/save', {
       revision: state.revision, action, name,
-      positive: $('positive').value, negative: $('negative').value,
+      positive: $('positive').value, negative: $('negative').value, cfg: $('cfg').value, sampler: $('sampler').value, scheduler: $('scheduler').value,
     });
     select(action === 'delete' ? '' : name);
     status('已保存，配置即时生效。');
@@ -207,6 +210,31 @@ async function saveSample() {
 }
 
 for (const field of [...fields, 'sample-prompt']) $(field).oninput = () => { dirty = true; status('有未保存的修改。'); };
+$('sampling-all').onclick = async () => {
+  if (busy || !state || !$('sampler').reportValidity() || !$('scheduler').reportValidity()) return;
+  freeze(true);
+  try {
+    state = await bridge.apiPost('artist-groups/save', {
+      revision: state.revision, action: 'sampling_all', sampler: $('sampler').value, scheduler: $('scheduler').value,
+    });
+    select(selected);
+    status('已统一采样器与调度器，全部对应单组覆盖已清除；其他未保存字段已放弃。');
+  } catch (error) { status(`统一失败：${error.message || error}`, true); }
+  finally { freeze(false); }
+};
+$('cfg-all').onclick = async () => {
+  if (busy || !state || !$('cfg').reportValidity()) return;
+  freeze(true);
+  try {
+    state = await bridge.apiPost('artist-groups/save', {
+      revision: state.revision, action: 'cfg_all', cfg: $('cfg').value,
+    });
+    select(selected);
+    status('已统一 CFG，全部单组覆盖已清除；其他未保存字段已放弃。');
+  } catch (error) {
+    status(`统一失败：${error.message || error}`, true);
+  } finally { freeze(false); }
+};
 $('search').oninput = () => { if (state && !busy) renderList(); };
 $('refresh').onclick = () => { if (!state || navigate()) refresh(); };
 $('edit-sample').onclick = () => { if (navigate()) { editSample(); $('sample-prompt').focus(); } };

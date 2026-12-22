@@ -36,7 +36,7 @@ def _config(
     }
 
 
-def test_artist_preset_list_orders_default_first_then_sorted():
+def test_artist_preset_list_orders_default_first_then_insertion_order():
     config = _config(
         presets={"zeta": "artist zeta", "alpha": "artist alpha"},
         default_tags="default tag",
@@ -45,8 +45,8 @@ def test_artist_preset_list_orders_default_first_then_sorted():
     entries = artist_preset_list(config)
     assert entries == [
         ("默认", "default tag"),
-        ("alpha", "artist alpha"),
         ("zeta", "artist zeta"),
+        ("alpha", "artist alpha"),
     ]
 
 
@@ -56,8 +56,8 @@ def test_artist_preset_list_skips_empty_default():
         default_tags="",
     )
     assert artist_preset_list(config) == [
-        ("alpha", "artist alpha"),
         ("zeta", "artist zeta"),
+        ("alpha", "artist alpha"),
     ]
 
 
@@ -67,10 +67,10 @@ def test_active_artist_tags_with_index_selects_nth_entry():
         default_tags="default tag",
         active_preset="zeta",
     )
-    # 默认画师 tags 为第 1 个，排序后画师组 alpha 为第 2 个、zeta 为第 3 个。
+    # 默认画师 tags 为第 1 个，按加入顺序 zeta 为第 2 个、alpha 为第 3 个。
     assert active_artist_tags(config, 1) == "default tag"
-    assert active_artist_tags(config, 2) == "artist alpha"
-    assert active_artist_tags(config, 3) == "artist zeta"
+    assert active_artist_tags(config, 2) == "artist zeta"
+    assert active_artist_tags(config, 3) == "artist alpha"
 
 
 def test_active_artist_tags_out_of_range_returns_empty():
@@ -129,14 +129,14 @@ def test_build_final_prompt_uses_nth_artist_string():
         active_preset="zeta",
     )
     built = build_final_prompt(
-        user_prompt="-s2 少女",
+        user_prompt="-s3 少女",
         llm_content="1girl, standing",
         config=dict(config),
     )
-    # -s2 -> 排序后第 2 个画师串 = alpha，而非当前启用的 zeta。
+    # -s3 -> 按加入顺序第 3 个画师串 = alpha（1=默认，2=zeta，3=alpha），而非当前启用的 zeta。
     assert "artist alpha" in built.final_prompt
     assert "artist zeta" not in built.final_prompt
-    assert "-s2" not in built.final_prompt
+    assert "-s3" not in built.final_prompt
 
 
 def test_build_final_prompt_keeps_enabled_artist_without_switch():
@@ -187,10 +187,10 @@ def test_low_cfg_variant_uses_nth_artist_string():
         active_preset="zeta",
     )
     built = build_final_prompt_low_cfg(
-        user_prompt="-s2 少女",
+        user_prompt="-s3 少女",
         llm_content="1girl, standing",
         config=dict(config),
     )
     assert "artist alpha" in built.final_prompt
     assert "artist zeta" not in built.final_prompt
-    assert "-s2" not in built.final_prompt
+    assert "-s3" not in built.final_prompt

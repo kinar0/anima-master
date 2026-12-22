@@ -6,9 +6,9 @@ from pathlib import Path
 from typing import Any
 
 try:
-    from .tag_cleaner import split_outside_nai_emphasis
+    from .tag_cleaner import join_prompt_parts
 except ImportError:  # pragma: no cover - direct script-style imports.
-    from tag_cleaner import split_outside_nai_emphasis
+    from tag_cleaner import join_prompt_parts
 
 DEFAULT_QUALITY_TAGS = "masterpiece, best quality, score_7, safe,"
 DEFAULT_NEGATIVE_PROMPT = (
@@ -242,7 +242,7 @@ def apply_config_preset(config: dict[str, Any]) -> dict[str, Any]:
     preset_artist_tags = (
         CHIYO_TURBO_ARTIST_TAGS if profile == CHIYO_PROFILE_TURBO else CHIYO_ARTIST_TAGS
     )
-    result["default_artist_tags"] = merge_tag_text(
+    result["default_artist_tags"] = _install_preset_artist_block(
         result.get("default_artist_tags"), preset_artist_tags
     )
     presets = _normalize_chiyo_artist_presets(artist_presets(result))
@@ -352,7 +352,7 @@ def maybe_materialize_chiyo_preset(
             if profile == CHIYO_PROFILE_TURBO
             else CHIYO_ARTIST_TAGS
         )
-        updated["default_artist_tags"] = merge_tag_text(
+        updated["default_artist_tags"] = _install_preset_artist_block(
             updated.get("default_artist_tags"),
             preset_artist_tags,
         )
@@ -385,21 +385,17 @@ def maybe_materialize_chiyo_preset(
     return updated
 
 
+def _install_preset_artist_block(existing: Any, addition: str) -> str:
+    """Install a built-in block once; never split or edit the user's block."""
+    value = str(existing or "")
+    if value.endswith(addition):
+        return value
+    return join_prompt_parts([value, addition])
+
+
 def merge_tag_text(existing: Any, addition: str) -> str:
-    """Merge comma-separated tags while preserving user tags first."""
-    tags: list[str] = []
-    seen: set[str] = set()
-    for source in (existing, addition):
-        for tag in split_outside_nai_emphasis(str(source or "")):
-            text = tag.strip()
-            if not text:
-                continue
-            key = text.lower()
-            if key in seen:
-                continue
-            tags.append(text)
-            seen.add(key)
-    return ", ".join(tags) + ("," if tags else "")
+    """Append the supplied blocks without parsing, rewriting or deduplicating."""
+    return join_prompt_parts([str(existing or ""), addition])
 
 
 def resolve_chiyo_profile(config: dict[str, Any]) -> str:
@@ -460,13 +456,28 @@ def _is_chiyo_enabled(config: dict[str, Any]) -> bool:
 
 def _normalize_chiyo_artist_presets(presets: dict[str, str]) -> dict[str, str]:
     """Merge legacy Chiyo artist preset names into the current name."""
-    result = dict(presets or {})
-    current = result.get(CHIYO_ARTIST_PRESET_NAME, "").strip()
+    source = dict(presets or {})
+    current = source.get(CHIYO_ARTIST_PRESET_NAME, "").strip()
     for legacy_name in CHIYO_ARTIST_LEGACY_PRESET_NAMES:
-        legacy = result.pop(legacy_name, "").strip()
+        legacy = source.get(legacy_name, "").strip()
         if legacy and not current:
             current = legacy
-    if current:
+    has_current_slot = CHIYO_ARTIST_PRESET_NAME in source
+    result: dict[str, str] = {}
+    inserted_current = False
+    for name, value in source.items():
+        if name in CHIYO_ARTIST_LEGACY_PRESET_NAMES:
+            if not has_current_slot and not inserted_current and current:
+                result[CHIYO_ARTIST_PRESET_NAME] = current
+                inserted_current = True
+            continue
+        if name == CHIYO_ARTIST_PRESET_NAME:
+            if current:
+                result[CHIYO_ARTIST_PRESET_NAME] = current
+                inserted_current = True
+            continue
+        result[name] = value
+    if current and not inserted_current:
         result[CHIYO_ARTIST_PRESET_NAME] = current
     return result
 
@@ -478,12 +489,12 @@ def artist_presets(config: dict[str, Any]) -> dict[str, str]:
     if isinstance(configured, dict):
         for name, tags in configured.items():
             name_text = str(name or "").strip()
-            tags_text = str(tags or "").strip()
-            if name_text and tags_text:
+            tags_text = str(tags or "")
+            if name_text and tags_text.strip():
                 presets[name_text] = tags_text
     elif isinstance(configured, list):
         for item in configured:
-            text = str(item or "").strip()
+            text = str(item or "")
             if not text:
                 continue
             candidates = [
@@ -496,10 +507,42 @@ def artist_presets(config: dict[str, Any]) -> dict[str, str]:
             _, separator = min(candidates)
             name, tags = text.split(separator, 1)
             name_text = name.strip()
-            tags_text = tags.strip()
-            if name_text and tags_text:
+            tags_text = tags
+            if name_text and tags_text.strip():
                 presets[name_text] = tags_text
     return presets
+
+
+def freeze_legacy_sorted_artist_presets_once(
+    raw_config: dict[str, Any],
+    *,
+    marker_path: Path,
+) -> tuple[dict[str, Any], bool]:
+    """Sort pre-existing artist presets by name once before using insertion order."""
+    updated = dict(raw_config or {})
+    if marker_path.exists():
+        return updated, False
+    presets = artist_presets(updated)
+    if presets:
+        updated["artist_presets"] = [
+            f"{name}={presets[name]}" for name in sorted(presets)
+        ]
+    return updated, True
+
+
+def write_artist_presets_order_marker(marker_path: Path, count: int) -> None:
+    """Record that existing artist presets have been frozen in their sorted order."""
+    marker_path.parent.mkdir(parents=True, exist_ok=True)
+    temporary_path = marker_path.with_suffix(marker_path.suffix + ".tmp")
+    temporary_path.write_text(
+        json.dumps(
+            {"frozen_sorted_order": True, "count": int(count)},
+            ensure_ascii=False,
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    temporary_path.replace(marker_path)
 
 
 def active_artist_preset_name(config: dict[str, Any]) -> str:
@@ -542,15 +585,15 @@ def artist_preset_list(config: dict[str, Any]) -> list[tuple[str, str]]:
     """Return ordered artist entries matching the display list order.
 
     The default artist tags (when non-empty) come first, followed by saved
-    presets sorted by name. This mirrors the ``/anm 查看画师组`` listing and
+    presets in insertion order. This mirrors the ``/anm 查看画师组`` listing and
     is used to resolve the ``-sN`` switch where N is 1-based.
     """
     entries: list[tuple[str, str]] = []
-    default_tags = str(config.get("default_artist_tags") or DEFAULT_ARTIST_TAGS).strip()
-    if default_tags:
+    default_tags = str(config.get("default_artist_tags") or DEFAULT_ARTIST_TAGS)
+    if default_tags.strip():
         entries.append(("默认", default_tags))
     presets = artist_presets(config)
-    entries.extend((name, presets[name]) for name in sorted(presets))
+    entries.extend(presets.items())
     return entries
 
 
@@ -598,9 +641,11 @@ def extract_artist_preset_switch(
     raw_index = match.group("index")
     index = int(raw_index)
     cleaned = (text[: match.start()] + " " + text[match.end() :]).strip()
-    cleaned = re.sub(r"^[\s,，;；:：]+|[\s,，;；:：]+$", "", cleaned)
-    cleaned = re.sub(r"([,，;；])\s*[,，;；]+", r"\1", cleaned)
-    cleaned = re.sub(r"\s+", " ", cleaned)
+    # Consume only the delimiter belonging to the removed command switch.
+    if not text[:match.start()].strip():
+        cleaned = text[match.end():].lstrip()
+        if cleaned.startswith((",", "，", ";", "；", ":", "：")):
+            cleaned = cleaned[1:].lstrip()
     if index < 1:
         return None, cleaned, f"画师组序号 {raw_index} 无效，应为正整数。"
     entries = artist_preset_list(config)
@@ -623,12 +668,12 @@ def style_presets(config: dict[str, Any]) -> dict[str, str]:
     if isinstance(configured, dict):
         for name, tags in configured.items():
             name_text = str(name or "").strip()
-            tags_text = str(tags or "").strip()
-            if name_text and tags_text:
+            tags_text = str(tags or "")
+            if name_text and tags_text.strip():
                 presets[name_text] = tags_text
     elif isinstance(configured, list):
         for item in configured:
-            text = str(item or "").strip()
+            text = str(item or "")
             if not text:
                 continue
             candidates = [
@@ -641,8 +686,8 @@ def style_presets(config: dict[str, Any]) -> dict[str, str]:
             _, separator = min(candidates)
             name, tags = text.split(separator, 1)
             name_text = name.strip()
-            tags_text = tags.strip()
-            if name_text and tags_text:
+            tags_text = tags
+            if name_text and tags_text.strip():
                 presets[name_text] = tags_text
     return presets
 
@@ -671,12 +716,12 @@ def fixed_character_tags(config: dict[str, Any]) -> dict[str, str]:
     if isinstance(configured, dict):
         for name, tags in configured.items():
             name_text = str(name or "").strip()
-            tags_text = str(tags or "").strip()
-            if name_text and tags_text:
+            tags_text = str(tags or "")
+            if name_text and tags_text.strip():
                 characters[name_text] = tags_text
     elif isinstance(configured, list):
         for item in configured:
-            text = str(item or "").strip()
+            text = str(item or "")
             if not text:
                 continue
             candidates = [
@@ -689,8 +734,8 @@ def fixed_character_tags(config: dict[str, Any]) -> dict[str, str]:
             _, separator = min(candidates)
             name, tags = text.split(separator, 1)
             name_text = name.strip()
-            tags_text = tags.strip()
-            if name_text and tags_text:
+            tags_text = tags
+            if name_text and tags_text.strip():
                 characters[name_text] = tags_text
     return characters
 
@@ -738,7 +783,7 @@ def strip_raw_prefix(prompt: str) -> tuple[bool, str]:
     lowered = text.lower()
     for prefix in RAW_PREFIXES:
         if lowered.startswith(prefix.lower()):
-            return True, text[len(prefix) :].lstrip(" ，,：:").rstrip()
+            return True, text[len(prefix) :].lstrip()
     return False, text
 
 

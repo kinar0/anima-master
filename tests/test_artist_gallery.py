@@ -37,7 +37,7 @@ async def _notify(_message):
 
 
 async def _render(args):
-    Path(args[-1]).write_bytes(b"test image")
+    Path(args[args.index("--sample-output") + 1]).write_bytes(b"test image")
     return {"ok": True}
 
 
@@ -71,8 +71,8 @@ def test_sequential_batch_publication_and_cleanup(tmp_path, monkeypatch):
         assert len(list(first.glob("*.png"))) == 3
         assert timeline[1::2] == [5, 5]
         for args, positive, negative in zip(
-            timeline[::2], ("default artist", "1.2::artist:a::", "artist:b"),
-            ("fallback negative", "alpha negative", "fallback negative"), strict=True,
+            timeline[::2], ("default artist", "artist:b", "1.2::artist:a::"),
+            ("fallback negative", "fallback negative", "alpha negative"), strict=True,
         ):
             assert args[:3] == [
                 "generate",
@@ -91,7 +91,7 @@ def test_sequential_batch_publication_and_cleanup(tmp_path, monkeypatch):
 
         summary = await refresh(fail_on_second)
         assert "已更新 2 张" in summary
-        assert "2. A（RuntimeError）" in summary
+        assert "3. A（RuntimeError）" in summary
         assert gallery._current_batch() == first
         assert [path for path in tmp_path.iterdir() if path.is_dir()] == [first]
         contents = {name: path.read_bytes() for name, path in gallery.available_previews(CONFIG).items()}
@@ -122,7 +122,7 @@ def test_read_only_gallery_cooldown_survives_reload(tmp_path, monkeypatch):
         assert not (tmp_path / "cooldowns.json").exists()
         await gallery.regenerate(CONFIG, ensure_ready=_ready, run_tool=_render, notify=_notify)
         assert await gallery.show(group, CONFIG, "B", send) is None
-        assert [label for label, _ in delivered[-1]] == ["1. 默认", "2. A", "3. B（当前）"]
+        assert [label for label, _ in delivered[-1]] == ["1. 默认", "2. B（当前）", "3. A"]
         assert all(path.is_file() for _, path in delivered[-1])
         reloaded = ArtistGallery(tmp_path, logger)
         clock[0] += 24 * 60 * 60 - 1
@@ -131,7 +131,8 @@ def test_read_only_gallery_cooldown_survives_reload(tmp_path, monkeypatch):
         clock[0] += 1
         updated = dict(CONFIG, artist_negative_prompts=["A=new negative"])
         assert await reloaded.show(group, updated, "B", send) is None
-        assert delivered[-1][1] == ("2. A", None)
+        assert delivered[-1][2][0] == "3. A"
+        assert delivered[-1][2][1].read_bytes() == b"test image"
 
     asyncio.run(exercise())
 
@@ -183,7 +184,7 @@ def test_first_batch_publishes_as_it_goes_and_single_retry_leaves_other_images(t
     async def first_batch(args):
         calls.append(args)
         if "artist:a" in args[1]:
-            assert set(gallery.available_previews(CONFIG)) == {""}
+            assert set(gallery.available_previews(CONFIG)) == {"", "B"}
             return {"ok": False, "error": "workflow_failed"}
         return await _render(args)
 
@@ -196,7 +197,7 @@ def test_first_batch_publishes_as_it_goes_and_single_retry_leaves_other_images(t
         kwargs = {"ensure_ready": _ready, "notify": _notify}
         summary = await gallery.regenerate(CONFIG, run_tool=first_batch, **kwargs)
         assert "已更新 2 张" in summary
-        assert "2. A（workflow_failed）" in summary
+        assert "3. A（workflow_failed）" in summary
         assert set(gallery.available_previews(CONFIG)) == {"", "B"}
         assert "没有找到" in await gallery.regenerate(CONFIG, name="missing", run_tool=individual, **kwargs)
         assert "已更新 1 张" in await gallery.regenerate(CONFIG, name="A", run_tool=individual, **kwargs)
@@ -252,10 +253,10 @@ def test_resume_from_named_group_and_web_job_reports_progress(tmp_path, monkeypa
 
     async def exercise():
         summary = await gallery.regenerate(
-            CONFIG, start_at="A", ensure_ready=_ready, run_tool=render, notify=_notify,
+            CONFIG, start_at="B", ensure_ready=_ready, run_tool=render, notify=_notify,
         )
         assert "已更新 2 张" in summary
-        assert set(gallery.available_previews(CONFIG)) == {"A", "B"}
+        assert set(gallery.available_previews(CONFIG)) == {"B", "A"}
         await ComfyUIAgentPlugin._run_artist_web_job(plugin, "", CONFIG)
         assert set(gallery.available_previews(CONFIG)) == {"", "A", "B"}
         assert plugin._artist_web_job["state"] == "done"
@@ -288,3 +289,60 @@ def test_only_first_output_is_cached_and_png_metadata_is_removed(tmp_path):
     assert not runner.image_outputs.exists()
     with Image.open(output) as image:
         assert image.info == {}
+
+
+def test_bindings_survive_all_settings_changes_reload_and_failed_replacement(tmp_path, monkeypatch):
+    monkeypatch.setattr(artist_gallery, "BATCH_PAUSE_SECONDS", 0)
+    gallery = ArtistGallery(tmp_path, logging.getLogger(__name__))
+    kwargs = dict(ensure_ready=_ready, notify=_notify)
+
+    async def fail(args):
+        return {"ok": False, "error": "workflow_failed"}
+
+    async def exercise():
+        await gallery.regenerate(CONFIG, run_tool=_render, **kwargs)
+        original = gallery.available_previews(CONFIG)
+        changed = dict(CONFIG, artist_presets=["A=changed artist", "B=changed b", "C=artist:c"],
+                       default_artist_tags="changed default", negative_prompt="new negative",
+                       artist_negative_prompts=["A=changed negative"], quality_prefix="new quality",
+                       style_tags="new style", artist_sample_prompt="new scene", artist_cfg=7,
+                       artist_sampler="k_euler", artist_scheduler="karras")
+        reloaded = ArtistGallery(tmp_path, logging.getLogger(__name__))
+        assert reloaded.available_previews(changed) == original
+        assert "失败 4 张" in await reloaded.regenerate(changed, run_tool=fail, **kwargs)
+        assert reloaded.available_previews(changed) == original
+        await reloaded.regenerate(changed, name="A", run_tool=_render, **kwargs)
+        updated = reloaded.available_previews(changed)
+        assert updated["A"] != original["A"]
+        assert updated["B"] == original["B"]
+        assert updated[""] == original[""]
+        # Reverting config must keep the latest successful image, not revive an older hash.
+        assert reloaded.available_previews(CONFIG)["A"] == updated["A"]
+        assert "C" not in updated
+        reduced = dict(changed, artist_presets=["C=artist:c"])
+        await reloaded.regenerate(reduced, run_tool=_render, **kwargs)
+        # Full cleanup cannot remove bindings for temporarily removed groups.
+        restored = ArtistGallery(tmp_path, logging.getLogger(__name__)).available_previews(CONFIG)
+        assert restored["A"] == updated["A"] and restored["A"].is_file()
+        assert restored["B"] == original["B"] and restored["B"].is_file()
+
+    asyncio.run(exercise())
+
+
+def test_legacy_cache_is_adopted_without_guessing_group_ownership(tmp_path):
+    from uuid import uuid4
+    import json
+
+    directory = tmp_path / uuid4().hex
+    directory.mkdir()
+    (tmp_path / "current.json").write_text(json.dumps(directory.name), encoding="utf-8")
+    sample = next(s for s in artist_gallery._samples(CONFIG) if s.name == "A")
+    image = directory / sample.filename
+    Image.new("RGB", (8, 8), "blue").save(image)
+    gallery = ArtistGallery(tmp_path, logging.getLogger(__name__))
+    assert gallery.available_previews(CONFIG) == {"A": image}
+    changed = dict(CONFIG, artist_presets=["B=different artist", "A=new artist", "Other=new artist"])
+    reloaded = ArtistGallery(tmp_path, logging.getLogger(__name__))
+    assert reloaded.available_previews(changed) == {"A": image}
+    assert asyncio.run(reloaded.dashboard_preview(changed, "A"))
+    assert asyncio.run(reloaded.dashboard_preview(changed, "Other")) is None

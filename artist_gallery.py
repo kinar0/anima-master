@@ -66,6 +66,9 @@ class Sample:
     positive: str
     negative: str
     filename: str
+    cfg: float | None = None
+    sampler: str = ""
+    scheduler: str = ""
 
 
 def sample_prompt(config: dict[str, Any]) -> str:
@@ -78,17 +81,24 @@ def _samples(config: dict[str, Any], active: str = "") -> list[Sample]:
     quality = active_quality_tags(config)
     style = active_style_tags(config)
     for index, (name, tags) in enumerate(artist_preset_list(config), start=1):
-        positive = ", ".join(
-            segment for value in (quality, tags, style, common_prompt)
-            if (segment := value.strip(" ,\t\r\n"))
-        )
+        try:
+            from .tag_cleaner import join_prompt_parts
+        except ImportError:
+            from tag_cleaner import join_prompt_parts
+        positive = join_prompt_parts([quality, tags, style, common_prompt])
+        try:
+            from .artist_cfg import active_artist_cfg, active_artist_sampling
+        except ImportError:
+            from artist_cfg import active_artist_cfg, active_artist_sampling
+        cfg = active_artist_cfg(config, index)
+        sampling = active_artist_sampling(config, index)
         negative = active_negative_prompt(config, index)
         digest = hashlib.sha256(json.dumps(
-            [name, positive, negative, SAMPLE_SEED, SAMPLE_SIZE], ensure_ascii=False,
+            [name, positive, negative, SAMPLE_SEED, SAMPLE_SIZE] + ([cfg] if cfg is not None else []) + ([sampling] if any(sampling.values()) else []), ensure_ascii=False,
         ).encode("utf-8")).hexdigest()
         marker = "（当前）" if name == (active or "默认") else ""
         key = "" if index == 1 and str(config.get("default_artist_tags") or "").strip() else name
-        samples.append(Sample(key, f"{index}. {name}{marker}", positive, negative, f"{digest}.png"))
+        samples.append(Sample(key, f"{index}. {name}{marker}", positive, negative, f"{digest}.png", cfg, **sampling))
     return samples
 
 
@@ -138,11 +148,29 @@ class ArtistGallery:
         directory = self._current_batch()
         if directory is None:
             return {}
-        return {
-            sample.name: path
-            for sample in _samples(config)
-            if (path := directory / sample.filename).is_file()
-        }
+        bindings = self._bindings()
+        previous = dict(bindings)
+        previews = {}
+        for sample in _samples(config):
+            # Group identity survives edits to prompts and sampling settings.
+            filename = bindings.get(sample.name, sample.filename)
+            path = directory / filename
+            if path.is_file():
+                previews[sample.name] = path
+                bindings[sample.name] = filename
+        if bindings != previous:
+            _write_json(self.directory / "bindings.json", bindings)
+        return previews
+
+    def _bindings(self) -> dict[str, str]:
+        bindings = _read_json(self.directory / "bindings.json", {})
+        if not isinstance(bindings, dict) or any(
+            not isinstance(name, str) or not isinstance(filename, str)
+            or not re.fullmatch(r"[0-9a-f]{64}\.png", filename)
+            for name, filename in bindings.items()
+        ):
+            raise ValueError("invalid artist gallery bindings")
+        return bindings
 
     async def dashboard_preview(self, config: dict[str, Any], name: str) -> str | None:
         async with self._publication_lock:
@@ -194,10 +222,10 @@ class ArtistGallery:
                 directory = self._current_batch()
                 if directory is None:
                     return "画师组示例图尚未生成，请管理员先运行 /anm 生成画师组示例图。"
+                previews = self.available_previews(config)
                 rows = []
                 for sample in samples:
-                    path = directory / sample.filename
-                    rows.append((sample.label, path if path.is_file() else None))
+                    rows.append((sample.label, previews.get(sample.name)))
                 if not any(path for _, path in rows):
                     return "没有匹配当前画师组配置的示例图，请管理员重新生成。"
                 cooldown = self._claim(session)
@@ -250,6 +278,7 @@ class ArtistGallery:
                 if not (await ensure_ready()).get("ok"):
                     return "ComfyUI 暂不可用，未更新画师组示例图。"
                 staging.mkdir(parents=True)
+                self.available_previews(config)  # Adopt matching legacy files before replacing any.
                 notice = f"开始生成 {len(targets)} 张画师组示例图，成功的图片会逐张发布。"
                 if len(targets) > 1:
                     notice += f"每张结束后间隔 {BATCH_PAUSE_SECONDS} 秒再提交下一张。"
@@ -266,19 +295,21 @@ class ArtistGallery:
                             "--seed", str(SAMPLE_SEED), "--width", str(SAMPLE_SIZE[0]),
                             "--height", str(SAMPLE_SIZE[1]), "--override-size",
                             "--sample-output", str(output),
-                        ])
+                        ] + (["--cfg", str(sample.cfg), "--override-cfg"] if sample.cfg is not None else [])
+                            + (["--artist-sampler", sample.sampler] if sample.sampler else [])
+                            + (["--artist-scheduler", sample.scheduler] if sample.scheduler else []))
                         if not payload.get("ok") or not output.is_file():
                             code = str(payload.get("error") or "no_image")
                             failures.append((sample.label, code if re.fullmatch(r"[a-z][a-z0-9_]{0,79}", code) else "backend_error"))
                             continue
-                        await self._publish_sample(output)
+                        await self._publish_sample(output, sample.name)
                         updated += 1
                     except Exception as exc:
                         failures.append((sample.label, type(exc).__name__))
                 if name is None and not start_at and not failures:
                     async with self._publication_lock:
                         directory = self._current_batch()
-                        keep = {sample.filename for sample in samples}
+                        keep = set(self._bindings().values())
                         for path in directory.glob("*.png"):
                             if path.name not in keep:
                                 path.unlink()
@@ -292,23 +323,27 @@ class ArtistGallery:
             failed_names = "、".join(f"{label}（{reason}）" for label, reason in failures)
             self.logger.warning("[artist_gallery] samples failed: %s", failed_names)
             message += (
-                f"\n失败 {len(failures)} 张：{failed_names}。旧图如有且仍匹配当前配置，会继续显示。"
+                f"\n失败 {len(failures)} 张：{failed_names}。已绑定的旧图会继续显示。"
                 "\n可用 /anm 生成画师组示例图 <组名> 单独重试。"
             )
         return message
 
-    async def _publish_sample(self, output: Path) -> None:
+    async def _publish_sample(self, output: Path, name: str) -> None:
         async with self._publication_lock:
             directory = self._current_batch()
             if directory is not None:
                 directory.mkdir(exist_ok=True)
                 output.replace(directory / output.name)
+                bindings = self._bindings()
+                bindings[name] = output.name
+                _write_json(self.directory / "bindings.json", bindings)
                 return
             directory = self._batch_directory(uuid4().hex)
             directory.mkdir()
             try:
                 output.replace(directory / output.name)
                 _write_json(self.directory / "current.json", directory.name)
+                _write_json(self.directory / "bindings.json", {name: output.name})
             except Exception:
                 self._delete_batch(directory)
                 raise

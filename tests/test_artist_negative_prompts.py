@@ -82,7 +82,7 @@ def test_selected_negative_reaches_anima_workflow():
 def test_pipeline_selects_session_and_request_negatives(tmp_path, optimized, prompt):
     settings = ArtistSessionSettings(tmp_path / "artists.json")
     settings.set("group", "beta")
-    cfg = config() | {"prompt_optimize_enabled": optimized}
+    cfg = config() | {"prompt_optimize_enabled": optimized, "artist_cfg_scales": ["alpha=3", "beta=0"]}
     pipeline = PromptPipeline(
         context=Mock(), config=cfg, logger=Mock(), danbooru_resolver=Mock(),
         researcher=Mock(), get_bool=lambda k, d: cfg.get(k, d),
@@ -93,8 +93,10 @@ def test_pipeline_selects_session_and_request_negatives(tmp_path, optimized, pro
     event = SimpleNamespace(unified_msg_origin="group")
     result = asyncio.run(pipeline.build(event, prompt))
     assert result.summary["negative_prompt"] == "beta negative"
+    assert result.summary["artist_cfg"] == 0
     result = asyncio.run(pipeline.build(event, "-s2 " + prompt))
     assert result.summary["negative_prompt"] == "alpha negative"
+    assert result.summary["artist_cfg"] == 3
     assert settings.get("group") == "beta"
     other = asyncio.run(pipeline.build(SimpleNamespace(unified_msg_origin="other"), prompt))
     assert other.summary["negative_prompt"] == "alpha negative"
