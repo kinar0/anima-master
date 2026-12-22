@@ -1,0 +1,104 @@
+[
+  {
+    "tag": "mitsuyubi",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=mitsuyubi&limit=10",
+    "rows": [
+      {
+        "id": 205212,
+        "antecedent_name": "mitsuyubi",
+        "reason": "",
+        "creator_id": 508240,
+        "consequent_name": "zarei",
+        "status": "active",
+        "forum_topic_id": 35222,
+        "created_at": "2026-03-19T16:52:08.790-04:00",
+        "updated_at": "2026-03-19T16:52:08.790-04:00",
+        "approver_id": 508240,
+        "forum_post_id": null
+      }
+    ]
+  },
+  {
+    "tag": "vistamp",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=vistamp&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "carrier",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=carrier&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "structure",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=structure&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "incoming_headpat",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=incoming_headpat&limit=10",
+    "rows": [
+      {
+        "id": 218649,
+        "antecedent_name": "incoming_headpat",
+        "reason": "",
+        "creator_id": 508240,
+        "consequent_name": "headpatting_viewer",
+        "status": "active",
+        "forum_topic_id": 36286,
+        "created_at": "2026-05-31T05:16:32.386-04:00",
+        "updated_at": "2026-05-31T05:16:32.386-04:00",
+        "approver_id": 508240,
+        "forum_post_id": null
+      }
+    ]
+  },
+  {
+    "tag": "hanging_on",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=hanging_on&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "homeworld_gem_uniform",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=homeworld_gem_uniform&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "wrist_extended",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=wrist_extended&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "calling_card",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=calling_card&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "heart_cheeks",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=heart_cheeks&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "teeth_print",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=teeth_print&limit=10",
+    "rows": []
+  },
+  {
+    "tag": "furry_and_humanization",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=furry_and_humanization&limit=10",
+    "rows": [
+      {
+        "id": 206346,
+        "antecedent_name": "furry_and_humanization",
+        "reason": "",
+        "creator_id": 508240,
+        "consequent_name": "humanoid_and_humanization",
+        "status": "active",
+        "forum_topic_id": 35094,
+        "created_at": "2026-03-26T13:15:31.263-04:00",
+        "updated_at": "2026-03-26T13:15:31.263-04:00",
+        "approver_id": 508240,
+        "forum_post_id": null
+      }
+    ]
+  }
+]

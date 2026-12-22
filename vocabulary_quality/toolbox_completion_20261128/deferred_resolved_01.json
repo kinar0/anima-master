@@ -1,0 +1,520 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "holding_person": {
+      "aliases": [
+        "抱持人物（歧义标签）",
+        "抱人"
+      ],
+      "definition": "抱着或抓着某人（含义模糊的标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "washing": {
+      "aliases": [
+        "清洗/洗涤（模糊标签）",
+        "洗涤"
+      ],
+      "definition": "清洗、洗涤（含义模糊的标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "blue_visor": {
+      "aliases": [
+        "蓝色遮阳帽檐",
+        "蓝色遮阳帽"
+      ],
+      "definition": "蓝色遮阳帽檐/护目遮光板",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "mating_press": {
+      "aliases": [
+        "种付位",
+        "种马压制",
+        "种付けプレス"
+      ],
+      "definition": "屈曲位性交，上位者身体几乎遮住下位者",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/体位"
+      ],
+      "disabled": false
+    },
+    "pouty_lips": {
+      "aliases": [
+        "噘嘴唇（模糊标签）",
+        "噘嘴"
+      ],
+      "definition": "噘嘴唇（模糊标签，建议用更具体标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/面部与表情"
+      ],
+      "disabled": false
+    },
+    "grinding": {
+      "aliases": [
+        "素股",
+        "股交",
+        "夹茎"
+      ],
+      "definition": "女方以裸露或穿衣的阴部摩擦对方阴茎，不插入",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/模拟性行为"
+      ],
+      "disabled": false
+    },
+    "visor": {
+      "aliases": [],
+      "definition": "帽檐或护目遮阳板（含义模糊）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "sword": {
+      "aliases": [
+        "剑",
+        "刀剑",
+        "宝剑",
+        "剣",
+        "大刀",
+        "刀剣",
+        "大剣",
+        "女剣士"
+      ],
+      "definition": "带柄和刀刃的剑类冷兵器",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/武器与防具"
+      ],
+      "disabled": false
+    },
+    "lifted_by_tail": {
+      "aliases": [
+        "尾巴掀裙",
+        "尾巴撩裙子",
+        "尾巴顶起裙摆"
+      ],
+      "definition": "用尾巴掀起裙子或衣物",
+      "trap": "",
+      "contrasts": [
+        [
+          "tail raised",
+          "强调尾巴掀衣，非仅尾巴竖起"
+        ]
+      ],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "shoes": {
+      "aliases": [
+        "鞋子",
+        "鞋"
+      ],
+      "definition": "鞋子，低于脚踝的闭合鞋类",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "fur": {
+      "aliases": [
+        "（歧义标签，请勿使用）"
+      ],
+      "definition": "含义模糊的标签，请勿使用",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "leg_hold": {
+      "aliases": [
+        "腿部持握（歧义标签）",
+        "持腿"
+      ],
+      "definition": "抱腿或夹腿的动作，含义模糊需细分",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "pot": {
+      "aliases": [
+        "壶/罐（模糊标签）",
+        "壶罐"
+      ],
+      "definition": "歧义标签，请改用更具体的标签",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/容器与餐具"
+      ],
+      "disabled": false
+    },
+    "hands_on_own_breasts": {
+      "aliases": [
+        "手放在自己胸部（歧义标签）"
+      ],
+      "definition": "双手放在自己胸部（模糊标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_gesture": {
+      "aliases": [
+        "手势（模糊标签）",
+        "手势"
+      ],
+      "definition": "手势（含糊标签，应改用更具体的标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "arms_across_body": {
+      "aliases": [
+        "双臂展开（向两侧伸展）",
+        "双臂展开"
+      ],
+      "definition": "双臂伸向身体两侧且互相平行，但不交叉",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "gleam": {
+      "aliases": [
+        "光效（消歧义）",
+        "光效"
+      ],
+      "definition": "闪光、发亮的光泽效果",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/光影"
+      ],
+      "disabled": false
+    },
+    "hand_on_breast": {
+      "aliases": [
+        "手放在胸部（模糊标签，勿用）"
+      ],
+      "definition": "歧义标签，勿用，应用hand_on_breasts",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "indian_clothes": {
+      "aliases": [
+        "印度服饰",
+        "印度服"
+      ],
+      "definition": "来自印度（南亚国家）的服饰",
+      "trap": "非「美洲原住民服饰」",
+      "contrasts": [],
+      "categories": [
+        "服装/服装风格"
+      ],
+      "disabled": false
+    },
+    "spirit": {
+      "aliases": [
+        "灵魂/精灵（歧义标签）"
+      ],
+      "definition": "含义模糊的标签，建议改用更明确的替代标签",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "pilot_suit": {
+      "aliases": [
+        "飞行员服装（参见子标签）"
+      ],
+      "definition": "飞行员服装的统称",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "hoop": {
+      "aliases": [],
+      "definition": "环状物（含糊标签，需用更具体标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/其他物件"
+      ],
+      "disabled": false
+    },
+    "frown": {
+      "aliases": [
+        "皱眉",
+        "不高兴表情"
+      ],
+      "definition": "皱眉，表示不悦、不满的表情",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/面部与表情"
+      ],
+      "disabled": false
+    },
+    "skirt_hold": {
+      "aliases": [
+        "提裙",
+        "撩裙"
+      ],
+      "definition": "轻提裙摆但不露内的动作，避免裙子触地",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "texture": {
+      "aliases": [
+        "纹理（歧义标签）",
+        "纹理"
+      ],
+      "definition": "表示画面材质纹理的模糊标签",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/图案"
+      ],
+      "disabled": false
+    },
+    "yellow_visor": {
+      "aliases": [
+        "黄色遮阳帽檐",
+        "黄色遮阳板"
+      ],
+      "definition": "黄色的遮阳帽檐",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "presenting": {
+      "aliases": [
+        "展示邀交姿势",
+        "邀交展示",
+        "主动献身",
+        "展示"
+      ],
+      "definition": "摆出邀请性交的姿势",
+      "trap": "非「展示/呈现」物品",
+      "contrasts": [],
+      "categories": [
+        "身体/姿势"
+      ],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "shoes",
+      "entry": {
+        "aliases": [
+          "鞋子",
+          "鞋",
+          "包脚低帮鞋",
+          "闭口低帮鞋"
+        ],
+        "definition": "鞋子，低于脚踝的闭合鞋类",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装/衣物-鞋履"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sword",
+      "entry": {
+        "aliases": [
+          "剑",
+          "刀剑",
+          "宝剑",
+          "剣",
+          "大刀",
+          "刀剣",
+          "大剣",
+          "女剣士",
+          "剑类武器"
+        ],
+        "definition": "带柄和刀刃的剑类冷兵器",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/武器与防具"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "frown",
+      "entry": {
+        "aliases": [
+          "皱眉",
+          "不高兴表情",
+          "面露不悦",
+          "不悦的表情"
+        ],
+        "definition": "皱眉，表示不悦、不满的表情",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/面部与表情"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "lifted_by_tail",
+      "entry": {
+        "aliases": [
+          "尾巴掀裙",
+          "尾巴撩裙子",
+          "尾巴顶起裙摆",
+          "尾巴把衣服掀起来",
+          "裙摆被尾巴顶起",
+          "衣服被尾巴撩起"
+        ],
+        "definition": "用尾巴掀起裙子或衣物",
+        "trap": "",
+        "contrasts": [
+          [
+            "tail raised",
+            "强调尾巴掀衣，非仅尾巴竖起"
+          ]
+        ],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "arms_across_body",
+      "entry": {
+        "aliases": [
+          "双臂向相反侧横伸且不交叉"
+        ],
+        "definition": "双臂分别横过身体向相反侧伸展，但彼此不交叉；通常近似平行，可位于头顶、胸前或腰前等高度。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "mating_press",
+      "entry": {
+        "aliases": [
+          "种付位",
+          "种马压制"
+        ],
+        "definition": "屈曲位性交，上位者身体几乎遮住下位者",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/体位"
+        ],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795882380419492400-d1d2cbe99c0e.json",
+  "original_files_sha256": {
+    "tags_index_v2.json": "9f65b55527f4e219d8e41f41dc3f9c717774539d7c473552ffcc15250d35466f",
+    "tag_gloss.json": "77ad49e97fe04241b7d930a77c2319350a0ff278d4751331b2a793c6ac73cf87",
+    "tag_browse.json": "4f90a3608afa494025cc783510d4752c5ead52da5eb7360b1c210dfa379a46ca",
+    "tag_deprecated.json": "0a500e1f4f3e7fbb286f5851483d2c963898b2be12167aef4335664963e5578b"
+  },
+  "removals": {
+    "arms_across_body": {
+      "双臂展开（向两侧伸展）": "原站指双臂横过身体、向相反侧伸展而不交叉，不是普通向外张开双臂。",
+      "双臂展开": "普通张开双臂没有双臂横过身体的姿势限定。"
+    },
+    "mating_press": {
+      "种付けプレス": "日文混写，保留已有中文名称。"
+    }
+  },
+  "rejected_new_proposals": [
+    "skirt_hold",
+    "presenting",
+    "fur",
+    "grinding",
+    "pot",
+    "spirit",
+    "visor",
+    "leg_hold",
+    "holding_person",
+    "blue_visor",
+    "yellow_visor",
+    "pilot_suit",
+    "pouty_lips",
+    "indian_clothes",
+    "hands_on_own_breasts",
+    "texture",
+    "hand_on_breast",
+    "washing",
+    "gleam",
+    "hoop",
+    "hand_gesture"
+  ],
+  "preserved_other_entries": 8903,
+  "manual_after": 8909,
+  "limitation": "拒绝新提案不表示歧义旧别名已全部重新验收；未自动禁用或迁移旧标签。"
+}

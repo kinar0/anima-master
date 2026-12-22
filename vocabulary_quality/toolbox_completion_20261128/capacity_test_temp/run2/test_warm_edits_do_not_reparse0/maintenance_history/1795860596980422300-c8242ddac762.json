@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "微笑"
+      ],
+      "categories": [],
+      "definition": "高兴时微微扬起嘴角",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "entries": {
+    "new_test_tag": {
+      "aliases": [
+        "新测试词"
+      ],
+      "categories": [
+        "测试/自建"
+      ],
+      "definition": "新的测试词",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

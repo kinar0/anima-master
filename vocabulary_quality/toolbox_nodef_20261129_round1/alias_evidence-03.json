@@ -1,0 +1,178 @@
+[
+  {
+    "tag": "shirt_hold",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=shirt_hold&limit=5",
+    "rows": [
+      {
+        "name": "shirt_hold",
+        "post_count": 343,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "shirt_hold",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=shirt_hold&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "shirt_hold",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=shirt_hold&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "maid_(fire_emblem:_three_houses)",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=maid_%28fire_emblem%3A_three_houses%29&limit=5",
+    "rows": [
+      {
+        "name": "maid_(fire_emblem:_three_houses)",
+        "post_count": 352,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "maid_(fire_emblem:_three_houses)",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=maid_%28fire_emblem%3A_three_houses%29&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "maid_(fire_emblem:_three_houses)",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=maid_%28fire_emblem%3A_three_houses%29&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hobble",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=hobble&limit=5",
+    "rows": [
+      {
+        "name": "hobble",
+        "post_count": 370,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "hobble",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=hobble&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hobble",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=hobble&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "whisp",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=whisp&limit=5",
+    "rows": [
+      {
+        "name": "whisp",
+        "post_count": 325,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "whisp",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=whisp&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "whisp",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=whisp&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hand_guard",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=hand_guard&limit=5",
+    "rows": [
+      {
+        "name": "hand_guard",
+        "post_count": 362,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "hand_guard",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=hand_guard&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hand_guard",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=hand_guard&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "wrists_extended",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=wrists_extended&limit=5",
+    "rows": [
+      {
+        "name": "wrists_extended",
+        "post_count": 313,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "wrists_extended",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=wrists_extended&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "wrists_extended",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=wrists_extended&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "head_spikes",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=head_spikes&limit=5",
+    "rows": [
+      {
+        "name": "head_spikes",
+        "post_count": 389,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "head_spikes",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=head_spikes&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "head_spikes",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=head_spikes&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "alternate_sleeve_length",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=alternate_sleeve_length&limit=5",
+    "rows": [
+      {
+        "name": "alternate_sleeve_length",
+        "post_count": 432,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "alternate_sleeve_length",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=alternate_sleeve_length&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "alternate_sleeve_length",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=alternate_sleeve_length&limit=5",
+    "rows": []
+  }
+]

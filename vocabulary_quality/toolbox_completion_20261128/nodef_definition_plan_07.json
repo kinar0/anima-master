@@ -1,0 +1,33 @@
+{
+  "state": "manually_curated",
+  "definitions": {
+    "holding_baton": "手持指挥棒、行进乐队棒、接力棒等棒状道具。",
+    "flower_on_chest": "胸口或胸前服饰上有花朵。",
+    "top_pull": "拉扯穿着的上衣，不限定为向上拉。",
+    "corn_cob": "玉米穗的轴芯，也可表现为带着籽粒的棒状玉米穗。",
+    "platform": "可供站立或放置物品的台面、平台。",
+    "coach": "负责指导训练、练习的教练。",
+    "mail": "作为邮递物的信件、邮件。",
+    "packet": "装有物品的小包装、包装袋。",
+    "naked_costume": "扮装服下面没有穿其他衣物的装扮。",
+    "star_pin": "星形的饰针或别针。",
+    "tug": "拉拽、拉扯物体的动作。",
+    "detached_horns": "与头部不直接相连、呈分离状态的角。",
+    "ankle_gun": "装在脚踝位置的枪械。",
+    "brushing": "用刷具梳理毛发、刷洗等动作。",
+    "open_cockpit": "驾驶舱处于敞开、开放状态。",
+    "double_bikini": "两层或更多可辨认层次的比基尼叠穿，不指褶边比基尼。",
+    "holding_finger": "手里握着、拿着一根手指，不限定手指的归属。",
+    "sticky": "表面具有黏性、容易黏附或相互黏住的状态。",
+    "shapes": "画面中作为构图或装饰元素的几何、抽象图形。"
+  },
+  "scope": "首批剩余空释义中的19个可确定普通词义及有效别名项",
+  "method": "人工结合英文普通词义、已审别名和公开文字语境作有限释义；double_bikini具有active别名及目标精确Wiki证据。其他缺精确Wiki项采用英文含义与语境相符的解释，以下仅是语义推断，不声称精确定义验证。",
+  "evidence": [
+    "toolbox_completion_20261128/nodef_pending_alias_evidence_01.json",
+    "toolbox_completion_20261128/nodef_pending_context_02.json",
+    "toolbox_completion_20261128/nodef_pending_context_03.json",
+    "toolbox_nodef_20261129_round1/wiki-15.json"
+  ],
+  "limits": "共现用于排查明显不合语境的解释，不能单独证明词义。未按共现自动删除旧名；不推断holding_finger中手指属于自己还是别人，也不把open_cockpit限定为永久无顶座舱。"
+}

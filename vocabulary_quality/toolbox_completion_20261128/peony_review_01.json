@@ -1,0 +1,30 @@
+{
+  "tag": "chinese_peony",
+  "expected_aliases": ["中国牡丹", "牡丹", "牡丹花"],
+  "expected_definition": "",
+  "additions": ["芍药", "芍药花"],
+  "definition": "芍药花（Chinese peony），区别于木本牡丹。",
+  "removals": {
+    "中国牡丹": "常用英文植物名Chinese peony对应草本芍药；中国牡丹会误指木本牡丹，不能按Chinese加peony逐字译。",
+    "牡丹": "USDA资料将Chinese peony对应Paeonia lactiflora并列出中文芍药；牡丹为不同植物，移除本条错误对应。",
+    "牡丹花": "本词常用义为芍药花，牡丹花会召回不同的木本花卉。"
+  },
+  "sources": [
+    {
+      "url": "https://npgsweb.ars-grin.gov/gringlobal/taxon/taxonomydetail?id=105031",
+      "title": "USDA GRIN-Global Paeonia lactiflora",
+      "paraphrase": "同一分类条目列出英文Chinese peony和中文芍药。"
+    },
+    {
+      "url": "https://shflora.ibiodiversity.net/Pages/Paeonia_lactiflora.html",
+      "title": "上海数字植物志 芍药",
+      "paraphrase": "植物志将Paeonia lactiflora列为芍药。"
+    },
+    {
+      "url": "https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=chinese+peony&filter=latinKewPrefName%3A%22Paeonia+%C3%97+suffruticosa+Andrews%22&fuzzy=false&nameType=all&query=Paeonia",
+      "title": "Kew MPNS chinese peony",
+      "paraphrase": "非科学俗名可能关联多个芍药类物种，不能宣称该俗名在所有语境中唯一对应一个分类单元。"
+    }
+  ],
+  "limitation": "Danbooru精确Wiki正文为空，采用已核对的常用英语植物名义；不宣称已鉴定每张带该标签的图片。没有读取图片。"
+}

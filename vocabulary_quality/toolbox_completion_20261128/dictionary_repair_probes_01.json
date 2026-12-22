@@ -1,0 +1,196 @@
+{
+  "cases": [
+    {
+      "tag": "chinese_peony",
+      "text": "花瓶里插着芍药花。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "vase",
+        "chinese_peony"
+      ]
+    },
+    {
+      "tag": "chinese_peony",
+      "text": "花瓶里插着牡丹花。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "vase",
+        "peony_(flower)"
+      ]
+    },
+    {
+      "tag": "head_spikes",
+      "text": "怪物头上的尖刺很长。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "monster",
+        "head_spikes"
+      ]
+    },
+    {
+      "tag": "head_spikes",
+      "text": "他留着蓬松的爆炸头。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "fluffy",
+        "afro"
+      ]
+    },
+    {
+      "tag": "double_bowtie",
+      "text": "他戴着双层领结。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "double_bowtie"
+      ]
+    },
+    {
+      "tag": "double_bowtie",
+      "text": "她头上有双层蝴蝶结。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "bow"
+      ]
+    },
+    {
+      "tag": "shirt_slip",
+      "text": "她的衬衫滑开了，露出肚脐。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "shirt_slip",
+        "public_indecency",
+        "exhibitionism",
+        "navel"
+      ]
+    },
+    {
+      "tag": "shirt_slip",
+      "text": "她的衬衫下摆没塞进裤子。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "shirttail"
+      ]
+    },
+    {
+      "tag": "top_pull",
+      "text": "她的上衣被拉扯。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "top_pull"
+      ]
+    },
+    {
+      "tag": "top_pull",
+      "text": "她的裤子被拉扯。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "pants",
+        "pulling",
+        "tug"
+      ]
+    },
+    {
+      "tag": "open_cockpit",
+      "text": "驾驶舱敞开着。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "open_cockpit"
+      ]
+    },
+    {
+      "tag": "open_cockpit",
+      "text": "驾驶舱没有敞开。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "cockpit"
+      ]
+    },
+    {
+      "tag": "detached_horns",
+      "text": "她有与头部分离的角。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "detached_horns"
+      ]
+    },
+    {
+      "tag": "detached_horns",
+      "text": "她没有与头部分离的角。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": []
+    },
+    {
+      "tag": "sticky",
+      "text": "桌面摸上去黏糊的。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "desktop_(computing)",
+        "sticky"
+      ]
+    },
+    {
+      "tag": "sticky",
+      "text": "桌面没有发黏。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "desktop_(computing)"
+      ]
+    },
+    {
+      "tag": "animal_earrings",
+      "text": "她戴着动物造型耳环。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "animal_earrings"
+      ]
+    },
+    {
+      "tag": "animal_ear_earrings",
+      "text": "她戴着动物造型耳环。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "animal_earrings"
+      ]
+    },
+    {
+      "tag": "animal_ear_earrings",
+      "text": "她的动物耳朵上戴着耳环。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "animal_ear_earrings"
+      ]
+    },
+    {
+      "tag": "animal_earrings",
+      "text": "她的动物耳朵上戴着耳环。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "animal_ear_earrings"
+      ]
+    }
+  ],
+  "observed_expected": 20,
+  "count": 20,
+  "mismatches": [],
+  "limitation": "20个本地召回及近邻案例，不是通用准确率或端到端生图。语义取舍有独立英文与原站证据，未仅为了让案例通过而改解析器。"
+}

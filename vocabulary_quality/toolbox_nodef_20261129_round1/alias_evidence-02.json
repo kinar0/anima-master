@@ -1,0 +1,96 @@
+[
+  {
+    "tag": "top_pull",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=top_pull&limit=5",
+    "rows": [
+      {
+        "name": "top_pull",
+        "post_count": 445,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "top_pull",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=top_pull&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "top_pull",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=top_pull&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "animal_ear_earrings",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=animal_ear_earrings&limit=5",
+    "rows": [
+      {
+        "name": "animal_ear_earrings",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "animal_ear_earrings",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=animal_ear_earrings&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "animal_ear_earrings",
+        "consequent_name": "animal_ear_piercing",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "animal_ear_earrings",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=animal_ear_earrings&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hand_to_forehead",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=hand_to_forehead&limit=5",
+    "rows": [
+      {
+        "name": "hand_to_forehead",
+        "post_count": 431,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "hand_to_forehead",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=hand_to_forehead&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hand_to_forehead",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=hand_to_forehead&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "chest_fur",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=chest_fur&limit=5",
+    "rows": [
+      {
+        "name": "chest_fur",
+        "post_count": 608,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "chest_fur",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=chest_fur&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "chest_fur",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=chest_fur&limit=5",
+    "rows": []
+  }
+]

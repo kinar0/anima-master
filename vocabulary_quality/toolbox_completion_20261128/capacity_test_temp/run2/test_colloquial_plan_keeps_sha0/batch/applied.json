@@ -1,0 +1,102 @@
+{
+  "state": "applied",
+  "directory": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_completion_20261128\\capacity_test_temp\\run2\\test_colloquial_plan_keeps_sha0",
+  "base_revision": "09f82536bd8d15296d00ad261e35662ec0a511d55cba18b8bb111edbcc749586",
+  "catalog_total": 7,
+  "changes": [
+    {
+      "tag": "from_above",
+      "before": [
+        "俯视",
+        "从上方拍摄"
+      ],
+      "after": [
+        "俯视",
+        "相机向下拍"
+      ],
+      "definition": "相机从上方向下拍摄",
+      "categories": [
+        "镜头"
+      ]
+    },
+    {
+      "tag": "looking_down",
+      "before": [
+        "俯视",
+        "低头"
+      ],
+      "after": [
+        "俯视",
+        "低头",
+        "人物向下看"
+      ],
+      "definition": "人物视线向下",
+      "categories": []
+    }
+  ],
+  "skipped": [],
+  "conflicts": [],
+  "existing_shared_aliases": [
+    {
+      "tag": "from_above",
+      "alias": "俯视",
+      "other_tags": [
+        "looking_down"
+      ]
+    },
+    {
+      "tag": "looking_down",
+      "alias": "俯视",
+      "other_tags": [
+        "from_above"
+      ]
+    }
+  ],
+  "unreviewed_removals": [],
+  "manual_edits_preserved": 0,
+  "revision": "73717b27fd929749ea9a4667e4163bb895ab45226d6529067575f0c75a07ca58",
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_completion_20261128\\capacity_test_temp\\run2\\test_colloquial_plan_keeps_sha0\\maintenance_history\\1795860598927207100-8e84b2514d23.json",
+  "overlay_sha256": "384bfc3c95c3543cad218b95ab9091bbd8ed4461cd8835e05b84e5c9b86607f4",
+  "original_files_sha256": {
+    "tags_index_v2.json": "c450d82c9aabba60462ec3ca181054d08620c0a8e51109fc51a9a581cdb4afb9",
+    "tag_browse.json": "3ff2779ad0597d2c3ae71d57188c87b86f6c2b08204e2cece571304e082ad68d",
+    "tag_gloss.json": "1b0c837a3bca78e362ed88292241bdc4e3af0bf8343f1d049d9e0e809dcf8af7"
+  },
+  "applied_entries": {
+    "from_above": {
+      "aliases": [
+        "俯视",
+        "相机向下拍"
+      ],
+      "definition": "相机从上方向下拍摄",
+      "trap": "",
+      "contrasts": [
+        [
+          "looking_down",
+          "相机方向不同于人物视线"
+        ]
+      ],
+      "categories": [
+        "镜头"
+      ],
+      "disabled": false
+    },
+    "looking_down": {
+      "aliases": [
+        "俯视",
+        "低头",
+        "人物向下看"
+      ],
+      "definition": "人物视线向下",
+      "trap": "",
+      "contrasts": [
+        [
+          "from_above",
+          "人物视线不同于相机方向"
+        ]
+      ],
+      "categories": [],
+      "disabled": false
+    }
+  }
+}

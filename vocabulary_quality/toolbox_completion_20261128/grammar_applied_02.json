@@ -1,0 +1,8205 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "holding_bag": {
+      "aliases": [
+        "提着包",
+        "拿着包",
+        "手持包袋",
+        "拿包",
+        "提包"
+      ],
+      "definition": "手持袋子或包",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_cheek": {
+      "aliases": [
+        "手贴自己脸颊",
+        "手托自己脸颊",
+        "手放在自己脸颊上",
+        "托腮",
+        "手托脸颊"
+      ],
+      "definition": "单手托/放在自己脸颊上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "covering_own_mouth": {
+      "aliases": [
+        "捂住自己的嘴",
+        "自己捂嘴",
+        "掩嘴",
+        "捂嘴"
+      ],
+      "definition": "用手主动捂住自己的嘴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_polearm": {
+      "aliases": [
+        "持长柄武器",
+        "握长枪",
+        "手握长柄武器",
+        "手握长枪",
+        "手持长柄武器",
+        "拿着长柄武器"
+      ],
+      "definition": "手持长柄武器（如长矛、戟等）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_face": {
+      "aliases": [
+        "手放在他人脸上",
+        "触碰他人脸",
+        "手放在对方脸上",
+        "手碰对方的脸"
+      ],
+      "definition": "一只手放在他人脸上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "grabbing_another's_ass": {
+      "aliases": [
+        "抓握他人臀部",
+        "抓臀",
+        "揉屁股",
+        "捏臀",
+        "抓对方屁股",
+        "捏对方臀部"
+      ],
+      "definition": "抓他人的臀部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false
+    },
+    "holding_fan": {
+      "aliases": [
+        "拿着扇子",
+        "持扇",
+        "手持扇子",
+        "拿扇子"
+      ],
+      "definition": "手持团扇或折扇",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_microphone": {
+      "aliases": [
+        "拿着麦克风",
+        "持麦",
+        "手持话筒",
+        "手持麦克风",
+        "握麦克风"
+      ],
+      "definition": "手持麦克风",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_tray": {
+      "aliases": [
+        "托着托盘",
+        "端托盘",
+        "端着托盘",
+        "拿着托盘"
+      ],
+      "definition": "手持托盘",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_instrument": {
+      "aliases": [
+        "持乐器",
+        "拿乐器",
+        "拿着乐器",
+        "手持乐器"
+      ],
+      "definition": "手持任意乐器，通常用来演奏",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_chin": {
+      "aliases": [
+        "手托下巴",
+        "手放下巴",
+        "手放在下巴",
+        "手撑下巴",
+        "手抵下巴"
+      ],
+      "definition": "一只手托着自己的下巴，常表沉思或无聊",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hands_on_own_face": {
+      "aliases": [
+        "双手捧脸",
+        "捂脸",
+        "双手贴脸",
+        "双手捧着自己的脸"
+      ],
+      "definition": "双手触碰自己的脸",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_bouquet": {
+      "aliases": [
+        "手持花束",
+        "捧花",
+        "拿着花束",
+        "手捧花束"
+      ],
+      "definition": "手持一束花",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/花卉"
+      ],
+      "disabled": false
+    },
+    "holding_animal": {
+      "aliases": [
+        "抱着动物",
+        "抱动物",
+        "手里托着动物"
+      ],
+      "definition": "抱着或托着动物",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_poke_ball": {
+      "aliases": [
+        "拿着精灵球",
+        "持精灵球",
+        "手持精灵球"
+      ],
+      "definition": "手持精灵球（任意种类）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_own_dress": {
+      "aliases": [
+        "提起自己的连衣裙",
+        "提裙",
+        "提起自己连衣裙",
+        "提着自己的连衣裙"
+      ],
+      "definition": "以不暴露的方式提起自己裙摆，通常避免拖地",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_head": {
+      "aliases": [
+        "手放在自己头上",
+        "手按头",
+        "摸自己的头"
+      ],
+      "definition": "单手放在自己头上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_stuffed_toy": {
+      "aliases": [
+        "抱着毛绒玩具",
+        "抱毛绒",
+        "拿着玩偶",
+        "拿着毛绒玩具"
+      ],
+      "definition": "手持毛绒玩具",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "pulling_own_clothes": {
+      "aliases": [
+        "自拉衣物",
+        "自拉衣",
+        "拉扯自己的衣服",
+        "拉自己的衣服"
+      ],
+      "definition": "自己往下拉扯身上的衣物",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "grabbing_own_breast": {
+      "aliases": [
+        "自摸胸部",
+        "自摸胸",
+        "揉自己的胸",
+        "自摸乳房",
+        "摸自己的胸",
+        "抓自己的胸"
+      ],
+      "definition": "抓握或揉捏自己的乳房",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_to_own_mouth": {
+      "aliases": [
+        "手置于嘴边",
+        "手置嘴边",
+        "手放在自己嘴边",
+        "手靠近自己嘴边"
+      ],
+      "definition": "手放在自己嘴边但不遮住，如打哈欠、耳语",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_plate": {
+      "aliases": [
+        "端着盘子",
+        "端盘子",
+        "拿着盘子"
+      ],
+      "definition": "手持盘子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "grabbing_another's_arm": {
+      "aliases": [
+        "抓住他人手臂",
+        "抓手臂",
+        "抓住别人的手臂",
+        "握住他人手臂"
+      ],
+      "definition": "用一只手抓住他人的手臂",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "leg_lift": {
+      "aliases": [
+        "抬腿",
+        "单腿上抬",
+        "举腿",
+        "抬起一条腿"
+      ],
+      "definition": "一条腿抬起并与另一腿大幅张开",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/姿势"
+      ],
+      "disabled": false
+    },
+    "hands_on_own_chest": {
+      "aliases": [
+        "双手放于胸前",
+        "双手胸前",
+        "双手放在自己胸前",
+        "双手按着自己的胸口"
+      ],
+      "definition": "双手放在自己胸前，无揉捏",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_arm": {
+      "aliases": [
+        "手放在自己手臂上",
+        "手搭臂",
+        "抓自己手臂",
+        "手搭在自己胳膊上"
+      ],
+      "definition": "一只手放在自己手臂上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_thigh": {
+      "aliases": [
+        "手放在自己大腿上",
+        "手搭腿",
+        "手搭在自己大腿上"
+      ],
+      "definition": "一只手放在自己大腿上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_fruit": {
+      "aliases": [
+        "持有水果",
+        "拿着水果",
+        "捧着水果",
+        "手拿水果"
+      ],
+      "definition": "手里拿着水果",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "wind_lift": {
+      "aliases": [
+        "风吹掀起衣物",
+        "风吹裙摆",
+        "蒙罗效果",
+        "衣服被风吹起",
+        "裙摆被风掀起"
+      ],
+      "definition": "风吹起裙摆、衣物等，即梦露效应",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "facing_another": {
+      "aliases": [
+        "面朝他人（闭眼）",
+        "面朝他人",
+        "闭眼面对他人",
+        "闭眼面向另一个人"
+      ],
+      "definition": "闭眼面对着另一人",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/姿势"
+      ],
+      "disabled": false
+    },
+    "hugging_own_legs": {
+      "aliases": [
+        "抱膝而坐",
+        "抱膝",
+        "体育坐",
+        "膝盖抱胸",
+        "抱腿",
+        "抱住自己的腿"
+      ],
+      "definition": "抱住自己的腿，常为坐姿",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/姿势"
+      ],
+      "disabled": false
+    },
+    "holding_own_hair": {
+      "aliases": [
+        "握住自己的头发",
+        "握发",
+        "握自己头发",
+        "双手握住头发",
+        "抓着自己的头发"
+      ],
+      "definition": "用手抓握自己的头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_another's_wrist": {
+      "aliases": [
+        "抓住他人手腕",
+        "抓手腕",
+        "握住手腕",
+        "手腕压制",
+        "抓着别人手腕",
+        "握住他人手腕"
+      ],
+      "definition": "抓握另一角色的手腕或前臂下部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_gift": {
+      "aliases": [
+        "拿着礼物",
+        "持礼物",
+        "手持礼物",
+        "手捧礼物",
+        "抱着礼物"
+      ],
+      "definition": "拿着礼物",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_knee": {
+      "aliases": [
+        "手放膝盖上",
+        "手放膝上",
+        "手放自己膝盖上",
+        "手搭在自己膝上",
+        "自己的手放在膝盖"
+      ],
+      "definition": "一只手放在自己一侧膝盖上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "presenting_own_armpit": {
+      "aliases": [
+        "展示自己的腋下",
+        "秀腋窝",
+        "腋窝展示",
+        "展示腋下",
+        "露出腋下"
+      ],
+      "definition": "以挑逗意味向观者展示自己的腋下",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_fork": {
+      "aliases": [
+        "手持叉子",
+        "拿叉子",
+        "拿着叉子"
+      ],
+      "definition": "某人手持叉子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/容器与餐具"
+      ],
+      "disabled": false
+    },
+    "spreading_own_pussy": {
+      "aliases": [
+        "自行分开阴部",
+        "自扒阴部",
+        "自己掰开阴部",
+        "自己拨开私处",
+        "自己撑开小穴"
+      ],
+      "definition": "用手掰开自己的阴部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false
+    },
+    "holding_chopsticks": {
+      "aliases": [
+        "手持筷子",
+        "拿筷子",
+        "拿着筷子",
+        "握筷子"
+      ],
+      "definition": "手持筷子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_cigarette": {
+      "aliases": [
+        "持烟",
+        "拿着烟",
+        "夹烟",
+        "拿着香烟",
+        "手持香烟",
+        "夹着烟"
+      ],
+      "definition": "手持香烟",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_spoon": {
+      "aliases": [
+        "持勺",
+        "拿着勺子",
+        "拿勺子",
+        "握着勺子",
+        "手持汤匙"
+      ],
+      "definition": "手持勺子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "leg_grab": {
+      "aliases": [
+        "抓腿",
+        "握住腿",
+        "抱腿"
+      ],
+      "definition": "抓住腿部，可对自己或他人",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_can": {
+      "aliases": [
+        "持罐",
+        "拿着罐子",
+        "拿罐头",
+        "手持罐子"
+      ],
+      "definition": "手持罐子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_candy": {
+      "aliases": [
+        "手持糖果",
+        "拿着糖果",
+        "拿糖果"
+      ],
+      "definition": "手持糖果",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_another's_hair": {
+      "aliases": [
+        "握住他人头发",
+        "握别人发",
+        "握别人头发",
+        "抓着别人的头发",
+        "抓住他人头发",
+        "揪着别人的头发"
+      ],
+      "definition": "轻柔地握着他人的头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "pants_pull": {
+      "aliases": [
+        "裤子被拉下",
+        "褪裤",
+        "脱裤",
+        "拉裤子",
+        "扯裤子",
+        "往下拽裤子"
+      ],
+      "definition": "裤子被从正常位置拉下",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_bow_(weapon)": {
+      "aliases": [
+        "持弓",
+        "手持弓",
+        "拿着弓",
+        "握弓"
+      ],
+      "definition": "手持弓（武器）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_wand": {
+      "aliases": [
+        "持魔杖",
+        "拿魔杖",
+        "手持魔杖",
+        "拿着魔杖"
+      ],
+      "definition": "手持魔杖或权杖",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "clothes_grab": {
+      "aliases": [
+        "抓住衣服",
+        "抓衣",
+        "揪衣服",
+        "抓衣服",
+        "拉衣服"
+      ],
+      "definition": "抓住自己或他人衣物但无意撩起或遮盖，或轻扯以引起注意",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_paper": {
+      "aliases": [
+        "拿着纸",
+        "持纸",
+        "拿着张纸",
+        "手拿纸张"
+      ],
+      "definition": "手持任意数量的纸张",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_card": {
+      "aliases": [
+        "拿着卡牌",
+        "持卡",
+        "拿着卡片",
+        "手拿卡牌"
+      ],
+      "definition": "手中拿着卡片",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/卡牌"
+      ],
+      "disabled": false
+    },
+    "pantyhose_pull": {
+      "aliases": [
+        "裤袜半脱",
+        "连裤袜下拉",
+        "连裤袜拉下",
+        "裤袜下拉至大腿"
+      ],
+      "definition": "连裤袜被拉下至大腿但未完全脱掉",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_camera": {
+      "aliases": [
+        "手持相机",
+        "持相机",
+        "拿相机",
+        "拿着相机",
+        "举着相机"
+      ],
+      "definition": "手持相机或摄像机",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/科技产品"
+      ],
+      "disabled": false
+    },
+    "holding_pen": {
+      "aliases": [
+        "拿着笔",
+        "手持笔"
+      ],
+      "definition": "手持钢笔",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/书籍与文具"
+      ],
+      "disabled": false
+    },
+    "hands_on_own_cheeks": {
+      "aliases": [
+        "双手捧脸",
+        "双手捧自己脸颊",
+        "双手贴自己脸颊",
+        "双手托自己脸"
+      ],
+      "definition": "双手捧住自己的双颊",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "torso_grab": {
+      "aliases": [
+        "抓住躯干",
+        "抓腰",
+        "抓腰部",
+        "抓躯干",
+        "抱腰",
+        "搂躯干"
+      ],
+      "definition": "用手抓住他人躯干",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_lollipop": {
+      "aliases": [
+        "手持棒棒糖",
+        "持棒棒糖",
+        "拿着棒棒糖"
+      ],
+      "definition": "用手拿着棒棒糖",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_ball": {
+      "aliases": [
+        "手持球",
+        "持球",
+        "拿着球",
+        "抱着球"
+      ],
+      "definition": "手持任意类型的球，精灵球除外",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "sheet_grab": {
+      "aliases": [
+        "抓床单",
+        "揪床单",
+        "抓住床单"
+      ],
+      "definition": "抓握床单，常见于性爱场景",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "bra_lift": {
+      "aliases": [
+        "胸罩上提",
+        "胸罩上撩",
+        "胸罩提起",
+        "掀起胸罩",
+        "撩起胸罩",
+        "托起胸罩"
+      ],
+      "definition": "文胸被上推至乳房之上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_unworn_hat": {
+      "aliases": [
+        "手持摘下的帽子",
+        "持帽",
+        "拿着未戴的帽子",
+        "手拿帽子",
+        "手持帽子"
+      ],
+      "definition": "手持或触碰已摘下的帽子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/未穿缺失"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_stomach": {
+      "aliases": [
+        "手放在自己腹部",
+        "手放腹部",
+        "手放在自己肚子上"
+      ],
+      "definition": "一只手放在自己腹部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_cheek": {
+      "aliases": [
+        "手放在他人脸颊上",
+        "触碰脸颊",
+        "手放别人脸颊",
+        "手捧他人脸颊",
+        "手摸对方脸"
+      ],
+      "definition": "一只手放在他人脸颊上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_own_skirt": {
+      "aliases": [
+        "提起自己的裙子",
+        "提裙",
+        "提起自己裙子",
+        "提着自己的裙子",
+        "拎着自己的裙子",
+        "自己提着裙子"
+      ],
+      "definition": "提着自己所穿的裙子，不露内里，多为避免拖地",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "skirt_pull": {
+      "aliases": [
+        "拉下裙子",
+        "裙子下拉",
+        "拽裙子",
+        "拉裙子",
+        "扯裙摆"
+      ],
+      "definition": "裙子被从正常位置往下拉",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "grabbing_another's_hair": {
+      "aliases": [
+        "抓住他人头发",
+        "抓发",
+        "揪发",
+        "拽发",
+        "抓别人头发",
+        "抓住别人的头发",
+        "揪着别人头发"
+      ],
+      "definition": "抓着或拉扯他人的头发",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_shield": {
+      "aliases": [
+        "持盾",
+        "手持盾牌",
+        "拿着盾牌"
+      ],
+      "definition": "用手握持盾牌",
+      "trap": "",
+      "contrasts": [
+        [
+          "arm shield",
+          "手持而非绑在手臂上的盾"
+        ]
+      ],
+      "categories": [
+        "物件/武器与防具"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_chin": {
+      "aliases": [
+        "手放在他人下巴上",
+        "托他人下巴",
+        "手放在别人下巴",
+        "手托别人下巴",
+        "手抬他人下巴"
+      ],
+      "definition": "用手触碰另一角色的下巴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_broom": {
+      "aliases": [
+        "手持扫帚",
+        "拿扫帚",
+        "拿着扫帚",
+        "拿着扫把"
+      ],
+      "definition": "某人手持扫帚",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_bowl": {
+      "aliases": [
+        "手持碗",
+        "拿碗",
+        "端着碗",
+        "拿着碗"
+      ],
+      "definition": "某人手持碗",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_removed_eyewear": {
+      "aliases": [
+        "手持摘下的眼镜",
+        "拿着眼镜",
+        "摘眼镜",
+        "手持取下的眼镜",
+        "拿着摘下的眼镜"
+      ],
+      "definition": "把摘下的眼镜拿在手中",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "bikini_pull": {
+      "aliases": [
+        "拉扯比基尼",
+        "拉比基尼",
+        "比基尼下拉",
+        "比基尼拉扯",
+        "拽比基尼",
+        "扯比基尼"
+      ],
+      "definition": "拉扯比基尼的胸罩或内裤部分向下",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_box": {
+      "aliases": [
+        "持箱子",
+        "拿箱子",
+        "捧着箱子",
+        "抱着箱子",
+        "拿着盒子",
+        "抱着盒子"
+      ],
+      "definition": "手持盒子，各种形状类型的箱盒",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "sweater_lift": {
+      "aliases": [
+        "掀起毛衣",
+        "毛衣掀起",
+        "撩起毛衣",
+        "拉起毛衣"
+      ],
+      "definition": "毛衣被掀起露出胸部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_ass": {
+      "aliases": [
+        "手放在自己臀部",
+        "摸自己屁股",
+        "手放在自己屁股上",
+        "摸自己的屁股",
+        "手搭在自己臀部上"
+      ],
+      "definition": "一只手放在自己臀部上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_axe": {
+      "aliases": [
+        "持斧",
+        "拿着斧头",
+        "手持斧头",
+        "握着斧头"
+      ],
+      "definition": "手持斧头（任意大小）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "shorts_pull": {
+      "aliases": [
+        "拉下短裤",
+        "短裤下拉",
+        "拉短裤",
+        "扯短裤"
+      ],
+      "definition": "短裤被从正常位置往下拉",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_controller": {
+      "aliases": [
+        "手持游戏手柄",
+        "持手柄",
+        "拿着手柄",
+        "手持手柄",
+        "拿着控制器",
+        "手持控制器"
+      ],
+      "definition": "手持游戏手柄或控制器",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_back": {
+      "aliases": [
+        "手放在他人背上",
+        "手搭背部",
+        "手放在别人背上",
+        "手搭在别人背上",
+        "手扶别人后背"
+      ],
+      "definition": "一只手放在他人背上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_scythe": {
+      "aliases": [
+        "手持镰刀",
+        "持镰刀",
+        "拿着镰刀"
+      ],
+      "definition": "手持长柄大镰刀",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hands_on_own_knees": {
+      "aliases": [
+        "双手放在双膝上",
+        "双手扶膝",
+        "双手放在自己膝盖上"
+      ],
+      "definition": "双手各按在自己的一个膝盖上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_pom_poms": {
+      "aliases": [
+        "手持啦啦队绒球",
+        "持绒球",
+        "拿着彩球",
+        "拿着啦啦球",
+        "手拿花球"
+      ],
+      "definition": "手持啦啦队彩球",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/运动与休闲用品"
+      ],
+      "disabled": false
+    },
+    "holding_towel": {
+      "aliases": [
+        "手持毛巾",
+        "拿毛巾",
+        "拿着毛巾"
+      ],
+      "definition": "角色手里拿着毛巾",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/日用杂物"
+      ],
+      "disabled": false
+    },
+    "bra_pull": {
+      "aliases": [
+        "胸罩下拉",
+        "罩下移",
+        "内衣下拉",
+        "胸罩拉下",
+        "拉胸罩",
+        "扯胸罩"
+      ],
+      "definition": "胸罩被拉到乳房下方露出乳头",
+      "trap": "",
+      "contrasts": [
+        [
+          "a shelf bra",
+          "临时拉下露乳，非设计成露乳的架式/无罩杯胸罩"
+        ]
+      ],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "shirt_pull": {
+      "aliases": [
+        "衬衫领口下拉",
+        "领口下拉",
+        "衬衫下拉",
+        "拉扯上衣",
+        "拉衬衫"
+      ],
+      "definition": "衬衫领口被向下拉，通常为露出胸部",
+      "trap": "",
+      "contrasts": [
+        [
+          "shirt lift",
+          "拉领口向下，非掀起下摆或拉下摆遮裆"
+        ]
+      ],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_arm": {
+      "aliases": [
+        "手放在他人手臂上",
+        "触碰他人手臂",
+        "手搭在别人手臂上"
+      ],
+      "definition": "一个角色的手放在另一角色的手臂上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_drink": {
+      "aliases": [
+        "拿着饮料",
+        "持饮料",
+        "手持饮品",
+        "端着饮品"
+      ],
+      "definition": "手持任意饮品",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "grabbing_own_ass": {
+      "aliases": [
+        "抓自己的臀部",
+        "自摸臀",
+        "自揉屁股",
+        "抓自己屁股"
+      ],
+      "definition": "抓自己的屁股",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_strap": {
+      "aliases": [
+        "握住背带",
+        "握背带",
+        "抓背带",
+        "拉背带",
+        "握吊带",
+        "抓吊带",
+        "扶吊带"
+      ],
+      "definition": "手抓肩包、背包等的背带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_leash": {
+      "aliases": [
+        "牵绳",
+        "握着牵引绳",
+        "拿着牵引绳"
+      ],
+      "definition": "手持牵引绳（栓宠物或人的绳带）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "strap_pull": {
+      "aliases": [
+        "拉扯肩带",
+        "拉肩带",
+        "拉扯带子",
+        "拉吊带"
+      ],
+      "definition": "拉扯泳衣、内衣等的肩带",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_another's_arm": {
+      "aliases": [
+        "握住他人手臂",
+        "挽臂",
+        "拉着手臂",
+        "挽着别人的手臂",
+        "抓住别人的手臂",
+        "挽手臂"
+      ],
+      "definition": "抓握着另一角色的手臂",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hands_in_own_hair": {
+      "aliases": [
+        "双手插入发中",
+        "双手插发",
+        "双手抓发",
+        "双手插在自己头发里",
+        "双手抓自己的头发"
+      ],
+      "definition": "双手插入自己的头发中",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_waist": {
+      "aliases": [
+        "手放在他人腰部",
+        "搭腰",
+        "手放在别人腰上",
+        "手搭在他人腰间"
+      ],
+      "definition": "一只手放在他人腰侧",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_dagger": {
+      "aliases": [
+        "持匕首",
+        "握匕首",
+        "持短刀",
+        "手持匕首"
+      ],
+      "definition": "手持匕首，常以反手握姿便于刺击",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hands_on_another's_shoulders": {
+      "aliases": [
+        "双手放在他人肩上",
+        "搭双肩",
+        "双手搭在他人肩上",
+        "双手扶住别人肩膀"
+      ],
+      "definition": "一人双手搭在另一人双肩上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_chest": {
+      "aliases": [
+        "手放在对方胸口",
+        "触碰对方胸口",
+        "手放在别人胸口"
+      ],
+      "definition": "一只手放在他人胸口",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_thigh": {
+      "aliases": [
+        "手放在对方大腿上",
+        "触碰对方大腿",
+        "手放在别人大腿上"
+      ],
+      "definition": "一只手放在他人大腿上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hands_on_another's_face": {
+      "aliases": [
+        "双手捧住对方脸",
+        "捧脸",
+        "双手放在对方脸上",
+        "双手捧别人的脸",
+        "手捧别人脸"
+      ],
+      "definition": "一个角色双手放在另一角色脸上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "arm_around_another's_waist": {
+      "aliases": [
+        "搂住对方腰部",
+        "搂腰",
+        "搂着腰",
+        "揽腰"
+      ],
+      "definition": "一个角色用手臂搂住另一角色的腰",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "grabbing_another's_penis": {
+      "aliases": [
+        "抓住对方阴茎",
+        "抓阴茎",
+        "抓住阴茎",
+        "抓住他人的阴茎",
+        "抓住别人的阴茎",
+        "握住他人阴茎"
+      ],
+      "definition": "抓握他人裸露的阴茎但不做手部刺激，多为口交或引导插入",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false
+    },
+    "holding_popsicle": {
+      "aliases": [
+        "手持冰棒",
+        "拿冰棒",
+        "拿着冰棍",
+        "拿着雪糕"
+      ],
+      "definition": "用手拿着冰棒",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/食物"
+      ],
+      "disabled": false
+    },
+    "mask_pull": {
+      "aliases": [
+        "拉下口罩",
+        "拉口罩",
+        "口罩拉开",
+        "拉扯口罩",
+        "拉下面具"
+      ],
+      "definition": "将口罩等面罩从正常位置拉下",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_doll": {
+      "aliases": [
+        "拿着玩偶",
+        "持玩偶",
+        "抱着人偶"
+      ],
+      "definition": "手持玩偶、人偶",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/玩具与人偶"
+      ],
+      "disabled": false
+    },
+    "thigh_grab": {
+      "aliases": [
+        "抓住大腿",
+        "抓腿",
+        "握大腿",
+        "抓大腿",
+        "握住大腿"
+      ],
+      "definition": "抓住他人一条或两条大腿",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "dress_pull": {
+      "aliases": [
+        "下拉裙子",
+        "拉裙",
+        "裙子下拉",
+        "拉扯连衣裙",
+        "拽连衣裙"
+      ],
+      "definition": "下拉连衣裙露出肌肤或胸部",
+      "trap": "",
+      "contrasts": [
+        [
+          "dress tug",
+          "pull是拉开露肤，tug是往上拉遮肤"
+        ]
+      ],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_paintbrush": {
+      "aliases": [
+        "手持画笔",
+        "持画笔",
+        "拿着画笔"
+      ],
+      "definition": "手持画笔",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "one-piece_swimsuit_pull": {
+      "aliases": [
+        "连体泳衣拉下",
+        "泳衣拉扯",
+        "连体泳衣拉扯",
+        "拉连体泳衣"
+      ],
+      "definition": "连体泳衣肩带拉下露出部分或全部胸部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_basket": {
+      "aliases": [
+        "拿着篮子",
+        "持篮",
+        "提着篮子",
+        "手拿篮子"
+      ],
+      "definition": "某人手持篮子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "biting_own_lip": {
+      "aliases": [
+        "咬嘴唇",
+        "咬唇",
+        "咬自己嘴唇"
+      ],
+      "definition": "咬自己的嘴唇",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/面部与表情"
+      ],
+      "disabled": false
+    },
+    "holding_flag": {
+      "aliases": [
+        "持旗",
+        "拿旗子",
+        "拿着旗子",
+        "举旗",
+        "手持旗帜"
+      ],
+      "definition": "手持旗帜",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_hammer": {
+      "aliases": [
+        "持锤",
+        "拿锤子",
+        "拿着锤子",
+        "手持锤子",
+        "握着锤子"
+      ],
+      "definition": "手持锤子",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_pokemon": {
+      "aliases": [
+        "抱着宝可梦",
+        "抱宝可梦",
+        "手持宝可梦",
+        "拿着宝可梦"
+      ],
+      "definition": "某人手持宝可梦（生物）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "场景与设定/幻想生物与种族"
+      ],
+      "disabled": false
+    },
+    "bikini_top_lift": {
+      "aliases": [
+        "比基尼上衣掀起",
+        "比基尼上掀",
+        "掀起比基尼上衣",
+        "撩起比基尼上衣"
+      ],
+      "definition": "比基尼上衣被撩起至乳房上方",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "holding_cat": {
+      "aliases": [
+        "抱猫",
+        "抱着猫",
+        "捧猫",
+        "怀里抱着猫"
+      ],
+      "definition": "角色抱着一只猫",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_behind_back": {
+      "aliases": [
+        "背后持物",
+        "背在身后",
+        "手藏背后",
+        "在身后拿着"
+      ],
+      "definition": "把东西拿在背后",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "penis_grab": {
+      "aliases": [
+        "抓握阴茎",
+        "握茎",
+        "抓住阴茎",
+        "抓阴茎",
+        "握住阴茎"
+      ],
+      "definition": "抓握阴茎但不进行手部刺激，多为引导口交或插入",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false
+    },
+    "holding_baseball_bat": {
+      "aliases": [
+        "持棒球棒",
+        "拿球棒",
+        "手持棒球棍",
+        "拿着棒球棒",
+        "握棒球棍"
+      ],
+      "definition": "手持棒球棒",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/体育"
+      ],
+      "disabled": false
+    },
+    "hand_on_own_leg": {
+      "aliases": [
+        "手放在自己腿上",
+        "手置腿上",
+        "手搭在自己腿上",
+        "手按自己腿上"
+      ],
+      "definition": "手放在自己腿上，双手则用hands on own legs",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_game_controller": {
+      "aliases": [
+        "持游戏手柄",
+        "拿手柄",
+        "握手柄",
+        "拿着游戏手柄",
+        "手持游戏手柄",
+        "握着游戏手柄"
+      ],
+      "definition": "手持游戏手柄",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/电子游戏"
+      ],
+      "disabled": false
+    },
+    "hand_over_own_mouth": {
+      "aliases": [
+        "手捂自己的嘴",
+        "捂嘴",
+        "自己捂嘴",
+        "手捂自己嘴巴",
+        "捂住自己的嘴"
+      ],
+      "definition": "用手捂住自己的嘴",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_hip": {
+      "aliases": [
+        "手放在他人臀部",
+        "手放他人臀",
+        "手放在他人胯部",
+        "手搭别人腰胯侧"
+      ],
+      "definition": "一只手放在另一角色的胯部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_clipboard": {
+      "aliases": [
+        "持夹纸板",
+        "夹板",
+        "拿着写字板",
+        "手持写字板",
+        "拿着夹纸板"
+      ],
+      "definition": "手持写字夹板",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_plectrum": {
+      "aliases": [
+        "持拨片",
+        "拿拨片",
+        "拿吉他拨片",
+        "拿着拨片",
+        "手持拨片"
+      ],
+      "definition": "手持拨片",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_lantern": {
+      "aliases": [
+        "持灯笼",
+        "拿灯笼",
+        "提着灯笼",
+        "手持灯笼"
+      ],
+      "definition": "手持提灯",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/其他物件"
+      ],
+      "disabled": false
+    },
+    "holding_sack": {
+      "aliases": [
+        "拿着袋子",
+        "持袋",
+        "拿着麻袋",
+        "提着袋子"
+      ],
+      "definition": "手持麻袋，常与圣诞老人相关",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_underwear": {
+      "aliases": [
+        "拿着内衣",
+        "持内衣",
+        "手持内衣"
+      ],
+      "definition": "手持脱下的内衣裤（内裤或胸罩）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "head_grab": {
+      "aliases": [
+        "抓头",
+        "抓住头"
+      ],
+      "definition": "一角色牢牢抓住另一角色的头，常见于强制口交",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_arrow": {
+      "aliases": [
+        "持箭",
+        "拿着箭",
+        "手持箭矢",
+        "握着箭"
+      ],
+      "definition": "手持箭矢",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_syringe": {
+      "aliases": [
+        "持注射器",
+        "拿着注射器",
+        "手持针筒"
+      ],
+      "definition": "手持注射器",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_handheld_game_console": {
+      "aliases": [
+        "持掌机",
+        "拿着掌机",
+        "手持掌上游戏机",
+        "拿着掌上游戏机"
+      ],
+      "definition": "手持掌上游戏机",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "presenting_own_foot": {
+      "aliases": [
+        "展示自己的脚",
+        "献足",
+        "亮出自己的脚"
+      ],
+      "definition": "以挑逗方式向观者展示自己的脚",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/脚"
+      ],
+      "disabled": false
+    },
+    "holding_sheath": {
+      "aliases": [
+        "持剑鞘",
+        "拿着剑鞘",
+        "持刀鞘",
+        "拿着刀鞘",
+        "手持刀鞘",
+        "手握刀鞘"
+      ],
+      "definition": "手持刀鞘",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "finger_in_another's_mouth": {
+      "aliases": [
+        "手指伸入他人口中",
+        "指入口",
+        "口内手指",
+        "手指放他人嘴里",
+        "手指放入他人口中",
+        "把手指伸进别人嘴里",
+        "手指放进别人嘴里"
+      ],
+      "definition": "把手指伸进他人嘴里",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hand_grab": {
+      "aliases": [
+        "抓住手",
+        "抓手",
+        "握住手"
+      ],
+      "definition": "抓住他人的手，仅一方主动握住另一方",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "holding_sign": {
+      "aliases": [
+        "举着牌子",
+        "举牌",
+        "拿着标牌",
+        "手持标语牌",
+        "拿着牌子"
+      ],
+      "definition": "手持标牌，通常用于展示讯息",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "holding_guitar": {
+      "aliases": [
+        "持吉他",
+        "拿吉他",
+        "抱吉他",
+        "拿着吉他",
+        "抱着吉他",
+        "手持吉他"
+      ],
+      "definition": "手持吉他",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/乐器与音响"
+      ],
+      "disabled": false
+    },
+    "holding_gohei": {
+      "aliases": [
+        "持御币",
+        "拿御币",
+        "手持御币"
+      ],
+      "definition": "手持御币（神道祭祀纸垂道具）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/其他物件"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_neck": {
+      "aliases": [
+        "手放在他人颈部",
+        "扼颈",
+        "摸他人脖子",
+        "手搭别人脖子"
+      ],
+      "definition": "一只手放在另一角色的脖子上（前侧或后颈）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "hand_on_another's_ass": {
+      "aliases": [
+        "手放在他人臀部",
+        "摸他人臀",
+        "手放在别人屁股上",
+        "摸别人屁股"
+      ],
+      "definition": "一只手放在他人臀部上",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "holding_bag",
+      "entry": {
+        "aliases": [
+          "提着包",
+          "拿着包",
+          "手持包袋",
+          "拿包",
+          "提包",
+          "手里拎着包",
+          "手上提着袋子"
+        ],
+        "definition": "手持袋子或包",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_cheek",
+      "entry": {
+        "aliases": [
+          "手贴自己脸颊",
+          "手托自己脸颊",
+          "手放在自己脸颊上",
+          "托腮",
+          "手托脸颊",
+          "一只手贴在自己的脸颊上",
+          "用手托着自己一侧脸颊"
+        ],
+        "definition": "单手托/放在自己脸颊上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "covering_own_mouth",
+      "entry": {
+        "aliases": [
+          "捂住自己的嘴",
+          "自己捂嘴",
+          "掩嘴",
+          "捂嘴",
+          "自己用手捂着嘴",
+          "用自己的手遮住嘴巴"
+        ],
+        "definition": "用手主动捂住自己的嘴",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_polearm",
+      "entry": {
+        "aliases": [
+          "持长柄武器",
+          "握长枪",
+          "手握长柄武器",
+          "手握长枪",
+          "手持长柄武器",
+          "拿着长柄武器",
+          "手里握着长柄武器"
+        ],
+        "definition": "手持长柄武器（如长矛、戟等）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_face",
+      "entry": {
+        "aliases": [
+          "手放在他人脸上",
+          "触碰他人脸",
+          "手放在对方脸上",
+          "手碰对方的脸",
+          "一只手贴着对方的脸",
+          "脸上放着别人的手"
+        ],
+        "definition": "一只手放在他人脸上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "grabbing_another's_ass",
+      "entry": {
+        "aliases": [
+          "抓握他人臀部",
+          "抓臀",
+          "揉屁股",
+          "捏臀",
+          "抓对方屁股",
+          "捏对方臀部",
+          "自己的屁股被别人抓住",
+          "抓着对方的臀部"
+        ],
+        "definition": "抓他人的臀部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_fan",
+      "entry": {
+        "aliases": [
+          "拿着扇子",
+          "持扇",
+          "手持扇子",
+          "拿扇子",
+          "手里拿着扇子"
+        ],
+        "definition": "手持团扇或折扇",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_microphone",
+      "entry": {
+        "aliases": [
+          "拿着麦克风",
+          "持麦",
+          "手持话筒",
+          "手持麦克风",
+          "握麦克风",
+          "手里握着麦克风"
+        ],
+        "definition": "手持麦克风",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_tray",
+      "entry": {
+        "aliases": [
+          "托着托盘",
+          "端托盘",
+          "端着托盘",
+          "拿着托盘",
+          "手上端着托盘"
+        ],
+        "definition": "手持托盘",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_instrument",
+      "entry": {
+        "aliases": [
+          "持乐器",
+          "拿乐器",
+          "拿着乐器",
+          "手持乐器",
+          "手里拿着乐器"
+        ],
+        "definition": "手持任意乐器，通常用来演奏",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_chin",
+      "entry": {
+        "aliases": [
+          "手托下巴",
+          "手放下巴",
+          "手放在下巴",
+          "手撑下巴",
+          "手抵下巴",
+          "一只手抵着自己的下巴",
+          "用手托住自己的下巴"
+        ],
+        "definition": "一只手托着自己的下巴，常表沉思或无聊",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_own_face",
+      "entry": {
+        "aliases": [
+          "双手捧脸",
+          "捂脸",
+          "双手贴脸",
+          "双手捧着自己的脸",
+          "两只手贴着自己的脸",
+          "用双手捧着自己的脸"
+        ],
+        "definition": "双手触碰自己的脸",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_bouquet",
+      "entry": {
+        "aliases": [
+          "手持花束",
+          "捧花",
+          "拿着花束",
+          "手捧花束",
+          "手里捧着一束花"
+        ],
+        "definition": "手持一束花",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/花卉"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_animal",
+      "entry": {
+        "aliases": [
+          "抱着动物",
+          "抱动物",
+          "手里托着动物",
+          "用手抱着动物"
+        ],
+        "definition": "抱着或托着动物",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_poke_ball",
+      "entry": {
+        "aliases": [
+          "拿着精灵球",
+          "持精灵球",
+          "手持精灵球",
+          "手里拿着精灵球"
+        ],
+        "definition": "手持精灵球（任意种类）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_own_dress",
+      "entry": {
+        "aliases": [
+          "提起自己的连衣裙",
+          "提裙",
+          "提起自己连衣裙",
+          "提着自己的连衣裙",
+          "自己提着连衣裙裙摆",
+          "提住自己连衣裙的下摆"
+        ],
+        "definition": "以不暴露的方式提起自己裙摆，通常避免拖地",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_head",
+      "entry": {
+        "aliases": [
+          "手放在自己头上",
+          "手按头",
+          "摸自己的头",
+          "一只手搭在自己的头顶"
+        ],
+        "definition": "单手放在自己头上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_stuffed_toy",
+      "entry": {
+        "aliases": [
+          "抱着毛绒玩具",
+          "抱毛绒",
+          "拿着玩偶",
+          "拿着毛绒玩具",
+          "手里抱着毛绒玩具"
+        ],
+        "definition": "手持毛绒玩具",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "pulling_own_clothes",
+      "entry": {
+        "aliases": [
+          "自拉衣物",
+          "自拉衣",
+          "拉扯自己的衣服",
+          "拉自己的衣服",
+          "自己把身上的衣服往下拉",
+          "亲手向下扯自己的衣服"
+        ],
+        "definition": "自己往下拉扯身上的衣物",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "grabbing_own_breast",
+      "entry": {
+        "aliases": [
+          "自摸胸部",
+          "自摸胸",
+          "揉自己的胸",
+          "自摸乳房",
+          "摸自己的胸",
+          "抓自己的胸",
+          "用手抓着自己的乳房",
+          "自己捏着自己的胸部"
+        ],
+        "definition": "抓握或揉捏自己的乳房",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_to_own_mouth",
+      "entry": {
+        "aliases": [
+          "手置于嘴边",
+          "手置嘴边",
+          "手放在自己嘴边",
+          "手靠近自己嘴边",
+          "一只手放在自己嘴边",
+          "手靠着自己嘴旁"
+        ],
+        "definition": "手放在自己嘴边但不遮住，如打哈欠、耳语",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_plate",
+      "entry": {
+        "aliases": [
+          "端着盘子",
+          "端盘子",
+          "拿着盘子",
+          "手上端着盘子"
+        ],
+        "definition": "手持盘子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "grabbing_another's_arm",
+      "entry": {
+        "aliases": [
+          "抓住他人手臂",
+          "抓手臂",
+          "抓住别人的手臂",
+          "握住他人手臂",
+          "一只手抓着别人的胳膊",
+          "自己的手臂被别人抓住"
+        ],
+        "definition": "用一只手抓住他人的手臂",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "leg_lift",
+      "entry": {
+        "aliases": [
+          "抬腿",
+          "单腿上抬",
+          "举腿",
+          "抬起一条腿",
+          "抬起一条腿并张开双腿"
+        ],
+        "definition": "一条腿抬起并与另一腿大幅张开",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/姿势"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_own_chest",
+      "entry": {
+        "aliases": [
+          "双手放于胸前",
+          "双手胸前",
+          "双手放在自己胸前",
+          "双手按着自己的胸口",
+          "两只手贴在自己的胸口",
+          "双手搭着自己的胸前"
+        ],
+        "definition": "双手放在自己胸前，无揉捏",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_arm",
+      "entry": {
+        "aliases": [
+          "手放在自己手臂上",
+          "手搭臂",
+          "抓自己手臂",
+          "手搭在自己胳膊上",
+          "一只手搭着自己的另一条胳膊"
+        ],
+        "definition": "一只手放在自己手臂上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_thigh",
+      "entry": {
+        "aliases": [
+          "手放在自己大腿上",
+          "手搭腿",
+          "手搭在自己大腿上",
+          "一只手搭在自己的大腿上"
+        ],
+        "definition": "一只手放在自己大腿上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_fruit",
+      "entry": {
+        "aliases": [
+          "持有水果",
+          "拿着水果",
+          "捧着水果",
+          "手拿水果",
+          "手里拿着水果"
+        ],
+        "definition": "手里拿着水果",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "wind_lift",
+      "entry": {
+        "aliases": [
+          "风吹掀起衣物",
+          "风吹裙摆",
+          "蒙罗效果",
+          "衣服被风吹起",
+          "裙摆被风掀起",
+          "衣服被风掀起来",
+          "风把裙子吹起来"
+        ],
+        "definition": "风吹起裙摆、衣物等，即梦露效应",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "facing_another",
+      "entry": {
+        "aliases": [
+          "面朝他人（闭眼）",
+          "面朝他人",
+          "闭眼面对他人",
+          "闭眼面向另一个人",
+          "闭着眼睛面向对方",
+          "眼睛闭着面对另一个人"
+        ],
+        "definition": "闭眼面对着另一人",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/姿势"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hugging_own_legs",
+      "entry": {
+        "aliases": [
+          "抱膝而坐",
+          "抱膝",
+          "体育坐",
+          "膝盖抱胸",
+          "抱腿",
+          "抱住自己的腿",
+          "双臂抱着自己的腿",
+          "把自己的双腿抱住"
+        ],
+        "definition": "抱住自己的腿，常为坐姿",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/姿势"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_own_hair",
+      "entry": {
+        "aliases": [
+          "握住自己的头发",
+          "握发",
+          "握自己头发",
+          "双手握住头发",
+          "抓着自己的头发",
+          "手里握着自己的头发"
+        ],
+        "definition": "用手抓握自己的头发",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_another's_wrist",
+      "entry": {
+        "aliases": [
+          "抓住他人手腕",
+          "抓手腕",
+          "握住手腕",
+          "手腕压制",
+          "抓着别人手腕",
+          "握住他人手腕",
+          "自己的手腕被别人握住",
+          "握着对方的手腕"
+        ],
+        "definition": "抓握另一角色的手腕或前臂下部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_gift",
+      "entry": {
+        "aliases": [
+          "拿着礼物",
+          "持礼物",
+          "手持礼物",
+          "手捧礼物",
+          "抱着礼物",
+          "手里捧着礼物"
+        ],
+        "definition": "拿着礼物",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_knee",
+      "entry": {
+        "aliases": [
+          "手放膝盖上",
+          "手放膝上",
+          "手放自己膝盖上",
+          "手搭在自己膝上",
+          "自己的手放在膝盖",
+          "一只手搭在自己的膝盖上"
+        ],
+        "definition": "一只手放在自己一侧膝盖上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "presenting_own_armpit",
+      "entry": {
+        "aliases": [
+          "展示自己的腋下",
+          "秀腋窝",
+          "腋窝展示",
+          "展示腋下",
+          "露出腋下",
+          "向人展示自己的腋窝"
+        ],
+        "definition": "以挑逗意味向观者展示自己的腋下",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_fork",
+      "entry": {
+        "aliases": [
+          "手持叉子",
+          "拿叉子",
+          "拿着叉子",
+          "手里拿着叉子"
+        ],
+        "definition": "某人手持叉子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/容器与餐具"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "spreading_own_pussy",
+      "entry": {
+        "aliases": [
+          "自行分开阴部",
+          "自扒阴部",
+          "自己掰开阴部",
+          "自己拨开私处",
+          "自己撑开小穴",
+          "用手掰开自己的阴部"
+        ],
+        "definition": "用手掰开自己的阴部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_chopsticks",
+      "entry": {
+        "aliases": [
+          "手持筷子",
+          "拿筷子",
+          "拿着筷子",
+          "握筷子",
+          "手里拿着筷子"
+        ],
+        "definition": "手持筷子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_cigarette",
+      "entry": {
+        "aliases": [
+          "持烟",
+          "拿着烟",
+          "夹烟",
+          "拿着香烟",
+          "手持香烟",
+          "夹着烟",
+          "手指夹着香烟"
+        ],
+        "definition": "手持香烟",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_spoon",
+      "entry": {
+        "aliases": [
+          "持勺",
+          "拿着勺子",
+          "拿勺子",
+          "握着勺子",
+          "手持汤匙",
+          "手里拿着勺子"
+        ],
+        "definition": "手持勺子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "leg_grab",
+      "entry": {
+        "aliases": [
+          "抓腿",
+          "握住腿",
+          "抱腿",
+          "用手抓着腿部",
+          "腿被抓住"
+        ],
+        "definition": "抓住腿部，可对自己或他人",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_can",
+      "entry": {
+        "aliases": [
+          "持罐",
+          "拿着罐子",
+          "拿罐头",
+          "手持罐子",
+          "手里拿着罐子"
+        ],
+        "definition": "手持罐子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_candy",
+      "entry": {
+        "aliases": [
+          "手持糖果",
+          "拿着糖果",
+          "拿糖果",
+          "手里拿着糖果"
+        ],
+        "definition": "手持糖果",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_another's_hair",
+      "entry": {
+        "aliases": [
+          "握住他人头发",
+          "握别人发",
+          "握别人头发",
+          "抓着别人的头发",
+          "抓住他人头发",
+          "揪着别人的头发",
+          "轻轻握着对方的头发",
+          "头发被别人轻轻握住"
+        ],
+        "definition": "轻柔地握着他人的头发",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "pants_pull",
+      "entry": {
+        "aliases": [
+          "裤子被拉下",
+          "褪裤",
+          "脱裤",
+          "拉裤子",
+          "扯裤子",
+          "往下拽裤子",
+          "把裤子往下拉",
+          "裤子被往下扯"
+        ],
+        "definition": "裤子被从正常位置拉下",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_bow_(weapon)",
+      "entry": {
+        "aliases": [
+          "持弓",
+          "手持弓",
+          "拿着弓",
+          "握弓",
+          "手里握着弓"
+        ],
+        "definition": "手持弓（武器）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_wand",
+      "entry": {
+        "aliases": [
+          "持魔杖",
+          "拿魔杖",
+          "手持魔杖",
+          "拿着魔杖",
+          "手里握着魔杖"
+        ],
+        "definition": "手持魔杖或权杖",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "clothes_grab",
+      "entry": {
+        "aliases": [
+          "抓住衣服",
+          "抓衣",
+          "揪衣服",
+          "抓衣服",
+          "拉衣服",
+          "用手揪住衣服",
+          "衣服被人抓住"
+        ],
+        "definition": "抓住自己或他人衣物但无意撩起或遮盖，或轻扯以引起注意",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_paper",
+      "entry": {
+        "aliases": [
+          "拿着纸",
+          "持纸",
+          "拿着张纸",
+          "手拿纸张",
+          "手里拿着纸张"
+        ],
+        "definition": "手持任意数量的纸张",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_card",
+      "entry": {
+        "aliases": [
+          "拿着卡牌",
+          "持卡",
+          "拿着卡片",
+          "手拿卡牌",
+          "手里拿着卡片"
+        ],
+        "definition": "手中拿着卡片",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/卡牌"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "pantyhose_pull",
+      "entry": {
+        "aliases": [
+          "裤袜半脱",
+          "连裤袜下拉",
+          "连裤袜拉下",
+          "裤袜下拉至大腿",
+          "把连裤袜拉低到大腿",
+          "连裤袜被拉到大腿处"
+        ],
+        "definition": "连裤袜被拉下至大腿但未完全脱掉",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_camera",
+      "entry": {
+        "aliases": [
+          "手持相机",
+          "持相机",
+          "拿相机",
+          "拿着相机",
+          "举着相机",
+          "手里拿着相机"
+        ],
+        "definition": "手持相机或摄像机",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/科技产品"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_pen",
+      "entry": {
+        "aliases": [
+          "拿着笔",
+          "手持笔",
+          "手里拿着笔"
+        ],
+        "definition": "手持钢笔",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/书籍与文具"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_own_cheeks",
+      "entry": {
+        "aliases": [
+          "双手捧脸",
+          "双手捧自己脸颊",
+          "双手贴自己脸颊",
+          "双手托自己脸",
+          "两只手捧着自己的双颊"
+        ],
+        "definition": "双手捧住自己的双颊",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "torso_grab",
+      "entry": {
+        "aliases": [
+          "抓住躯干",
+          "抓腰",
+          "抓腰部",
+          "抓躯干",
+          "抱腰",
+          "搂躯干",
+          "用手抓着对方的躯干",
+          "躯干被别人抓住"
+        ],
+        "definition": "用手抓住他人躯干",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_lollipop",
+      "entry": {
+        "aliases": [
+          "手持棒棒糖",
+          "持棒棒糖",
+          "拿着棒棒糖",
+          "手里拿着棒棒糖"
+        ],
+        "definition": "用手拿着棒棒糖",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_ball",
+      "entry": {
+        "aliases": [
+          "手持球",
+          "持球",
+          "拿着球",
+          "抱着球",
+          "手里抱着球"
+        ],
+        "definition": "手持任意类型的球，精灵球除外",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sheet_grab",
+      "entry": {
+        "aliases": [
+          "抓床单",
+          "揪床单",
+          "抓住床单",
+          "用手揪着床单",
+          "床单被抓在手里"
+        ],
+        "definition": "抓握床单，常见于性爱场景",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "bra_lift",
+      "entry": {
+        "aliases": [
+          "胸罩上提",
+          "胸罩上撩",
+          "胸罩提起",
+          "掀起胸罩",
+          "撩起胸罩",
+          "托起胸罩",
+          "胸罩被往上推",
+          "把胸罩掀到乳房上方"
+        ],
+        "definition": "文胸被上推至乳房之上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_unworn_hat",
+      "entry": {
+        "aliases": [
+          "手持摘下的帽子",
+          "持帽",
+          "拿着未戴的帽子",
+          "手拿帽子",
+          "手持帽子",
+          "手里拿着摘下的帽子"
+        ],
+        "definition": "手持或触碰已摘下的帽子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/未穿缺失"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_stomach",
+      "entry": {
+        "aliases": [
+          "手放在自己腹部",
+          "手放腹部",
+          "手放在自己肚子上",
+          "一只手搭在自己的肚子上"
+        ],
+        "definition": "一只手放在自己腹部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_cheek",
+      "entry": {
+        "aliases": [
+          "手放在他人脸颊上",
+          "触碰脸颊",
+          "手放别人脸颊",
+          "手捧他人脸颊",
+          "手摸对方脸",
+          "一只手捧着对方的脸颊",
+          "自己的脸颊贴着别人的手"
+        ],
+        "definition": "一只手放在他人脸颊上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_own_skirt",
+      "entry": {
+        "aliases": [
+          "提起自己的裙子",
+          "提裙",
+          "提起自己裙子",
+          "提着自己的裙子",
+          "拎着自己的裙子",
+          "自己提着裙子",
+          "自己提住裙摆",
+          "拎着自己裙子的下摆"
+        ],
+        "definition": "提着自己所穿的裙子，不露内里，多为避免拖地",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "skirt_pull",
+      "entry": {
+        "aliases": [
+          "拉下裙子",
+          "裙子下拉",
+          "拽裙子",
+          "拉裙子",
+          "扯裙摆",
+          "把裙子往下拉",
+          "裙子被向下扯"
+        ],
+        "definition": "裙子被从正常位置往下拉",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "grabbing_another's_hair",
+      "entry": {
+        "aliases": [
+          "抓住他人头发",
+          "抓发",
+          "揪发",
+          "拽发",
+          "抓别人头发",
+          "抓住别人的头发",
+          "揪着别人头发",
+          "对方的头发被抓住",
+          "自己的头发被别人揪住"
+        ],
+        "definition": "抓着或拉扯他人的头发",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_shield",
+      "entry": {
+        "aliases": [
+          "持盾",
+          "手持盾牌",
+          "拿着盾牌",
+          "手里拿着盾牌"
+        ],
+        "definition": "用手握持盾牌",
+        "trap": "",
+        "contrasts": [
+          [
+            "arm shield",
+            "手持而非绑在手臂上的盾"
+          ]
+        ],
+        "categories": [
+          "物件/武器与防具"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_chin",
+      "entry": {
+        "aliases": [
+          "手放在他人下巴上",
+          "托他人下巴",
+          "手放在别人下巴",
+          "手托别人下巴",
+          "手抬他人下巴",
+          "用手托着对方的下巴",
+          "下巴被别人的手托住"
+        ],
+        "definition": "用手触碰另一角色的下巴",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_broom",
+      "entry": {
+        "aliases": [
+          "手持扫帚",
+          "拿扫帚",
+          "拿着扫帚",
+          "拿着扫把",
+          "手里拿着扫帚"
+        ],
+        "definition": "某人手持扫帚",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_bowl",
+      "entry": {
+        "aliases": [
+          "手持碗",
+          "拿碗",
+          "端着碗",
+          "拿着碗",
+          "手上端着碗"
+        ],
+        "definition": "某人手持碗",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_removed_eyewear",
+      "entry": {
+        "aliases": [
+          "手持摘下的眼镜",
+          "拿着眼镜",
+          "摘眼镜",
+          "手持取下的眼镜",
+          "拿着摘下的眼镜",
+          "把摘下的眼镜拿在手里"
+        ],
+        "definition": "把摘下的眼镜拿在手中",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "bikini_pull",
+      "entry": {
+        "aliases": [
+          "拉扯比基尼",
+          "拉比基尼",
+          "比基尼下拉",
+          "比基尼拉扯",
+          "拽比基尼",
+          "扯比基尼",
+          "把比基尼往下拉",
+          "比基尼被向下扯"
+        ],
+        "definition": "拉扯比基尼的胸罩或内裤部分向下",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_box",
+      "entry": {
+        "aliases": [
+          "持箱子",
+          "拿箱子",
+          "捧着箱子",
+          "抱着箱子",
+          "拿着盒子",
+          "抱着盒子",
+          "手里捧着盒子"
+        ],
+        "definition": "手持盒子，各种形状类型的箱盒",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sweater_lift",
+      "entry": {
+        "aliases": [
+          "掀起毛衣",
+          "毛衣掀起",
+          "撩起毛衣",
+          "拉起毛衣",
+          "毛衣被掀起来",
+          "把毛衣往上撩"
+        ],
+        "definition": "毛衣被掀起露出胸部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_ass",
+      "entry": {
+        "aliases": [
+          "手放在自己臀部",
+          "摸自己屁股",
+          "手放在自己屁股上",
+          "摸自己的屁股",
+          "手搭在自己臀部上",
+          "一只手搭在自己的屁股上"
+        ],
+        "definition": "一只手放在自己臀部上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_axe",
+      "entry": {
+        "aliases": [
+          "持斧",
+          "拿着斧头",
+          "手持斧头",
+          "握着斧头",
+          "手里握着斧头"
+        ],
+        "definition": "手持斧头（任意大小）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "shorts_pull",
+      "entry": {
+        "aliases": [
+          "拉下短裤",
+          "短裤下拉",
+          "拉短裤",
+          "扯短裤",
+          "把短裤往下拉",
+          "短裤被向下扯"
+        ],
+        "definition": "短裤被从正常位置往下拉",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_controller",
+      "entry": {
+        "aliases": [
+          "手持游戏手柄",
+          "持手柄",
+          "拿着手柄",
+          "手持手柄",
+          "拿着控制器",
+          "手持控制器",
+          "手里握着游戏手柄"
+        ],
+        "definition": "手持游戏手柄或控制器",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_back",
+      "entry": {
+        "aliases": [
+          "手放在他人背上",
+          "手搭背部",
+          "手放在别人背上",
+          "手搭在别人背上",
+          "手扶别人后背",
+          "一只手搭在对方背上",
+          "自己的背上搭着别人的手"
+        ],
+        "definition": "一只手放在他人背上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_scythe",
+      "entry": {
+        "aliases": [
+          "手持镰刀",
+          "持镰刀",
+          "拿着镰刀",
+          "手里握着长柄镰刀"
+        ],
+        "definition": "手持长柄大镰刀",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_own_knees",
+      "entry": {
+        "aliases": [
+          "双手放在双膝上",
+          "双手扶膝",
+          "双手放在自己膝盖上",
+          "两只手分别放在自己的双膝上",
+          "双手各搭在自己一侧膝盖上"
+        ],
+        "definition": "双手各按在自己的一个膝盖上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_pom_poms",
+      "entry": {
+        "aliases": [
+          "手持啦啦队绒球",
+          "持绒球",
+          "拿着彩球",
+          "拿着啦啦球",
+          "手拿花球",
+          "手里拿着啦啦队彩球"
+        ],
+        "definition": "手持啦啦队彩球",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/运动与休闲用品"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_towel",
+      "entry": {
+        "aliases": [
+          "手持毛巾",
+          "拿毛巾",
+          "拿着毛巾",
+          "手里拿着毛巾"
+        ],
+        "definition": "角色手里拿着毛巾",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/日用杂物"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "bra_pull",
+      "entry": {
+        "aliases": [
+          "胸罩下拉",
+          "罩下移",
+          "内衣下拉",
+          "胸罩拉下",
+          "拉胸罩",
+          "扯胸罩",
+          "胸罩被拉到乳房下面",
+          "把胸罩往下扯"
+        ],
+        "definition": "胸罩被拉到乳房下方露出乳头",
+        "trap": "",
+        "contrasts": [
+          [
+            "a shelf bra",
+            "临时拉下露乳，非设计成露乳的架式/无罩杯胸罩"
+          ]
+        ],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "shirt_pull",
+      "entry": {
+        "aliases": [
+          "衬衫领口下拉",
+          "领口下拉",
+          "衬衫下拉",
+          "拉扯上衣",
+          "拉衬衫",
+          "把衬衫领口往下拉",
+          "衬衫领口被向下扯"
+        ],
+        "definition": "衬衫领口被向下拉，通常为露出胸部",
+        "trap": "",
+        "contrasts": [
+          [
+            "shirt lift",
+            "拉领口向下，非掀起下摆或拉下摆遮裆"
+          ]
+        ],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_arm",
+      "entry": {
+        "aliases": [
+          "手放在他人手臂上",
+          "触碰他人手臂",
+          "手搭在别人手臂上",
+          "一只手搭在对方胳膊上",
+          "自己的胳膊上放着别人的手"
+        ],
+        "definition": "一个角色的手放在另一角色的手臂上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_drink",
+      "entry": {
+        "aliases": [
+          "拿着饮料",
+          "持饮料",
+          "手持饮品",
+          "端着饮品",
+          "手里拿着饮品"
+        ],
+        "definition": "手持任意饮品",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "grabbing_own_ass",
+      "entry": {
+        "aliases": [
+          "抓自己的臀部",
+          "自摸臀",
+          "自揉屁股",
+          "抓自己屁股",
+          "用手捏着自己的屁股"
+        ],
+        "definition": "抓自己的屁股",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_strap",
+      "entry": {
+        "aliases": [
+          "握住背带",
+          "握背带",
+          "抓背带",
+          "拉背带",
+          "握吊带",
+          "抓吊带",
+          "扶吊带",
+          "手里握着包的背带"
+        ],
+        "definition": "手抓肩包、背包等的背带",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_leash",
+      "entry": {
+        "aliases": [
+          "牵绳",
+          "握着牵引绳",
+          "拿着牵引绳",
+          "手里握着牵引绳"
+        ],
+        "definition": "手持牵引绳（栓宠物或人的绳带）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "strap_pull",
+      "entry": {
+        "aliases": [
+          "拉扯肩带",
+          "拉肩带",
+          "拉扯带子",
+          "拉吊带",
+          "衣服肩带被拉扯",
+          "用手拉着衣物肩带"
+        ],
+        "definition": "拉扯泳衣、内衣等的肩带",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_another's_arm",
+      "entry": {
+        "aliases": [
+          "握住他人手臂",
+          "挽臂",
+          "拉着手臂",
+          "挽着别人的手臂",
+          "抓住别人的手臂",
+          "挽手臂",
+          "自己的胳膊被别人握着",
+          "握着对方的胳膊"
+        ],
+        "definition": "抓握着另一角色的手臂",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_in_own_hair",
+      "entry": {
+        "aliases": [
+          "双手插入发中",
+          "双手插发",
+          "双手抓发",
+          "双手插在自己头发里",
+          "双手抓自己的头发",
+          "两只手插在自己的头发中"
+        ],
+        "definition": "双手插入自己的头发中",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_waist",
+      "entry": {
+        "aliases": [
+          "手放在他人腰部",
+          "搭腰",
+          "手放在别人腰上",
+          "手搭在他人腰间",
+          "一只手搭在对方腰侧",
+          "自己的腰上放着别人的手"
+        ],
+        "definition": "一只手放在他人腰侧",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_dagger",
+      "entry": {
+        "aliases": [
+          "持匕首",
+          "握匕首",
+          "持短刀",
+          "手持匕首",
+          "手里握着匕首"
+        ],
+        "definition": "手持匕首，常以反手握姿便于刺击",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_another's_shoulders",
+      "entry": {
+        "aliases": [
+          "双手放在他人肩上",
+          "搭双肩",
+          "双手搭在他人肩上",
+          "双手扶住别人肩膀",
+          "两只手搭在对方双肩上",
+          "自己的双肩被别人双手扶住"
+        ],
+        "definition": "一人双手搭在另一人双肩上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_chest",
+      "entry": {
+        "aliases": [
+          "手放在对方胸口",
+          "触碰对方胸口",
+          "手放在别人胸口",
+          "一只手贴着对方胸口",
+          "自己的胸口放着别人的手"
+        ],
+        "definition": "一只手放在他人胸口",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_thigh",
+      "entry": {
+        "aliases": [
+          "手放在对方大腿上",
+          "触碰对方大腿",
+          "手放在别人大腿上",
+          "一只手搭在对方大腿上",
+          "自己的大腿上放着别人的手"
+        ],
+        "definition": "一只手放在他人大腿上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_another's_face",
+      "entry": {
+        "aliases": [
+          "双手捧住对方脸",
+          "捧脸",
+          "双手放在对方脸上",
+          "双手捧别人的脸",
+          "手捧别人脸",
+          "用双手捧着对方的脸",
+          "自己的脸被别人双手捧着"
+        ],
+        "definition": "一个角色双手放在另一角色脸上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "arm_around_another's_waist",
+      "entry": {
+        "aliases": [
+          "搂住对方腰部",
+          "搂腰",
+          "搂着腰",
+          "揽腰",
+          "用胳膊搂着对方的腰",
+          "自己的腰被别人搂着"
+        ],
+        "definition": "一个角色用手臂搂住另一角色的腰",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "grabbing_another's_penis",
+      "entry": {
+        "aliases": [
+          "抓住对方阴茎",
+          "抓阴茎",
+          "抓住阴茎",
+          "抓住他人的阴茎",
+          "抓住别人的阴茎",
+          "握住他人阴茎",
+          "自己的阴茎被别人握住",
+          "用手抓住对方的阴茎"
+        ],
+        "definition": "抓握他人裸露的阴茎但不做手部刺激，多为口交或引导插入",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_popsicle",
+      "entry": {
+        "aliases": [
+          "手持冰棒",
+          "拿冰棒",
+          "拿着冰棍",
+          "拿着雪糕",
+          "手里拿着冰棒"
+        ],
+        "definition": "用手拿着冰棒",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/食物"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "mask_pull",
+      "entry": {
+        "aliases": [
+          "拉下口罩",
+          "拉口罩",
+          "口罩拉开",
+          "拉扯口罩",
+          "拉下面具",
+          "把口罩往下拉",
+          "口罩被拉低"
+        ],
+        "definition": "将口罩等面罩从正常位置拉下",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_doll",
+      "entry": {
+        "aliases": [
+          "拿着玩偶",
+          "持玩偶",
+          "抱着人偶",
+          "手里抱着人偶"
+        ],
+        "definition": "手持玩偶、人偶",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/玩具与人偶"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "thigh_grab",
+      "entry": {
+        "aliases": [
+          "抓住大腿",
+          "抓腿",
+          "握大腿",
+          "抓大腿",
+          "握住大腿",
+          "抓着对方的大腿",
+          "自己的大腿被别人抓住"
+        ],
+        "definition": "抓住他人一条或两条大腿",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "dress_pull",
+      "entry": {
+        "aliases": [
+          "下拉裙子",
+          "拉裙",
+          "裙子下拉",
+          "拉扯连衣裙",
+          "拽连衣裙",
+          "把连衣裙往下拉",
+          "连衣裙被往下扯"
+        ],
+        "definition": "下拉连衣裙露出肌肤或胸部",
+        "trap": "",
+        "contrasts": [
+          [
+            "dress tug",
+            "pull是拉开露肤，tug是往上拉遮肤"
+          ]
+        ],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_paintbrush",
+      "entry": {
+        "aliases": [
+          "手持画笔",
+          "持画笔",
+          "拿着画笔",
+          "手里拿着画笔"
+        ],
+        "definition": "手持画笔",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "one-piece_swimsuit_pull",
+      "entry": {
+        "aliases": [
+          "连体泳衣拉下",
+          "泳衣拉扯",
+          "连体泳衣拉扯",
+          "拉连体泳衣",
+          "连体泳衣的肩带被拉下",
+          "把连体泳衣上半部拉低"
+        ],
+        "definition": "连体泳衣肩带拉下露出部分或全部胸部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_basket",
+      "entry": {
+        "aliases": [
+          "拿着篮子",
+          "持篮",
+          "提着篮子",
+          "手拿篮子",
+          "手里提着篮子"
+        ],
+        "definition": "某人手持篮子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "biting_own_lip",
+      "entry": {
+        "aliases": [
+          "咬嘴唇",
+          "咬唇",
+          "咬自己嘴唇",
+          "咬着自己的嘴唇"
+        ],
+        "definition": "咬自己的嘴唇",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/面部与表情"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_flag",
+      "entry": {
+        "aliases": [
+          "持旗",
+          "拿旗子",
+          "拿着旗子",
+          "举旗",
+          "手持旗帜",
+          "手里拿着旗帜"
+        ],
+        "definition": "手持旗帜",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_hammer",
+      "entry": {
+        "aliases": [
+          "持锤",
+          "拿锤子",
+          "拿着锤子",
+          "手持锤子",
+          "握着锤子",
+          "手里握着锤子"
+        ],
+        "definition": "手持锤子",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_pokemon",
+      "entry": {
+        "aliases": [
+          "抱着宝可梦",
+          "抱宝可梦",
+          "手持宝可梦",
+          "拿着宝可梦",
+          "手里抱着宝可梦"
+        ],
+        "definition": "某人手持宝可梦（生物）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "场景与设定/幻想生物与种族"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "bikini_top_lift",
+      "entry": {
+        "aliases": [
+          "比基尼上衣掀起",
+          "比基尼上掀",
+          "掀起比基尼上衣",
+          "撩起比基尼上衣",
+          "把比基尼上衣往上掀",
+          "比基尼上衣被推到胸部上方"
+        ],
+        "definition": "比基尼上衣被撩起至乳房上方",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_cat",
+      "entry": {
+        "aliases": [
+          "抱猫",
+          "抱着猫",
+          "捧猫",
+          "怀里抱着猫",
+          "用手抱着猫咪"
+        ],
+        "definition": "角色抱着一只猫",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_behind_back",
+      "entry": {
+        "aliases": [
+          "背后持物",
+          "背在身后",
+          "手藏背后",
+          "在身后拿着",
+          "把东西拿在身后",
+          "手在背后拿着东西"
+        ],
+        "definition": "把东西拿在背后",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "penis_grab",
+      "entry": {
+        "aliases": [
+          "抓握阴茎",
+          "握茎",
+          "抓住阴茎",
+          "抓阴茎",
+          "握住阴茎",
+          "用手握着阴茎",
+          "阴茎被抓住"
+        ],
+        "definition": "抓握阴茎但不进行手部刺激，多为引导口交或插入",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_baseball_bat",
+      "entry": {
+        "aliases": [
+          "持棒球棒",
+          "拿球棒",
+          "手持棒球棍",
+          "拿着棒球棒",
+          "握棒球棍",
+          "手里握着棒球棒"
+        ],
+        "definition": "手持棒球棒",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/体育"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_own_leg",
+      "entry": {
+        "aliases": [
+          "手放在自己腿上",
+          "手置腿上",
+          "手搭在自己腿上",
+          "手按自己腿上",
+          "一只手搭在自己的腿上"
+        ],
+        "definition": "手放在自己腿上，双手则用hands on own legs",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_game_controller",
+      "entry": {
+        "aliases": [
+          "持游戏手柄",
+          "拿手柄",
+          "握手柄",
+          "拿着游戏手柄",
+          "手持游戏手柄",
+          "握着游戏手柄",
+          "手里拿着游戏手柄"
+        ],
+        "definition": "手持游戏手柄",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/电子游戏"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_over_own_mouth",
+      "entry": {
+        "aliases": [
+          "手捂自己的嘴",
+          "捂嘴",
+          "自己捂嘴",
+          "手捂自己嘴巴",
+          "捂住自己的嘴",
+          "用自己的手捂着嘴巴"
+        ],
+        "definition": "用手捂住自己的嘴",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_hip",
+      "entry": {
+        "aliases": [
+          "手放在他人臀部",
+          "手放他人臀",
+          "手放在他人胯部",
+          "手搭别人腰胯侧",
+          "一只手搭在对方胯部",
+          "自己的腰胯侧放着别人的手"
+        ],
+        "definition": "一只手放在另一角色的胯部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_clipboard",
+      "entry": {
+        "aliases": [
+          "持夹纸板",
+          "夹板",
+          "拿着写字板",
+          "手持写字板",
+          "拿着夹纸板",
+          "手里拿着写字夹板"
+        ],
+        "definition": "手持写字夹板",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_plectrum",
+      "entry": {
+        "aliases": [
+          "持拨片",
+          "拿拨片",
+          "拿吉他拨片",
+          "拿着拨片",
+          "手持拨片",
+          "手里拿着吉他拨片"
+        ],
+        "definition": "手持拨片",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_lantern",
+      "entry": {
+        "aliases": [
+          "持灯笼",
+          "拿灯笼",
+          "提着灯笼",
+          "手持灯笼",
+          "手里提着灯笼"
+        ],
+        "definition": "手持提灯",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/其他物件"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_sack",
+      "entry": {
+        "aliases": [
+          "拿着袋子",
+          "持袋",
+          "拿着麻袋",
+          "提着袋子",
+          "手里拎着麻袋"
+        ],
+        "definition": "手持麻袋，常与圣诞老人相关",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_underwear",
+      "entry": {
+        "aliases": [
+          "拿着内衣",
+          "持内衣",
+          "手持内衣",
+          "手里拿着脱下的内衣裤"
+        ],
+        "definition": "手持脱下的内衣裤（内裤或胸罩）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "head_grab",
+      "entry": {
+        "aliases": [
+          "抓头",
+          "抓住头",
+          "抓着对方的头",
+          "自己的头被别人抓住"
+        ],
+        "definition": "一角色牢牢抓住另一角色的头，常见于强制口交",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_arrow",
+      "entry": {
+        "aliases": [
+          "持箭",
+          "拿着箭",
+          "手持箭矢",
+          "握着箭",
+          "手里拿着箭矢"
+        ],
+        "definition": "手持箭矢",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_syringe",
+      "entry": {
+        "aliases": [
+          "持注射器",
+          "拿着注射器",
+          "手持针筒",
+          "手里拿着注射器"
+        ],
+        "definition": "手持注射器",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_handheld_game_console",
+      "entry": {
+        "aliases": [
+          "持掌机",
+          "拿着掌机",
+          "手持掌上游戏机",
+          "拿着掌上游戏机",
+          "手里拿着掌上游戏机"
+        ],
+        "definition": "手持掌上游戏机",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "presenting_own_foot",
+      "entry": {
+        "aliases": [
+          "展示自己的脚",
+          "献足",
+          "亮出自己的脚",
+          "向观者展示自己的脚"
+        ],
+        "definition": "以挑逗方式向观者展示自己的脚",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/脚"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_sheath",
+      "entry": {
+        "aliases": [
+          "持剑鞘",
+          "拿着剑鞘",
+          "持刀鞘",
+          "拿着刀鞘",
+          "手持刀鞘",
+          "手握刀鞘",
+          "手里握着刀鞘"
+        ],
+        "definition": "手持刀鞘",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "finger_in_another's_mouth",
+      "entry": {
+        "aliases": [
+          "手指伸入他人口中",
+          "指入口",
+          "口内手指",
+          "手指放他人嘴里",
+          "手指放入他人口中",
+          "把手指伸进别人嘴里",
+          "手指放进别人嘴里",
+          "自己的嘴里伸进别人的手指",
+          "把手指放进对方嘴里"
+        ],
+        "definition": "把手指伸进他人嘴里",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_grab",
+      "entry": {
+        "aliases": [
+          "抓住手",
+          "抓手",
+          "握住手",
+          "自己的手被别人抓住",
+          "一把抓住对方的手"
+        ],
+        "definition": "抓住他人的手，仅一方主动握住另一方",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_sign",
+      "entry": {
+        "aliases": [
+          "举着牌子",
+          "举牌",
+          "拿着标牌",
+          "手持标语牌",
+          "拿着牌子",
+          "手里举着标语牌"
+        ],
+        "definition": "手持标牌，通常用于展示讯息",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_guitar",
+      "entry": {
+        "aliases": [
+          "持吉他",
+          "拿吉他",
+          "抱吉他",
+          "拿着吉他",
+          "抱着吉他",
+          "手持吉他",
+          "手里抱着吉他"
+        ],
+        "definition": "手持吉他",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/乐器与音响"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_gohei",
+      "entry": {
+        "aliases": [
+          "持御币",
+          "拿御币",
+          "手持御币",
+          "手里拿着御币"
+        ],
+        "definition": "手持御币（神道祭祀纸垂道具）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/其他物件"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_neck",
+      "entry": {
+        "aliases": [
+          "手放在他人颈部",
+          "扼颈",
+          "摸他人脖子",
+          "手搭别人脖子",
+          "一只手搭在对方脖子上",
+          "自己的脖子上放着别人的手"
+        ],
+        "definition": "一只手放在另一角色的脖子上（前侧或后颈）",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hand_on_another's_ass",
+      "entry": {
+        "aliases": [
+          "手放在他人臀部",
+          "摸他人臀",
+          "手放在别人屁股上",
+          "摸别人屁股",
+          "一只手搭在对方臀部",
+          "自己的屁股上放着别人的手"
+        ],
+        "definition": "一只手放在他人臀部上",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795882077473642700-03878193b67b.json",
+  "base_revision": "978c0f0bf91e75f6910383e71d691728f1018de937ccd98e7f0295745b6f5818",
+  "original_files_sha256": {
+    "tags_index_v2.json": "9f65b55527f4e219d8e41f41dc3f9c717774539d7c473552ffcc15250d35466f",
+    "tag_gloss.json": "77ad49e97fe04241b7d930a77c2319350a0ff278d4751331b2a793c6ac73cf87",
+    "tag_browse.json": "4f90a3608afa494025cc783510d4752c5ead52da5eb7360b1c210dfa379a46ca",
+    "tag_deprecated.json": "0a500e1f4f3e7fbb286f5851483d2c963898b2be12167aef4335664963e5578b"
+  },
+  "removal_review": {},
+  "probes": {
+    "手里拎着包": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_bag",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 31,
+        "added_chars_upper_bound": 631,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.09,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手贴在自己的脸颊上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_cheek",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 48,
+        "added_chars_upper_bound": 648,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.98,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己用手捂着嘴": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "covering_own_mouth",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 44,
+        "added_chars_upper_bound": 644,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.06,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着长柄武器": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_polearm",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 46,
+        "added_chars_upper_bound": 646,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.0,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手贴着对方的脸": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_face",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 49,
+        "added_chars_upper_bound": 649,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.63,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己的屁股被别人抓住": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "grabbing_another's_ass",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.86,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着扇子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_fan",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.53,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着麦克风": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_microphone",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 39,
+        "added_chars_upper_bound": 639,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.49,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手上端着托盘": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_tray",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 31,
+        "added_chars_upper_bound": 631,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.5,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着乐器": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_instrument",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 46,
+        "added_chars_upper_bound": 646,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.84,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手抵着自己的下巴": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_chin",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 53,
+        "added_chars_upper_bound": 653,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.05,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "两只手贴着自己的脸": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_on_own_face",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 43,
+        "added_chars_upper_bound": 643,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.89,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里捧着一束花": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_bouquet",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.6,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手抱着动物": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_animal",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 4.44,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着精灵球": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_poke_ball",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 44,
+        "added_chars_upper_bound": 644,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.91,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己提着连衣裙裙摆": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_own_dress",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 55,
+        "added_chars_upper_bound": 655,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在自己的头顶": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_head",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 43,
+        "added_chars_upper_bound": 643,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.69,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里抱着毛绒玩具": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_stuffed_toy",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 42,
+        "added_chars_upper_bound": 642,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 4.02,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己把身上的衣服往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "pulling_own_clothes",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 50,
+        "added_chars_upper_bound": 650,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.77,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手抓着自己的乳房": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "grabbing_own_breast",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.9,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手放在自己嘴边": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_to_own_mouth",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 54,
+        "added_chars_upper_bound": 654,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.09,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手上端着盘子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_plate",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 32,
+        "added_chars_upper_bound": 632,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.44,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手抓着别人的胳膊": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "grabbing_another's_arm",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 52,
+        "added_chars_upper_bound": 652,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.34,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "抬起一条腿并张开双腿": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "leg_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 41,
+        "added_chars_upper_bound": 641,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.05,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "两只手贴在自己的胸口": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_on_own_chest",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 49,
+        "added_chars_upper_bound": 649,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.8,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭着自己的另一条胳膊": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_arm",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.8,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在自己的大腿上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_thigh",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.88,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着水果": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_fruit",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 34,
+        "added_chars_upper_bound": 634,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.14,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "衣服被风掀起来": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "wind_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 40,
+        "added_chars_upper_bound": 640,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.95,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "闭着眼睛面向对方": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "facing_another",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 39,
+        "added_chars_upper_bound": 639,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "双臂抱着自己的腿": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hugging_own_legs",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 44,
+        "added_chars_upper_bound": 644,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.19,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着自己的头发": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_own_hair",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 43,
+        "added_chars_upper_bound": 643,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.7,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己的手腕被别人握住": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_another's_wrist",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 56,
+        "added_chars_upper_bound": 656,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.98,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里捧着礼物": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_gift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 31,
+        "added_chars_upper_bound": 631,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.61,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在自己的膝盖上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_knee",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 48,
+        "added_chars_upper_bound": 648,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.87,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "向人展示自己的腋窝": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "presenting_own_armpit",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 54,
+        "added_chars_upper_bound": 654,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.8,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着叉子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_fork",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.4,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手掰开自己的阴部": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "spreading_own_pussy",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 46,
+        "added_chars_upper_bound": 646,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.63,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着筷子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_chopsticks",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.69,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手指夹着香烟": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_cigarette",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.76,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着勺子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_spoon",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 32,
+        "added_chars_upper_bound": 632,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.87,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手抓着腿部": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "leg_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 35,
+        "added_chars_upper_bound": 635,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.77,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着罐子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_can",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 30,
+        "added_chars_upper_bound": 630,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.67,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着糖果": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_candy",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 32,
+        "added_chars_upper_bound": 632,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "轻轻握着对方的头发": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_another's_hair",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 50,
+        "added_chars_upper_bound": 650,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.79,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把裤子往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "pants_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 35,
+        "added_chars_upper_bound": 635,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.7,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着弓": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_bow_(weapon)",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 41,
+        "added_chars_upper_bound": 641,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.4,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着魔杖": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_wand",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 34,
+        "added_chars_upper_bound": 634,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.54,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手揪住衣服": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "clothes_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 53,
+        "added_chars_upper_bound": 653,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.64,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着纸张": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_paper",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.02,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着卡片": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_card",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.93,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把连裤袜拉低到大腿": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "pantyhose_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.88,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着相机": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_camera",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.62,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着笔": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_pen",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 29,
+        "added_chars_upper_bound": 629,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.37,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "两只手捧着自己的双颊": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_on_own_cheeks",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.35,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手抓着对方的躯干": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "torso_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.89,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着棒棒糖": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_lollipop",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 39,
+        "added_chars_upper_bound": 639,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.52,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里抱着球": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_ball",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 40,
+        "added_chars_upper_bound": 640,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.45,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手揪着床单": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "sheet_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.02,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "胸罩被往上推": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "bra_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.72,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着摘下的帽子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_unworn_hat",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.56,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在自己的肚子上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_stomach",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 48,
+        "added_chars_upper_bound": 648,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.83,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手捧着对方的脸颊": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_cheek",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 52,
+        "added_chars_upper_bound": 652,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.66,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己提住裙摆": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_own_skirt",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 53,
+        "added_chars_upper_bound": 653,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.31,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把裙子往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.65,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "对方的头发被抓住": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "grabbing_another's_hair",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 50,
+        "added_chars_upper_bound": 650,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.07,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着盾牌": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [],
+        "rows_chars": 0,
+        "added_chars_upper_bound": 0,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.38,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手托着对方的下巴": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_chin",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 51,
+        "added_chars_upper_bound": 651,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.98,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着扫帚": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_broom",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 34,
+        "added_chars_upper_bound": 634,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.44,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手上端着碗": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_bowl",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 31,
+        "added_chars_upper_bound": 631,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.45,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把摘下的眼镜拿在手里": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_removed_eyewear",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 52,
+        "added_chars_upper_bound": 652,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.23,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把比基尼往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "bikini_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 42,
+        "added_chars_upper_bound": 642,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.82,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里捧着盒子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_box",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 40,
+        "added_chars_upper_bound": 640,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.71,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "毛衣被掀起来": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "sweater_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.56,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在自己的屁股上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_ass",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 45,
+        "added_chars_upper_bound": 645,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.7,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着斧头": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_axe",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.46,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把短裤往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "shorts_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着游戏手柄": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_controller",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 45,
+        "added_chars_upper_bound": 645,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方背上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_back",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 49,
+        "added_chars_upper_bound": 649,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 4.34,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着长柄镰刀": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_scythe",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 38,
+        "added_chars_upper_bound": 638,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.74,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "两只手分别放在自己的双膝上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_on_own_knees",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 53,
+        "added_chars_upper_bound": 653,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.97,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着啦啦队彩球": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_pom_poms",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 41,
+        "added_chars_upper_bound": 641,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.75,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着毛巾": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_towel",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.61,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "胸罩被拉到乳房下面": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [],
+        "rows_chars": 0,
+        "added_chars_upper_bound": 0,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.01,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把衬衫领口往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [],
+        "rows_chars": 0,
+        "added_chars_upper_bound": 0,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.64,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方胳膊上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_arm",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 56,
+        "added_chars_upper_bound": 656,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.6,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着饮品": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_drink",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 34,
+        "added_chars_upper_bound": 634,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.33,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手捏着自己的屁股": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "grabbing_own_ass",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 40,
+        "added_chars_upper_bound": 640,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.91,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着包的背带": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_strap",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 41,
+        "added_chars_upper_bound": 641,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.9,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着牵引绳": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_leash",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 44,
+        "added_chars_upper_bound": 644,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.53,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "衣服肩带被拉扯": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "strap_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.65,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己的胳膊被别人握着": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_another's_arm",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 50,
+        "added_chars_upper_bound": 650,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.9,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "两只手插在自己的头发中": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_in_own_hair",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.62,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方腰侧": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_waist",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 50,
+        "added_chars_upper_bound": 650,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.56,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着匕首": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_dagger",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 44,
+        "added_chars_upper_bound": 644,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.46,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "两只手搭在对方双肩上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_on_another's_shoulders",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 59,
+        "added_chars_upper_bound": 659,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.56,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手贴着对方胸口": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_chest",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 50,
+        "added_chars_upper_bound": 650,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.52,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方大腿上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_thigh",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 52,
+        "added_chars_upper_bound": 652,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.56,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用双手捧着对方的脸": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hands_on_another's_face",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 55,
+        "added_chars_upper_bound": 655,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.97,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用胳膊搂着对方的腰": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "arm_around_another's_waist",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 59,
+        "added_chars_upper_bound": 659,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.6,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己的阴茎被别人握住": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "grabbing_another's_penis",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 69,
+        "added_chars_upper_bound": 669,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.18,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着冰棒": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_popsicle",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把口罩往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "mask_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.65,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里抱着人偶": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_doll",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 34,
+        "added_chars_upper_bound": 634,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.75,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "抓着对方的大腿": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "thigh_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.82,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把连衣裙往下拉": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [],
+        "rows_chars": 0,
+        "added_chars_upper_bound": 0,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.54,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着画笔": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_paintbrush",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.52,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "连体泳衣的肩带被拉下": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "one-piece_swimsuit_pull",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 59,
+        "added_chars_upper_bound": 659,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.74,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里提着篮子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_basket",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 35,
+        "added_chars_upper_bound": 635,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.71,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "咬着自己的嘴唇": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "biting_own_lip",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.69,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着旗帜": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_flag",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 31,
+        "added_chars_upper_bound": 631,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.49,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着锤子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_hammer",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.48,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里抱着宝可梦": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_pokemon",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 42,
+        "added_chars_upper_bound": 642,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.51,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把比基尼上衣往上掀": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "bikini_top_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 46,
+        "added_chars_upper_bound": 646,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.55,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手抱着猫咪": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_cat",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.44,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "把东西拿在身后": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_behind_back",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 42,
+        "added_chars_upper_bound": 642,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.76,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用手握着阴茎": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "penis_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 47,
+        "added_chars_upper_bound": 647,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.36,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着棒球棒": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_baseball_bat",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 41,
+        "added_chars_upper_bound": 641,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.67,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在自己的腿上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_own_leg",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 63,
+        "added_chars_upper_bound": 663,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.63,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着游戏手柄": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_game_controller",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 46,
+        "added_chars_upper_bound": 646,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.81,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "用自己的手捂着嘴巴": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_over_own_mouth",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 45,
+        "added_chars_upper_bound": 645,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.58,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方胯部": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_hip",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 51,
+        "added_chars_upper_bound": 651,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.61,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着写字夹板": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_clipboard",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 40,
+        "added_chars_upper_bound": 640,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.8,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着吉他拨片": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_plectrum",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 37,
+        "added_chars_upper_bound": 637,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.69,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里提着灯笼": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_lantern",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 34,
+        "added_chars_upper_bound": 634,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.47,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拎着麻袋": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_sack",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 40,
+        "added_chars_upper_bound": 640,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.52,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着脱下的内衣裤": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_underwear",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 51,
+        "added_chars_upper_bound": 651,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.41,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "抓着对方的头": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "head_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 45,
+        "added_chars_upper_bound": 645,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.8,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着箭矢": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_arrow",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 32,
+        "added_chars_upper_bound": 632,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.94,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着注射器": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_syringe",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 36,
+        "added_chars_upper_bound": 636,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.49,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着掌上游戏机": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_handheld_game_console",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 54,
+        "added_chars_upper_bound": 654,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.63,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "向观者展示自己的脚": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "presenting_own_foot",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 51,
+        "added_chars_upper_bound": 651,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.53,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里握着刀鞘": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_sheath",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.59,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己的嘴里伸进别人的手指": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "finger_in_another's_mouth",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 55,
+        "added_chars_upper_bound": 655,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.93,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "自己的手被别人抓住": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_grab",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 44,
+        "added_chars_upper_bound": 644,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.85,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里举着标语牌": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_sign",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 41,
+        "added_chars_upper_bound": 641,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.44,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里抱着吉他": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_guitar",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.87,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "手里拿着御币": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "holding_gohei",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 42,
+        "added_chars_upper_bound": 642,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.94,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方脖子上": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_neck",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 61,
+        "added_chars_upper_bound": 661,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 3.19,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "一只手搭在对方臀部": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "hand_on_another's_ass",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 49,
+        "added_chars_upper_bound": 649,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.55,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "没有拿着扇子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 0,
+        "entries": 36893,
+        "candidates": [],
+        "rows_chars": 0,
+        "added_chars_upper_bound": 0,
+        "max_chars": 1200,
+        "load_ms": 9568.95,
+        "elapsed_ms": 2.45,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    }
+  },
+  "probe_misses": {
+    "holding_shield": "手里拿着盾牌",
+    "bra_pull": "胸罩被拉到乳房下面",
+    "shirt_pull": "把衬衫领口往下拉",
+    "dress_pull": "把连衣裙往下拉"
+  },
+  "preserved_other_entries": 8763,
+  "limitation": "本地候选检索，不等于端到端生图或任意人名插入句法验证。"
+}

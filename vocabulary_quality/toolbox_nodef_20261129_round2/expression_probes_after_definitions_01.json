@@ -1,0 +1,211 @@
+{
+  "cases": [
+    {
+      "target": "holding_behind_neck",
+      "sentence": "她把物品拿在颈后。",
+      "kind": "词内关系",
+      "target_retrieved": true,
+      "candidates": [
+        "holding_behind_neck"
+      ]
+    },
+    {
+      "target": "holding_behind_neck",
+      "sentence": "她双手抱着后颈。",
+      "kind": "近邻反例：手抱颈而非持物",
+      "target_retrieved": false,
+      "candidates": [
+        "nape"
+      ]
+    },
+    {
+      "target": "kissing_back",
+      "sentence": "她正亲吻别人的背部。",
+      "kind": "主动",
+      "target_retrieved": true,
+      "candidates": [
+        "kissing_back"
+      ]
+    },
+    {
+      "target": "kissing_back",
+      "sentence": "她的后背被亲吻。",
+      "kind": "被动",
+      "target_retrieved": true,
+      "candidates": [
+        "kissing_back"
+      ]
+    },
+    {
+      "target": "kissing_back",
+      "sentence": "她回吻了对方。",
+      "kind": "近邻反例：回吻",
+      "target_retrieved": false,
+      "candidates": []
+    },
+    {
+      "target": "licking_another's_lips",
+      "sentence": "她的嘴唇被别人舔。",
+      "kind": "被动与人物归属",
+      "target_retrieved": true,
+      "candidates": [
+        "licking_another's_lips"
+      ]
+    },
+    {
+      "target": "tail_around_another's_arm",
+      "sentence": "他的手臂被对方尾巴缠住。",
+      "kind": "被动与人物归属",
+      "target_retrieved": true,
+      "candidates": [
+        "tail_around_another's_arm"
+      ]
+    },
+    {
+      "target": "tail_around_another's_arm",
+      "sentence": "尾巴缠在自己的手臂上。",
+      "kind": "近邻反例：自己与别人",
+      "target_retrieved": false,
+      "candidates": [
+        "tail"
+      ]
+    },
+    {
+      "target": "bound_feet",
+      "sentence": "她双脚被绑在一起。",
+      "kind": "状态",
+      "target_retrieved": true,
+      "candidates": [
+        "bound_feet"
+      ]
+    },
+    {
+      "target": "bound_feet",
+      "sentence": "她穿着传统缠足鞋。",
+      "kind": "近邻反例：历史缠足",
+      "target_retrieved": false,
+      "candidates": []
+    },
+    {
+      "target": "eyewear_switch",
+      "sentence": "她和别人交换眼镜戴。",
+      "kind": "互动",
+      "target_retrieved": true,
+      "candidates": [
+        "eyewear_switch"
+      ]
+    },
+    {
+      "target": "eyewear_switch",
+      "sentence": "她和小明互换眼镜戴着。",
+      "kind": "具体人物和不同语序",
+      "target_retrieved": false,
+      "candidates": [
+        "glasses"
+      ]
+    },
+    {
+      "target": "incoming_headpat",
+      "sentence": "她向观者摸头。",
+      "kind": "观者方向",
+      "target_retrieved": true,
+      "candidates": [
+        "incoming_headpat"
+      ]
+    },
+    {
+      "target": "incoming_headpat",
+      "sentence": "她被观者摸头。",
+      "kind": "近邻反例：方向相反",
+      "target_retrieved": false,
+      "candidates": [
+        "hand_on_another's_head",
+        "headpat"
+      ]
+    },
+    {
+      "target": "grabbing_own_pectoral",
+      "sentence": "他抓住自己的胸肌。",
+      "kind": "自己",
+      "target_retrieved": true,
+      "candidates": [
+        "grabbing_own_pectoral"
+      ]
+    },
+    {
+      "target": "grabbing_own_pectoral",
+      "sentence": "他抓住别人的胸肌。",
+      "kind": "近邻反例：他人",
+      "target_retrieved": false,
+      "candidates": [
+        "grabbing",
+        "catching",
+        "pectorals"
+      ]
+    },
+    {
+      "target": "single_eyebrow",
+      "sentence": "她只有一侧眉毛。",
+      "kind": "数量",
+      "target_retrieved": true,
+      "candidates": [
+        "single_eyebrow"
+      ]
+    },
+    {
+      "target": "single_eyebrow",
+      "sentence": "他长着一条连心眉。",
+      "kind": "近邻反例：连眉",
+      "target_retrieved": false,
+      "candidates": [
+        "unibrow"
+      ]
+    },
+    {
+      "target": "removing_coat",
+      "sentence": "她正在脱外套。",
+      "kind": "动作",
+      "target_retrieved": true,
+      "candidates": [
+        "removing_coat"
+      ]
+    },
+    {
+      "target": "removing_coat",
+      "sentence": "脱下的外套挂在椅子上。",
+      "kind": "近邻反例：未穿着物品",
+      "target_retrieved": false,
+      "candidates": [
+        "unworn_coat",
+        "on_chair"
+      ]
+    },
+    {
+      "target": "alternate_tail",
+      "sentence": "角色的尾巴和原设定不同。",
+      "kind": "自然改述",
+      "target_retrieved": false,
+      "candidates": [
+        "tail",
+        "reference_sheet"
+      ]
+    },
+    {
+      "target": "alternate_tail",
+      "sentence": "角色尾巴改设。",
+      "kind": "已收录表达",
+      "target_retrieved": true,
+      "candidates": [
+        "alternate_tail"
+      ]
+    },
+    {
+      "target": "kissing_back",
+      "sentence": "不要亲吻别人的背部。",
+      "kind": "否定句边界",
+      "target_retrieved": false,
+      "candidates": []
+    }
+  ],
+  "limitation": "仅记录本地候选召回，不把反例出现候选直接定为生图链路出错；无端到端生成，也不承诺任意人物、改述或否定句解析。没有为了探针改词库或解析器。"
+}

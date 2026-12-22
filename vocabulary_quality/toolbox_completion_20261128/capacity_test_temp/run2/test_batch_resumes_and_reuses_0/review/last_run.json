@@ -1,0 +1,19 @@
+{
+  "target": "toolbox",
+  "provider_id": "test",
+  "translation": {
+    "calls": 0,
+    "newly_translated": 0
+  },
+  "verification": {
+    "calls": 0,
+    "verified": 1,
+    "newly_verified": 0,
+    "remaining": 3,
+    "input_tokens": 0,
+    "cached_tokens": 0,
+    "output_tokens": 0
+  },
+  "workflow": "translate_then_local_review",
+  "review_queue": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_completion_20261128\\capacity_test_temp\\run2\\test_batch_resumes_and_reuses_0\\review\\review_queue.json"
+}

@@ -1,0 +1,18 @@
+{
+  "evidence": ["deferred_alias_evidence_01.json", "deferred_target_definitions_01.json"],
+  "additions": {
+    "incoming_food": ["向观者递食物", "给镜头前的人喂食"],
+    "ship_name": ["画面中的CP名称", "角色配对名称文字"]
+  },
+  "removals": {
+    "ship_name": {"船名": "原站现行active别名明确指向pairing_name，表示角色配对名称文字，不是舰船的名字。"}
+  },
+  "notes": {
+    "incoming_food": {"state": "modified", "note": "原站active别名incoming_food→feeding_viewer；目标精确定义为角色喂食或递食物给观者，方向不倒置。保留本地旧canonical，不迁移。"},
+    "ship_name": {"state": "modified", "note": "原站active别名ship_name→pairing_name；目标定义指画面出现角色配对名，不是船舰名称或两个人名独立出现。保留本地旧canonical，不迁移。"},
+    "fruit_cup": {"state": "keep_current", "note": "复查无精确Wiki；fruit_cup→fruit_as_cup关系已deleted，不能当现行映射。fruit_as_cup定义与旧释义一致，但不足以证明当前fruit_cup；不采纳新甜品杯猜译，保留原数据，准确性限制单列。"},
+    "oppai_loli": {"state": "rejected", "note": "不新增未成年人性化相关别名或表达。未修改原词条数据；本次拒绝扩展不表示认可旧别名。"},
+    "kodomo_doushi": {"state": "rejected", "note": "不新增未成年人性化相关别名或表达。未修改原词条数据；本次拒绝扩展不表示认可旧别名。"}
+  },
+  "limits": "只结案本轮提案及有证据的歧义，不把保留或拒绝等同旧别名已全部验收。没有自动迁移canonical、禁用词条或改写生图解析。"
+}

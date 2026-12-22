@@ -1,0 +1,170 @@
+{
+  "source": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\review\\transcripts\\1795882556177803600.json",
+  "reason": "模型已回复；404纯数字别名被既有格式规则拒绝。仅省略此提案，保留404小队；旧词库不变。",
+  "omitted": {
+    "tag": "404_(girls'_frontline)",
+    "alias": "404"
+  },
+  "effective_response": [
+    {
+      "tag": "corn_dog",
+      "aliases": [
+        "玉米热狗"
+      ]
+    },
+    {
+      "tag": "grass_root_youkai_network",
+      "aliases": []
+    },
+    {
+      "tag": "vertical-striped_necktie",
+      "aliases": [
+        "竖条纹领带"
+      ]
+    },
+    {
+      "tag": "vintage_microphone",
+      "aliases": [
+        "复古麦克风"
+      ]
+    },
+    {
+      "tag": "yoga_mat",
+      "aliases": [
+        "瑜伽垫"
+      ]
+    },
+    {
+      "tag": "building_sand_sculpture",
+      "aliases": [
+        "沙雕建筑",
+        "建筑沙雕"
+      ]
+    },
+    {
+      "tag": "gate_of_babylon_(fate)",
+      "aliases": [
+        "王之财宝",
+        "巴比伦之门"
+      ]
+    },
+    {
+      "tag": "gold_headwear",
+      "aliases": [
+        "金色头饰",
+        "金色头冠"
+      ]
+    },
+    {
+      "tag": "side-seamed_legwear",
+      "aliases": [
+        "侧缝袜",
+        "侧接缝袜"
+      ]
+    },
+    {
+      "tag": "baby's-breath",
+      "aliases": [
+        "满天星"
+      ]
+    },
+    {
+      "tag": "bunny_slippers",
+      "aliases": [
+        "兔子拖鞋"
+      ]
+    },
+    {
+      "tag": "chapter_number",
+      "aliases": [
+        "章节编号",
+        "章节号"
+      ]
+    },
+    {
+      "tag": "display_case",
+      "aliases": [
+        "展示柜",
+        "陈列柜"
+      ]
+    },
+    {
+      "tag": "hirschgeweih_antennas",
+      "aliases": [
+        "鹿角天线"
+      ]
+    },
+    {
+      "tag": "navel_focus",
+      "aliases": [
+        "肚脐特写",
+        "聚焦肚脐"
+      ]
+    },
+    {
+      "tag": "official_alternate_design",
+      "aliases": [
+        "官方替换设计",
+        "官方另版设计"
+      ]
+    },
+    {
+      "tag": "over_the_nose_gag",
+      "aliases": [
+        "过鼻口塞",
+        "鼻上口塞"
+      ]
+    },
+    {
+      "tag": "overexposure",
+      "aliases": [
+        "曝光过度",
+        "过曝"
+      ]
+    },
+    {
+      "tag": "overkill",
+      "aliases": [
+        "过度击杀"
+      ]
+    },
+    {
+      "tag": "404_(girls'_frontline)",
+      "aliases": [
+        "404小队"
+      ]
+    },
+    {
+      "tag": "autofacial",
+      "aliases": []
+    },
+    {
+      "tag": "axolotl",
+      "aliases": [
+        "六角恐龙",
+        "美西螈"
+      ]
+    },
+    {
+      "tag": "charging_forward",
+      "aliases": [
+        "冲锋",
+        "向前冲"
+      ]
+    },
+    {
+      "tag": "d-sword",
+      "aliases": []
+    },
+    {
+      "tag": "ice_cream_spoon",
+      "aliases": [
+        "冰淇淋勺"
+      ]
+    }
+  ],
+  "saved_before": 9900,
+  "saved_after": 9925,
+  "raw_response_changed": false,
+  "new_model_calls": 0
+}

@@ -1,0 +1,50 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 742,
+  "keep_current": 253,
+  "deferred": [
+    "oppai_loli",
+    "kodomo_doushi",
+    "fur",
+    "mating_press",
+    "grinding"
+  ],
+  "new_aliases": 979,
+  "removed_aliases": 241,
+  "applied": true,
+  "imported": 742,
+  "manual_after": 3532,
+  "preserved_prior_manual": 2790,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "batch": "2026-11-28 next1000",
+  "initial_model_calls": 40,
+  "model_requested_tags": 1000,
+  "model_returned_tags": 999,
+  "locally_compiled_missing_tag": "character_print",
+  "model_verification_calls": 0,
+  "wiki_definitions_read": 45,
+  "usage": {
+    "input_other": 18001,
+    "input_cached": 4992,
+    "output": 23696
+  },
+  "cumulative_checkpoint_rows": 2725,
+  "remaining_candidates": 12798,
+  "pending_in_scope": 0,
+  "next_tags": [
+    "speaker",
+    "cumulonimbus_cloud",
+    "left-handed",
+    "drumsticks",
+    "holding_condom",
+    "reflection_focus",
+    "adjusting_swimsuit",
+    "blue_hakama",
+    "quill",
+    "emoji"
+  ],
+  "limits": "逐词查看初译差异，集中修订疑点；保留的旧别名并非全部经过单独语义验收。费用未换算，usage 为实际记录 token。",
+  "restore": "before.json 为写入前 local_overrides 完整快照；恢复时必须对照 application-1/2 仅撤回本批差异，保护后续编辑。审核断点的 before-* 与原始模型回复均已保留。"
+}

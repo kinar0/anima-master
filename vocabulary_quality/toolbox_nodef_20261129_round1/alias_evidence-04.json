@@ -1,0 +1,156 @@
+[
+  {
+    "tag": "naked_costume",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=naked_costume&limit=5",
+    "rows": [
+      {
+        "name": "naked_costume",
+        "post_count": 323,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "naked_costume",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=naked_costume&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "naked_costume",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=naked_costume&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "star_pin",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=star_pin&limit=5",
+    "rows": [
+      {
+        "name": "star_pin",
+        "post_count": 366,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "star_pin",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=star_pin&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "star_pin",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=star_pin&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "detached_horns",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=detached_horns&limit=5",
+    "rows": [
+      {
+        "name": "detached_horns",
+        "post_count": 318,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "detached_horns",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=detached_horns&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "detached_horns",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=detached_horns&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "ankle_gun",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=ankle_gun&limit=5",
+    "rows": [
+      {
+        "name": "ankle_gun",
+        "post_count": 254,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "ankle_gun",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=ankle_gun&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "ankle_gun",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=ankle_gun&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "brushing",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=brushing&limit=5",
+    "rows": [
+      {
+        "name": "brushing",
+        "post_count": 245,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "brushing",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=brushing&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "brushing",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=brushing&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "double_bowtie",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=double_bowtie&limit=5",
+    "rows": [
+      {
+        "name": "double_bowtie",
+        "post_count": 239,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "double_bowtie",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=double_bowtie&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "double_bowtie",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=double_bowtie&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "sideless_leotard",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=sideless_leotard&limit=5",
+    "rows": [
+      {
+        "name": "sideless_leotard",
+        "post_count": 414,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "sideless_leotard",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=sideless_leotard&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "sideless_leotard",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=sideless_leotard&limit=5",
+    "rows": []
+  }
+]

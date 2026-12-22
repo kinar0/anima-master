@@ -1,0 +1,357 @@
+{
+  "state": "applied",
+  "source": "用户明确给出的主动/被动/自己/他人表达；wiki-0.json 为原站边界证据",
+  "before": {
+    "skirt_lift": {
+      "aliases": [
+        "掀起裙摆",
+        "掀裙子",
+        "掀裙",
+        "提起裙摆",
+        "裙子掀起",
+        "提起裙子"
+      ],
+      "definition": "裙子被掀起露出胯部",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "dress_lift": {
+      "aliases": [
+        "掀起连衣裙",
+        "撩起连衣裙",
+        "掀起裙子",
+        "掀裙",
+        "撩裙子",
+        "裙子被掀起"
+      ],
+      "definition": "掀起连衣裙以露出内裤或下体",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    },
+    "clothes_lift": {
+      "aliases": [
+        "撩起衣服",
+        "掀起衣服",
+        "撩起衣物",
+        "撩衣",
+        "掀衣服"
+      ],
+      "definition": "掀起衣物露出胸部或下体",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装状态/掀拉移位"
+      ],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "skirt_lift",
+      "entry": {
+        "aliases": [
+          "掀起裙摆",
+          "掀裙子",
+          "掀裙",
+          "提起裙摆",
+          "裙子掀起",
+          "提起裙子",
+          "提起自己的裙子",
+          "掀起自己的裙子",
+          "撩起自己的裙子",
+          "勾起裙子",
+          "撩起裙子",
+          "裙子被提起",
+          "裙子被勾起",
+          "裙子被掀起",
+          "裙子被撩起",
+          "裙子被别人勾起",
+          "别人提起裙子",
+          "把裙子提起",
+          "把裙子掀起"
+        ],
+        "definition": "裙子被掀起露出胯部",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "dress_lift",
+      "entry": {
+        "aliases": [
+          "掀起连衣裙",
+          "撩起连衣裙",
+          "掀起裙子",
+          "掀裙",
+          "撩裙子",
+          "裙子被掀起",
+          "提起连衣裙",
+          "勾起连衣裙",
+          "提起自己的连衣裙",
+          "连衣裙被提起",
+          "连衣裙被掀起",
+          "连衣裙被勾起",
+          "把连衣裙撩起"
+        ],
+        "definition": "掀起连衣裙以露出内裤或下体",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "clothes_lift",
+      "entry": {
+        "aliases": [
+          "撩起衣服",
+          "掀起衣服",
+          "撩起衣物",
+          "撩衣",
+          "掀衣服",
+          "衣服被掀起",
+          "衣服被撩起",
+          "把衣服掀起",
+          "掀起自己的衣服"
+        ],
+        "definition": "掀起衣物露出胸部或下体",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装状态/掀拉移位"
+        ],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795856569927646200-6b8637ba2411.json",
+  "base_revision": "84bdd386bd5f51863285e0be70a7626b85a29bbb2d2be2d130f093c8eacd2066",
+  "probes": {
+    "提起自己的裙子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          },
+          {
+            "tag": "holding_own_skirt",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 90,
+        "added_chars_upper_bound": 690,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 4.03,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "勾起裙子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 32,
+        "added_chars_upper_bound": 632,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 1.77,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "裙子被提起": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 1.87,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "裙子被别人勾起": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 1,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 35,
+        "added_chars_upper_bound": 635,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 1.92,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "裙子被小明勾起": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 2,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 30,
+        "added_chars_upper_bound": 630,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 4.57,
+        "clipped_searches": 0,
+        "weak_without_literal": 1
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "小明把小红的裙子勾起": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 2,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 30,
+        "added_chars_upper_bound": 630,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 3.93,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "只是扶住裙摆，没有掀起裙子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 2,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "waist_cape",
+            "score": 1.0,
+            "field": "literal_alias"
+          },
+          {
+            "tag": "train_(clothing)",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 91,
+        "added_chars_upper_bound": 691,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 3.26,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "没有提起裙子": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 0,
+        "entries": 36893,
+        "candidates": [],
+        "rows_chars": 0,
+        "added_chars_upper_bound": 0,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 2.41,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    },
+    "裙子被提起，连衣裙没有被掀起": {
+      "diagnostics": {
+        "mode": "observe",
+        "state": "ready",
+        "queries": 3,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "skirt_lift",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 33,
+        "added_chars_upper_bound": 633,
+        "max_chars": 1200,
+        "load_ms": 11500.9,
+        "elapsed_ms": 23.77,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      },
+      "note": "仅本地候选，不含原有名词映射，不调用模型或生图"
+    }
+  },
+  "limit": "本地候选检索核验，不是完整语法解析或端到端生图验证；XXX 不作为固定别名。"
+}

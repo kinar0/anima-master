@@ -1,0 +1,432 @@
+"""Focused English/Chinese comparison and everyday-expression review."""
+import argparse, hashlib, json, shutil, sys, time
+from pathlib import Path
+BATCH=Path(__file__).resolve().parent;ROOT=BATCH.parents[1]
+sys.path.insert(0,str(ROOT))
+from toolbox_alias_review import merge_aliases
+from toolbox_batch_review import ToolboxBatchReview
+from toolbox_library import ToolboxLibrary
+from toolbox_vocabulary import ToolboxVocabulary
+OVERRIDES={}
+for line in '''drumsticks|鼓槌/鼓棒
+reflection_focus|倒影为画面重点/倒影构图
+adjusting_swimsuit|整理泳衣/调整泳衣/把泳衣整理好
+blue_hakama|蓝色袴/蓝袴
+emoji|表情符号/emoji
+print_bow|印花蝴蝶结/带图案的蝴蝶结
+uneven_gloves|长短不一的手套/不等长手套
+fivesome|五人性行为/五人性爱
+on_lap|在膝上/在腿上
+sideways|横置画面/侧置图像
+arch|拱门/建筑拱券
+mage_staff|法杖/魔法杖
+suspension|悬吊捆绑/吊缚
+spill|液体洒出/液体溢出/洒出来的液体
+perky_breasts|挺翘的乳房/上翘胸
+platform_boots|厚底靴/松糕靴
+sode|日式铠甲肩甲/武士肩甲
+character_hair_ornament|角色造型发饰/角色形象发饰
+arm_held_back|手臂被向后拉/手臂被拉到背后
+pantylines|隔衣可见内裤轮廓/内裤线条透出
+object_namesake|与名字呼应的物品/名字同名物品
+four-leaf_clover|四叶草/四叶幸运草
+nipple_bar|乳头杠铃穿刺/乳头穿刺棒
+bloom|泛光效果/泛光/辉光效果
+cum_on_penis|阴茎上的精液/阴茎沾精液
+twitching_penis|抽动的阴茎/阴茎颤动
+undersized_clothes|过小的衣服/衣服太小
+cellphone_photo|手机屏幕里的照片/手机上显示的照片
+diamond_hairband|菱形发箍/菱形发带
+watson_cross|交叉腿站姿/双腿交叉站立
+dreadlocks|脏辫/雷鬼头
+come_hither|勾手示意过来/勾手指招人过来
+lotion|润肤乳/乳液/润肤露
+frilled_ribbon|荷叶边丝带/褶边缎带
+impregnation|受孕/使其怀孕
+frilled_wrist_cuffs|荷叶边腕饰/褶边腕袖
+aqua_jacket|水蓝色夹克/青色夹克
+heart_in_mouth|嘴里含爱心/口中爱心符号
+club_(weapon)|棍棒/大棒
+incoming_attack|迎面而来的攻击/攻击朝向观者
+oni_horns|鬼族的角/鬼角
+horseback_riding|骑马/骑在马上
+orc|奥克族/兽人奥克
+onee-loli|姐姐与萝莉组合/年长女性与年幼女孩组合
+wife_and_wife|妻妻/女性伴侣夫妻
+alternate_skin_color|与原设不同的肤色/非原设肤色
+wide_ponytail|宽幅马尾/宽马尾
+open_shorts|短裤前襟敞开/短裤未扣好
+naked_jacket|裸穿夹克/夹克内真空
+shirt_tug|拽衬衫下摆/扯上衣下摆
+black_shrug|黑色短披肩外套/黑色耸肩短外套
+american_flag_legwear|美国国旗图案腿袜/星条旗腿袜
+large_tail|大尾巴/巨大尾巴
+sunburst|放射状光芒/放射光线
+fishnet_top|渔网上衣/网眼上衣
+shell_casing|弹壳/炮弹壳
+mismatched_bikini|混搭比基尼/上下不同款比基尼
+toon_(style)|美式卡通风格/西方卡通画风
+hip_bones|突出的髋骨/胯骨突出
+pink-tinted_eyewear|粉色镜片眼镜
+aqua_bikini|水蓝色比基尼/青绿色比基尼
+musical_staff|五线谱
+shrimp|虾类/虾子
+what|迷惑行为/什么鬼/令人困惑的画面
+jackal_ears|胡狼耳/胡狼耳朵
+asticassia_school_uniform|阿斯提卡夏科技学院校服/阿斯提卡夏校服
+mechabare|内部机械暴露/机械结构外露
+nanamori_school_uniform|七森中学校服/七森校服
+vibrator_under_clothes|衣物下的振动器/衣服内藏振动器
+over-rim_eyewear|上框眼镜/上半框眼镜
+hands_on_another's_head|双手搭在别人头上/双手放在他人头上
+reflective_floor|反光地面/有倒影的地板
+5koma|五格漫画/5格漫画
+skewer|串着食物的签子/串串/烤串
+japari_symbol|加帕里标志/加帕里符号
+ribbed_dress|罗纹连衣裙/罗纹针织连衣裙
+finger_to_own_chin|手指抵着自己的下巴/手指放在自己下巴上
+bandage_on_face|脸上绷带/脸部贴绷带
+white_theme|白色主题/白色为主的配色
+hands_on_own_thighs|双手放在自己大腿上/双手按自己大腿
+neckwear_grab|抓住颈部饰物/抓住领饰
+american_flag_dress|美国国旗连衣裙/星条旗连衣裙
+breast_hold|托胸/捧胸
+clothed_female_nude_female|穿衣女性与裸体女性/一穿一裸的两名女性
+strawberry_shortcake|草莓奶油蛋糕/草莓鲜奶油蛋糕
+cocktail_glass|鸡尾酒杯/马天尼杯
+paddle|桨形拍板/拍板
+see-through_leotard|透视连体紧身衣/半透明连体紧身衣
+open-toe_boots|露趾靴/开趾靴
+yunomi|日式无柄茶杯/日式茶杯
+shoe_dangle|脚趾勾着鞋/鞋子悬挂在脚尖
+breastless_clothes|露胸服装/胸部开口的服装
+multicolored_leotard|多色连体紧身衣/彩色连体紧身衣
+darkness|黑暗元素/暗之力
+shared_clothes|两人共穿一件衣服/合穿衣物
+heart_button|心形纽扣/爱心扣子
+helm|全封闭头盔/中世纪全脸盔
+striped_bra|条纹胸罩/条纹文胸
+turtleneck_leotard|高领连体紧身衣/高领连体衣
+whipped_cream|打发奶油/奶油泡
+hand_on_another's_stomach|手放在别人腹部/手贴他人肚子
+purple-tinted_eyewear|紫色镜片眼镜
+white_romper|白色连体短裤/白色连身短裤
+request_inset|画面嵌入点图请求/请求内容插图
+uneven_sleeves|长短不一的袖子/不等长袖
+enpera|围巾上方蓬出的头发/围巾托起发梢
+pig|家猪
+skirt_tug|拉住裙摆遮挡/按住裙摆
+creature_and_personification|生物与其拟人同框/本体和拟人形象同框
+sweets|甜食/糖果点心
+tied_up_(nonsexual)|非情色捆绑/被绑住的非情色场景
+afro|爆炸头/非洲式蓬松卷发
+futa_with_male|扶她与男性/双性角色与男性
+bandaid_on_pussy|外阴贴创可贴/阴部创可贴
+mole_under_each_eye|双眼下各一颗痣/两侧眼下各一颗痣
+sleeping_on_person|靠在别人身上睡觉/枕着人睡
+trefoil|三叶形勒痕/三叶形图案
+deer_girl|鹿娘/鹿耳女孩
+full_nelson|双臂腋下锁颈/全纳尔逊锁
+clothes_down|衣物褪至手肘/上衣褪到肘部
+bow_legwear|带蝴蝶结的腿袜/蝴蝶结腿袜
+rod_of_remorse|悔悟之棒/悔悟棒
+side_cape|单肩披风/单肩斗篷
+shoulder_carry|骑在肩上/骑脖子
+harem|后宫组合/一男多女后宫
+walk-in|闯入现场/撞见现场
+no_feet|没有脚/无脚
+sleeve_garter|袖箍/袖子固定带
+fiery_hair|火焰头发/由火焰构成的头发
+anal_fingering|肛门指交/手指插入肛门
+gold_hairband|金色发箍/金色发带'''.splitlines():
+    tag,aliases=line.split('|');OVERRIDES[tag]=aliases.split('/')
+DEFERRED={
+ 'you_gonna_get_raped':'标签名与旧说明涉及特定梗；暂不猜译，保留后续定义核查项。',
+}
+REMOVALS={}
+for tag,items in {
+'cumulonimbus_cloud':{'入道云':'日语式名称，已有积雨云。','积乱云':'旧译用字错误。'},
+'emoji':{'絵文字':'日文。','绘文字':'日语直译，中文常用表情符号。'},
+'slave':{'奴隷':'日式字形。'},
+'cigar':{'叶巻':'日文。'},
+'cheating_(relationship)':{'浮気':'日文。'},
+'uchiwa':{'うちわ':'日文。','団扇':'日式字形。'},
+'daisy_(flower)':{'紫菀':'不同植物。'},
+'riding_crop':{'乗马鞭':'日式字形。'},
+'grenade':{'手榴弾':'日式字形。'},
+'crotch_rope':{'股縄':'日式字形。'},
+'jealous':{'嫉妬':'日式字形。'},
+'attack':{'攻撃':'日式字形。','打撃':'日式字形并限定击打。'},
+'stethoscope':{'聴诊器':'日式字形。'},
+'grey-framed_eyewear':{'银框眼镜':'银色与灰色不是相同限定。'},
+'straddling_paizuri':{'骑乘パイズリ':'日文混写。'},
+'utaite':{'歌い手':'日文。'},
+'peeing_self':{'おもらし':'日文。'},
+'come_hither':{'勾引眼神':'本词是招人过来的手势，不单指眼神。','诱惑眼神':'本词不单指眼神。'},
+'desert':{'砂漠':'日文用字。'},
+'sitting_on_face':{'颜面骑乗':'日式字形。'},
+'horseback_riding':{'乗马':'日式字形。','骑乗':'日式字形。'},
+'capri_pants':{'九分裤':'卡布里裤通常及小腿，九分裤长度不同。'},
+'onee-loli':{'おねロリ':'日文。','大姐萝莉':'混淆单个人物和两人组合。'},
+'alternate_skin_color':{'深海栖舰化':'变为特定作品种族不等于替换肤色。'},
+'naked_jacket':{'无内衬夹克':'夹克衬里结构不同于内无其他衣物。'},
+'kabedon':{'壁ドン':'日文混写。'},
+'bento':{'弁当':'日式字形。'},
+'shell_casing':{'弹匣':'弹匣与弹壳是不同部件。','薬荚':'日式字形。'},
+'screentones':{'スクリーントーン':'日文。'},
+'video_game_dialogue_box':{'台词枠':'日文混写。','台詞枠':'日文。'},
+'duel':{'决闘':'日式字形。'},
+'mechabare':{'メカバレ':'日文。'},
+'nanamori_school_uniform':{'悠悠哉哉校服':'七森为摇曳百合校服，不是悠悠哉哉作品校服。'},
+'baseball_uniform':{'野球少女':'穿着衣物不等于女性运动员。','野球少年':'穿着衣物不等于男性运动员。'},
+'head_on_another\'s_shoulder':{'肩ズン':'日文混写。'},
+'blood_from_eyes':{'血涙':'日式字形。'},
+'shaved_ice':{'かき氷':'日文。'},
+'disembodied_head':{'生首':'日语式活头/断头用法。'},
+'yunomi':{'汤呑み':'日文。','汤呑':'日文。','汤饮':'不自然直译。'},
+'turnaround':{'三面図':'日式字形。'},
+'tribadism':{'贝合わせ':'日文。'},
+'town':{'町':'日语用法。'},
+'adam\'s_apple':{'喉仏':'日文。'},
+'striped_bra':{'缟下着':'日语式表达且缺胸罩限定。'},
+'melting':{'氷解':'日式字形。'},
+'instant_noodles':{'即席麺':'日文。'},
+'turtle_shell':{'亀甲':'日式字形。'},
+'winged_helmet':{'羽根兜':'日文。','羽兜':'日语式表达。'},
+'nape':{'うなじ':'日文。'},
+'enpera':{'えんぺら':'日文。','マフモコ':'日文。'},
+'pig':{'豚奸':'性行为不是动物名称。'},
+'patch':{'布丁/徽章补丁':'布丁为甜品，拼接字段含错误。'},
+'keyhole':{'键穴':'日语式表达。'},
+'vending_machine':{'自动贩売机':'日式字形。'},
+'padlock':{'南京锭':'日文直译用字。'},
+'sweaty_armpits':{'脇汗':'日式字形。'},
+'harem':{'ハーレム':'日文。'},
+}.items(): REMOVALS[tag]=items
+
+for line in '''blue-tinted_eyewear|蓝色镜片眼镜/蓝色镜片
+flaming_eye|单眼燃烧火焰/单眼火焰
+3others|三个性别不明的角色/三名其他性别角色
+no_dickey|无胸衬的水手服/水手服缺少胸衬
+open_robe|敞开的长袍/长袍敞开
+white_shrug|白色短披肩外套/白色耸肩短外套
+shading_eyes|用手遮光看/手搭眼前挡光
+pillbox_hat|无檐平顶小帽/药盒帽
+hadanugi_dousa|和服单肩脱至腰间/和服脱单肩
+hand_on_hilt|手放在刀剑柄上/手按剑柄
+two-sided_coat|内外异色外套/内外不同纹样的外套
+spilling|液体洒出/液体溢出/液体正在洒落
+tuxedo|男士无尾晚礼服/塔士多礼服
+asphyxiation|窒息/无法呼吸
+creator_connection|同创作者作品联动/同作者角色同框
+under_table|桌子下面/桌子底下
+halloween_bucket|万圣节糖果桶/万圣节提桶
+single_hair_tube|单个发管/单只发管
+mustache_stubble|上唇胡茬/唇上胡茬
+mechanical_hands|机械手/机器手掌
+pale_colors|浅淡配色/浅淡色彩
+no_jacket|未穿原设夹克/未穿夹克
+selfcest|自我配对/自攻自受/水仙配对
+reach-around|从身后绕手自慰/后位手淫
+stationary_restraints|固定式束缚装置/不可移动的拘束器
+leotard_pull|拉扯连体紧身衣/连体紧身衣被拉扯
+crossdressing_(ftm)|女扮男装/女性穿男装
+fur-trimmed_cloak|毛皮镶边斗篷/毛边斗篷
+g-string|G字裤/G弦裤
+multiple_braids|多条辫子/多条发辫
+overcast|阴天/天空全云覆盖
+object_head|物体头/物品代替头部
+fur-trimmed_kimono|毛皮饰边和服/毛边和服
+square_4koma|2×2排列四格漫画/方形四格漫画
+hexagram|六芒星/大卫之星
+halter_shirt|挂脖上衣/挂脖衫
+boxers|宽松平角内裤/男士宽松四角裤
+holding_brush|拿着刷子/手持刷子
+rei_no_himo|赫斯提亚胸下蓝绳/赫斯提亚绳
+knees_apart_feet_together|双膝分开双脚并拢/膝开脚合
+hand_tattoo|手部纹身/手上的纹身
+ammunition_pouch|弹药袋/弹药包
+age_progression|年龄增长展示/成长过程
+keyboard_(instrument)|键盘乐器/电子琴
+rocket_launcher|火箭筒/火箭发射器
+hakama_pants|裤型袴/裤袴/马乘袴
+6+others|六个以上其他性别角色/六名或更多性别不明角色
+naoetsu_high_school_uniform|直江津高中制服/私立直江津高校制服
+breast_slip|乳房滑出衣物/胸部意外走光
+fluffy_hair|蓬松的头发/蓬松发型
+tree_shade|树荫/树下阴影
+arm_wrap|手臂缠布/手臂缠带
+alternate_legwear|与原设不同的腿部装束/替换腿袜
+eye_focus|聚焦眼部/眼睛为画面重点
+holstered|枪械收在枪套中/武器入套
+taut_dress|绷紧的连衣裙/被撑紧的连衣裙
+cameo|角色客串出场/彩蛋客串
+plaid_jacket|格纹夹克/格子夹克
+no_sclera|无眼白/没有眼白
+missing_halo|未画原设光环/光环缺失
+head_only|仅绘头部/只有头部
+finger_in_own_mouth|自己的手指含在嘴里/手指放自己嘴里
+index_fingers_together|两手食指指尖相触/双手食指相对
+butterfly_on_hand|蝴蝶停在手上/手上的蝴蝶
+alternate_headwear|与原设不同的头饰/替换原设帽子
+on_swing|在秋千上/秋千上
+black_buruma|黑色日式运动短裤/黑色布鲁马
+two-tone_ribbon|双色丝带/双色缎带
+if_they_mated|角色假想后代/假如他们有孩子
+manga_(object)|漫画书/漫画本
+pink_streaks|粉色挑染/粉色挑染发丝
+traditional_nun|传统修女装束/传统修女服
+x_(symbol)|叉号/交叉符号
+naked_coat|裸穿大衣/大衣内真空
+hikimayu|引眉/平安时代剃眉画眉
+spoken_sweatdrop|对话框内汗滴/气泡里的汗滴符号
+caterpillar_tracks|坦克履带/车辆履带
+hands_on_another's_cheeks|双手捧住他人脸颊/双手放在别人脸颊上
+red_hands|红色手部/手部发红
+see-through_legwear|透视腿袜/半透明腿袜
+fangs_out|闭嘴露出多颗尖牙/闭口双獠牙外露
+cyclops|独眼生物/单眼角色
+seamed_legwear|带接缝的腿袜/竖线腿袜
+orange_slice|橙子切片/橙片
+through_clothes|隔着衣服/隔着衣物
+hiphighs|及胯长袜/高至胯部的长袜
+respirator|呼吸防护面罩/防护呼吸器
+shoulder_belt|斜挎皮带/肩部皮带
+polo_shirt|Polo衫/马球衫
+sprite|游戏精灵图/二维游戏角色图
+artificial_vagina|人工阴道自慰器/自慰杯
+nengajou|新年贺卡/日本贺年明信片
+blue_tunic|蓝色束腰外衣/蓝色短袍
+color_connection|角色间颜色呼应/配色关联
+incoming_food|食物递向观者/送到镜头前的食物
+colored_bangs|刘海异色/染色刘海
+ribbon_in_braid|编入辫子的丝带/辫中丝带
+face_to_breasts|脸贴胸部/脸埋胸部
+red_tank_top|红色无袖背心/红色背心
+starter_pokemon_trio|宝可梦御三家/初始伙伴宝可梦三只组合
+puckered_anus|褶皱收拢的肛门/收紧的肛门'''.splitlines():
+    tag,aliases=line.split('|');OVERRIDES[tag]=aliases.split('/')
+
+# Exact wiki definitions override both the initial proposal and earlier guesses.
+OVERRIDES.update({
+ 'come_hither':['勾引眼神','诱惑眼神','向观者投来邀请的眼神'],
+ 'on_lap':['动物在膝上','膝上的动物'],
+ 'reflection_focus':['主体主要通过倒影呈现','倒影为主体的构图'],
+ 'trefoil':['内裤勒出三叶草形','三叶草形勒痕'],
+ 'full_nelson':['全纳尔逊锁','从身后锁住双臂'],
+})
+REMOVALS.pop('come_hither',None)
+for tag,items in {
+'fried_egg':{'目玉烧':'日语用法。'},
+'alley':{'路地里':'日语表达。'},
+'carrying_over_shoulder':{'俵担ぎ':'日文。'},
+'drone':{'ドローン':'日文。'},
+'combat_helmet':{'鉄帽':'日式字形。'},
+'stuck':{'壁尻':'特定墙洞卡住情形，不等于所有卡住。'},
+'world_war_ii':{'第二次世界大戦':'日式字形。'},
+'hadanugi_dousa':{'肌脱ぎ':'日文。'},
+'sleeping_upright':{'居眠り':'日文。'},
+'buck_teeth':{'出っ歯':'日文。'},
+'butler':{'家従':'日式字形。'},
+'tuxedo':{'燕尾服/礼服':'tuxedo 为无尾晚礼服，燕尾服为 tailcoat。','燕尾服':'与无尾晚礼服结构不同。'},
+'under_table':{'桌下口交':'位置不必涉及性行为。'},
+'egg_(food)':{'玉子':'日语鸡蛋表达。'},
+'magazine_(object)':{'雑志':'日式字形。'},
+'shuriken':{'手里剣':'日式字形。'},
+'selfcest':{'自分奸':'日语式表达。'},
+'stationary_restraints':{'机械奸':'拘束装置不等于性行为。','强制绝顶':'拘束类型不等于高潮状态。'},
+'head_between_breasts':{'パフパフ':'日文。'},
+'tokkuri':{'徳利':'日式字形。'},
+'overcast':{'昙天':'日语式表达。'},
+'naked_bandage':{'裸包帯':'日文。'},
+'handsfree_ejaculation':{'ところてん':'日文。'},
+'kuromorimine_military_uniform':{'黒森峰制服':'日式字形。'},
+'cover_image':{'表纸絵':'日式字形。'},
+'dialogue_box':{'台词枠':'日文混写。'},
+'rei_no_himo':{'例の纽':'日文混写。'},
+'ammunition_pouch':{'弾薬盒':'日式字形。'},
+'chainmail':{'锁帷子':'日语式表达。'},
+'keyboard_(instrument)':{'键盘楽器':'日式字形。'},
+'rocket_launcher':{'无反动砲':'日语式表达且无后坐力炮与火箭发射器不同。','无后坐力炮':'与火箭发射器结构不同。','导弹发射器':'导弹与非制导火箭弹不等价。'},
+'hakama_pants':{'马乗袴':'日式字形。'},
+'omurice':{'オムライス':'日文。'},
+'ammunition':{'実包':'日文。','弾薬':'日式字形。','弹壳':'弹药组成/残留部件不是弹药整体。'},
+'breast_slip':{'ポロリ':'日文。'},
+'pastry':{'焼菓子':'日文。'},
+'refrigerator':{'冷蔵库':'日式字形。'},
+'eye_focus':{'目元':'日文。','目':'单字未保留眼睛为画面重点的含义。','瞳':'仅部位，不表示构图焦点。','大特写镜头':'未限定眼睛。'},
+'turtle':{'亀':'日式字形。'},
+'banknote':{'纸钱':'中文常指祭祀用品，不等于流通纸币。','札束':'日语且特指一叠钞票。'},
+'surrounded_by_hands':{'集団爱抚':'日式字形。','集团爱抚':'围绕不必抚摸。'},
+'team_rocket':{'ロケット団':'日文。'},
+'east_asian':{'亚洲人':'范围过宽，丢失东亚限定。'},
+'spinning':{'回転':'日文。'},
+'chicken_(food)':{'鶏肉':'日式字形。'},
+'layered_kimono':{'十二単':'日式字形。','十二単衣':'日式字形。'},
+'prostitution':{'売春':'日式字形。'},
+'ouji_fashion':{'王子様':'日文。','王子':'身份不等于穿搭。'},
+'magnifying_glass':{'拡大镜':'日式字形。','虫眼镜':'日文直译。'},
+'naked_coat':{'裸コート':'日文。'},
+'hikimayu':{'御齿黑眉':'混淆染黑牙齿与剃眉画眉习俗。'},
+'caterpillar_tracks':{'履帯':'日式字形。'},
+'faucet':{'蛇口':'日语水龙头表达。'},
+'disgust':{'嫌悪':'日式字形。'},
+'dinosaur':{'恐竜':'日式字形。'},
+'pocky_day':{'棒棒糖节':'Pocky 为百奇饼干品牌，不是棒棒糖。'},
+'cyclops':{'単眼':'日式字形。'},
+'hair_extensions':{'付け毛':'日文。'},
+'through_clothes':{'布越し':'日文。'},
+'mesugaki':{'メスガキ':'日文。'},
+'sanshoku_dango':{'三色団子':'日式字形。','花见団子':'日式字形。'},
+'festival':{'祭り':'日文。'},
+'strap-on':{'ペニバン':'日文。'},
+'electrokinesis':{'电気属性':'日式字形。'},
+'open-chest_sweater':{'例のセーター':'日文。'},
+'face_to_breasts':{'ぱふぱふ':'日文。'},
+'bomb':{'爆弾':'日式字形。'},
+'puckered_anus':{'菊花':'泛称不含收拢褶皱限定。'},
+}.items(): REMOVALS.setdefault(tag,{}).update(items)
+
+OVERRIDES.update({
+ 'lifting_another\'s_clothes':['掀起别人衣服','撩起他人的衣物','把别人的衣服掀起','衣服被别人掀起'],
+ 'bound_ankles':['脚踝被绑','绑住脚踝','把脚踝捆住'],
+ 'chained':['被锁链锁住','用锁链绑住','锁链捆绑'],
+ 'holding_pencil':['拿着铅笔','手握铅笔','手持铅笔'],
+ 'holding_shoes':['拿着鞋','提着鞋','手里拿着鞋子'],
+ 'adjusting_gloves':['整理手套','调整手套','把手套整理好'],
+ 'hand_on_another\'s_stomach':['手放在别人腹部','把手搭在别人肚子上'],
+ 'pointing_at_another':['指着别人','指向他人','用手指向别人'],
+ 'playing_with_own_hair':['玩弄自己的头发','拨弄自己的头发','用手摆弄自己的头发'],
+ 'brushing_hair':['梳头发','梳头','梳理头发','用梳子梳头发'],
+ 'putting_on_clothes':['穿上衣服'],
+ 'fetal_position':['蜷缩侧卧','侧躺蜷成一团','胎儿式侧卧'],
+ 'side-tie_leotard':['侧系带连体紧身衣','侧边绑带连体紧身衣'],
+ 'mismatched_pubic_hair':['阴毛与头发颜色不同','阴毛颜色与头发不一致'],
+ 'lycoris_uniform':['莉可丽丝制服','Lycoris制服'],
+ 'window_blinds':['百叶窗帘','百叶帘'],
+ 'impossible_leotard':['不合物理地紧贴胸型的连体紧身衣'],
+ 'impossible_dress':['不合物理地紧贴胸型的连衣裙'],
+ 'dalachi_(headdress)':['大拉翅','清代大拉翅旗头'],
+ 'in-universe_location':['可辨认的作品内场景','作品中的具体地点'],
+ 'stole':['长披巾','披肩围巾','圣带'],
+ 'harem':['后宫组合','多名女性爱慕同一角色'],
+ 'shading_eyes':['遮挡阳光看','用手遮光看','眼前挡光'],
+})
+# This source tag belongs to another batch; don't introduce it opportunistically.
+OVERRIDES.pop('putting_on_clothes')
+DEFERRED.pop('you_gonna_get_raped')
+OVERRIDES['you_gonna_get_raped']=['喜剧式性威胁场景','恶意色狼逼近的搞笑场景']
+DEFERRED['pot']='原站明示歧义词，需分流到锅、壶、罐等具体词条，本轮不增加模糊别名。'
+DEFERRED['incoming_food']='原站精确标题无定义；旧义为向观者喂食，初译为食物飞来，证据不足不采纳方向变更。'
+for tag,items in {
+ 'short_sword':{'短剣':'日式字形。'},
+ 'birdcage':{'鸟篭':'日式字形。'},
+ 'covering_nipples':{'指ブラ':'日文。'},
+ 'basketball_(sport)':{'籠球':'日语式表述。','篭球':'日语式表述。'},
+ 'brushing_hair':{'理发':'通常指剪头发，与梳头动作不同。'},
+ 'skirt_tug':{'遮裙':'含义不清，不能表达向下拉裙摆遮挡。'},
+ 'print_bow':{},
+ 'shoulder_carry':{'扛人':'可能为横扛整个人，缺骑在两肩的限定。'},
+ 'mismatched_pubic_hair':{'异色阴毛':'未保留与头发颜色不一致的关系。'},
+ 'full_nelson':{'折叠体位':'范围过宽，本词需特定从后方拘束关系。'},
+}.items(): REMOVALS.setdefault(tag,{}).update(items)

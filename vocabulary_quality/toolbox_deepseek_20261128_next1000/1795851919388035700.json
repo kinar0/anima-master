@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"letter\"}, {\"tag\": \"arm_around_another's_waist\"}, {\"tag\": \"lowleg_panties\"}, {\"tag\": \"underboob_cutout\"}, {\"tag\": \"shooting_star\"}, {\"tag\": \"breast_envy\"}, {\"tag\": \"no_nipples\"}, {\"tag\": \"pirate_hat\"}, {\"tag\": \"closed_umbrella\"}, {\"tag\": \"red_cloak\"}, {\"tag\": \"painterly\"}, {\"tag\": \"transformation\"}, {\"tag\": \"ceiling\"}, {\"tag\": \"silk\"}, {\"tag\": \"penis_on_face\"}, {\"tag\": \"shop\"}, {\"tag\": \"fat_mons\"}, {\"tag\": \"tower\"}, {\"tag\": \"in-franchise_crossover\"}, {\"tag\": \"test_tube\"}, {\"tag\": \"dragon_print\"}, {\"tag\": \"quiver\"}, {\"tag\": \"stand_(jojo)\"}, {\"tag\": \"locked_arms\"}, {\"tag\": \"taur\"}]",
+  "response": "[\n  {\"tag\": \"letter\", \"aliases\": [\"信\", \"信件\", \"书信\"]},\n  {\"tag\": \"arm_around_another's_waist\", \"aliases\": [\"搂腰\", \"搂着腰\", \"揽腰\"]},\n  {\"tag\": \"lowleg_panties\", \"aliases\": [\"低腰内裤\", \"低腰三角裤\"]},\n  {\"tag\": \"underboob_cutout\", \"aliases\": [\"下乳镂空\", \"露下乳开口\", \"下胸镂空\"]},\n  {\"tag\": \"shooting_star\", \"aliases\": [\"流星\"]},\n  {\"tag\": \"breast_envy\", \"aliases\": [\"羡慕胸部\", \"嫉妒胸围\", \"羡慕别人胸大\"]},\n  {\"tag\": \"no_nipples\", \"aliases\": [\"无乳头\", \"没有乳头\"]},\n  {\"tag\": \"pirate_hat\", \"aliases\": [\"海盗帽\"]},\n  {\"tag\": \"closed_umbrella\", \"aliases\": [\"收起的伞\", \"合拢的伞\"]},\n  {\"tag\": \"red_cloak\", \"aliases\": [\"红色斗篷\", \"红披风\"]},\n  {\"tag\": \"painterly\", \"aliases\": [\"绘画风格\", \"油画感\", \"笔触感\"]},\n  {\"tag\": \"transformation\", \"aliases\": [\"变身\", \"变形\", \"转变\"]},\n  {\"tag\": \"ceiling\", \"aliases\": [\"天花板\", \"屋顶内侧\"]},\n  {\"tag\": \"silk\", \"aliases\": [\"丝绸\", \"真丝\"]},\n  {\"tag\": \"penis_on_face\", \"aliases\": [\"阴茎贴脸\", \"阴茎放在脸上\"]},\n  {\"tag\": \"shop\", \"aliases\": [\"商店\", \"店铺\"]},\n  {\"tag\": \"fat_mons\", \"aliases\": [\"厚阴阜\", \"肥厚阴阜\"]},\n  {\"tag\": \"tower\", \"aliases\": [\"塔\", \"高塔\"]},\n  {\"tag\": \"in-franchise_crossover\", \"aliases\": [\"同系列联动\", \"同作品跨界\"]},\n  {\"tag\": \"test_tube\", \"aliases\": [\"试管\"]},\n  {\"tag\": \"dragon_print\", \"aliases\": [\"龙纹图案\", \"龙图案印花\", \"龙纹印花\"]},\n  {\"tag\": \"quiver\", \"aliases\": [\"箭筒\", \"箭袋\"]},\n  {\"tag\": \"stand_(jojo)\", \"aliases\": [\"替身\"]},\n  {\"tag\": \"locked_arms\", \"aliases\": [\"挽臂\", \"手臂挽在一起\", \"挽着手臂\"]},\n  {\"tag\": \"taur\", \"aliases\": [\"半人马型\", \"人馬型身体\", \"多足兽人型\"]}\n]",
+  "elapsed_seconds": 2.129,
+  "usage": {
+    "input_other": 438,
+    "input_cached": 128,
+    "output": 610
+  },
+  "omitted_aliases": [
+    {
+      "tag": "letter",
+      "alias": "信",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "tower",
+      "alias": "塔",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"letter\", \"aliases\": [\"信件\", \"书信\"]}, {\"tag\": \"arm_around_another's_waist\", \"aliases\": [\"搂腰\", \"搂着腰\", \"揽腰\"]}, {\"tag\": \"lowleg_panties\", \"aliases\": [\"低腰内裤\", \"低腰三角裤\"]}, {\"tag\": \"underboob_cutout\", \"aliases\": [\"下乳镂空\", \"露下乳开口\", \"下胸镂空\"]}, {\"tag\": \"shooting_star\", \"aliases\": [\"流星\"]}, {\"tag\": \"breast_envy\", \"aliases\": [\"羡慕胸部\", \"嫉妒胸围\", \"羡慕别人胸大\"]}, {\"tag\": \"no_nipples\", \"aliases\": [\"无乳头\", \"没有乳头\"]}, {\"tag\": \"pirate_hat\", \"aliases\": [\"海盗帽\"]}, {\"tag\": \"closed_umbrella\", \"aliases\": [\"收起的伞\", \"合拢的伞\"]}, {\"tag\": \"red_cloak\", \"aliases\": [\"红色斗篷\", \"红披风\"]}, {\"tag\": \"painterly\", \"aliases\": [\"绘画风格\", \"油画感\", \"笔触感\"]}, {\"tag\": \"transformation\", \"aliases\": [\"变身\", \"变形\", \"转变\"]}, {\"tag\": \"ceiling\", \"aliases\": [\"天花板\", \"屋顶内侧\"]}, {\"tag\": \"silk\", \"aliases\": [\"丝绸\", \"真丝\"]}, {\"tag\": \"penis_on_face\", \"aliases\": [\"阴茎贴脸\", \"阴茎放在脸上\"]}, {\"tag\": \"shop\", \"aliases\": [\"商店\", \"店铺\"]}, {\"tag\": \"fat_mons\", \"aliases\": [\"厚阴阜\", \"肥厚阴阜\"]}, {\"tag\": \"tower\", \"aliases\": [\"高塔\"]}, {\"tag\": \"in-franchise_crossover\", \"aliases\": [\"同系列联动\", \"同作品跨界\"]}, {\"tag\": \"test_tube\", \"aliases\": [\"试管\"]}, {\"tag\": \"dragon_print\", \"aliases\": [\"龙纹图案\", \"龙图案印花\", \"龙纹印花\"]}, {\"tag\": \"quiver\", \"aliases\": [\"箭筒\", \"箭袋\"]}, {\"tag\": \"stand_(jojo)\", \"aliases\": [\"替身\"]}, {\"tag\": \"locked_arms\", \"aliases\": [\"挽臂\", \"手臂挽在一起\", \"挽着手臂\"]}, {\"tag\": \"taur\", \"aliases\": [\"半人马型\", \"人馬型身体\", \"多足兽人型\"]}]"
+}

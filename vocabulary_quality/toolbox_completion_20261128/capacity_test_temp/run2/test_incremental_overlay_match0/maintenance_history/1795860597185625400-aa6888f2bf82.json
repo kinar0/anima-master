@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "共同别名",
+        "共同别名加长"
+      ],
+      "categories": [],
+      "definition": "微笑",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

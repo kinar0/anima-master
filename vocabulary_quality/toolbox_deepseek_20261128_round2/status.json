@@ -1,0 +1,43 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 764,
+  "keep_current": 234,
+  "deferred": [
+    "pot",
+    "incoming_food"
+  ],
+  "new_aliases": 1035,
+  "removed_aliases": 162,
+  "applied": true,
+  "imported": 764,
+  "manual_after": 4296,
+  "preserved_prior_manual": 3532,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 17900,
+    "input_cached": 5120,
+    "output": 23469
+  },
+  "wiki_lookups": 36,
+  "cumulative_checkpoint_rows": 3725,
+  "remaining_default_candidates": 11798,
+  "next_tags": [
+    "claw_ring",
+    "timestamp",
+    "countdown",
+    "taiyaki",
+    "groin_tendon",
+    "lapel_pin",
+    "molestation",
+    "tam_o'_shanter",
+    "excessive_cum",
+    "hair_lift"
+  ],
+  "pending_in_batch": 0,
+  "intentional_prior_changes": "已保护本批准备后由用户明确要求新增的skirt_lift、dress_lift、clothes_lift表达，记录在toolbox_completion_20261128/skirt_expression_review.json。",
+  "limitation": "逐词查看新旧差异并集中审核疑点；未对全部保留的旧别名作逐项重新验收；本地试查不代表端到端生图验证。"
+}

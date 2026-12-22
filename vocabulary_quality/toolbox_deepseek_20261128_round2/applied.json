@@ -1,0 +1,18 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 764,
+  "keep_current": 234,
+  "deferred": [
+    "pot",
+    "incoming_food"
+  ],
+  "new_aliases": 1035,
+  "removed_aliases": 162,
+  "applied": true,
+  "imported": 764,
+  "manual_after": 4296,
+  "preserved_prior_manual": 3532,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

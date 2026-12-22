@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "text": "她的衬衫滑开了，露出肚脐。",
+      "rendered": "- 衬衫滑开 => shirt_slip — 衬衫滑移、走位而露出原本遮挡部位的状态。\n- 露出 => public_indecency — 发生在公共场所或可能被公众看见处的性行为、公共裸体等行为。；易误读：普通物体或身体部位可见不等于本词；需有公众可见情境及性行为或裸体内容，不要求露出癖动机。\n- 露出 => exhibitionism — 以在公众可见或可能被他人看见时展示身体、进行性行为为内容的露出癖。；易误读：不是普通物体或身体部位的露出；需有公众可见或被看见的风险及露出癖语境，不能从空白背景推定。\n- 肚脐 => navel — 露出肚脐",
+      "candidates": [
+        {
+          "tag": "shirt_slip",
+          "score": 1.0,
+          "field": "literal_alias"
+        },
+        {
+          "tag": "public_indecency",
+          "score": 1.0,
+          "field": "literal_alias"
+        },
+        {
+          "tag": "exhibitionism",
+          "score": 1.0,
+          "field": "literal_alias"
+        },
+        {
+          "tag": "navel",
+          "score": 1.0,
+          "field": "literal_alias"
+        }
+      ]
+    },
+    {
+      "text": "桌面摸上去黏糊的。",
+      "rendered": "- 桌面 => desktop_(computing) — 电脑桌面，含图标与壁纸的主显示区；易误读：非书桌台面；须看到电脑桌面本身，只有任务栏、全屏或放大窗口不算。\n- 黏糊的 => sticky — 表面具有黏性、容易黏附或相互黏住的状态。",
+      "candidates": [
+        {
+          "tag": "desktop_(computing)",
+          "score": 1.0,
+          "field": "literal_alias"
+        },
+        {
+          "tag": "sticky",
+          "score": 1.0,
+          "field": "literal_alias"
+        }
+      ]
+    }
+  ],
+  "meaning": "实际reference模式已带出更新后的释义与误读提醒；普通多义词仍可能成为可选候选，由既有语义阶段判断，不宣称候选已全部自动消歧。",
+  "limitation": "未调用模型或生图，不能用20项指定目标检查通过宣称全部候选正确。"
+}

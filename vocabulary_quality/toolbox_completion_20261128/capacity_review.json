@@ -1,0 +1,36 @@
+{
+  "state": "implemented_and_targeted_tests_checked",
+  "problem": "全库36893个已有词条超过原本地overlay的10000条上限；原4000000字节上限也可能先到。",
+  "implementation": "toolbox_overrides.py定义MAX_OVERLAY_ENTRIES=50000与MAX_OVERLAY_BYTES=32000000，read_overlay与ToolboxLibrary.save_many共用。",
+  "documents_read_in_order": [
+    "README.md",
+    "docs/中文提示词到英文提示词流程.md",
+    "docs/角色与服装配置工作流.md",
+    "docs/角色视觉档案与服装优先级.md",
+    "docs/prompting.md",
+    "docs/troubleshooting.md"
+  ],
+  "supporting_documents": [
+    "docs/Toolbox词库窗口与本地副本.md",
+    "docs/configuration.md的Toolbox本地词汇参考节"
+  ],
+  "flow_position": "命令与GenerationTask处理raw/#后，PromptPipeline完成LLM1及身份/衣柜/外貌裁定；ToolboxVocabulary通过read_overlay读取可选本地词汇参考后送入已有LLM2词汇区。后处理、工作流提交/history/下载和聊天交付不变。ToolboxLibrary保存与该生成参考读取共用相同覆盖文档。",
+  "upstream": "既有四份原库及revision保护的逐项维护记录。",
+  "downstream": "维护页面快照及ToolboxVocabulary的可选候选、释义参考。",
+  "invariants": "原格式、字段校验、每批最多500词、revision、历史备份、原子替换、增量索引、参考字符预算及身份/衣柜权限保持；不改任务书或解析链路。",
+  "tests": {
+    "files": [
+      "tests/test_toolbox_overlay_capacity.py",
+      "tests/test_toolbox_library.py",
+      "tests/test_toolbox_vocabulary.py",
+      "tests/test_toolbox_batch_review.py"
+    ],
+    "result": "94 passed, 2 failed in 30.53s",
+    "capacity": "10000条且超过4MB的维护文档保存第10001条后可由冷生成参考检索；50000条可读，50001条拒绝；超过32MB拒绝；保存超限不改文档或历史。",
+    "failures": "两个现有页面测试的SimpleNamespace缺少main.py中已有委托所需_dashboard_library_api。用隔离HEAD版toolbox_library.py和toolbox_overrides.py重复两项仍同样失败，见capacity-baseline-tests.xml。没有修改main.py或这两个现有测试。",
+    "environment": "初次沙盒运行在导入AstrBot时触发Windows WMI本机模块异常；原实例解释器在require_escalated下完成全部96项。两次均设置core PYTHONPATH和禁用pytest缓存。",
+    "diff_check": "git diff --check通过。"
+  },
+  "deployment": "用户在本次持续目标中回复：我刚刚手动重载了。此前真实overlay低于旧上限；后续逐批继续核对实际保存与读取，不以用户反馈代替数据验证。",
+  "limits": "没有实际图片生成验收；容量回归使用隔离数据，没有改真实词条或运行配置。"
+}

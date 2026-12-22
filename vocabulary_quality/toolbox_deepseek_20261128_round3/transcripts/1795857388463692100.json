@@ -1,0 +1,31 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"pokemon_on_shoulder\"}, {\"tag\": \"snow_leopard_ears\"}, {\"tag\": \"green_cloak\"}, {\"tag\": \"helicopter\"}, {\"tag\": \"two-tone_headwear\"}, {\"tag\": \"flock\"}, {\"tag\": \"futa_without_pussy\"}, {\"tag\": \"hydrokinesis\"}, {\"tag\": \"full-body_tattoo\"}, {\"tag\": \"glutton\"}, {\"tag\": \"role_reversal\"}, {\"tag\": \"square_neckline\"}, {\"tag\": \"coffin\"}, {\"tag\": \"cocktail_dress\"}, {\"tag\": \"orange_halo\"}, {\"tag\": \"ribbon-trimmed_dress\"}, {\"tag\": \"sweet_lolita\"}, {\"tag\": \"cleaning\"}, {\"tag\": \"game_screenshot_inset\"}, {\"tag\": \"hand_on_another's_hand\"}, {\"tag\": \"yes\"}, {\"tag\": \"aqua_panties\"}, {\"tag\": \"eyelid_pull\"}, {\"tag\": \"polka_dot_bra\"}, {\"tag\": \"ribbon_in_mouth\"}]",
+  "response": "[\n  {\"tag\": \"pokemon_on_shoulder\", \"aliases\": [\"肩上宝可梦\", \"肩上的宝可梦\"]},\n  {\"tag\": \"snow_leopard_ears\", \"aliases\": [\"雪豹耳朵\", \"雪豹耳\"]},\n  {\"tag\": \"green_cloak\", \"aliases\": [\"绿色斗篷\", \"绿斗篷\", \"绿色披风\"]},\n  {\"tag\": \"helicopter\", \"aliases\": [\"直升机\"]},\n  {\"tag\": \"two-tone_headwear\", \"aliases\": [\"双色头饰\", \"双色帽子\"]},\n  {\"tag\": \"flock\", \"aliases\": [\"群\", \"鸟群\"]},\n  {\"tag\": \"futa_without_pussy\", \"aliases\": [\"无女性器的扶他\", \"扶他不带女阴\"]},\n  {\"tag\": \"hydrokinesis\", \"aliases\": [\"水属性超能力\", \"操纵水\"]},\n  {\"tag\": \"full-body_tattoo\", \"aliases\": [\"全身纹身\", \"满身纹身\"]},\n  {\"tag\": \"glutton\", \"aliases\": [\"贪吃\", \"贪吃者\", \"大胃王\"]},\n  {\"tag\": \"role_reversal\", \"aliases\": [\"角色颠倒\", \"身份反转\", \"角色互换\"]},\n  {\"tag\": \"square_neckline\", \"aliases\": [\"方领\", \"方形领口\"]},\n  {\"tag\": \"coffin\", \"aliases\": [\"棺材\", \"棺木\"]},\n  {\"tag\": \"cocktail_dress\", \"aliases\": [\"鸡尾酒裙\", \"酒会礼服\"]},\n  {\"tag\": \"orange_halo\", \"aliases\": [\"橙色光环\"]},\n  {\"tag\": \"ribbon-trimmed_dress\", \"aliases\": [\"缎带装饰连衣裙\", \"丝带镶边连衣裙\"]},\n  {\"tag\": \"sweet_lolita\", \"aliases\": [\"甜系洛丽塔\", \"甜美洛丽塔\"]},\n  {\"tag\": \"cleaning\", \"aliases\": [\"打扫\", \"清洁\", \"做清洁\"]},\n  {\"tag\": \"game_screenshot_inset\", \"aliases\": [\"游戏截图插图\", \"游戏画面小图\"]},\n  {\"tag\": \"hand_on_another's_hand\", \"aliases\": [\"手叠在别人手上\", \"把手放在他人手上\"]},\n  {\"tag\": \"yes\", \"aliases\": [\"是\", \"对\", \"同意\"]},\n  {\"tag\": \"aqua_panties\", \"aliases\": [\"水蓝色内裤\", \"青色内裤\"]},\n  {\"tag\": \"eyelid_pull\", \"aliases\": [\"拉下眼睑\", \"扒眼皮\", \"拉眼皮\"]},\n  {\"tag\": \"polka_dot_bra\", \"aliases\": [\"波点胸罩\", \"圆点文胸\"]},\n  {\"tag\": \"ribbon_in_mouth\", \"aliases\": [\"叼着缎带\", \"嘴里衔着丝带\"]}\n]",
+  "elapsed_seconds": 2.202,
+  "usage": {
+    "input_other": 458,
+    "input_cached": 128,
+    "output": 656
+  },
+  "omitted_aliases": [
+    {
+      "tag": "flock",
+      "alias": "群",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "yes",
+      "alias": "是",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "yes",
+      "alias": "对",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"pokemon_on_shoulder\", \"aliases\": [\"肩上宝可梦\", \"肩上的宝可梦\"]}, {\"tag\": \"snow_leopard_ears\", \"aliases\": [\"雪豹耳朵\", \"雪豹耳\"]}, {\"tag\": \"green_cloak\", \"aliases\": [\"绿色斗篷\", \"绿斗篷\", \"绿色披风\"]}, {\"tag\": \"helicopter\", \"aliases\": [\"直升机\"]}, {\"tag\": \"two-tone_headwear\", \"aliases\": [\"双色头饰\", \"双色帽子\"]}, {\"tag\": \"flock\", \"aliases\": [\"鸟群\"]}, {\"tag\": \"futa_without_pussy\", \"aliases\": [\"无女性器的扶他\", \"扶他不带女阴\"]}, {\"tag\": \"hydrokinesis\", \"aliases\": [\"水属性超能力\", \"操纵水\"]}, {\"tag\": \"full-body_tattoo\", \"aliases\": [\"全身纹身\", \"满身纹身\"]}, {\"tag\": \"glutton\", \"aliases\": [\"贪吃\", \"贪吃者\", \"大胃王\"]}, {\"tag\": \"role_reversal\", \"aliases\": [\"角色颠倒\", \"身份反转\", \"角色互换\"]}, {\"tag\": \"square_neckline\", \"aliases\": [\"方领\", \"方形领口\"]}, {\"tag\": \"coffin\", \"aliases\": [\"棺材\", \"棺木\"]}, {\"tag\": \"cocktail_dress\", \"aliases\": [\"鸡尾酒裙\", \"酒会礼服\"]}, {\"tag\": \"orange_halo\", \"aliases\": [\"橙色光环\"]}, {\"tag\": \"ribbon-trimmed_dress\", \"aliases\": [\"缎带装饰连衣裙\", \"丝带镶边连衣裙\"]}, {\"tag\": \"sweet_lolita\", \"aliases\": [\"甜系洛丽塔\", \"甜美洛丽塔\"]}, {\"tag\": \"cleaning\", \"aliases\": [\"打扫\", \"清洁\", \"做清洁\"]}, {\"tag\": \"game_screenshot_inset\", \"aliases\": [\"游戏截图插图\", \"游戏画面小图\"]}, {\"tag\": \"hand_on_another's_hand\", \"aliases\": [\"手叠在别人手上\", \"把手放在他人手上\"]}, {\"tag\": \"yes\", \"aliases\": [\"同意\"]}, {\"tag\": \"aqua_panties\", \"aliases\": [\"水蓝色内裤\", \"青色内裤\"]}, {\"tag\": \"eyelid_pull\", \"aliases\": [\"拉下眼睑\", \"扒眼皮\", \"拉眼皮\"]}, {\"tag\": \"polka_dot_bra\", \"aliases\": [\"波点胸罩\", \"圆点文胸\"]}, {\"tag\": \"ribbon_in_mouth\", \"aliases\": [\"叼着缎带\", \"嘴里衔着丝带\"]}]"
+}

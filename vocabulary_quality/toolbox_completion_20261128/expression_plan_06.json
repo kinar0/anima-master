@@ -1,0 +1,238 @@
+{
+  "state": "manually_curated",
+  "requires": [
+    "nodef_definition_applied_11.json",
+    "nodef_definition_applied_12.json"
+  ],
+  "entries": {
+    "holding_figure": {
+      "expected_aliases": [
+        "拿着手办",
+        "捧着手办",
+        "举着手办"
+      ],
+      "additions": [
+        "手里捧着手办",
+        "手办被捧着"
+      ],
+      "removals": {},
+      "note": "手持、捧着角色手办的自然状态及被动说法，不指摆在架上的手办。"
+    },
+    "holding_thermos": {
+      "expected_aliases": [
+        "拿着保温杯",
+        "手持保温瓶"
+      ],
+      "additions": [
+        "捧着保温杯",
+        "握着保温瓶"
+      ],
+      "removals": {},
+      "note": "保留手持保温容器的动作，不把容器存在当持物动作。"
+    },
+    "bandaged_knees": {
+      "expected_aliases": [
+        "缠绷带的膝盖",
+        "包着绷带的膝盖"
+      ],
+      "additions": [
+        "膝盖上缠着绷带",
+        "膝部包着绷带"
+      ],
+      "removals": {},
+      "note": "保留绷带与膝盖的位置关系，不以膝伤但无绷带替代。"
+    },
+    "polishing": {
+      "expected_aliases": [
+        "抛光",
+        "擦亮"
+      ],
+      "additions": [
+        "正在擦亮物体",
+        "正在给物体抛光"
+      ],
+      "removals": {},
+      "note": "保留进行中的抛光动作，表面已经发亮不足以表示正在抛光。"
+    },
+    "blindfold_slip": {
+      "expected_aliases": [
+        "眼罩滑落",
+        "眼罩松脱",
+        "蒙眼布滑落"
+      ],
+      "additions": [
+        "蒙眼布移位",
+        "眼罩滑开"
+      ],
+      "removals": {},
+      "note": "保持蒙眼用具滑移、走位，不等同于完全取下后未佩戴。"
+    },
+    "chained_legs": {
+      "expected_aliases": [
+        "双腿被链锁住",
+        "脚上锁链",
+        "双腿被链条锁住"
+      ],
+      "additions": [
+        "腿部被链条锁住",
+        "锁链锁着双腿"
+      ],
+      "removals": {},
+      "note": "保留腿部与锁链的关系，不泛指手腕上的锁链。"
+    },
+    "bag_on_lap": {
+      "expected_aliases": [
+        "腿上放包",
+        "膝盖上的包",
+        "膝上包"
+      ],
+      "additions": [
+        "包放在大腿上",
+        "膝上放着包"
+      ],
+      "removals": {},
+      "note": "保留坐姿膝上、腿上的包，不等同肩背包。"
+    },
+    "shared_handcuffs": {
+      "expected_aliases": [
+        "共用同副手铐",
+        "两人共戴一副手铐",
+        "共享手铐"
+      ],
+      "additions": [
+        "被同一副手铐铐在一起",
+        "两人被一副手铐连住"
+      ],
+      "removals": {},
+      "note": "精确Wiki为两人同一副手铐，不能把一个人双手铐住当共用。"
+    },
+    "hand_on_chair": {
+      "expected_aliases": [
+        "手扶椅子",
+        "手放在椅子上"
+      ],
+      "additions": [
+        "用手扶着椅子",
+        "手搭在椅子上"
+      ],
+      "removals": {},
+      "note": "手与椅子接触、支扶的自然语序，不限定椅子部位或所有者。"
+    },
+    "lying_on_animal": {
+      "expected_aliases": [
+        "趴在动物身上",
+        "躺在动物身上"
+      ],
+      "additions": [
+        "身体趴在动物身上",
+        "动物身上躺着人"
+      ],
+      "removals": {},
+      "note": "保留躺卧者与动物的承托关系，不与动物在地上躺着倒置。"
+    },
+    "blood_on_teeth": {
+      "expected_aliases": [
+        "牙齿上的血",
+        "牙上带血"
+      ],
+      "additions": [
+        "牙齿沾着血",
+        "牙上有血迹"
+      ],
+      "removals": {},
+      "note": "保留牙齿表面血迹，不据此要求一定由牙龈出血。"
+    },
+    "torn_flag": {
+      "expected_aliases": [
+        "破旗",
+        "破损旗帜",
+        "撕裂的旗子"
+      ],
+      "additions": [
+        "旗帜被撕破",
+        "旗子破了"
+      ],
+      "removals": {},
+      "note": "旗面破损状态的被动和日常说法，不误作正在挥旗。"
+    },
+    "imminent_fight": {
+      "expected_aliases": [
+        "一触即发的战斗",
+        "即将开打",
+        "准备开战"
+      ],
+      "additions": [
+        "快要打起来",
+        "即将交手"
+      ],
+      "removals": {},
+      "note": "精确Wiki为尚未开战，不能与正在交手合并。"
+    },
+    "imminent_spanking": {
+      "expected_aliases": [
+        "即将被打屁股",
+        "快要挨打屁股"
+      ],
+      "additions": [
+        "屁股马上要被打",
+        "准备打屁股但还没打"
+      ],
+      "removals": {},
+      "note": "精确Wiki为尚未打中，保留即将、尚未的时间关系。"
+    },
+    "punched": {
+      "expected_aliases": [
+        "被拳头打中",
+        "挨了一拳"
+      ],
+      "additions": [
+        "被拳头击中"
+      ],
+      "removals": {},
+      "note": "已被拳头打中的受事状态，区别于拳头将要命中。"
+    },
+    "open_leotard": {
+      "expected_aliases": [
+        "敞开的体操连体衣",
+        "打开前襟的芭蕾紧身衣"
+      ],
+      "additions": [
+        "体操连体衣敞开",
+        "连体体操服被打开"
+      ],
+      "removals": {},
+      "note": "精确Wiki为拉链纽扣系带等打开，不等同衣物原设计镂空。"
+    },
+    "on_piano": {
+      "expected_aliases": [
+        "在钢琴上",
+        "位于钢琴顶上"
+      ],
+      "additions": [
+        "钢琴上站着人",
+        "躺在钢琴上"
+      ],
+      "removals": {},
+      "note": "精确Wiki为角色位于钢琴上，站立和躺卧都是适用具体情形。"
+    },
+    "under_bridge": {
+      "expected_aliases": [
+        "桥下",
+        "桥底下"
+      ],
+      "additions": [
+        "在桥梁下面",
+        "位于桥下"
+      ],
+      "removals": {},
+      "note": "保留桥梁下方的位置，不改变为桥面上。"
+    }
+  },
+  "sources": [
+    "nodef_definition_plan_11.json",
+    "nodef_definition_plan_12.json",
+    "toolbox_nodef_20261129_round2/wiki-13.json",
+    "toolbox_nodef_20261129_round2/wiki-14.json"
+  ],
+  "limitation": "18项词义适用的日常表达增量，旧名保留；特殊造句不代表任意人名插入或通用全句语法已支持。"
+}

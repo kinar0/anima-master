@@ -1,0 +1,82 @@
+{
+  "state": "manually_curated",
+  "requires": [
+    "nodef_definition_applied_10.json"
+  ],
+  "entries": {
+    "under_fire": {
+      "additions": [
+        "遭到枪火射击",
+        "被敌方开枪射击"
+      ],
+      "removals": {
+        "遭到攻击": "精确Wiki限定处于敌方枪火射击之下；遭到攻击还包括拳击、刀砍等，不是等价别名。"
+      },
+      "note": "保留受到枪火射击的限定，原被火力压制的具体说法保留。",
+      "expected_aliases": [
+        "遭到攻击",
+        "被火力压制"
+      ]
+    },
+    "sky_surfing": {
+      "additions": [
+        "踩着物体在空中冲浪",
+        "空中冲浪滑行"
+      ],
+      "removals": {
+        "驭器飞行": "精确Wiki要求在空中进行冲浪式运动；驭器飞行包含坐骑、驾车等非冲浪方式，范围过泛。"
+      },
+      "note": "保留以物体为承载的空中冲浪含义，不把所有借物飞行合并。",
+      "expected_aliases": [
+        "驭器飞行",
+        "空中冲浪",
+        "天空冲浪"
+      ]
+    },
+    "armlock": {
+      "additions": [
+        "从腋下扣住对方",
+        "从腋下反扣对方双臂"
+      ],
+      "removals": {},
+      "trap": "原站此词指从腋下扣住对方的控制姿势，不是十字固armbar、木村锁kimura_lock，也不把手放在对方颈后形成full_nelson。",
+      "note": "精确Wiki明确为从腋下扣住他人的控制动作；保留旧锁臂简称，但不据简称推断任意关节技。",
+      "expected_aliases": [
+        "臂锁",
+        "锁臂"
+      ],
+      "expected_trap": ""
+    },
+    "stitching": {
+      "additions": [
+        "用针线缝合",
+        "穿线缝纫"
+      ],
+      "removals": {},
+      "trap": "描述使用穿线针正在缝制、缝合；只有成品上的缝线痕迹应另看stitches，不能仅凭线迹推断正在缝。",
+      "note": "保留进行中的缝纫动作，旧缝线可作动宾读法不自动删除；补充自然动作表达。",
+      "expected_aliases": [
+        "缝线",
+        "缝纫",
+        "缝合"
+      ],
+      "expected_trap": ""
+    },
+    "place_name": {
+      "additions": [
+        "画面写着地名",
+        "写有地点名称"
+      ],
+      "removals": {},
+      "note": "精确Wiki要求画面写有真实或虚构地名；补写有关系而非仅存在该地点。",
+      "expected_aliases": [
+        "地名"
+      ]
+    }
+  },
+  "sources": [
+    "toolbox_nodef_20261129_round2/wiki-11.json",
+    "toolbox_nodef_20261129_round2/wiki-12.json"
+  ],
+  "limitation": "5项精确Wiki支持的范围与日常表达修订，2条过泛旧名逐项有删除理由；其余旧名保留，未改变生图代码。"
+}

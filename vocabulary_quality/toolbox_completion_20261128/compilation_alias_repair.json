@@ -1,0 +1,83 @@
+{
+  "state": "applied",
+  "tag": "yes-no_pillow",
+  "before": {
+    "aliases": [
+      "YES/NO枕",
+      "YES枕",
+      "YES/YES枕",
+      "YES",
+      "NO枕",
+      "是或否枕"
+    ],
+    "definition": "一蓝一粉、写有Yes和No的成对枕头",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/家具与陈设"
+    ],
+    "disabled": false
+  },
+  "after": {
+    "aliases": [
+      "YES/NO枕",
+      "YES枕",
+      "YES/YES枕",
+      "是或否枕"
+    ],
+    "definition": "一蓝一粉、写有Yes和No的成对枕头",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/家具与陈设"
+    ],
+    "disabled": false
+  },
+  "removal_review": {
+    "YES": "本任务将YES/NO枕误按斜杠拆分，新增了缺少枕头对象的YES。",
+    "NO枕": "本任务误拆YES/NO枕形成半个词，不能代表完整的YES/NO枕。"
+  },
+  "source_review": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_deepseek_20261128_round3\\decisions.json",
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795859000774727800-4896dbbb3d49.json",
+  "uva_correction": {
+    "tag": "uva_academy_school_uniform",
+    "before": {
+      "aliases": [
+        "紫罗兰学院校服",
+        "紫学院校服",
+        "葡萄学院制服",
+        "宝石学院制服(宝可梦)",
+        "葡萄学院校服"
+      ],
+      "definition": "宝可梦紫的葡萄学院校服，紫蓝配色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "after": {
+      "aliases": [
+        "紫罗兰学院校服",
+        "紫学院校服",
+        "葡萄学院制服",
+        "葡萄学院校服"
+      ],
+      "definition": "宝可梦紫的葡萄学院校服，紫蓝配色",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "source_review": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_deepseek_20261128_round4\\decisions.json",
+    "reason": {
+      "宝石学院制服(宝可梦)": "本批原站定义确认是宝可梦紫的Uva（葡萄）学院，不是宝石学院。"
+    }
+  },
+  "other_entries_unchanged": true,
+  "source_files_unchanged": true,
+  "note": "撤回本任务误编译出的两个新增项，保留完整YES/NO枕及旧别名；另依据原站定义删除Uva旧译中的宝石学院误称。原批次证据不改写。"
+}

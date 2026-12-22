@@ -1,0 +1,114 @@
+[
+  {
+    "tag": "separated_arms",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=separated_arms&limit=5",
+    "rows": [
+      {
+        "name": "separated_arms",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "separated_arms",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=separated_arms&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "separated_arms",
+        "consequent_name": "arms_bound_apart",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "separated_arms",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=separated_arms&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "hand_around_waist",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=hand_around_waist&limit=5",
+    "rows": [
+      {
+        "name": "hand_around_waist",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "hand_around_waist",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=hand_around_waist&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "hand_around_waist",
+        "consequent_name": "hand_wrapped_around_waist",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "hand_around_waist",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=hand_around_waist&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "swimsuit_hanger",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=swimsuit_hanger&limit=5",
+    "rows": [
+      {
+        "name": "swimsuit_hanger",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "swimsuit_hanger",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=swimsuit_hanger&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "swimsuit_hanger",
+        "consequent_name": "full-body_clothes_hanger",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "swimsuit_hanger",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=swimsuit_hanger&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "star_panties",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=star_panties&limit=5",
+    "rows": [
+      {
+        "name": "star_panties",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "star_panties",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=star_panties&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "star_panties",
+        "consequent_name": "star_print_panties",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "star_panties",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=star_panties&limit=5",
+    "rows": []
+  }
+]

@@ -1,0 +1,2192 @@
+{
+  "scope": "grammar_candidates.json的419个既有维护动作/关系词，不等于全库所有动作词",
+  "revision": "57a1371884b9155f75a05bd212ad606826db43e62564e18b4b61cbc00417bab7",
+  "reviewed": 419,
+  "counts": {
+    "expression_added": 280,
+    "prior_skirt_expression_reviewed": 3,
+    "existing_natural_aliases_retained": 134,
+    "ambiguous_preserved": 1,
+    "evidence_missing_preserved": 1
+  },
+  "rows": [
+    {
+      "tag": "looking_at_another",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_weapon",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "clothes_lift",
+      "state": "prior_skirt_expression_reviewed",
+      "record": "skirt_expression_review.json"
+    },
+    {
+      "tag": "hand_on_own_hip",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_sword",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_food",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_hands",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "shirt_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "clothes_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_cup",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_gun",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_phone",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "skirt_lift",
+      "state": "prior_skirt_expression_reviewed",
+      "record": "skirt_expression_review.json"
+    },
+    {
+      "tag": "grabbing_another's_breast",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "lifting_own_clothes",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_on_own_chest",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_on_own_face",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_book",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "panty_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_umbrella",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_on_another's_head",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_staff",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_in_own_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "dress_lift",
+      "state": "prior_skirt_expression_reviewed",
+      "record": "skirt_expression_review.json"
+    },
+    {
+      "tag": "hands_on_own_hips",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_on_another's_shoulder",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_flower",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_between_own_legs",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_unworn_clothes",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_knife",
+      "state": "expression_added",
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_bag",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_cheek",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "covering_own_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_polearm",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_face",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "grabbing_another's_ass",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_fan",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_microphone",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_tray",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_instrument",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_chin",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_on_own_face",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_bouquet",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_animal",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_poke_ball",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_own_dress",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_head",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_stuffed_toy",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "pulling_own_clothes",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "grabbing_own_breast",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_to_own_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_plate",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "grabbing_another's_arm",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "leg_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_on_own_chest",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_arm",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_thigh",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_fruit",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "wind_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "facing_another",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hugging_own_legs",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_own_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_another's_wrist",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_gift",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_knee",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "presenting_own_armpit",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_fork",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "spreading_own_pussy",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_chopsticks",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_cigarette",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_spoon",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "leg_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_can",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_candy",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_another's_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "pants_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_bow_(weapon)",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_wand",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "clothes_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_paper",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_card",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "pantyhose_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_camera",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_pen",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_on_own_cheeks",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "torso_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_lollipop",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_ball",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "sheet_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "bra_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_unworn_hat",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_stomach",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_cheek",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_own_skirt",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "skirt_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "grabbing_another's_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_shield",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_chin",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_broom",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_bowl",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_removed_eyewear",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "bikini_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_box",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "sweater_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_ass",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_axe",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "shorts_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_controller",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_back",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_scythe",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_on_own_knees",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_pom_poms",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_towel",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "bra_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "shirt_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_arm",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_drink",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "grabbing_own_ass",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_strap",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_leash",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "strap_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_another's_arm",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_in_own_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_waist",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_dagger",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_on_another's_shoulders",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_chest",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_thigh",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hands_on_another's_face",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "arm_around_another's_waist",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "grabbing_another's_penis",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_popsicle",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "mask_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_doll",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "thigh_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "dress_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_paintbrush",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "one-piece_swimsuit_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_basket",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "biting_own_lip",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_flag",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_hammer",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_pokemon",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "bikini_top_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_cat",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_behind_back",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "penis_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_baseball_bat",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_own_leg",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_game_controller",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_over_own_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_hip",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_clipboard",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_plectrum",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_lantern",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_sack",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_underwear",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "head_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_arrow",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_syringe",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_handheld_game_console",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "presenting_own_foot",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_sheath",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "finger_in_another's_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_sign",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_guitar",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_gohei",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_neck",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "hand_on_another's_ass",
+      "state": "expression_added",
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "holding_condom",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_swim_ring",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "lifting_another's_clothes",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "behind_another",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "covering_own_eyes",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_pencil",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_ice_cream",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_another's_head",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_cane",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "head_on_another's_shoulder",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_unworn_shoes",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "finger_to_own_chin",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_stick",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_own_thighs",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "neckwear_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "playing_with_own_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "pillow_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_on_another's_stomach",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_scissors",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "pulling_another's_clothes",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_weapon_behind_back",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_whip",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_sex_toy",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_shoes",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_pillow",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_unworn_helmet",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_balloon",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "pointing_at_another",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "leotard_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_water_gun",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_brush",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "finger_in_own_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_leaf",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_ladle",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_another's_cheeks",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_fireworks",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hair_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_tablet_pc",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "arms_around_another's_waist",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "curtain_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "presenting_own_ass",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hand_on_own_shoulder",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "undressing_another",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_fishing_rod",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hand_on_another's_leg",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_on_own_neck",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_chocolate",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_violin",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "licking_another's_face",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_stylus",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_vegetable",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_megaphone",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_jacket",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_hose",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_notebook",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "stroking_own_chin",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "grabbing_another's_chin",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_saucer",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_envelope",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_beachball",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "pectoral_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_drumsticks",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_own_ass",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_another's_leg",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hair_in_own_mouth",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_own_leg",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_own_tail",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_ribbon",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "tail_around_own_leg",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_burger",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hand_on_another's_hand",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "eyelid_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_ice_cream_cone",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hand_on_own_forehead",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "presenting_own_breasts",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "grabbing_another's_shirt",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_bucket",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_own_stomach",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_letter",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_jewelry",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_needle",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_pizza",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_creature",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_riding_crop",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "arm_around_another's_back",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "guided_breast_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "tail_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_suitcase",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_cotton_candy",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "belly_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_teapot",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_another's_thighs",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_branch",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "opening_own_clothes",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "brushing_another's_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_cake",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_remote_control",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "thighhighs_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hoodie_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "mouth_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_bow_(music)",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hand_on_own_elbow",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_in_another's_panties",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_flute",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_microphone_stand",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_wrench",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "kimono_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_test_tube",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_frying_pan",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_scroll",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_detached_head",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_candy_apple",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "covering_another's_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_skull",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "leash_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_crepe",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_lipstick_tube",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_another's_hips",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_quill",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_mop",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "cheek_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_ofuda",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_heart",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_toy",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "reaching_towards_another",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_mirror",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_legs",
+      "state": "ambiguous_preserved",
+      "record": "grammar_review_03.json"
+    },
+    {
+      "tag": "holding_briefcase",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_chain",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "strap_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "spreading_another's_pussy",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_own_legs_back",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "bikini_bottom_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_scepter",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_skewer",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "jacket_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_magnifying_glass",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_sword_behind_back",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_in_own_panties",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_shovel",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_spatula",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "arm_on_another's_shoulder",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "looking_through_own_legs",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_on_another's_ear",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_on_own_ear",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_glowstick",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_fish",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "buruma_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "applying_own_makeup",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "covering_another's_eyes",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_toothbrush",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "nipple_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_newspaper",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "finger_to_another's_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_whisk",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_cross",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "ankle_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_necklace",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_pole",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "camisole_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_key",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "drying_own_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_plant",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_map",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_swimsuit",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "grabbing_another's_sleeve",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "pinching_own_belly",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "kimono_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "tweaking_own_nipple",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_pocky",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_another's_chest",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_shirt",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_with_feet",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hands_on_another's_ass",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "male_underwear_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_with_tail",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "testicle_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "pelvic_curtain_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "jacket_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "sports_bra_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "apron_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hands_on_another's_waist",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_gem",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_flask",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "dressing_another",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_bra",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "pinching_another's_belly",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "licking_another's_neck",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_lighter",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "crotch_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hands_on_own_legs",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_on_own_crotch",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_rope",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "removing_jacket",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_bell",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_donut",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_bass_guitar",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_reins",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_torch",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_calligraphy_brush",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_dumbbell",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_egg",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_marker",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_breath",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "horn_grab",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_menu",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_watering_can",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_notepad",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_surfboard",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_milk_carton",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "arms_around_another's_back",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_another's_foot",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_blanket",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_handcuffs",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_spring_onion",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_clothes_hanger",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_candle",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_club",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_own_chin",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_chainsaw",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "gun_to_own_head",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_crowbar",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hands_on_another's_back",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "bikini_top_pull",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_another's_wrists",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_binoculars",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_comb",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "grabbing_another's_ear",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "mask_lift",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_sketchbook",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "hand_over_another's_mouth",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_jar",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_flower_pot",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_paddle",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_mace",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_carrot",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_feather",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_above_head",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_mini_person",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_pocket_watch",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_own_foot",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_pastry_bag",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "poking_another's_breast",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hand_on_another's_knee",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "playing_with_another's_hair",
+      "state": "expression_added",
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_paint_palette",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_pointer",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "holding_hair_dryer",
+      "state": "existing_natural_aliases_retained",
+      "record": "grammar_candidates.json"
+    },
+    {
+      "tag": "implied_ass_grab",
+      "state": "evidence_missing_preserved",
+      "record": "grammar_review_03.json"
+    }
+  ],
+  "probes_tested": 281,
+  "probe_hits": 268,
+  "probe_misses": [
+    {
+      "tag": "hand_on_own_hip",
+      "phrase": "一只手搭在自己腰上",
+      "matched": false,
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hands_on_own_hips",
+      "phrase": "两只手搭在自己的腰上",
+      "matched": false,
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "hand_between_own_legs",
+      "phrase": "自己的手放在双腿之间",
+      "matched": false,
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "wardrobe_error",
+      "phrase": "无意把衣服穿反",
+      "matched": false,
+      "record": "grammar_applied_01.json"
+    },
+    {
+      "tag": "holding_shield",
+      "phrase": "手里拿着盾牌",
+      "matched": false,
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "bra_pull",
+      "phrase": "胸罩被拉到乳房下面",
+      "matched": false,
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "shirt_pull",
+      "phrase": "把衬衫领口往下拉",
+      "matched": false,
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "dress_pull",
+      "phrase": "把连衣裙往下拉",
+      "matched": false,
+      "record": "grammar_applied_02.json"
+    },
+    {
+      "tag": "finger_in_own_mouth",
+      "phrase": "把自己的手指含在嘴里",
+      "matched": false,
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "hair_lift",
+      "phrase": "把头发往上撩起",
+      "matched": false,
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "holding_own_legs_back",
+      "phrase": "用手将自己的双腿拉向胸前",
+      "matched": false,
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "jacket_pull",
+      "phrase": "夹克领口被往下拉",
+      "matched": false,
+      "record": "grammar_applied_03.json"
+    },
+    {
+      "tag": "arm_on_another's_shoulder",
+      "phrase": "自己的肩上搭着别人的胳膊",
+      "matched": false,
+      "record": "grammar_applied_03.json"
+    }
+  ],
+  "limitations": "检索缺口仍保留，不改变解析链路；未执行端到端生图，不宣称任意人名插入、否定或句法均已支持。原旧别名保留不等于全部重新验收。"
+}

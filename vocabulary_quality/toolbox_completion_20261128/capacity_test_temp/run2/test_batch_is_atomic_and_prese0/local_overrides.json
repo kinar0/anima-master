@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "人工笑容"
+      ],
+      "categories": [],
+      "definition": "人工维护的笑容",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    },
+    "from_above": {
+      "aliases": [
+        "上方镜头"
+      ],
+      "categories": [],
+      "definition": "从上方向下拍摄",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    },
+    "looking_down": {
+      "aliases": [
+        "向下看"
+      ],
+      "categories": [],
+      "definition": "人物视线向下",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

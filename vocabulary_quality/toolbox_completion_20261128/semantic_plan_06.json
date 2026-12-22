@@ -1,0 +1,83 @@
+{
+  "state": "manually_curated",
+  "requires": [
+    "nodef_definition_applied_11.json"
+  ],
+  "entries": {
+    "unconventional_guitar": {
+      "additions": [
+        "拿其他物体当吉他弹",
+        "用别的物体假装弹吉他"
+      ],
+      "removals": {
+        "异形吉他": "精确Wiki是拿其他物体假装弹吉他的行为，并非真实吉他的形状特殊。",
+        "奇特吉他": "精确Wiki是用别的物体模拟吉他演奏，不是泛称任何奇特的吉他。"
+      },
+      "note": "按精确Wiki修复行为与物体的错译，保留假装弹奏的关系。",
+      "expected_aliases": [
+        "异形吉他",
+        "奇特吉他"
+      ]
+    },
+    "twitter_strip_game_parody": {
+      "additions": [
+        "推特脱衣游戏变式恶搞",
+        "推特脱衣游戏反转恶搞"
+      ],
+      "removals": {},
+      "note": "精确Wiki明确为有非常规变化的游戏恶搞，包括反而加衣或改作其他动作；不能遗漏parody限定。",
+      "expected_aliases": []
+    },
+    "photokinesis": {
+      "additions": [
+        "操纵光线",
+        "以念力操控光"
+      ],
+      "removals": {
+        "光属性": "精确Wiki要求以能力操控光或电磁辐射；仅属光属性、光主题设计并不等于具有操控能力。"
+      },
+      "trap": "需有操控光或电磁辐射的能力；仅角色属光属性、背景明亮或画面有光线不足以定案。",
+      "note": "补明确操控关系，保留仍可作相关能力简称的其他旧名；不按缺少完整限定自动清空旧名。",
+      "expected_aliases": [
+        "光属性",
+        "光魔法",
+        "操控光线",
+        "光能力",
+        "念力控光"
+      ],
+      "expected_trap": ""
+    },
+    "assisted_masturbation": {
+      "additions": [
+        "造物辅助自慰",
+        "自身配件辅助自慰"
+      ],
+      "removals": {},
+      "trap": "原站特指自身造物、配件或自我的显现部分提供辅助，不泛指另一名普通角色用手帮助。",
+      "note": "精确Wiki为造物、配件、自我显现等关系，保留旧简称并补限定，不扩展色情叙述。",
+      "expected_aliases": [
+        "协助自慰",
+        "辅助自慰",
+        "帮忙自慰"
+      ],
+      "expected_trap": ""
+    },
+    "weapon_personification": {
+      "additions": [
+        "武器化身为人"
+      ],
+      "removals": {},
+      "trap": "原站不用于少女前线、刀剑乱舞等整体以武器拟人为设定核心的作品，不能仅凭其角色是武器拟人就套此标签。",
+      "note": "保留精确Wiki的作品使用边界，不迁移canonical或修改现有解析。",
+      "expected_aliases": [
+        "武器拟人",
+        "武器拟人化"
+      ],
+      "expected_trap": ""
+    }
+  },
+  "sources": [
+    "toolbox_nodef_20261129_round2/wiki-14.json"
+  ],
+  "limitation": "5项精确Wiki支持的定向修订，3旧别名逐项有具体删除理由；保留其余旧名。短释义另经人工有界计划保存。"
+}

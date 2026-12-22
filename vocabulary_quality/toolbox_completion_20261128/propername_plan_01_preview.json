@@ -1,0 +1,57 @@
+{
+  "base_revision": "7c646c8ce31d3983e385d9067cb109b7c6d98de6b092a2437cb06f68ff73cfac",
+  "before": {
+    "garderobe_uniform": {
+      "aliases": [
+        "衣帽间制服",
+        "储衣室制服"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "index_(identity)_(project_moon)": {
+      "aliases": [
+        "Index（身份）（Project Moon）"
+      ],
+      "definition": "Project Moon中与食指组织相关的人格。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "garderobe_uniform",
+      "entry": {
+        "aliases": [
+          "Garderobe学园制服（舞乙HiME）",
+          "舞乙HiME的Garderobe制服"
+        ],
+        "definition": "舞-乙HiME中Garderobe学园的制服。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "index_(identity)_(project_moon)",
+      "entry": {
+        "aliases": [
+          "Index（身份）（Project Moon）",
+          "食指人格（Project Moon）",
+          "食指组织人格"
+        ],
+        "definition": "Project Moon中与食指组织相关的人格。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ]
+}

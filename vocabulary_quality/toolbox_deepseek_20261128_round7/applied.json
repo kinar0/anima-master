@@ -1,0 +1,23 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 753,
+  "keep_current": 240,
+  "deferred": [
+    "texture",
+    "hand_on_breast",
+    "washing",
+    "gleam",
+    "arms_across_body",
+    "lifted_by_tail",
+    "hoop"
+  ],
+  "new_aliases": 1141,
+  "removed_aliases": 120,
+  "applied": true,
+  "imported": 753,
+  "manual_after": 8117,
+  "preserved_prior_manual": 7364,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

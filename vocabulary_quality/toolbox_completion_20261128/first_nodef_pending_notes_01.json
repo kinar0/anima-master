@@ -1,0 +1,48 @@
+{
+  "first_batch_empty": [
+    "wrapped_up",
+    "laces",
+    "ghost_hands",
+    "shirt_hold",
+    "whisp",
+    "hand_guard",
+    "wrists_extended",
+    "finger_touching",
+    "sideways_perpendicular_paizuri",
+    "bulge_lift",
+    "edging_underwear",
+    "hand_to_hand",
+    "huffing",
+    "aquila_(symbol)"
+  ],
+  "settled_ambiguous": [
+    "finger_touching",
+    "huffing"
+  ],
+  "unresolved": [
+    "wrapped_up",
+    "laces",
+    "ghost_hands",
+    "shirt_hold",
+    "whisp",
+    "hand_guard",
+    "wrists_extended",
+    "sideways_perpendicular_paizuri",
+    "bulge_lift",
+    "edging_underwear",
+    "hand_to_hand",
+    "aquila_(symbol)"
+  ],
+  "evidence_to_reuse": [
+    "nodef_pending_alias_evidence_01.json",
+    "nodef_pending_context_02.json",
+    "nodef_pending_context_03.json",
+    "../toolbox_nodef_20261129_round1/wiki-10.json至wiki-17.json"
+  ],
+  "notes": {
+    "aquila_(symbol)": "当前样本均含Warhammer/imperial_aquila，但不能据3例把Aquila泛鹰徽范围缩成仅战锤，也未据此删罗马鹰旗旧名。需继续核实。",
+    "hand_to_hand": "样本为手部接触等情境，现有纯格斗译法可疑；无精确Wiki，不根据样本缺少格斗标签就删除所有旧名或断言唯一含义。",
+    "sideways_perpendicular_paizuri": "通用上位perpendicular_paizuri定义在wiki-16.json，sideways全词Wiki仍缺。上下文文件的部分样本含未成年人性化标注，不用于扩展描述、不读取图片；继续用合适的通用术语证据核对相对方向，不因此擅自禁用、迁移或合并整个成人术语。"
+  },
+  "limitation": "这些是当前仍未补短释义的具体项，不代表必须猜译；不得重新初译已成功词，也不能以保留旧数据作为准确性证明。"
+}

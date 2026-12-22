@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "entries": {
+    "from_above": {
+      "aliases": [
+        "俯视",
+        "从上方拍摄"
+      ],
+      "categories": [
+        "镜头"
+      ],
+      "definition": "相机向下拍摄，与人物视线不同",
+      "trap": "",
+      "contrasts": [
+        [
+          "looking_down",
+          "相机方向不同于人物视线"
+        ]
+      ],
+      "disabled": false
+    }
+  }
+}

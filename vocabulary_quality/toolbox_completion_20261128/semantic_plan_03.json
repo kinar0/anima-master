@@ -1,0 +1,64 @@
+{
+  "state": "manually_curated",
+  "requires": [
+    "nodef_definition_applied_08.json"
+  ],
+  "entries": {
+    "female_on_futa": {
+      "additions": [
+        "女性主导与扶她的性行为",
+        "女性在与扶她的性行为中占主导"
+      ],
+      "removals": {
+        "女性在上位与扶她性交": "精确Wiki限定女性为主导方，可能负责引导或插入，不要求身体处于上方；旧译把主导关系错误限定为空间上位。"
+      },
+      "note": "依据round2/wiki-9精确Wiki修正主导关系，非身体上下位置。",
+      "expected_aliases": [
+        "女性在上位与扶她性交"
+      ]
+    },
+    "non-pubic_inmon": {
+      "additions": [
+        "非耻部淫纹",
+        "耻部以外的淫纹"
+      ],
+      "removals": {},
+      "note": "原站精确Wiki限定为通常耻骨上方位置以外的纹样；增加准确限定说法，保留旧泛称但不视为部位已确定。",
+      "expected_aliases": [
+        "淫紋",
+        "淫纹"
+      ]
+    },
+    "jojifuku": {
+      "additions": [
+        "成人穿女童风服装",
+        "成年人穿女童款服饰"
+      ],
+      "removals": {},
+      "note": "原站精确Wiki明确超出目标年龄的穿搭，补成人限定的普通服装表达，不扩展性化描述。",
+      "expected_aliases": [
+        "女児服",
+        "女儿服"
+      ]
+    },
+    "nanyou_academy_uniform": {
+      "additions": [
+        "南阳学院校服",
+        "南阳学园制服（一骑当千）"
+      ],
+      "removals": {
+        "南洋学园校服": "作品官方站与游戏官方角色页均使用南陽学院，旧译南洋把校名写错。"
+      },
+      "note": "Danbooru精确Wiki确定一骑当千出处；ikkitousen.com及marv.jp官方角色页确定校名南陽学院。",
+      "expected_aliases": [
+        "南洋学园校服"
+      ]
+    }
+  },
+  "sources": [
+    "toolbox_nodef_20261129_round2/wiki-9.json",
+    "https://ikkitousen.com/",
+    "https://www.marv.jp/special/game/psp/ikkitosen/character/chara1.html"
+  ],
+  "limitation": "限定语义与准确校名修复；保留合法旧名，不修改生成解析或迁移标签。"
+}

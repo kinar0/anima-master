@@ -1,0 +1,31 @@
+{
+  "nonstandard_furigana": {
+    "熟字訓": "原站定义为创造性非标准读音义训；熟字训是另一种读法概念，不能用作本词等价别名。"
+  },
+  "qinghua_(porcelain)": {
+    "有田焼": "有田烧是产地陶瓷类别，非青花瓷的同义词。",
+    "肥前焼": "肥前烧是地域陶瓷类别，范围不同于青花瓷。"
+  },
+  "takenoko_no_sato": {
+    "蘑古力": "Takenoko no Sato为竹笋形巧克力饼干，不能与蘑菇形商品名混同。"
+  },
+  "lahti-saloranta_m/26": {
+    "RABBIT-26式機関銃": "RABBIT是对武器名称的不正确替换，不是Lahti-Saloranta M/26的有效型号或别名。"
+  },
+  "biscuit_(bread)": {
+    "饼干": "原站明确为美式松软无糖快速面包，区别于cookie，饼干会误指另一类食品。"
+  },
+  "speed_limit_sign": {
+    "最高速度": "原英文为限速标志物，最高速度是数值或属性，缺少标志物限定。"
+  },
+  "mikumikudance": {
+    "東方MMD": "MikuMikuDance为通用软件，东方MMD是作品子类，不能等同全部MMD。"
+  },
+  "gold_one-piece_swimsuit": {
+    "金色水着": "泛指金色泳装，缺少英文one-piece连体限定。",
+    "金水着": "日文泛称金色泳装，未限定连体款式。"
+  },
+  "plum": {
+    "梅": "原站定义为plum李子，梅会指另一种梅子果实，不能不加限定混入。"
+  }
+}

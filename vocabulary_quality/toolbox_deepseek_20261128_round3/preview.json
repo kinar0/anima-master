@@ -1,0 +1,13 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 765,
+  "keep_current": 233,
+  "deferred": [
+    "spirit",
+    "visor"
+  ],
+  "new_aliases": 1111,
+  "removed_aliases": 153,
+  "applied": false
+}

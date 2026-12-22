@@ -1,0 +1,424 @@
+{
+  "state": "reviewed_pending_round9_checkpoint",
+  "source": "逐项阅读grammar_candidates.json第171至419词的新旧词义、现有自然说法及人物归属；普通持物词已有拿着/手持等准确表达的保留，不机械添加同一句式。",
+  "reviewed_range": [
+    171,
+    419
+  ],
+  "additions": {
+    "lifting_another's_clothes": [
+      "自己的衣服被别人撩起来",
+      "把对方的衣服往上掀"
+    ],
+    "behind_another": [
+      "位于对方身后",
+      "在另一个人的后面"
+    ],
+    "covering_own_eyes": [
+      "用自己的手遮住眼睛"
+    ],
+    "hands_on_another's_head": [
+      "自己的头顶放着别人的双手",
+      "两只手搭在对方头上"
+    ],
+    "head_on_another's_shoulder": [
+      "把脑袋靠在对方肩头",
+      "自己的肩上靠着别人的头"
+    ],
+    "holding_unworn_shoes": [
+      "手里提着脱下的鞋子"
+    ],
+    "finger_to_own_chin": [
+      "用手指抵着自己的下巴"
+    ],
+    "hands_on_own_thighs": [
+      "把双手放在自己的大腿上"
+    ],
+    "neckwear_grab": [
+      "抓着对方的颈饰",
+      "自己的领带被别人揪住"
+    ],
+    "playing_with_own_hair": [
+      "用手拨弄自己的发丝"
+    ],
+    "pillow_grab": [
+      "用手揪住枕头",
+      "枕头被抓在手里"
+    ],
+    "hand_on_another's_stomach": [
+      "自己的肚子上放着别人的手",
+      "一只手搭在对方腹部"
+    ],
+    "pulling_another's_clothes": [
+      "自己的衣服被别人拉扯",
+      "用手扯着对方的衣物"
+    ],
+    "holding_weapon_behind_back": [
+      "手在背后握着武器"
+    ],
+    "holding_unworn_helmet": [
+      "手里抱着摘下的头盔"
+    ],
+    "pointing_at_another": [
+      "伸出手指指着对方",
+      "别人正用手指着自己"
+    ],
+    "leotard_pull": [
+      "连体紧身衣被拉扯",
+      "把连体紧身衣往下拉"
+    ],
+    "finger_in_own_mouth": [
+      "把自己的手指含在嘴里",
+      "自己的手指伸进自己口中"
+    ],
+    "hands_on_another's_cheeks": [
+      "自己的双颊被别人双手捧着",
+      "用两只手捧着对方双颊"
+    ],
+    "hair_lift": [
+      "把头发往上撩起",
+      "发丝被托起来"
+    ],
+    "arms_around_another's_waist": [
+      "自己的腰被别人双臂抱住",
+      "用两只胳膊环着对方的腰"
+    ],
+    "curtain_grab": [
+      "窗帘被抓在手里",
+      "用手揪着窗帘"
+    ],
+    "hand_on_own_shoulder": [
+      "一只手搭在自己的肩膀上"
+    ],
+    "undressing_another": [
+      "别人正在给自己脱衣服",
+      "正在帮对方脱衣服"
+    ],
+    "hand_on_another's_leg": [
+      "一只手搭在对方腿上",
+      "自己的腿上放着别人的手"
+    ],
+    "hand_on_own_neck": [
+      "一只手搭着自己的脖子"
+    ],
+    "licking_another's_face": [
+      "自己的脸被别人舔着",
+      "用舌头舔对方的脸"
+    ],
+    "stroking_own_chin": [
+      "用手抚摸着自己的下巴"
+    ],
+    "grabbing_another's_chin": [
+      "自己的下巴被别人捏住",
+      "用手抓住对方的下巴"
+    ],
+    "pectoral_grab": [
+      "胸肌被抓住",
+      "用手捏着男性胸肌"
+    ],
+    "hands_on_own_ass": [
+      "两只手放在自己的屁股上"
+    ],
+    "holding_another's_leg": [
+      "自己的一条腿被别人抓着",
+      "用手抓着对方一条腿"
+    ],
+    "holding_own_leg": [
+      "用手抱住自己一条腿"
+    ],
+    "holding_own_tail": [
+      "用手抓着自己的尾巴"
+    ],
+    "tail_around_own_leg": [
+      "自己的尾巴缠住自己的腿"
+    ],
+    "hand_on_another's_hand": [
+      "自己的手上叠着别人的手",
+      "把手叠在对方手上"
+    ],
+    "eyelid_pull": [
+      "用手指拉低下眼皮",
+      "下眼睑被拉下来"
+    ],
+    "hand_on_own_forehead": [
+      "把一只手放在自己额前"
+    ],
+    "grabbing_another's_shirt": [
+      "自己的衬衫被别人揪住",
+      "用手抓着对方的衬衫"
+    ],
+    "hands_on_own_stomach": [
+      "两只手搭着自己的腹部"
+    ],
+    "arm_around_another's_back": [
+      "用一条胳膊搂着对方后背",
+      "自己的背后环着别人的手臂"
+    ],
+    "guided_breast_grab": [
+      "引着别人的手触碰乳房"
+    ],
+    "tail_grab": [
+      "尾巴被用手抓住"
+    ],
+    "belly_grab": [
+      "肚子上的肉被抓住",
+      "用手捏住腹部"
+    ],
+    "hands_on_another's_thighs": [
+      "自己的大腿上放着别人的双手",
+      "双手搭在对方的大腿上"
+    ],
+    "opening_own_clothes": [
+      "自己把身上的衣服解开",
+      "亲手敞开自己的衣物"
+    ],
+    "brushing_another's_hair": [
+      "自己的头发由别人梳理",
+      "正在帮对方梳头"
+    ],
+    "thighhighs_pull": [
+      "过膝袜被拉扯",
+      "用手拉着大腿袜"
+    ],
+    "hoodie_lift": [
+      "把连帽衫往上掀起来"
+    ],
+    "mouth_pull": [
+      "嘴角被向外拉开",
+      "用手扯开嘴角"
+    ],
+    "hand_on_own_elbow": [
+      "一只手托着自己另一只胳膊的手肘"
+    ],
+    "hand_in_another's_panties": [
+      "自己的内裤里伸进别人的手",
+      "把手伸到对方内裤里面"
+    ],
+    "kimono_pull": [
+      "和服被向下拉扯",
+      "把和服往下扯"
+    ],
+    "covering_another's_mouth": [
+      "自己的嘴被别人遮住",
+      "捂着对方的嘴巴"
+    ],
+    "leash_pull": [
+      "牵引绳被拽动",
+      "用手扯着牵引绳"
+    ],
+    "hands_on_another's_hips": [
+      "自己的两侧胯部被别人双手扶着",
+      "两只手搭着对方腰胯两侧"
+    ],
+    "cheek_pull": [
+      "脸颊被向外揪着",
+      "用手扯着脸蛋"
+    ],
+    "reaching_towards_another": [
+      "向对方伸出手去",
+      "朝着另一个人伸手"
+    ],
+    "strap_lift": [
+      "衣服的肩带被提起",
+      "把肩带向上拉"
+    ],
+    "spreading_another's_pussy": [
+      "自己的阴部被别人掰开"
+    ],
+    "holding_own_legs_back": [
+      "用手将自己的双腿拉向胸前"
+    ],
+    "bikini_bottom_pull": [
+      "比基尼下装被拉扯",
+      "用手拉着比基尼泳裤"
+    ],
+    "jacket_pull": [
+      "夹克领口被往下拉",
+      "把夹克领口向下扯"
+    ],
+    "holding_sword_behind_back": [
+      "手在背后握着剑"
+    ],
+    "hand_in_own_panties": [
+      "把自己的手放进自己的内裤里"
+    ],
+    "arm_on_another's_shoulder": [
+      "自己的肩上搭着别人的胳膊",
+      "用手臂搭着对方肩膀"
+    ],
+    "looking_through_own_legs": [
+      "弯下腰从自己两腿间望向观者"
+    ],
+    "hand_on_another's_ear": [
+      "自己的耳朵上放着别人的手"
+    ],
+    "hand_on_own_ear": [
+      "用手碰着自己的耳朵"
+    ],
+    "buruma_pull": [
+      "日式运动短裤被拉到大腿处",
+      "把布鲁玛短裤往下扯"
+    ],
+    "applying_own_makeup": [
+      "正在给自己上妆"
+    ],
+    "covering_another's_eyes": [
+      "自己的双眼被别人蒙住",
+      "用手遮着对方的眼睛"
+    ],
+    "nipple_pull": [
+      "乳头被拉扯",
+      "将乳头向外拉"
+    ],
+    "finger_to_another's_mouth": [
+      "手指抵着对方嘴唇",
+      "自己的嘴边放着别人的手指"
+    ],
+    "ankle_grab": [
+      "脚踝被抓住",
+      "用手握着脚踝"
+    ],
+    "camisole_lift": [
+      "吊带背心被向上掀起",
+      "把细肩带背心往上撩"
+    ],
+    "drying_own_hair": [
+      "自己把头发弄干"
+    ],
+    "grabbing_another's_sleeve": [
+      "自己的袖子被别人揪住",
+      "用手拉着对方的衣袖"
+    ],
+    "pinching_own_belly": [
+      "用手捏着自己的肚皮"
+    ],
+    "kimono_lift": [
+      "和服被掀起来",
+      "把和服往上撩"
+    ],
+    "tweaking_own_nipple": [
+      "用手指捻着自己的乳头"
+    ],
+    "hands_on_another's_chest": [
+      "自己的胸前放着别人的双手",
+      "两只手搭在对方胸口"
+    ],
+    "holding_with_feet": [
+      "用脚夹着东西",
+      "物品被脚夹住"
+    ],
+    "hands_on_another's_ass": [
+      "自己的臀部上放着别人的双手",
+      "两只手搭在对方屁股上"
+    ],
+    "male_underwear_pull": [
+      "男性的内裤被向下拉",
+      "把男士内裤往下扯"
+    ],
+    "holding_with_tail": [
+      "物品被尾巴卷住拿着",
+      "尾巴拿着东西"
+    ],
+    "testicle_grab": [
+      "睾丸被抓着"
+    ],
+    "pelvic_curtain_lift": [
+      "遮裆垂布被向上掀起",
+      "把前挡布往上撩"
+    ],
+    "jacket_lift": [
+      "把夹克往上掀起来"
+    ],
+    "sports_bra_lift": [
+      "运动胸罩被往上推"
+    ],
+    "apron_lift": [
+      "把围裙往上掀起来"
+    ],
+    "hands_on_another's_waist": [
+      "自己的腰侧搭着别人的双手",
+      "两只手扶着对方腰部"
+    ],
+    "dressing_another": [
+      "别人正在帮自己穿衣服",
+      "正在给对方穿衣服"
+    ],
+    "pinching_another's_belly": [
+      "自己的肚子被别人捏住"
+    ],
+    "licking_another's_neck": [
+      "自己的脖子被别人舔着"
+    ],
+    "crotch_grab": [
+      "裆部被抓住"
+    ],
+    "hands_on_own_legs": [
+      "两只手都搭在自己的腿上"
+    ],
+    "hand_on_own_crotch": [
+      "一只手放在自己的裆部"
+    ],
+    "removing_jacket": [
+      "正把夹克从身上脱下"
+    ],
+    "horn_grab": [
+      "头上的角被抓住"
+    ],
+    "arms_around_another's_back": [
+      "自己的后背被别人双臂环抱",
+      "用两只胳膊搂着对方后背"
+    ],
+    "hands_on_own_chin": [
+      "两只手托住自己的下巴"
+    ],
+    "hands_on_another's_back": [
+      "自己的背上放着别人的双手",
+      "两只手搭在对方背后"
+    ],
+    "bikini_top_pull": [
+      "比基尼上衣被向下拉",
+      "把比基尼上装往下扯"
+    ],
+    "holding_another's_wrists": [
+      "自己的两只手腕被别人握住"
+    ],
+    "mask_lift": [
+      "把面罩往上掀起来"
+    ],
+    "hand_over_another's_mouth": [
+      "自己的嘴正被别人用手捂着"
+    ],
+    "holding_above_head": [
+      "把东西举到头顶上方"
+    ],
+    "holding_mini_person": [
+      "手里捧着迷你小人"
+    ],
+    "holding_own_foot": [
+      "用手抓着自己的脚"
+    ],
+    "poking_another's_breast": [
+      "自己的胸部被别人戳了一下"
+    ],
+    "hand_on_another's_knee": [
+      "自己的膝盖上放着别人的手",
+      "一只手搭在对方膝盖上"
+    ],
+    "playing_with_another's_hair": [
+      "自己的头发被别人拨弄着",
+      "用手把玩对方的发丝"
+    ]
+  },
+  "removals": {},
+  "deferred_expression_review": {
+    "implied_ass_grab": "空释义且涉及暗示动作，不把实际抓握词直接补入；暂留待证据。"
+  },
+  "boundaries": "普通持物词多已有拿着等自然中文，未为凑数机械追加。互动词补充被动时保留自己/对方、单手/双手及部位；不将接近当触摸，不将脱下的衣物等同正在脱衣；上掀、下拉、调整位置分别处理。",
+  "verification_required": "round9结算后按冻结字段和revision保存；只追加本计划词条，冷读比对四原文件及其他维护。对新增首句做本地检索并记录所有未命中，不宣称通用句法或生图验收。",
+  "resolved_no_addition": {
+    "holding_legs": "原站精确标题已证实为歧义页，保留现有数据，拒绝新增归属泛译；具体用own/another单复数tag。"
+  },
+  "evidence_records": [
+    "vocabulary_quality/toolbox_deepseek_20261128_round9/wiki-8.json"
+  ]
+}

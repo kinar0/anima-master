@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"public_nudity\"}, {\"tag\": \"nostrils\"}, {\"tag\": \"earbuds\"}, {\"tag\": \"multicolored_horns\"}, {\"tag\": \"pearl_earrings\"}, {\"tag\": \"fellatio_gesture\"}, {\"tag\": \"falling_feathers\"}, {\"tag\": \"holding_swim_ring\"}, {\"tag\": \"sideways\"}, {\"tag\": \"slime_girl\"}, {\"tag\": \"lifebuoy\"}, {\"tag\": \"o-ring_bottom\"}, {\"tag\": \"sake_bottle\"}, {\"tag\": \"food_on_head\"}, {\"tag\": \"arch\"}, {\"tag\": \"mage_staff\"}, {\"tag\": \"confused\"}, {\"tag\": \"pinching\"}, {\"tag\": \"suspension\"}, {\"tag\": \"spill\"}, {\"tag\": \"instrument_case\"}, {\"tag\": \"shark_hair_ornament\"}, {\"tag\": \"cigar\"}, {\"tag\": \"computer_mouse\"}, {\"tag\": \"uranohoshi_school_uniform\"}]",
+  "response": "[\n  {\"tag\": \"public_nudity\", \"aliases\": [\"公共场所裸露\", \"公开裸体\", \"当众裸体\"]},\n  {\"tag\": \"nostrils\", \"aliases\": [\"鼻孔\"]},\n  {\"tag\": \"earbuds\", \"aliases\": [\"入耳式耳机\", \"耳塞式耳机\"]},\n  {\"tag\": \"multicolored_horns\", \"aliases\": [\"多色角\", \"彩色角\"]},\n  {\"tag\": \"pearl_earrings\", \"aliases\": [\"珍珠耳环\", \"珍珠耳坠\"]},\n  {\"tag\": \"fellatio_gesture\", \"aliases\": [\"口交手势\"]},\n  {\"tag\": \"falling_feathers\", \"aliases\": [\"飘落的羽毛\", \"落羽\", \"飞落的羽毛\"]},\n  {\"tag\": \"holding_swim_ring\", \"aliases\": [\"拿着游泳圈\", \"抱着游泳圈\", \"手持泳圈\"]},\n  {\"tag\": \"sideways\", \"aliases\": [\"侧向\", \"横向\", \"朝侧面\"]},\n  {\"tag\": \"slime_girl\", \"aliases\": [\"史莱姆娘\", \"黏液娘\"]},\n  {\"tag\": \"lifebuoy\", \"aliases\": [\"救生圈\"]},\n  {\"tag\": \"o-ring_bottom\", \"aliases\": [\"O环下装\", \"O型环下装\"]},\n  {\"tag\": \"sake_bottle\", \"aliases\": [\"清酒瓶\", \"日本酒瓶\"]},\n  {\"tag\": \"food_on_head\", \"aliases\": [\"头顶食物\", \"头上放食物\"]},\n  {\"tag\": \"arch\", \"aliases\": [\"拱门\", \"拱形\"]},\n  {\"tag\": \"mage_staff\", \"aliases\": [\"法师法杖\", \"魔法师法杖\"]},\n  {\"tag\": \"confused\", \"aliases\": [\"困惑\", \"迷惑\", \"不解\", \"一头雾水\"]},\n  {\"tag\": \"pinching\", \"aliases\": [\"捏\", \"掐\", \"捏住\"]},\n  {\"tag\": \"suspension\", \"aliases\": [\"悬吊\", \"吊起\"]},\n  {\"tag\": \"spill\", \"aliases\": [\"洒出\", \"溢出\", \"打翻\"]},\n  {\"tag\": \"instrument_case\", \"aliases\": [\"乐器盒\", \"乐器箱\"]},\n  {\"tag\": \"shark_hair_ornament\", \"aliases\": [\"鲨鱼发饰\"]},\n  {\"tag\": \"cigar\", \"aliases\": [\"雪茄\"]},\n  {\"tag\": \"computer_mouse\", \"aliases\": [\"鼠标\", \"电脑鼠标\"]},\n  {\"tag\": \"uranohoshi_school_uniform\", \"aliases\": [\"浦之星女子学园校服\", \"浦之星校服\"]}\n]",
+  "elapsed_seconds": 2.115,
+  "usage": {
+    "input_other": 437,
+    "input_cached": 128,
+    "output": 608
+  },
+  "omitted_aliases": [
+    {
+      "tag": "pinching",
+      "alias": "捏",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "pinching",
+      "alias": "掐",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"public_nudity\", \"aliases\": [\"公共场所裸露\", \"公开裸体\", \"当众裸体\"]}, {\"tag\": \"nostrils\", \"aliases\": [\"鼻孔\"]}, {\"tag\": \"earbuds\", \"aliases\": [\"入耳式耳机\", \"耳塞式耳机\"]}, {\"tag\": \"multicolored_horns\", \"aliases\": [\"多色角\", \"彩色角\"]}, {\"tag\": \"pearl_earrings\", \"aliases\": [\"珍珠耳环\", \"珍珠耳坠\"]}, {\"tag\": \"fellatio_gesture\", \"aliases\": [\"口交手势\"]}, {\"tag\": \"falling_feathers\", \"aliases\": [\"飘落的羽毛\", \"落羽\", \"飞落的羽毛\"]}, {\"tag\": \"holding_swim_ring\", \"aliases\": [\"拿着游泳圈\", \"抱着游泳圈\", \"手持泳圈\"]}, {\"tag\": \"sideways\", \"aliases\": [\"侧向\", \"横向\", \"朝侧面\"]}, {\"tag\": \"slime_girl\", \"aliases\": [\"史莱姆娘\", \"黏液娘\"]}, {\"tag\": \"lifebuoy\", \"aliases\": [\"救生圈\"]}, {\"tag\": \"o-ring_bottom\", \"aliases\": [\"O环下装\", \"O型环下装\"]}, {\"tag\": \"sake_bottle\", \"aliases\": [\"清酒瓶\", \"日本酒瓶\"]}, {\"tag\": \"food_on_head\", \"aliases\": [\"头顶食物\", \"头上放食物\"]}, {\"tag\": \"arch\", \"aliases\": [\"拱门\", \"拱形\"]}, {\"tag\": \"mage_staff\", \"aliases\": [\"法师法杖\", \"魔法师法杖\"]}, {\"tag\": \"confused\", \"aliases\": [\"困惑\", \"迷惑\", \"不解\", \"一头雾水\"]}, {\"tag\": \"pinching\", \"aliases\": [\"捏住\"]}, {\"tag\": \"suspension\", \"aliases\": [\"悬吊\", \"吊起\"]}, {\"tag\": \"spill\", \"aliases\": [\"洒出\", \"溢出\", \"打翻\"]}, {\"tag\": \"instrument_case\", \"aliases\": [\"乐器盒\", \"乐器箱\"]}, {\"tag\": \"shark_hair_ornament\", \"aliases\": [\"鲨鱼发饰\"]}, {\"tag\": \"cigar\", \"aliases\": [\"雪茄\"]}, {\"tag\": \"computer_mouse\", \"aliases\": [\"鼠标\", \"电脑鼠标\"]}, {\"tag\": \"uranohoshi_school_uniform\", \"aliases\": [\"浦之星女子学园校服\", \"浦之星校服\"]}]"
+}

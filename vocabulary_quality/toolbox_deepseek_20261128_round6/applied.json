@@ -1,0 +1,20 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 778,
+  "keep_current": 218,
+  "deferred": [
+    "pilot_suit",
+    "pouty_lips",
+    "indian_clothes",
+    "hands_on_own_breasts"
+  ],
+  "new_aliases": 1179,
+  "removed_aliases": 151,
+  "applied": true,
+  "imported": 778,
+  "manual_after": 7364,
+  "preserved_prior_manual": 6586,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

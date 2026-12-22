@@ -1,0 +1,55 @@
+{
+  "state": "manually_curated",
+  "requires": [
+    "nodef_definition_applied_05.json"
+  ],
+  "entries": {
+    "garderobe_uniform": {
+      "expected_aliases": [
+        "衣帽间制服",
+        "储衣室制服"
+      ],
+      "expected_definition": "",
+      "additions": [
+        "Garderobe学园制服（舞乙HiME）",
+        "舞乙HiME的Garderobe制服"
+      ],
+      "definition": "舞-乙HiME中Garderobe学园的制服。",
+      "removals": {
+        "衣帽间制服": "Garderobe是舞-乙HiME中的学园专名，官网明确提到其制服，不能按普通词garderobe译作衣帽间。",
+        "储衣室制服": "官方作品语境为Garderobe学园的制服，并非储衣室工作人员制服。"
+      },
+      "note": "官网明确提及ガルデローベ制服，公开标签作品语境为my-otome。保留Garderobe专名及作品限定，不编造中文官方校名。"
+    },
+    "index_(identity)_(project_moon)": {
+      "expected_aliases": [
+        "Index（身份）（Project Moon）"
+      ],
+      "additions": [
+        "食指人格（Project Moon）",
+        "食指组织人格"
+      ],
+      "removals": {},
+      "note": "原站精确定义为与Index Finger Syndicate相关的人格，补充自然中文食指人格，英语旧别名继续保留。"
+    }
+  },
+  "sources": [
+    {
+      "path": "garderobe_context_01.json",
+      "meaning": "公开文字标注均属于my-otome；仅定位作品，不据此杜撰制服部件。"
+    },
+    {
+      "url": "https://www.my-zhime.net/tv/story/story_01-06.html",
+      "meaning": "作品官网剧情明确提及ガルデローベ的制服和入学。"
+    },
+    {
+      "url": "https://www.my-zhime.net/common/products/magazine.html",
+      "meaning": "作品官网商品消息明确记载穿Garderobe制服的Mashiro手办。"
+    },
+    {
+      "path": "../toolbox_nodef_20261129_round1/wiki-11.json",
+      "meaning": "Index身份的精确定义为与Index Finger Syndicate相关的Identities。"
+    }
+  ],
+  "limitation": "只修有证据的专名和类别误译；不合并canonical，不使用未核实的中文官方名称，不改变制服组成或角色衣柜。"
+}

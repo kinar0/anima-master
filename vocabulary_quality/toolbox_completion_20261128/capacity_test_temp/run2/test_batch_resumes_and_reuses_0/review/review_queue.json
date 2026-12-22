@@ -1,0 +1,96 @@
+[
+  {
+    "tag": "cowboy_shot",
+    "current_aliases": [
+      "牛仔构图"
+    ],
+    "proposed_aliases": [
+      "测试词0"
+    ],
+    "retained_aliases": [
+      "牛仔构图"
+    ],
+    "added_aliases": [
+      "测试词0"
+    ],
+    "issues": [
+      {
+        "alias": "测试词0",
+        "reason": "共享中文说法，核对语义后可保留：from_above"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "from_above",
+    "current_aliases": [
+      "俯视",
+      "从上方拍摄"
+    ],
+    "proposed_aliases": [
+      "测试词0"
+    ],
+    "retained_aliases": [
+      "俯视",
+      "从上方拍摄"
+    ],
+    "added_aliases": [
+      "测试词0"
+    ],
+    "issues": [
+      {
+        "alias": "测试词0",
+        "reason": "共享中文说法，核对语义后可保留：cowboy_shot"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "looking_down",
+    "current_aliases": [
+      "俯视",
+      "低头"
+    ],
+    "proposed_aliases": [
+      "测试词1"
+    ],
+    "retained_aliases": [
+      "俯视",
+      "低头"
+    ],
+    "added_aliases": [
+      "测试词1"
+    ],
+    "issues": [
+      {
+        "alias": "测试词1",
+        "reason": "共享中文说法，核对语义后可保留：wet_clothes"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "wet_clothes",
+    "current_aliases": [
+      "湿衣服",
+      "湿衣"
+    ],
+    "proposed_aliases": [
+      "测试词1"
+    ],
+    "retained_aliases": [
+      "湿衣服",
+      "湿衣"
+    ],
+    "added_aliases": [
+      "测试词1"
+    ],
+    "issues": [
+      {
+        "alias": "测试词1",
+        "reason": "共享中文说法，核对语义后可保留：looking_down"
+      }
+    ],
+    "locally_modified": false
+  }
+]

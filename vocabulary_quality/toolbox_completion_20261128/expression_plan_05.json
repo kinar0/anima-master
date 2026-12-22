@@ -1,0 +1,259 @@
+{
+  "state": "manually_curated",
+  "requires": [
+    "nodef_definition_applied_08.json",
+    "nodef_definition_applied_09.json"
+  ],
+  "entries": {
+    "licking_leg": {
+      "expected_aliases": [
+        "舔腿",
+        "腿被舔"
+      ],
+      "additions": [
+        "舔着腿",
+        "腿被舔着"
+      ],
+      "removals": {},
+      "note": "保留舔的动作和腿部受事，增加进行态及被动表达；不指定所有者。"
+    },
+    "blood_on_shoulder": {
+      "expected_aliases": [
+        "肩膀上的血",
+        "肩部的血"
+      ],
+      "additions": [
+        "肩膀上沾着血",
+        "肩部有血迹"
+      ],
+      "removals": {},
+      "note": "肩部血迹的自然位置状态表达，不等于肩部受伤。"
+    },
+    "bug_bite": {
+      "expected_aliases": [
+        "虫咬",
+        "被虫叮咬"
+      ],
+      "additions": [
+        "被虫子咬了",
+        "虫子叮咬"
+      ],
+      "removals": {},
+      "note": "昆虫叮咬的日常主动、被动说法，不限定特定虫种。"
+    },
+    "frog_on_head": {
+      "expected_aliases": [
+        "头上的青蛙",
+        "头顶青蛙"
+      ],
+      "additions": [
+        "头上有青蛙",
+        "青蛙在头上"
+      ],
+      "removals": {},
+      "note": "保留青蛙位于头部的关系，不泛化为青蛙头。"
+    },
+    "wash_cloth": {
+      "expected_aliases": [
+        "洗澡巾",
+        "搓澡巾",
+        "沐浴巾"
+      ],
+      "additions": [
+        "洗脸巾",
+        "擦身巾"
+      ],
+      "removals": {},
+      "note": "精确Wiki为清洗脸部和身体用布巾，区别擦物的抹布。"
+    },
+    "drinking_blood": {
+      "expected_aliases": [
+        "饮血",
+        "喝血"
+      ],
+      "additions": [
+        "喝着血",
+        "饮用血液"
+      ],
+      "removals": {},
+      "note": "饮血动作的自然说法，不以仅嘴边沾血替代。"
+    },
+    "snake_wrapped_around_neck": {
+      "expected_aliases": [
+        "蛇缠脖子",
+        "脖子上缠蛇"
+      ],
+      "additions": [
+        "脖子被蛇缠住",
+        "蛇缠绕在脖子上"
+      ],
+      "removals": {},
+      "note": "保留蛇缠绕颈部的状态与被动语序，不与蛇形项链混同。"
+    },
+    "spitting_on_another": {
+      "expected_aliases": [
+        "朝别人吐口水",
+        "向他人吐唾沫"
+      ],
+      "additions": [
+        "朝别人吐唾沫",
+        "被别人吐口水"
+      ],
+      "removals": {},
+      "note": "保留他人受事；被动换述仍是他人之间的同一吐口水关系。"
+    },
+    "holding_feet": {
+      "expected_aliases": [
+        "握住脚",
+        "抓着脚"
+      ],
+      "additions": [
+        "用手抓住脚",
+        "脚被手握住"
+      ],
+      "removals": {},
+      "note": "保留手抓脚部，未从通用tag补定自己或他人。"
+    },
+    "holding_own_hand": {
+      "expected_aliases": [
+        "握住自己的手",
+        "牵自己的手",
+        "自握双手"
+      ],
+      "additions": [
+        "自己的双手握在一起",
+        "自己握着自己的手"
+      ],
+      "removals": {},
+      "note": "保留同一人的两只手互握，不能省略自己而变成两人牵手。"
+    },
+    "pinky_to_mouth": {
+      "expected_aliases": [
+        "小指贴嘴",
+        "小指碰唇"
+      ],
+      "additions": [
+        "小指靠近自己的嘴唇",
+        "把小指放到自己嘴边"
+      ],
+      "removals": {},
+      "note": "精确Wiki是靠近自己嘴唇，不要求小指与嘴唇实际接触。"
+    },
+    "sailor_moon_pose": {
+      "expected_aliases": [
+        "美少女战士姿势",
+        "水手月亮姿势"
+      ],
+      "additions": [
+        "水手月亮变身姿势",
+        "美少女战士月亮变身动作"
+      ],
+      "removals": {},
+      "note": "精确Wiki限定水手月亮变身中或结束的姿势，不指任意登场台词动作。"
+    },
+    "heart_bikini": {
+      "expected_aliases": [
+        "爱心比基尼",
+        "心形比基尼"
+      ],
+      "additions": [
+        "心形结构比基尼",
+        "心形罩杯比基尼"
+      ],
+      "removals": {},
+      "note": "精确Wiki为上装或下装本身心形，不把爱心印花当成结构等价；保留旧简称。"
+    },
+    "breast_sucking_through_clothes": {
+      "expected_aliases": [
+        "隔着衣物吸吮乳房",
+        "乳房隔着衣服被吸吮"
+      ],
+      "additions": [
+        "隔着衣服吸吮乳房",
+        "乳房隔着衣物被吸吮"
+      ],
+      "removals": {},
+      "note": "保留衣物隔在嘴与乳房之间的关系和受事，不扩展叙事。"
+    },
+    "hands_on_own_crotch": {
+      "expected_aliases": [
+        "双手放在自己的裆部",
+        "自己裆部放着双手"
+      ],
+      "additions": [
+        "把双手放在自己的裆部",
+        "自己的裆部放着双手"
+      ],
+      "removals": {},
+      "note": "保留双手数量和自己归属，不能以手摸他人裆部替代。"
+    },
+    "standing_on_another's_head": {
+      "expected_aliases": [
+        "站在别人头上",
+        "踩在别人头上",
+        "脚踏他人头部"
+      ],
+      "additions": [
+        "在另一个人的头上站着",
+        "别人的头上站着人"
+      ],
+      "removals": {},
+      "note": "保留站立者与另一人的头部关系，不混入自己头上的东西。"
+    },
+    "giving_flower": {
+      "expected_aliases": [
+        "送花",
+        "递花"
+      ],
+      "additions": [
+        "把花递给别人",
+        "向他人送花"
+      ],
+      "removals": {},
+      "note": "送、递花的自然日常语序，未指定接受者为观者。"
+    },
+    "holding_gag": {
+      "expected_aliases": [
+        "拿着口塞",
+        "手持堵嘴用具"
+      ],
+      "additions": [
+        "手里拿着口塞",
+        "拿着堵嘴用具"
+      ],
+      "removals": {},
+      "note": "保留手持而非已经戴入口中的关系。"
+    },
+    "headband_around_neck": {
+      "expected_aliases": [
+        "脖子上套发带",
+        "颈间发带"
+      ],
+      "additions": [
+        "把发带套在脖子上",
+        "脖子上套着头带"
+      ],
+      "removals": {},
+      "note": "保留发带与颈部的佩戴位置，不混入普通项链。"
+    },
+    "food_on_legs": {
+      "expected_aliases": [
+        "腿上放食物",
+        "腿部食物"
+      ],
+      "additions": [
+        "腿上放着食物",
+        "食物放在腿上"
+      ],
+      "removals": {},
+      "note": "保留食物位于腿部表面的关系，不限定两条腿或自己。"
+    }
+  },
+  "sources": [
+    "nodef_definition_plan_08.json",
+    "nodef_definition_plan_09.json",
+    "toolbox_nodef_20261129_round2/wiki-9.json",
+    "toolbox_nodef_20261129_round2/wiki-10.json"
+  ],
+  "limitation": "20项自然表达增量，未删除旧名；不把可造句当作任意插入人名或全句语法解析已验证。"
+}

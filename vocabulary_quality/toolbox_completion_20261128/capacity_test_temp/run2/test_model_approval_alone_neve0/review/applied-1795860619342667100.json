@@ -1,0 +1,60 @@
+{
+  "target": "toolbox",
+  "imported": 1,
+  "aliases": 2,
+  "skipped": 0,
+  "skipped_aliases": [],
+  "existing": 0,
+  "changes": [
+    {
+      "tag": "smile",
+      "entry": {
+        "aliases": [
+          "微笑",
+          "测试笑容"
+        ],
+        "categories": [],
+        "definition": "微笑",
+        "trap": "",
+        "contrasts": [],
+        "disabled": false
+      }
+    }
+  ],
+  "scope_tags": null,
+  "revision": "ab24a8f481886beb550d950999febfccc1770c2a4255cb9bc99341d666cc1b81",
+  "entries": [
+    {
+      "tag": "smile",
+      "count": 100,
+      "aliases": [
+        "微笑",
+        "测试笑容"
+      ],
+      "definition": "微笑",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "smile",
+        "count": 100,
+        "aliases": [
+          "微笑"
+        ],
+        "definition": "微笑",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_completion_20261128\\capacity_test_temp\\run2\\test_model_approval_alone_neve0\\source\\maintenance_history\\1795860619342667100-8e84b2514d23.json"
+}

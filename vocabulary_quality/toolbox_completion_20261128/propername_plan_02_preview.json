@@ -1,0 +1,270 @@
+{
+  "base_revision": "36561e7ad04d4d320c2b5c433768a3f8ee4126ee6673e8349867199cf44f3786",
+  "before": {
+    "angel_wing_uniform": {
+      "aliases": [
+        "天使翅膀制服",
+        "天使翼制服"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "shirt_slip": {
+      "aliases": [
+        "衬衫下摆外露",
+        "衬衫外摆"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "head_spikes": {
+      "aliases": [
+        "头部尖刺发型",
+        "刺猬头",
+        "爆炸头",
+        "尖刺发"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "double_bowtie": {
+      "aliases": [
+        "双层蝴蝶结",
+        "双层蝶结"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "top_pull": {
+      "aliases": [
+        "向上拉扯上衣",
+        "上拉衣"
+      ],
+      "definition": "拉扯穿着的上衣，不限定为向上拉。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "corn_cob": {
+      "aliases": [
+        "玉米芯"
+      ],
+      "definition": "玉米穗的轴芯，也可表现为带着籽粒的棒状玉米穗。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "sticky": {
+      "aliases": [
+        "粘着拘束"
+      ],
+      "definition": "表面具有黏性、容易黏附或相互黏住的状态。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "open_cockpit": {
+      "aliases": [
+        "开放式座舱",
+        "开放座舱",
+        "敞篷座舱"
+      ],
+      "definition": "驾驶舱处于敞开、开放状态。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "detached_horns": {
+      "aliases": [
+        "分离角"
+      ],
+      "definition": "与头部不直接相连、呈分离状态的角。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "brushing": {
+      "aliases": [
+        "刷洗",
+        "刷"
+      ],
+      "definition": "用刷具梳理毛发、刷洗等动作。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "angel_wing_uniform",
+      "entry": {
+        "aliases": [
+          "天使翅膀制服",
+          "天使翼制服",
+          "银河天使Angel Wing制服",
+          "Angel Wing队服（银河天使）"
+        ],
+        "definition": "银河天使作品中的Angel Wing制服。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "shirt_slip",
+      "entry": {
+        "aliases": [
+          "衬衫滑开",
+          "衬衫移位"
+        ],
+        "definition": "衬衫滑移、走位而露出原本遮挡部位的状态。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "head_spikes",
+      "entry": {
+        "aliases": [
+          "头部尖刺",
+          "头上的尖刺"
+        ],
+        "definition": "头部的尖刺状突起，区别于把头发做成尖刺的发型。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "double_bowtie",
+      "entry": {
+        "aliases": [
+          "双层领结",
+          "叠层蝴蝶结领结"
+        ],
+        "definition": "带有双重蝴蝶结结构的领结。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "top_pull",
+      "entry": {
+        "aliases": [
+          "向上拉扯上衣",
+          "上拉衣",
+          "拉扯上衣",
+          "上衣被拉扯"
+        ],
+        "definition": "拉扯穿着的上衣，不限定为向上拉。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "corn_cob",
+      "entry": {
+        "aliases": [
+          "玉米芯",
+          "玉米穗轴",
+          "玉米棒"
+        ],
+        "definition": "玉米穗的轴芯，也可表现为带着籽粒的棒状玉米穗。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sticky",
+      "entry": {
+        "aliases": [
+          "粘着拘束",
+          "发黏",
+          "黏糊的",
+          "黏性的"
+        ],
+        "definition": "表面具有黏性、容易黏附或相互黏住的状态。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "open_cockpit",
+      "entry": {
+        "aliases": [
+          "开放式座舱",
+          "开放座舱",
+          "敞篷座舱",
+          "敞开的驾驶舱",
+          "驾驶舱敞开"
+        ],
+        "definition": "驾驶舱处于敞开、开放状态。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "detached_horns",
+      "entry": {
+        "aliases": [
+          "分离角",
+          "与头部分离的角",
+          "脱离头部的角"
+        ],
+        "definition": "与头部不直接相连、呈分离状态的角。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "brushing",
+      "entry": {
+        "aliases": [
+          "刷洗",
+          "刷",
+          "刷理",
+          "用刷具梳理"
+        ],
+        "definition": "用刷具梳理毛发、刷洗等动作。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ]
+}

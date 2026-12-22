@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="17.603" timestamp="2026-11-28T18:11:57.330308+08:00" hostname="Louie"><testcase classname="tests.test_toolbox_library" name="test_library_api_requires_login_before_reading_or_writing" time="12.217"><failure message="AttributeError: 'types.SimpleNamespace' object has no attribute '_dashboard_library_api'">tests\test_toolbox_library.py:312: in test_library_api_requires_login_before_reading_or_writing
+    assert asyncio.run(ComfyUIAgentPlugin._toolbox_api(handler,operation))[1]==403
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\components\python\py312\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\components\python\py312\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\components\python\py312\Lib\asyncio\base_events.py:691: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+main.py:332: in _toolbox_api
+    return await self._dashboard_library_api(operation)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'types.SimpleNamespace' object has no attribute '_dashboard_library_api'</failure></testcase><testcase classname="tests.test_toolbox_library" name="test_real_request_context_survives_threaded_list_endpoint" time="0.028"><failure message="AttributeError: 'types.SimpleNamespace' object has no attribute '_dashboard_library_api'">tests\test_toolbox_library.py:330: in test_real_request_context_survives_threaded_list_endpoint
+    assert asyncio.run(run())['rows'][0]['tag']=='smile'
+           ^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\components\python\py312\Lib\asyncio\runners.py:195: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\components\python\py312\Lib\asyncio\runners.py:118: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+..\..\..\..\..\..\components\python\py312\Lib\asyncio\base_events.py:691: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+tests\test_toolbox_library.py:329: in run
+    return await ComfyUIAgentPlugin.get_toolbox_library(handler)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+main.py:358: in get_toolbox_library
+    return await self._toolbox_api(operation)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+main.py:332: in _toolbox_api
+    return await self._dashboard_library_api(operation)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'types.SimpleNamespace' object has no attribute '_dashboard_library_api'</failure></testcase></testsuite></testsuites>

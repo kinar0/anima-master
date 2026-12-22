@@ -1,0 +1,70 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "eyewear_switch": {
+      "aliases": [
+        "和别人交换眼镜戴",
+        "试戴在场另一人的眼镜"
+      ],
+      "definition": "在原主人在场时试戴其眼镜，或两名角色互换眼镜佩戴。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "alternate_tail": {
+      "aliases": [
+        "不同于原设定的尾巴",
+        "角色尾巴改设"
+      ],
+      "definition": "角色的尾巴与其原设定不同。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "eyewear_switch",
+      "entry": {
+        "aliases": [
+          "和别人交换眼镜戴",
+          "试戴在场另一人的眼镜",
+          "互换眼镜戴",
+          "互换着戴眼镜"
+        ],
+        "definition": "在原主人在场时试戴其眼镜，或两名角色互换眼镜佩戴。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "alternate_tail",
+      "entry": {
+        "aliases": [
+          "不同于原设定的尾巴",
+          "角色尾巴改设",
+          "尾巴和原设定不同",
+          "尾巴和原设定不一样"
+        ],
+        "definition": "角色的尾巴与其原设定不同。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ],
+  "reasons": {
+    "eyewear_switch": "原站定义包括两角色互戴对方眼镜。互换眼镜戴是通用日常说法，交互性由互换表达，不把别人限定写死；没有将小明或其他人名写进别名，也不泛化为买卖交换眼镜。",
+    "alternate_tail": "原词表示与原设定不同的尾巴。新增自然比较句，保留尾巴和原设定的比较关系，不扩成普通多条尾巴。"
+  },
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795932587676631600-dea288edcd3f.json",
+  "updated": 2,
+  "new_aliases": 4,
+  "preserved_other_entries": 12279,
+  "limitation": "别名语义补充；召回复测单列，不宣称通用句法解析。"
+}

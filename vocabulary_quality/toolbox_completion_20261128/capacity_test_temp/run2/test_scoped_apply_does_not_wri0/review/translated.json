@@ -1,0 +1,135 @@
+[
+  {
+    "tag": "from_above",
+    "count": 500,
+    "aliases": [],
+    "definition": "相机从上方向下拍摄",
+    "trap": "",
+    "contrasts": [
+      [
+        "looking_down",
+        "相机方向不同于人物视线"
+      ]
+    ],
+    "categories": [
+      "镜头"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "俯视",
+      "从上方拍摄"
+    ]
+  },
+  {
+    "tag": "looking_down",
+    "count": 400,
+    "aliases": [],
+    "definition": "人物视线向下",
+    "trap": "",
+    "contrasts": [
+      [
+        "from_above",
+        "人物视线不同于相机方向"
+      ]
+    ],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "俯视",
+      "低头"
+    ]
+  },
+  {
+    "tag": "cowboy_shot",
+    "count": 300,
+    "aliases": [],
+    "definition": "包含头部的大腿以上构图",
+    "trap": "与牛仔服饰无关",
+    "contrasts": [],
+    "categories": [
+      "镜头"
+    ],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "牛仔构图"
+    ]
+  },
+  {
+    "tag": "wet_clothes",
+    "count": 200,
+    "aliases": [],
+    "definition": "衣物被水浸湿",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "湿衣服",
+      "湿衣"
+    ]
+  },
+  {
+    "tag": "dirty_clothes",
+    "count": 100,
+    "aliases": [],
+    "definition": "衣物沾有污渍",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "脏衣服"
+    ]
+  },
+  {
+    "tag": "ponytail",
+    "count": 100,
+    "aliases": [],
+    "definition": "马尾发型",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "马尾",
+      "尾",
+      "小马尾"
+    ]
+  },
+  {
+    "tag": "smile",
+    "count": 100,
+    "aliases": [
+      "测试笑容"
+    ],
+    "definition": "微笑",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": "",
+    "current_aliases": [
+      "微笑"
+    ]
+  }
+]

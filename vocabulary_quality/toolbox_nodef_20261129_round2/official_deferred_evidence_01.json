@@ -1,0 +1,27 @@
+{
+  "checked_via": "web open（本地Python抓取遇证书链错误，未关闭TLS校验；改用可正常校验的网页读取工具）",
+  "sources": [
+    {
+      "tag": "vistamp",
+      "url": "https://www.kamen-rider-official.com/zukan/items/2344",
+      "title": "東映 仮面ライダー図鑑 レックスバイスタンプ",
+      "paraphrase": "官方说明将バイスタンプ定义为变身及发动能力时使用的印章形道具。",
+      "verification": "已读取页面90至95行的类别定义，结合deferred_context_01.json对应利维斯作品的标注语境。"
+    },
+    {
+      "tag": "pact_holder",
+      "url": "https://toy.bandai.co.jp/ja/item/01_4353/",
+      "title": "BANDAI 変身ワンダフルパクトキャリー",
+      "paraphrase": "官方说明其为装入并携带Wonderful Pact的专用收纳套，可附着于变身服装。",
+      "verification": "已读取页面33至38行；没有把商品名自动当作Danbooru精确别名关系。"
+    },
+    {
+      "tag": "pact_holder",
+      "url": "https://toy.bandai.co.jp/ja/item/01_2305/",
+      "title": "BANDAI トロピカルパクトキャリー",
+      "paraphrase": "官方说明其用于携带变身Pact，可系在服饰上或加肩带作小挎包。",
+      "verification": "已读取页面33至38行；本地tag归属由公开标注语境与英文对象类别结合推断。"
+    }
+  ],
+  "limitation": "原站精确Wiki仍缺失；上述证明官方道具类别，并非声称已发现精确tag中文官方译名。"
+}

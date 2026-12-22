@@ -1,0 +1,20 @@
+{
+  "scope": "逐词查看1000条新旧差异；本地增量合并。",
+  "method": "DeepSeek英文tag-only初译40组；针对歧义读取原站英文定义；不追加全批模型复核。",
+  "semantic_findings": {
+    "double_amputee": "两条肢体截肢，拒绝模型的四肢缺失。",
+    "mmm_threesome": "三名男性；拒绝模型三男一女。",
+    "skirt_flip": "原站指意外或恶作剧翻起，与穿者主动提裙的skirt_lift分开。",
+    "clothes": "原站指看得见但未穿着的衣物，拒绝将新别名全部泛化成服装。",
+    "meta": "角色与自身所属作品互动，拒绝元信息译法。",
+    "underpec": "胸肌下缘外露，不是女性乳下。",
+    "masturbation_under_clothes": "伸入自身衣物内，不是隔着衣物，后者另有词条。",
+    "player_2": "格斗游戏角色换色，不是单独第二位玩家。",
+    "hands_on_hilt": "保留双手限定。",
+    "hands_on_another's_waist": "保留双手和他人腰部归属。",
+    "twintails_with_hair_base": "用自身头发缠绕马尾根部固定，不是抽象带发根。",
+    "blue_visor/yellow_visor": "原站标为歧义废弃词，暂缓后续分流；不强制理解为帽檐。"
+  },
+  "grammar": "为本批相关掀衣词补充常见主动、自己的衣物和被动表达；不加入XXX占位符，不声称支持任意人名插入句式。",
+  "limitations": "保留旧名不代表已证明所有旧名准确；本地冷读核对不等于端到端生图验证。"
+}

@@ -1,0 +1,21 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 961,
+  "keep_current": 29,
+  "deferred": [
+    "vistamp",
+    "carrier",
+    "structure",
+    "bend",
+    "bending",
+    "hanging_on",
+    "homeworld_gem_uniform",
+    "wrist_extended",
+    "broken_skin",
+    "calling_card"
+  ],
+  "new_aliases": 1849,
+  "removed_aliases": 11,
+  "applied": false
+}

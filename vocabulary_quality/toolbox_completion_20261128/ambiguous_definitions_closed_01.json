@@ -1,0 +1,53 @@
+{
+  "state": "closed_verified",
+  "evidence": {
+    "finger_touching": {
+      "file": "wiki-10.json",
+      "tag": "finger_touching",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=finger_touching&limit=1",
+      "body": "Ambiguos tag, use one of the following:\r\n\r\n* [[holding hands]] \r\n** [[imminent hand holding]]\r\n* [[index fingers together]] 👉👈\r\n* [[hand on another's hand]]\r\n* [[heart hands duo]]\r\n* [[pinky swear]]\r\n* [[steepled fingers]] \r\n* [[x fingers]]\r\n* [[fusion dance]]\r\n* [[fox shadow puppet kiss]]",
+      "updated_at": "2026-11-28T00:20:12.844-05:00"
+    },
+    "huffing": {
+      "file": "wiki-11.json",
+      "tag": "huffing",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=huffing&limit=1",
+      "body": "Ambiguous tag.\r\n\r\nh4. See also\r\n\r\n* [[heavy breathing]]\r\n* [[puff of air]]\r\n* [[smelling]]",
+      "updated_at": "2026-08-30T15:36:22.002-04:00"
+    }
+  },
+  "before_notes": {
+    "finger_touching": {
+      "state": "modified",
+      "aliases": [
+        "手指相触",
+        "指尖相碰",
+        "手指触碰"
+      ],
+      "note": "集中核对英文词义和新旧差异；保留准确旧别名，共有中文不作全局唯一过滤。"
+    },
+    "huffing": {
+      "state": "modified",
+      "aliases": [
+        "喘气",
+        "呼呼喘气"
+      ],
+      "note": "集中核对英文词义和新旧差异；保留准确旧别名，共有中文不作全局唯一过滤。"
+    }
+  },
+  "glossary_unchanged": true,
+  "after_notes": {
+    "finger_touching": {
+      "state": "rejected",
+      "aliases": [],
+      "note": "集中核对英文词义和新旧差异；保留准确旧别名，共有中文不作全局唯一过滤。 后续空短释义提案结案：原站精确Wiki明确为歧义词，拒绝强加单一释义；既有别名及空释义保持，不迁移、合并或禁用canonical。保留旧值不代表所有旧别名已证明正确。"
+    },
+    "huffing": {
+      "state": "rejected",
+      "aliases": [],
+      "note": "集中核对英文词义和新旧差异；保留准确旧别名，共有中文不作全局唯一过滤。 后续空短释义提案结案：原站精确Wiki明确为歧义词，拒绝强加单一释义；既有别名及空释义保持，不迁移、合并或禁用canonical。保留旧值不代表所有旧别名已证明正确。"
+    }
+  },
+  "source_files_unchanged": true,
+  "limitation": "结案的是不应强加单一释义的提案；没有将旧别名认证为全部正确，也没有改变标签引用路径。"
+}

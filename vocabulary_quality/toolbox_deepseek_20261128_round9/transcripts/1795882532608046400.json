@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"eurasian_tree_sparrow\"}, {\"tag\": \"gauze_on_knee\"}, {\"tag\": \"nontraditional_witch_hat\"}, {\"tag\": \"pile_of_books\"}, {\"tag\": \"pink_armor\"}, {\"tag\": \"bead_anklet\"}, {\"tag\": \"canister\"}, {\"tag\": \"flood\"}, {\"tag\": \"hands_on_another's_shoulder\"}, {\"tag\": \"harpy_boy\"}, {\"tag\": \"orange_planet_uniform\"}, {\"tag\": \"pie_slice\"}, {\"tag\": \"seikan_hikou\"}, {\"tag\": \"sig_556\"}, {\"tag\": \"binder\"}, {\"tag\": \"deal_with_it_(meme)\"}, {\"tag\": \"dragon_claw\"}, {\"tag\": \"historical_event\"}, {\"tag\": \"text_in_eyes\"}, {\"tag\": \"weasel\"}, {\"tag\": \"fur-trimmed_vest\"}, {\"tag\": \"pecha_berry\"}, {\"tag\": \"sign_around_neck\"}, {\"tag\": \"suspenders_hanging\"}, {\"tag\": \"tank_helmet\"}]",
+  "response": "[{\"tag\": \"eurasian_tree_sparrow\", \"aliases\": [\"麻雀\", \"家麻雀\"]}, {\"tag\": \"gauze_on_knee\", \"aliases\": [\"膝盖纱布\", \"膝盖上的纱布\"]}, {\"tag\": \"nontraditional_witch_hat\", \"aliases\": [\"非传统女巫帽\", \"改良女巫帽\"]}, {\"tag\": \"pile_of_books\", \"aliases\": [\"一堆书\", \"书堆\"]}, {\"tag\": \"pink_armor\", \"aliases\": [\"粉色盔甲\", \"粉色铠甲\"]}, {\"tag\": \"bead_anklet\", \"aliases\": [\"珠子脚链\", \"串珠脚链\"]}, {\"tag\": \"canister\", \"aliases\": [\"罐\", \"小罐\", \"金属罐\"]}, {\"tag\": \"flood\", \"aliases\": [\"洪水\", \"水灾\"]}, {\"tag\": \"hands_on_another's_shoulder\", \"aliases\": [\"手搭在别人肩上\", \"手放在别人肩膀上\", \"搭肩\"]}, {\"tag\": \"harpy_boy\", \"aliases\": [\"男鹰身人\", \"男性哈比人\"]}, {\"tag\": \"orange_planet_uniform\", \"aliases\": [\"橙色星球制服\"]}, {\"tag\": \"pie_slice\", \"aliases\": [\"一块派\", \"一角派\", \"一块馅饼\"]}, {\"tag\": \"seikan_hikou\", \"aliases\": [\"青函飞行\"]}, {\"tag\": \"sig_556\", \"aliases\": [\"SIG SG 556\", \"SIG556步枪\"]}, {\"tag\": \"binder\", \"aliases\": [\"文件夹\", \"活页夹\"]}, {\"tag\": \"deal_with_it_(meme)\", \"aliases\": [\"Deal with it 表情包\", \"戴上墨镜梗图\"]}, {\"tag\": \"dragon_claw\", \"aliases\": [\"龙爪\", \"龙的爪子\"]}, {\"tag\": \"historical_event\", \"aliases\": [\"历史事件\"]}, {\"tag\": \"text_in_eyes\", \"aliases\": [\"眼睛里的文字\", \"眼中的文字\"]}, {\"tag\": \"weasel\", \"aliases\": [\"鼬\", \"黄鼠狼\"]}, {\"tag\": \"fur-trimmed_vest\", \"aliases\": [\"毛边背心\", \"毛领背心\"]}, {\"tag\": \"pecha_berry\", \"aliases\": [\"桃桃果\", \"Pecha果\"]}, {\"tag\": \"sign_around_neck\", \"aliases\": [\"挂在脖子上的牌子\", \"脖子上挂的牌子\", \"挂牌\"]}, {\"tag\": \"suspenders_hanging\", \"aliases\": [\"松开的背带\", \"垂下的背带\"]}, {\"tag\": \"tank_helmet\", \"aliases\": [\"坦克头盔\", \"坦克兵头盔\"]}]",
+  "elapsed_seconds": 2.739,
+  "usage": {
+    "input_other": 462,
+    "input_cached": 128,
+    "output": 615
+  },
+  "omitted_aliases": [
+    {
+      "tag": "canister",
+      "alias": "罐",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "weasel",
+      "alias": "鼬",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"eurasian_tree_sparrow\", \"aliases\": [\"麻雀\", \"家麻雀\"]}, {\"tag\": \"gauze_on_knee\", \"aliases\": [\"膝盖纱布\", \"膝盖上的纱布\"]}, {\"tag\": \"nontraditional_witch_hat\", \"aliases\": [\"非传统女巫帽\", \"改良女巫帽\"]}, {\"tag\": \"pile_of_books\", \"aliases\": [\"一堆书\", \"书堆\"]}, {\"tag\": \"pink_armor\", \"aliases\": [\"粉色盔甲\", \"粉色铠甲\"]}, {\"tag\": \"bead_anklet\", \"aliases\": [\"珠子脚链\", \"串珠脚链\"]}, {\"tag\": \"canister\", \"aliases\": [\"小罐\", \"金属罐\"]}, {\"tag\": \"flood\", \"aliases\": [\"洪水\", \"水灾\"]}, {\"tag\": \"hands_on_another's_shoulder\", \"aliases\": [\"手搭在别人肩上\", \"手放在别人肩膀上\", \"搭肩\"]}, {\"tag\": \"harpy_boy\", \"aliases\": [\"男鹰身人\", \"男性哈比人\"]}, {\"tag\": \"orange_planet_uniform\", \"aliases\": [\"橙色星球制服\"]}, {\"tag\": \"pie_slice\", \"aliases\": [\"一块派\", \"一角派\", \"一块馅饼\"]}, {\"tag\": \"seikan_hikou\", \"aliases\": [\"青函飞行\"]}, {\"tag\": \"sig_556\", \"aliases\": [\"SIG SG 556\", \"SIG556步枪\"]}, {\"tag\": \"binder\", \"aliases\": [\"文件夹\", \"活页夹\"]}, {\"tag\": \"deal_with_it_(meme)\", \"aliases\": [\"Deal with it 表情包\", \"戴上墨镜梗图\"]}, {\"tag\": \"dragon_claw\", \"aliases\": [\"龙爪\", \"龙的爪子\"]}, {\"tag\": \"historical_event\", \"aliases\": [\"历史事件\"]}, {\"tag\": \"text_in_eyes\", \"aliases\": [\"眼睛里的文字\", \"眼中的文字\"]}, {\"tag\": \"weasel\", \"aliases\": [\"黄鼠狼\"]}, {\"tag\": \"fur-trimmed_vest\", \"aliases\": [\"毛边背心\", \"毛领背心\"]}, {\"tag\": \"pecha_berry\", \"aliases\": [\"桃桃果\", \"Pecha果\"]}, {\"tag\": \"sign_around_neck\", \"aliases\": [\"挂在脖子上的牌子\", \"脖子上挂的牌子\", \"挂牌\"]}, {\"tag\": \"suspenders_hanging\", \"aliases\": [\"松开的背带\", \"垂下的背带\"]}, {\"tag\": \"tank_helmet\", \"aliases\": [\"坦克头盔\", \"坦克兵头盔\"]}]"
+}

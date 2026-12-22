@@ -1,0 +1,50 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 961,
+  "keep_current": 29,
+  "deferred": [
+    "vistamp",
+    "carrier",
+    "structure",
+    "bend",
+    "bending",
+    "hanging_on",
+    "homeworld_gem_uniform",
+    "wrist_extended",
+    "broken_skin",
+    "calling_card"
+  ],
+  "new_aliases": 1849,
+  "removed_aliases": 11,
+  "applied": true,
+  "imported": 961,
+  "manual_after": 12236,
+  "preserved_prior_manual": 11275,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 19012,
+    "input_cached": 5120,
+    "output": 24422
+  },
+  "wiki_lookups": 215,
+  "cumulative_checkpoint_rows": 13725,
+  "remaining_default_candidates": 3798,
+  "next_tags": [
+    "jin_(headwear)",
+    "juubako",
+    "knee_strap",
+    "plant_monster",
+    "pocky_kissing_viewer",
+    "simulated_footjob",
+    "socks_over_thighhighs",
+    "adjusting_hood",
+    "armored_personnel_carrier",
+    "bone_necklace"
+  ],
+  "pending_in_batch": 0,
+  "limitation": "逐词查看新旧差异，集中修订疑点；保留的旧别名不代表已全部重新验收。仅本地维护，非端到端生图验证。"
+}

@@ -1,0 +1,31 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"holding_jar\"}, {\"tag\": \"hotpot\"}, {\"tag\": \"incoming_punch\"}, {\"tag\": \"reptile_boy\"}, {\"tag\": \"seisho_music_academy_school_uniform\"}, {\"tag\": \"holding_flower_pot\"}, {\"tag\": \"jug_(bottle)\"}, {\"tag\": \"frog_girl\"}, {\"tag\": \"hieroglyphics\"}, {\"tag\": \"facebook_logo\"}, {\"tag\": \"masu\"}, {\"tag\": \"broken_eyewear\"}, {\"tag\": \"owl_girl\"}, {\"tag\": \"game_development_department_(blue_archive)\"}, {\"tag\": \"holding_paddle\"}, {\"tag\": \"mud\"}, {\"tag\": \"back_ribbon\"}, {\"tag\": \"bee_girl\"}, {\"tag\": \"cowgirl_(western)\"}, {\"tag\": \"cross_tattoo\"}, {\"tag\": \"gumroad_username\"}, {\"tag\": \"high-visibility_clothing\"}, {\"tag\": \"holding_mace\"}, {\"tag\": \"tengu_mask\"}, {\"tag\": \"wreckage\"}]",
+  "response": "[\n{\"tag\": \"holding_jar\", \"aliases\": [\"拿着罐子\", \"抱着罐子\", \"手拿罐子\"]},\n{\"tag\": \"hotpot\", \"aliases\": [\"火锅\"]},\n{\"tag\": \"incoming_punch\", \"aliases\": [\"挥拳打来\", \"一拳打来\", \"迎面出拳\"]},\n{\"tag\": \"reptile_boy\", \"aliases\": [\"爬虫男孩\", \"爬虫少年\"]},\n{\"tag\": \"seisho_music_academy_school_uniform\", \"aliases\": [\"圣翔音乐学园校服\"]},\n{\"tag\": \"holding_flower_pot\", \"aliases\": [\"拿着花盆\", \"抱着花盆\"]},\n{\"tag\": \"jug_(bottle)\", \"aliases\": [\"壶\", \"带把水壶\"]},\n{\"tag\": \"frog_girl\", \"aliases\": [\"青蛙女孩\", \"蛙娘\"]},\n{\"tag\": \"hieroglyphics\", \"aliases\": [\"象形文字\"]},\n{\"tag\": \"facebook_logo\", \"aliases\": [\"Facebook标志\", \"脸书标志\"]},\n{\"tag\": \"masu\", \"aliases\": [\"方木盒\", \"升\"]},\n{\"tag\": \"broken_eyewear\", \"aliases\": [\"破损眼镜\", \"坏掉的眼镜\"]},\n{\"tag\": \"owl_girl\", \"aliases\": [\"猫头鹰女孩\", \"猫头鹰娘\"]},\n{\"tag\": \"game_development_department_(blue_archive)\", \"aliases\": [\"游戏开发部（蔚蓝档案）\", \"游戏开发部（Blue Archive）\"]},\n{\"tag\": \"holding_paddle\", \"aliases\": [\"拿着球拍\", \"握着桨\"]},\n{\"tag\": \"mud\", \"aliases\": [\"泥\", \"泥巴\", \"烂泥\"]},\n{\"tag\": \"back_ribbon\", \"aliases\": [\"背后蝴蝶结\", \"背部丝带\"]},\n{\"tag\": \"bee_girl\", \"aliases\": [\"蜜蜂女孩\", \"蜜蜂娘\"]},\n{\"tag\": \"cowgirl_(western)\", \"aliases\": [\"西部牛仔女\", \"女牛仔\"]},\n{\"tag\": \"cross_tattoo\", \"aliases\": [\"十字架纹身\", \"十字纹身\"]},\n{\"tag\": \"gumroad_username\", \"aliases\": [\"Gumroad用户名\"]},\n{\"tag\": \"high-visibility_clothing\", \"aliases\": [\"高可见度服装\", \"反光服\", \"荧光工作服\"]},\n{\"tag\": \"holding_mace\", \"aliases\": [\"拿着钉头锤\", \"握着狼牙棒\"]},\n{\"tag\": \"tengu_mask\", \"aliases\": [\"天狗面具\"]},\n{\"tag\": \"wreckage\", \"aliases\": [\"残骸\", \"废墟\"]}\n]",
+  "elapsed_seconds": 2.175,
+  "usage": {
+    "input_other": 458,
+    "input_cached": 128,
+    "output": 605
+  },
+  "omitted_aliases": [
+    {
+      "tag": "jug_(bottle)",
+      "alias": "壶",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "masu",
+      "alias": "升",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "mud",
+      "alias": "泥",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"holding_jar\", \"aliases\": [\"拿着罐子\", \"抱着罐子\", \"手拿罐子\"]}, {\"tag\": \"hotpot\", \"aliases\": [\"火锅\"]}, {\"tag\": \"incoming_punch\", \"aliases\": [\"挥拳打来\", \"一拳打来\", \"迎面出拳\"]}, {\"tag\": \"reptile_boy\", \"aliases\": [\"爬虫男孩\", \"爬虫少年\"]}, {\"tag\": \"seisho_music_academy_school_uniform\", \"aliases\": [\"圣翔音乐学园校服\"]}, {\"tag\": \"holding_flower_pot\", \"aliases\": [\"拿着花盆\", \"抱着花盆\"]}, {\"tag\": \"jug_(bottle)\", \"aliases\": [\"带把水壶\"]}, {\"tag\": \"frog_girl\", \"aliases\": [\"青蛙女孩\", \"蛙娘\"]}, {\"tag\": \"hieroglyphics\", \"aliases\": [\"象形文字\"]}, {\"tag\": \"facebook_logo\", \"aliases\": [\"Facebook标志\", \"脸书标志\"]}, {\"tag\": \"masu\", \"aliases\": [\"方木盒\"]}, {\"tag\": \"broken_eyewear\", \"aliases\": [\"破损眼镜\", \"坏掉的眼镜\"]}, {\"tag\": \"owl_girl\", \"aliases\": [\"猫头鹰女孩\", \"猫头鹰娘\"]}, {\"tag\": \"game_development_department_(blue_archive)\", \"aliases\": [\"游戏开发部（蔚蓝档案）\", \"游戏开发部（Blue Archive）\"]}, {\"tag\": \"holding_paddle\", \"aliases\": [\"拿着球拍\", \"握着桨\"]}, {\"tag\": \"mud\", \"aliases\": [\"泥巴\", \"烂泥\"]}, {\"tag\": \"back_ribbon\", \"aliases\": [\"背后蝴蝶结\", \"背部丝带\"]}, {\"tag\": \"bee_girl\", \"aliases\": [\"蜜蜂女孩\", \"蜜蜂娘\"]}, {\"tag\": \"cowgirl_(western)\", \"aliases\": [\"西部牛仔女\", \"女牛仔\"]}, {\"tag\": \"cross_tattoo\", \"aliases\": [\"十字架纹身\", \"十字纹身\"]}, {\"tag\": \"gumroad_username\", \"aliases\": [\"Gumroad用户名\"]}, {\"tag\": \"high-visibility_clothing\", \"aliases\": [\"高可见度服装\", \"反光服\", \"荧光工作服\"]}, {\"tag\": \"holding_mace\", \"aliases\": [\"拿着钉头锤\", \"握着狼牙棒\"]}, {\"tag\": \"tengu_mask\", \"aliases\": [\"天狗面具\"]}, {\"tag\": \"wreckage\", \"aliases\": [\"残骸\", \"废墟\"]}]"
+}

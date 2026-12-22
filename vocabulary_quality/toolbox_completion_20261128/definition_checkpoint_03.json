@@ -1,0 +1,34 @@
+{
+  "state": "completed_checkpoint_goal_active",
+  "new_definitions": 527,
+  "definition_plans": [
+    "nodef_definition_applied_08.json",
+    "nodef_definition_applied_09.json",
+    "nodef_definition_applied_10.json"
+  ],
+  "reviewed_repairs": [
+    "semantic_applied_03.json",
+    "expression_applied_05.json",
+    "semantic_applied_04.json"
+  ],
+  "explicit_ambiguity_closure": "ambiguous_definitions_closed_02.json",
+  "natural_expression_tags": 20,
+  "reference_probes": {
+    "expression_probes_05.json": [
+      34,
+      34
+    ],
+    "semantic_probes_04.json": [
+      11,
+      11
+    ]
+  },
+  "actual_reference_packets": "semantic_reference_packets_04.json",
+  "manual_entries": 12434,
+  "cumulative_definitions": 1617,
+  "remaining_empty_in_two_scopes": 383,
+  "source_files_unchanged": true,
+  "model_calls": 0,
+  "compilation_guard": "首个编纂草稿漏1项被数量对账拦住，补齐后通过预览；没有据失败草稿写真实词库。",
+  "next_scope": "第二批601—800项，next_definition_rows_11.json，共175空短释义。全库初译余默认3798、无释义初译17725未变，不以局部检查点视为全库完成。"
+}

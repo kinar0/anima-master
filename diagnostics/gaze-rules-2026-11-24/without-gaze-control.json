@@ -1,0 +1,56 @@
+{
+  "failed": [
+    {
+      "nodeid": "tests/test_nai_workflow.py::test_nai_generation_payload_submits_adapted_graph_and_reports_actual_settings",
+      "detail": "E   ImportError: DLL load failed while importing _imaging: 出现了内部错误。"
+    },
+    {
+      "nodeid": "tests/test_prompt_direct_writer.py::test_partial_planner_keeps_all_local_profiles_without_fixed_character_hints",
+      "detail": "E   AssertionError: assert '角色乙 => character_b; stable appearance: blue_hair, yellow_eyes' in '根据请求和本地证据，设计完整、连贯的 NAI 图像。保留明确的身份、人数、服装、动作、表情、道具和实例差异。通过相关的可见锚点表达抽象主题。使用简洁的英文 Danbooru tags 和连贯的自然语言；保留有依据的权重，不凑固定 ta...完整组件清单。\\n不得恢复已移除/替换的衣物，不得分配其他穿着者的衣服；没有独立、证据充分且限定\\n维度的外貌修改时，不得复制供衣来源的外貌。仅有外貌参考绝不授予服装来源权限。\\n明确指定但尚未解析清楚的服装，不允许回退到默认服装。\\n'"
+    },
+    {
+      "nodeid": "tests/test_prompt_direct_writer.py::test_unplanned_visible_wearer_keeps_new_garment_without_default_restore",
+      "detail": "E   AssertionError: assert '角色乙: explicit clothing unresolved' in '根据请求和本地证据，设计完整、连贯的 NAI 图像。保留明确的身份、人数、服装、动作、表情、道具和实例差异。通过相关的可见锚点表达抽象主题。使用简洁的英文 Danbooru tags 和连贯的自然语言；保留有依据的权重，不凑固定 ta...完整组件清单。\\n不得恢复已移除/替换的衣物，不得分配其他穿着者的衣服；没有独立、证据充分且限定\\n维度的外貌修改时，不得复制供衣来源的外貌。仅有外貌参考绝不授予服装来源权限。\\n明确指定但尚未解析清楚的服装，不允许回退到默认服装。\\n'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_generic_named_outfit_components_reach_writer_for_arbitrary_wearer",
+      "detail": "E   AssertionError: assert 'named outfit base = haneoka_school_uniform, grey_jacket' in '逐角色服装证据：\\n- 高松灯：命名服装基础 = haneoka_school_uniform, grey_jacket, white_shirt, green_skirt, green_necktie。保留可辨认的未修改组件；将用户要求的每项修改应用到基础服装，即使与存档组件冲突也以用户修改为准。不得换成另一套衣服。'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_prompt_matched_saved_outfit_profile_binds_to_each_wearer_plan",
+      "detail": "E   AssertionError: assert 0 == 2\n     +  where 0 = <built-in method count of str object at 0x0000023576E02500>('named outfit base =')\n     +    where <built-in method count of str object at 0x0000023576E02500> = '逐角色服装证据：\\n- 丰川祥子：命名服装基础 = school_uniform, summer_uniform, haneoka_school_uniform, brown_sweater_vest, green_skirt, di..., brown_sweater_vest, green_skirt, diagonal-striped_necktie。保留可辨认的未修改组件；将用户要求的每项修改应用到基础服装，即使与存档组件冲突也以用户修改为准。不得换成另一套衣服。'.count"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_unverified_named_outfit_remains_resolved_and_lets_writer_complete_it",
+      "detail": "E   AssertionError: assert 'verified clothing anchors' in '逐角色服装证据：\\n- 角色甲：已核实服装锚点 = black。 修改：replace headwear（用户原文依据：角色甲穿日式葬礼服装、黑色头纱并带魅惑要素）。'\n     +  where '逐角色服装证据：\\n- 角色甲：已核实服装锚点 = black。 修改：replace headwear（用户原文依据：角色甲穿日式葬礼服装、黑色头纱并带魅惑要素）。' = character_wardrobe_authority_context((CharacterEffectiveOutfit(target_anchor_id='target', target_source_text='角色甲', target_candidates=('character_a',), war...d_tags=(), resolution_state='resolved', unresolved_evidence=(), clothing_anchor_id='', appearance_accessory_slots=()),))"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_stage_profile_prefers_matching_cached_variant_over_default_character_row",
+      "detail": "E   AssertionError: assert 'explicit stage wardrobe' in '逐角色服装证据：\\n- 千早爱音: 明确指定的 stage 衣柜 = blue_jacket, cropped_jacket, white_skirt.'\n     +  where '逐角色服装证据：\\n- 千早爱音: 明确指定的 stage 衣柜 = blue_jacket, cropped_jacket, white_skirt.' = character_wardrobe_authority_context((CharacterEffectiveOutfit(target_anchor_id='anon', target_source_text='千早爱音', target_candidates=('chihaya_anon',), war...d_tags=(), resolution_state='resolved', unresolved_evidence=(), clothing_anchor_id='', appearance_accessory_slots=()),))"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_pre_llm_crop_hides_omitted_tags_and_filters_compound_writer_prose",
+      "detail": "E   AssertionError: assert 'outside the requested framing' in '逐角色服装证据：\\n- 千早爱音：命名服装基础 = white_shirt。保留可辨认的未修改组件；将用户要求的每项修改应用到基础服装，即使与存档组件冲突也以用户修改为准。不得换成另一套衣服。 已省略请求取景范围以外的存档组件，不得恢复。'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_semantic_planner_runs_without_lookup_and_beats_cached_uniforms",
+      "detail": "E   assert 'Shared words such as' in '每个可见角色只列一次。完整保留可见角色名单。不得合并、概括、抽样或遗漏角色。仅作为外貌、cosplay 或服装参考的角色不算可见角色。所有文本值必须逐字复制自请求；绝不翻译、猜测 tags 或补全未说明的衣服。\\n\\n只返回：\\n{\"...st_size。both/all/双方/两人/都 等共享范围词的要求必须复制到每个受影响角色。\\n\\n用户请求：百合婚礼、双女主、公主抱、千早爱音、丰川祥子、白色婚纱、头纱、长手套、脸红微笑、教堂、蓝天、阳光、闪光、浪漫氛围、低角度近景'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_default_reference_survives_other_characters_explicit_wardrobe",
+      "detail": "E   AssertionError: assert 'default reference =' in '逐角色服装证据：\\n- 千早爱音: 明确指定的 casual 衣柜 = pink_cardigan, jeans.\\n- 丰川祥子：默认软参考 = school_uniform, blue_skirt。情境适合时使用，否则按场景调整。'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_unspecified_default_is_fallback_not_override_of_llm2_raw_interpretation",
+      "detail": "E   AssertionError: assert 'default reference =' in '逐角色服装证据：\\n- 千早爱音：默认软参考 = haneoka_school_uniform, green_skirt。情境适合时使用，否则按场景调整。'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_outfit_source_keeps_writer_completion_and_rejects_stale_uniform",
+      "detail": "E   AssertionError: assert 'cosplay source = kasane_teto' in '逐角色服装证据：\\n- 千早爱音：cosplay/借衣来源 = kasane_teto；已核实服装锚点 = black_skirt, detached_sleeves。只补全可辨认的来源服装，保持穿着者自己的脸、头发、身体和身份。已确...际实例 prompt）中，包括没有 cosplay 动词的普通借衣，以及经过修改的来源服装。该 tag 约束服装，不代表额外可见人物；绝不把供衣者加入 Characters/人数，也不复制其外貌。用户删除组件、换色和剪裁始终优先于来源。'"
+    },
+    {
+      "nodeid": "tests/test_prompt_strategy.py::test_outfit_source_mutations_override_pristine_source_grounding",
+      "detail": "E   AssertionError: assert 'Changes: remove lower_body.skirt' in '逐角色服装证据：\\n- 千早爱音：cosplay/借衣来源 = kasane_teto；已核实服装锚点 = black_shirt, detached_sleeves。只补全可辨认的来源服装，保持穿着者自己的脸、头发、身体和身份。已确...s/人数，也不复制其外貌。用户删除组件、换色和剪裁始终优先于来源。 修改：remove lower_body.skirt（用户原文依据：裙子不翼而飞）; damage upper_body.primary（用户原文依据：上衣被撕破了）。'"
+    }
+  ]
+}

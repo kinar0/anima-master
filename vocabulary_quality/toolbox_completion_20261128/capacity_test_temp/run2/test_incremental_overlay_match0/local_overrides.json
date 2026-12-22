@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "新笑容"
+      ],
+      "categories": [],
+      "definition": "微笑",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    },
+    "looking_down": {
+      "aliases": [
+        "共同别名"
+      ],
+      "categories": [],
+      "definition": "人物视线向下",
+      "trap": "",
+      "contrasts": [
+        [
+          "from_above",
+          "人物视线不同于相机方向"
+        ]
+      ],
+      "disabled": false
+    },
+    "local_word": {
+      "aliases": [
+        "再次新增"
+      ],
+      "categories": [],
+      "definition": "重新添加的本地词",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "base_revision": "54bed5d7f75a6a238a0415a0592d1d976f7f1152e433a13b7fff5d5f539217a1",
+  "before": {
+    "desktop_(computing)": {
+      "aliases": [
+        "电脑桌面",
+        "桌面",
+        "计算机桌面",
+        "系统桌面",
+        "电脑操作系统桌面",
+        "可见壁纸图标的电脑桌面"
+      ],
+      "definition": "电脑桌面，含图标与壁纸的主显示区",
+      "trap": "非「书桌桌面」",
+      "contrasts": [],
+      "categories": [
+        "物件/科技产品"
+      ],
+      "disabled": false
+    },
+    "public_indecency": {
+      "aliases": [
+        "公然猥亵",
+        "公开猥亵",
+        "露出",
+        "公众场合性行为",
+        "露出症",
+        "当众不雅"
+      ],
+      "definition": "在公共场所或可能被人看见处的性行为、裸露等",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false
+    },
+    "exhibitionism": {
+      "aliases": [
+        "露出癖",
+        "露出",
+        "野外露出",
+        "暴露狂",
+        "露出狂",
+        "暴露癖",
+        "露阴"
+      ],
+      "definition": "在公共或他人视线下暴露身体或性行为的癖好，主动求关注",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/性行为"
+      ],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "desktop_(computing)",
+      "entry": {
+        "aliases": [
+          "电脑桌面",
+          "桌面",
+          "计算机桌面",
+          "系统桌面",
+          "电脑操作系统桌面",
+          "可见壁纸图标的电脑桌面"
+        ],
+        "definition": "电脑桌面，含图标与壁纸的主显示区",
+        "trap": "非书桌台面；须看到电脑桌面本身，只有任务栏、全屏或放大窗口不算。",
+        "contrasts": [],
+        "categories": [
+          "物件/科技产品"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "public_indecency",
+      "entry": {
+        "aliases": [
+          "公然猥亵",
+          "公开猥亵",
+          "露出",
+          "公众场合性行为",
+          "当众不雅"
+        ],
+        "definition": "发生在公共场所或可能被公众看见处的性行为、公共裸体等行为。",
+        "trap": "普通物体或身体部位可见不等于本词；需有公众可见情境及性行为或裸体内容，不要求露出癖动机。",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "exhibitionism",
+      "entry": {
+        "aliases": [
+          "露出癖",
+          "露出",
+          "野外露出",
+          "暴露狂",
+          "露出狂",
+          "暴露癖",
+          "露阴"
+        ],
+        "definition": "以在公众可见或可能被他人看见时展示身体、进行性行为为内容的露出癖。",
+        "trap": "不是普通物体或身体部位的露出；需有公众可见或被看见的风险及露出癖语境，不能从空白背景推定。",
+        "contrasts": [],
+        "categories": [
+          "性相关/性行为"
+        ],
+        "disabled": false
+      }
+    }
+  ]
+}

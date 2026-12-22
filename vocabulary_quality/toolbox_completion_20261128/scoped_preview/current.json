@@ -1,0 +1,419 @@
+{
+  "tiger_stripes": {
+    "tag": "tiger_stripes",
+    "count": 3870,
+    "aliases": [
+      "虎纹",
+      "虎缟"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "champion's_tunic_(zelda)": {
+    "tag": "champion's_tunic_(zelda)",
+    "count": 3278,
+    "aliases": [
+      "英杰之服（塞尔达）",
+      "英杰服"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "yurigaoka_girls_academy_school_uniform": {
+    "tag": "yurigaoka_girls_academy_school_uniform",
+    "count": 2862,
+    "aliases": [
+      "百合丘女学院校服",
+      "百合丘校服"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "striped_hair": {
+    "tag": "striped_hair",
+    "count": 1898,
+    "aliases": [
+      "条纹头发",
+      "条纹发",
+      "有条纹的头发"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "kiyosumi_school_uniform": {
+    "tag": "kiyosumi_school_uniform",
+    "count": 1510,
+    "aliases": [
+      "清澄校服"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "brazilian_flag": {
+    "tag": "brazilian_flag",
+    "count": 1474,
+    "aliases": [
+      "巴西国旗"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "ivy": {
+    "tag": "ivy",
+    "count": 1467,
+    "aliases": [
+      "常春藤",
+      "爬山虎",
+      "藤蔓"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "zero_gravity": {
+    "tag": "zero_gravity",
+    "count": 1427,
+    "aliases": [
+      "零重力",
+      "失重",
+      "无重力",
+      "weightless",
+      "微小重力",
+      "无重量状态"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "fishing_line": {
+    "tag": "fishing_line",
+    "count": 1185,
+    "aliases": [
+      "鱼线",
+      "钓鱼线",
+      "钓丝",
+      "钓糸"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "odaiba_girls_high_school_uniform": {
+    "tag": "odaiba_girls_high_school_uniform",
+    "count": 1138,
+    "aliases": [
+      "御台场女学校制服",
+      "御台场校服",
+      "御台场女学校"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "arm_over_head": {
+    "tag": "arm_over_head",
+    "count": 1133,
+    "aliases": [
+      "手臂举过头顶",
+      "举臂过头"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "cash_register": {
+    "tag": "cash_register",
+    "count": 1126,
+    "aliases": [
+      "收银机",
+      "收款机",
+      "收银台"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "pubic_tattoo_through_clothing": {
+    "tag": "pubic_tattoo_through_clothing",
+    "count": 1050,
+    "aliases": [
+      "透过衣物可见的耻骨纹身",
+      "淫纹透视",
+      "淫纹"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "tsuwabuki_high_school_uniform": {
+    "tag": "tsuwabuki_high_school_uniform",
+    "count": 1039,
+    "aliases": [
+      "圆柏高校校服",
+      "圆柏校服",
+      "ツワブキ高校校服"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "holding_baton": {
+    "tag": "holding_baton",
+    "count": 1019,
+    "aliases": [
+      "持指挥棒",
+      "拿接力棒"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "pleated_sleeves": {
+    "tag": "pleated_sleeves",
+    "count": 880,
+    "aliases": [
+      "褶皱袖"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "table_tennis_paddle": {
+    "tag": "table_tennis_paddle",
+    "count": 826,
+    "aliases": [
+      "乒乓球拍",
+      "球拍",
+      "乒乓拍"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "package": {
+    "tag": "package",
+    "count": 822,
+    "aliases": [
+      "包裹",
+      "礼包",
+      "包装"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "herensuge_girls_academy_school_uniform": {
+    "tag": "herensuge_girls_academy_school_uniform",
+    "count": 818,
+    "aliases": [
+      "埃伦斯格女子学院校服",
+      "埃伦斯格校服"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "iris_(flower)": {
+    "tag": "iris_(flower)",
+    "count": 817,
+    "aliases": [
+      "鸢尾花",
+      "鸢尾",
+      "菖蒲",
+      "爱丽丝花",
+      "花菖蒲",
+      "杜若"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "multiple_hair_clips": {
+    "tag": "multiple_hair_clips",
+    "count": 798,
+    "aliases": [
+      "多个发夹",
+      "多发夹",
+      "多个发卡"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "flower_on_chest": {
+    "tag": "flower_on_chest",
+    "count": 790,
+    "aliases": [
+      "胸花",
+      "boutonnière",
+      "钮孔花"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "shorts_aside": {
+    "tag": "shorts_aside",
+    "count": 783,
+    "aliases": [
+      "短裤挪开",
+      "短裤旁移"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "angel_wing_uniform": {
+    "tag": "angel_wing_uniform",
+    "count": 773,
+    "aliases": [
+      "天使翅膀制服",
+      "天使翼制服"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  },
+  "patterned_legwear": {
+    "tag": "patterned_legwear",
+    "count": 766,
+    "aliases": [
+      "花纹腿部服饰",
+      "花纹腿袜"
+    ],
+    "definition": "",
+    "trap": "",
+    "contrasts": [],
+    "categories": [],
+    "disabled": false,
+    "modified": false,
+    "custom": false,
+    "deprecated": ""
+  }
+}

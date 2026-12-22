@@ -1,0 +1,184 @@
+[
+  {
+    "tag": "holding_baton",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=holding_baton&limit=5",
+    "rows": [
+      {
+        "name": "holding_baton",
+        "post_count": 1419,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "holding_baton",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=holding_baton&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "holding_baton",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=holding_baton&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "cape_hold",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=cape_hold&limit=5",
+    "rows": [
+      {
+        "name": "cape_hold",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "cape_hold",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=cape_hold&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "cape_hold",
+        "consequent_name": "holding_own_cape",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "cape_hold",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=cape_hold&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "laces",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=laces&limit=5",
+    "rows": [
+      {
+        "name": "laces",
+        "post_count": 484,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "laces",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=laces&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "laces",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=laces&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "flower_on_chest",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=flower_on_chest&limit=5",
+    "rows": [
+      {
+        "name": "flower_on_chest",
+        "post_count": 963,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "flower_on_chest",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=flower_on_chest&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "flower_on_chest",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=flower_on_chest&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "shirt_slip",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=shirt_slip&limit=5",
+    "rows": [
+      {
+        "name": "shirt_slip",
+        "post_count": 598,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "shirt_slip",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=shirt_slip&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "shirt_slip",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=shirt_slip&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "large_ribbon",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=large_ribbon&limit=5",
+    "rows": [
+      {
+        "name": "large_ribbon",
+        "post_count": 694,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "large_ribbon",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=large_ribbon&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "large_ribbon",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=large_ribbon&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "flannel",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=flannel&limit=5",
+    "rows": [
+      {
+        "name": "flannel",
+        "post_count": 577,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "flannel",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=flannel&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "flannel",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=flannel&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "loose_bikini",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=loose_bikini&limit=5",
+    "rows": [
+      {
+        "name": "loose_bikini",
+        "post_count": 617,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "loose_bikini",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=loose_bikini&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "loose_bikini",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=loose_bikini&limit=5",
+    "rows": []
+  }
+]

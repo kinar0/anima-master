@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"marker\"}, {\"tag\": \"electrokinesis\"}, {\"tag\": \"floating_cape\"}, {\"tag\": \"incoming_food\"}, {\"tag\": \"open-chest_sweater\"}, {\"tag\": \"yugake\"}, {\"tag\": \"colored_bangs\"}, {\"tag\": \"tripping\"}, {\"tag\": \"shared_scarf\"}, {\"tag\": \"eye_trail\"}, {\"tag\": \"pulling\"}, {\"tag\": \"board_game\"}, {\"tag\": \"ribbon_in_braid\"}, {\"tag\": \"face_to_breasts\"}, {\"tag\": \"instagram_logo\"}, {\"tag\": \"kalashnikov_rifle\"}, {\"tag\": \"red_helmet\"}, {\"tag\": \"bomb\"}, {\"tag\": \"red_tank_top\"}, {\"tag\": \"white_snake\"}, {\"tag\": \"video_camera\"}, {\"tag\": \"fake_facial_hair\"}, {\"tag\": \"starter_pokemon_trio\"}, {\"tag\": \"puckered_anus\"}, {\"tag\": \"beckoning\"}]",
+  "response": "[\n  {\"tag\": \"marker\", \"aliases\": [\"马克笔\", \"记号笔\"]},\n  {\"tag\": \"electrokinesis\", \"aliases\": [\"放电能力\", \"操控电流\", \"电能力\"]},\n  {\"tag\": \"floating_cape\", \"aliases\": [\"飘动的披风\", \"漂浮的斗篷\", \"飘起的披风\"]},\n  {\"tag\": \"incoming_food\", \"aliases\": [\"飞来的食物\", \"砸来的食物\"]},\n  {\"tag\": \"open-chest_sweater\", \"aliases\": [\"开胸毛衣\", \"敞胸毛衣\"]},\n  {\"tag\": \"yugake\", \"aliases\": [\"弓道手套\", \"射箭护手\"]},\n  {\"tag\": \"colored_bangs\", \"aliases\": [\"彩色刘海\", \"挑染刘海\"]},\n  {\"tag\": \"tripping\", \"aliases\": [\"绊倒\", \"被绊倒\", \"绊了一下\"]},\n  {\"tag\": \"shared_scarf\", \"aliases\": [\"共用围巾\", \"同围一条围巾\", \"一起围围巾\"]},\n  {\"tag\": \"eye_trail\", \"aliases\": [\"视线拖尾\", \"目光轨迹\"]},\n  {\"tag\": \"pulling\", \"aliases\": [\"拉\", \"拉扯\", \"拽\"]},\n  {\"tag\": \"board_game\", \"aliases\": [\"桌游\", \"棋盘游戏\", \"图版游戏\"]},\n  {\"tag\": \"ribbon_in_braid\", \"aliases\": [\"辫子上的丝带\", \"麻花辫系丝带\"]},\n  {\"tag\": \"face_to_breasts\", \"aliases\": [\"脸贴胸\", \"脸埋胸\", \"脸对着胸部\"]},\n  {\"tag\": \"instagram_logo\", \"aliases\": [\"Instagram标志\", \"Instagram图标\"]},\n  {\"tag\": \"kalashnikov_rifle\", \"aliases\": [\"卡拉什尼科夫步枪\", \"AK步枪\", \"AK\"]},\n  {\"tag\": \"red_helmet\", \"aliases\": [\"红色头盔\", \"红头盔\"]},\n  {\"tag\": \"bomb\", \"aliases\": [\"炸弹\"]},\n  {\"tag\": \"red_tank_top\", \"aliases\": [\"红色背心\", \"红背心\", \"红色吊带衫\"]},\n  {\"tag\": \"white_snake\", \"aliases\": [\"白蛇\"]},\n  {\"tag\": \"video_camera\", \"aliases\": [\"摄像机\", \"摄影机\", \"录像机\"]},\n  {\"tag\": \"fake_facial_hair\", \"aliases\": [\"假胡子\", \"伪装的胡须\", \"贴的假胡须\"]},\n  {\"tag\": \"starter_pokemon_trio\", \"aliases\": [\"御三家\", \"初始宝可梦三人组\"]},\n  {\"tag\": \"puckered_anus\", \"aliases\": []},\n  {\"tag\": \"beckoning\", \"aliases\": [\"招手\", \"勾手示意\", \"招手示意\"]}\n]",
+  "elapsed_seconds": 3.784,
+  "usage": {
+    "input_other": 442,
+    "input_cached": 128,
+    "output": 646
+  },
+  "omitted_aliases": [
+    {
+      "tag": "pulling",
+      "alias": "拉",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "pulling",
+      "alias": "拽",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"marker\", \"aliases\": [\"马克笔\", \"记号笔\"]}, {\"tag\": \"electrokinesis\", \"aliases\": [\"放电能力\", \"操控电流\", \"电能力\"]}, {\"tag\": \"floating_cape\", \"aliases\": [\"飘动的披风\", \"漂浮的斗篷\", \"飘起的披风\"]}, {\"tag\": \"incoming_food\", \"aliases\": [\"飞来的食物\", \"砸来的食物\"]}, {\"tag\": \"open-chest_sweater\", \"aliases\": [\"开胸毛衣\", \"敞胸毛衣\"]}, {\"tag\": \"yugake\", \"aliases\": [\"弓道手套\", \"射箭护手\"]}, {\"tag\": \"colored_bangs\", \"aliases\": [\"彩色刘海\", \"挑染刘海\"]}, {\"tag\": \"tripping\", \"aliases\": [\"绊倒\", \"被绊倒\", \"绊了一下\"]}, {\"tag\": \"shared_scarf\", \"aliases\": [\"共用围巾\", \"同围一条围巾\", \"一起围围巾\"]}, {\"tag\": \"eye_trail\", \"aliases\": [\"视线拖尾\", \"目光轨迹\"]}, {\"tag\": \"pulling\", \"aliases\": [\"拉扯\"]}, {\"tag\": \"board_game\", \"aliases\": [\"桌游\", \"棋盘游戏\", \"图版游戏\"]}, {\"tag\": \"ribbon_in_braid\", \"aliases\": [\"辫子上的丝带\", \"麻花辫系丝带\"]}, {\"tag\": \"face_to_breasts\", \"aliases\": [\"脸贴胸\", \"脸埋胸\", \"脸对着胸部\"]}, {\"tag\": \"instagram_logo\", \"aliases\": [\"Instagram标志\", \"Instagram图标\"]}, {\"tag\": \"kalashnikov_rifle\", \"aliases\": [\"卡拉什尼科夫步枪\", \"AK步枪\", \"AK\"]}, {\"tag\": \"red_helmet\", \"aliases\": [\"红色头盔\", \"红头盔\"]}, {\"tag\": \"bomb\", \"aliases\": [\"炸弹\"]}, {\"tag\": \"red_tank_top\", \"aliases\": [\"红色背心\", \"红背心\", \"红色吊带衫\"]}, {\"tag\": \"white_snake\", \"aliases\": [\"白蛇\"]}, {\"tag\": \"video_camera\", \"aliases\": [\"摄像机\", \"摄影机\", \"录像机\"]}, {\"tag\": \"fake_facial_hair\", \"aliases\": [\"假胡子\", \"伪装的胡须\", \"贴的假胡须\"]}, {\"tag\": \"starter_pokemon_trio\", \"aliases\": [\"御三家\", \"初始宝可梦三人组\"]}, {\"tag\": \"puckered_anus\", \"aliases\": []}, {\"tag\": \"beckoning\", \"aliases\": [\"招手\", \"勾手示意\", \"招手示意\"]}]"
+}

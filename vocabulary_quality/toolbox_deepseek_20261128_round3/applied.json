@@ -1,0 +1,18 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 765,
+  "keep_current": 233,
+  "deferred": [
+    "spirit",
+    "visor"
+  ],
+  "new_aliases": 1111,
+  "removed_aliases": 153,
+  "applied": true,
+  "imported": 765,
+  "manual_after": 5061,
+  "preserved_prior_manual": 4296,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

@@ -1,0 +1,141 @@
+{
+  "base_revision": "2c5db7007fea128a8fe44405e93b178ea46dab72ebe595746f57aba592a276ca",
+  "before": {
+    "unconventional_guitar": {
+      "aliases": [
+        "异形吉他",
+        "奇特吉他"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "twitter_strip_game_parody": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "photokinesis": {
+      "aliases": [
+        "光属性",
+        "光魔法",
+        "操控光线",
+        "光能力",
+        "念力控光"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "assisted_masturbation": {
+      "aliases": [
+        "协助自慰",
+        "辅助自慰",
+        "帮忙自慰"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "weapon_personification": {
+      "aliases": [
+        "武器拟人",
+        "武器拟人化"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "unconventional_guitar",
+      "entry": {
+        "aliases": [
+          "拿其他物体当吉他弹",
+          "用别的物体假装弹吉他"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "twitter_strip_game_parody",
+      "entry": {
+        "aliases": [
+          "推特脱衣游戏变式恶搞",
+          "推特脱衣游戏反转恶搞"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "photokinesis",
+      "entry": {
+        "aliases": [
+          "光魔法",
+          "操控光线",
+          "光能力",
+          "念力控光",
+          "操纵光线",
+          "以念力操控光"
+        ],
+        "definition": "",
+        "trap": "需有操控光或电磁辐射的能力；仅角色属光属性、背景明亮或画面有光线不足以定案。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "assisted_masturbation",
+      "entry": {
+        "aliases": [
+          "协助自慰",
+          "辅助自慰",
+          "帮忙自慰",
+          "造物辅助自慰",
+          "自身配件辅助自慰"
+        ],
+        "definition": "",
+        "trap": "原站特指自身造物、配件或自我的显现部分提供辅助，不泛指另一名普通角色用手帮助。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "weapon_personification",
+      "entry": {
+        "aliases": [
+          "武器拟人",
+          "武器拟人化",
+          "武器化身为人"
+        ],
+        "definition": "",
+        "trap": "原站不用于少女前线、刀剑乱舞等整体以武器拟人为设定核心的作品，不能仅凭其角色是武器拟人就套此标签。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ]
+}

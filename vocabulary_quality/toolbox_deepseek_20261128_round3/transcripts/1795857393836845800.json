@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"trash_bag\"}, {\"tag\": \"holding_ice_cream_cone\"}, {\"tag\": \"two-tone_cape\"}, {\"tag\": \"pokedex_number\"}, {\"tag\": \"soup\"}, {\"tag\": \"condom_belt\"}, {\"tag\": \"fur_cape\"}, {\"tag\": \"robot_animal\"}, {\"tag\": \"anzio_school_uniform\"}, {\"tag\": \"bandaged_wrist\"}, {\"tag\": \"eagle\"}, {\"tag\": \"hand_on_own_forehead\"}, {\"tag\": \"pointed_crown\"}, {\"tag\": \"determined\"}, {\"tag\": \"presenting_own_breasts\"}, {\"tag\": \"tarot_(medium)\"}, {\"tag\": \"bouncing_ass\"}, {\"tag\": \"huge_testicles\"}, {\"tag\": \"unicorn\"}, {\"tag\": \"aqua_gem\"}, {\"tag\": \"crime_prevention_buzzer\"}, {\"tag\": \"dumbbell\"}, {\"tag\": \"breast_smother\"}, {\"tag\": \"western_dragon\"}, {\"tag\": \"sausage\"}]",
+  "response": "[\n  {\"tag\": \"trash_bag\", \"aliases\": [\"垃圾袋\"]},\n  {\"tag\": \"holding_ice_cream_cone\", \"aliases\": [\"拿着冰淇淋蛋筒\", \"拿着甜筒\", \"手持冰淇淋筒\"]},\n  {\"tag\": \"two-tone_cape\", \"aliases\": [\"双色披风\"]},\n  {\"tag\": \"pokedex_number\", \"aliases\": [\"图鉴编号\", \"宝可梦图鉴编号\"]},\n  {\"tag\": \"soup\", \"aliases\": [\"汤\"]},\n  {\"tag\": \"condom_belt\", \"aliases\": [\"避孕套腰带\"]},\n  {\"tag\": \"fur_cape\", \"aliases\": [\"毛皮披风\"]},\n  {\"tag\": \"robot_animal\", \"aliases\": [\"机器动物\"]},\n  {\"tag\": \"anzio_school_uniform\", \"aliases\": [\"安齐奥校服\", \"安齐奥女子高中校服\"]},\n  {\"tag\": \"bandaged_wrist\", \"aliases\": [\"缠绷带的手腕\", \"手腕缠绷带\"]},\n  {\"tag\": \"eagle\", \"aliases\": [\"老鹰\", \"鹰\"]},\n  {\"tag\": \"hand_on_own_forehead\", \"aliases\": [\"手放自己额头上\", \"手摸自己额头\"]},\n  {\"tag\": \"pointed_crown\", \"aliases\": [\"尖顶王冠\"]},\n  {\"tag\": \"determined\", \"aliases\": [\"坚定\", \"坚决\", \"意志坚定\"]},\n  {\"tag\": \"presenting_own_breasts\", \"aliases\": [\"展示自己的胸部\", \"捧出自己胸部\", \"托起自己胸部\"]},\n  {\"tag\": \"tarot_(medium)\", \"aliases\": [\"塔罗牌（媒介）\"]},\n  {\"tag\": \"bouncing_ass\", \"aliases\": [\"弹动的臀部\", \"臀部弹跳\"]},\n  {\"tag\": \"huge_testicles\", \"aliases\": [\"巨大的睾丸\"]},\n  {\"tag\": \"unicorn\", \"aliases\": [\"独角兽\"]},\n  {\"tag\": \"aqua_gem\", \"aliases\": [\"水蓝色宝石\", \"蓝绿色宝石\"]},\n  {\"tag\": \"crime_prevention_buzzer\", \"aliases\": [\"防狼警报器\", \"防身警报器\"]},\n  {\"tag\": \"dumbbell\", \"aliases\": [\"哑铃\"]},\n  {\"tag\": \"breast_smother\", \"aliases\": [\"胸部闷脸\", \"用胸部捂住脸\"]},\n  {\"tag\": \"western_dragon\", \"aliases\": [\"西方龙\", \"西洋龙\"]},\n  {\"tag\": \"sausage\", \"aliases\": [\"香肠\"]}\n]",
+  "elapsed_seconds": 2.059,
+  "usage": {
+    "input_other": 452,
+    "input_cached": 128,
+    "output": 593
+  },
+  "omitted_aliases": [
+    {
+      "tag": "soup",
+      "alias": "汤",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "eagle",
+      "alias": "鹰",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"trash_bag\", \"aliases\": [\"垃圾袋\"]}, {\"tag\": \"holding_ice_cream_cone\", \"aliases\": [\"拿着冰淇淋蛋筒\", \"拿着甜筒\", \"手持冰淇淋筒\"]}, {\"tag\": \"two-tone_cape\", \"aliases\": [\"双色披风\"]}, {\"tag\": \"pokedex_number\", \"aliases\": [\"图鉴编号\", \"宝可梦图鉴编号\"]}, {\"tag\": \"soup\", \"aliases\": []}, {\"tag\": \"condom_belt\", \"aliases\": [\"避孕套腰带\"]}, {\"tag\": \"fur_cape\", \"aliases\": [\"毛皮披风\"]}, {\"tag\": \"robot_animal\", \"aliases\": [\"机器动物\"]}, {\"tag\": \"anzio_school_uniform\", \"aliases\": [\"安齐奥校服\", \"安齐奥女子高中校服\"]}, {\"tag\": \"bandaged_wrist\", \"aliases\": [\"缠绷带的手腕\", \"手腕缠绷带\"]}, {\"tag\": \"eagle\", \"aliases\": [\"老鹰\"]}, {\"tag\": \"hand_on_own_forehead\", \"aliases\": [\"手放自己额头上\", \"手摸自己额头\"]}, {\"tag\": \"pointed_crown\", \"aliases\": [\"尖顶王冠\"]}, {\"tag\": \"determined\", \"aliases\": [\"坚定\", \"坚决\", \"意志坚定\"]}, {\"tag\": \"presenting_own_breasts\", \"aliases\": [\"展示自己的胸部\", \"捧出自己胸部\", \"托起自己胸部\"]}, {\"tag\": \"tarot_(medium)\", \"aliases\": [\"塔罗牌（媒介）\"]}, {\"tag\": \"bouncing_ass\", \"aliases\": [\"弹动的臀部\", \"臀部弹跳\"]}, {\"tag\": \"huge_testicles\", \"aliases\": [\"巨大的睾丸\"]}, {\"tag\": \"unicorn\", \"aliases\": [\"独角兽\"]}, {\"tag\": \"aqua_gem\", \"aliases\": [\"水蓝色宝石\", \"蓝绿色宝石\"]}, {\"tag\": \"crime_prevention_buzzer\", \"aliases\": [\"防狼警报器\", \"防身警报器\"]}, {\"tag\": \"dumbbell\", \"aliases\": [\"哑铃\"]}, {\"tag\": \"breast_smother\", \"aliases\": [\"胸部闷脸\", \"用胸部捂住脸\"]}, {\"tag\": \"western_dragon\", \"aliases\": [\"西方龙\", \"西洋龙\"]}, {\"tag\": \"sausage\", \"aliases\": [\"香肠\"]}]"
+}

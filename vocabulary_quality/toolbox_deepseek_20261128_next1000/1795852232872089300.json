@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"flower_symbol\"}, {\"tag\": \"sun_symbol\"}, {\"tag\": \"plastic_bag\"}, {\"tag\": \"blowing_bubble_gum\"}, {\"tag\": \"shovel\"}, {\"tag\": \"bat_hair_ornament\"}, {\"tag\": \"horned_headwear\"}, {\"tag\": \"mating_press\"}, {\"tag\": \"shoulder_boards\"}, {\"tag\": \"mp3_player\"}, {\"tag\": \"official_alternate_hair_color\"}, {\"tag\": \"rudder_footwear\"}, {\"tag\": \"bangboo_(zenless_zone_zero)\"}, {\"tag\": \"blue-framed_eyewear\"}, {\"tag\": \"praying\"}, {\"tag\": \"chain_leash\"}, {\"tag\": \"gold_choker\"}, {\"tag\": \"orange_theme\"}, {\"tag\": \"lace-trimmed_dress\"}, {\"tag\": \"matching_outfits\"}, {\"tag\": \"newspaper\"}, {\"tag\": \"instagram_username\"}, {\"tag\": \"kindergarten_uniform\"}, {\"tag\": \"bubble_tea\"}, {\"tag\": \"smell\"}]",
+  "response": "[\n  {\"tag\": \"flower_symbol\", \"aliases\": [\"花朵符号\", \"花形符号\"]},\n  {\"tag\": \"sun_symbol\", \"aliases\": [\"太阳符号\", \"太阳图案\"]},\n  {\"tag\": \"plastic_bag\", \"aliases\": [\"塑料袋\"]},\n  {\"tag\": \"blowing_bubble_gum\", \"aliases\": [\"吹泡泡糖\"]},\n  {\"tag\": \"shovel\", \"aliases\": [\"铲子\", \"铁锹\"]},\n  {\"tag\": \"bat_hair_ornament\", \"aliases\": [\"蝙蝠发饰\"]},\n  {\"tag\": \"horned_headwear\", \"aliases\": [\"带角头饰\", \"犄角头饰\"]},\n  {\"tag\": \"mating_press\", \"aliases\": []},\n  {\"tag\": \"shoulder_boards\", \"aliases\": [\"肩章\"]},\n  {\"tag\": \"mp3_player\", \"aliases\": [\"MP3播放器\", \"MP3\"]},\n  {\"tag\": \"official_alternate_hair_color\", \"aliases\": [\"官方异色发\", \"官方替换发色\"]},\n  {\"tag\": \"rudder_footwear\", \"aliases\": []},\n  {\"tag\": \"bangboo_(zenless_zone_zero)\", \"aliases\": [\"邦布\"]},\n  {\"tag\": \"blue-framed_eyewear\", \"aliases\": [\"蓝框眼镜\"]},\n  {\"tag\": \"praying\", \"aliases\": [\"祈祷\", \"祷告\"]},\n  {\"tag\": \"chain_leash\", \"aliases\": [\"链条牵引绳\", \"链式牵引绳\"]},\n  {\"tag\": \"gold_choker\", \"aliases\": [\"金色项圈\", \"金项圈\"]},\n  {\"tag\": \"orange_theme\", \"aliases\": [\"橙色主题\"]},\n  {\"tag\": \"lace-trimmed_dress\", \"aliases\": [\"蕾丝边连衣裙\", \"蕾丝饰边连衣裙\"]},\n  {\"tag\": \"matching_outfits\", \"aliases\": [\"情侣装\", \"同款穿搭\", \"配套服装\"]},\n  {\"tag\": \"newspaper\", \"aliases\": [\"报纸\"]},\n  {\"tag\": \"instagram_username\", \"aliases\": [\"Instagram用户名\"]},\n  {\"tag\": \"kindergarten_uniform\", \"aliases\": [\"幼儿园园服\"]},\n  {\"tag\": \"bubble_tea\", \"aliases\": [\"珍珠奶茶\", \"奶茶\"]},\n  {\"tag\": \"smell\", \"aliases\": [\"闻\", \"嗅\"]}\n]",
+  "elapsed_seconds": 1.932,
+  "usage": {
+    "input_other": 454,
+    "input_cached": 128,
+    "output": 552
+  },
+  "omitted_aliases": [
+    {
+      "tag": "smell",
+      "alias": "闻",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "smell",
+      "alias": "嗅",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"flower_symbol\", \"aliases\": [\"花朵符号\", \"花形符号\"]}, {\"tag\": \"sun_symbol\", \"aliases\": [\"太阳符号\", \"太阳图案\"]}, {\"tag\": \"plastic_bag\", \"aliases\": [\"塑料袋\"]}, {\"tag\": \"blowing_bubble_gum\", \"aliases\": [\"吹泡泡糖\"]}, {\"tag\": \"shovel\", \"aliases\": [\"铲子\", \"铁锹\"]}, {\"tag\": \"bat_hair_ornament\", \"aliases\": [\"蝙蝠发饰\"]}, {\"tag\": \"horned_headwear\", \"aliases\": [\"带角头饰\", \"犄角头饰\"]}, {\"tag\": \"mating_press\", \"aliases\": []}, {\"tag\": \"shoulder_boards\", \"aliases\": [\"肩章\"]}, {\"tag\": \"mp3_player\", \"aliases\": [\"MP3播放器\", \"MP3\"]}, {\"tag\": \"official_alternate_hair_color\", \"aliases\": [\"官方异色发\", \"官方替换发色\"]}, {\"tag\": \"rudder_footwear\", \"aliases\": []}, {\"tag\": \"bangboo_(zenless_zone_zero)\", \"aliases\": [\"邦布\"]}, {\"tag\": \"blue-framed_eyewear\", \"aliases\": [\"蓝框眼镜\"]}, {\"tag\": \"praying\", \"aliases\": [\"祈祷\", \"祷告\"]}, {\"tag\": \"chain_leash\", \"aliases\": [\"链条牵引绳\", \"链式牵引绳\"]}, {\"tag\": \"gold_choker\", \"aliases\": [\"金色项圈\", \"金项圈\"]}, {\"tag\": \"orange_theme\", \"aliases\": [\"橙色主题\"]}, {\"tag\": \"lace-trimmed_dress\", \"aliases\": [\"蕾丝边连衣裙\", \"蕾丝饰边连衣裙\"]}, {\"tag\": \"matching_outfits\", \"aliases\": [\"情侣装\", \"同款穿搭\", \"配套服装\"]}, {\"tag\": \"newspaper\", \"aliases\": [\"报纸\"]}, {\"tag\": \"instagram_username\", \"aliases\": [\"Instagram用户名\"]}, {\"tag\": \"kindergarten_uniform\", \"aliases\": [\"幼儿园园服\"]}, {\"tag\": \"bubble_tea\", \"aliases\": [\"珍珠奶茶\", \"奶茶\"]}, {\"tag\": \"smell\", \"aliases\": []}]"
+}

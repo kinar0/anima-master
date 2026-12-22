@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"pouty_lips\"}, {\"tag\": \"quadruple_amputee\"}, {\"tag\": \"sharingan\"}, {\"tag\": \"white_slippers\"}, {\"tag\": \"wood\"}, {\"tag\": \"oar\"}, {\"tag\": \"vacuum_cleaner\"}, {\"tag\": \"cutting\"}, {\"tag\": \"square\"}, {\"tag\": \"dark_labia\"}, {\"tag\": \"dungeon\"}, {\"tag\": \"lotus_leaf\"}, {\"tag\": \"arcade_cabinet\"}, {\"tag\": \"broken_sword\"}, {\"tag\": \"movie_theater\"}, {\"tag\": \"wheelbarrow\"}, {\"tag\": \"animal_on_hand\"}, {\"tag\": \"armbinder\"}, {\"tag\": \"midriff_sarashi\"}, {\"tag\": \"sabaton\"}, {\"tag\": \"covered_clitoris\"}, {\"tag\": \"cum_on_eyewear\"}, {\"tag\": \"stained_sheets\"}, {\"tag\": \"creature_on_shoulder\"}, {\"tag\": \"holy_quintet\"}]",
+  "response": "[{\"tag\":\"pouty_lips\",\"aliases\":[\"嘟嘴\",\"撅嘴\",\"翘嘴\"]},{\"tag\":\"quadruple_amputee\",\"aliases\":[\"四肢截肢\",\"四肢缺失\",\"四肢全无\"]},{\"tag\":\"sharingan\",\"aliases\":[\"写轮眼\"]},{\"tag\":\"white_slippers\",\"aliases\":[\"白拖鞋\",\"白色拖鞋\"]},{\"tag\":\"wood\",\"aliases\":[\"木头\",\"木材\",\"木料\"]},{\"tag\":\"oar\",\"aliases\":[\"船桨\",\"桨\",\"木桨\"]},{\"tag\":\"vacuum_cleaner\",\"aliases\":[\"吸尘器\"]},{\"tag\":\"cutting\",\"aliases\":[\"切割\",\"切开\",\"剪\"]},{\"tag\":\"square\",\"aliases\":[\"正方形\",\"方块\",\"方形\"]},{\"tag\":\"dark_labia\",\"aliases\":[\"深色阴唇\",\"黑阴唇\"]},{\"tag\":\"dungeon\",\"aliases\":[\"地牢\",\"地下城\"]},{\"tag\":\"lotus_leaf\",\"aliases\":[\"荷叶\",\"莲叶\"]},{\"tag\":\"arcade_cabinet\",\"aliases\":[\"街机\",\"街机柜\"]},{\"tag\":\"broken_sword\",\"aliases\":[\"断剑\",\"折剑\"]},{\"tag\":\"movie_theater\",\"aliases\":[\"电影院\",\"影厅\"]},{\"tag\":\"wheelbarrow\",\"aliases\":[\"独轮车\",\"手推车\"]},{\"tag\":\"animal_on_hand\",\"aliases\":[\"手上的动物\",\"手托动物\"]},{\"tag\":\"armbinder\",\"aliases\":[\"手臂束缚套\",\"单手套\"]},{\"tag\":\"midriff_sarashi\",\"aliases\":[\"裹腹布\",\"束腹布\"]},{\"tag\":\"sabaton\",\"aliases\":[\"铁靴\",\"钢靴\",\"板甲鞋\"]},{\"tag\":\"covered_clitoris\",\"aliases\":[\"遮挡的阴蒂\",\"被覆盖的阴蒂\"]},{\"tag\":\"cum_on_eyewear\",\"aliases\":[\"眼镜上的精液\",\"精液沾到眼镜\"]},{\"tag\":\"stained_sheets\",\"aliases\":[\"污渍床单\",\"弄脏的床单\"]},{\"tag\":\"creature_on_shoulder\",\"aliases\":[\"肩上的生物\",\"肩头小生物\"]},{\"tag\":\"holy_quintet\",\"aliases\":[\"圣五重奏\"]}]",
+  "elapsed_seconds": 2.059,
+  "usage": {
+    "input_other": 445,
+    "input_cached": 128,
+    "output": 485
+  },
+  "omitted_aliases": [
+    {
+      "tag": "oar",
+      "alias": "桨",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "cutting",
+      "alias": "剪",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"pouty_lips\", \"aliases\": [\"嘟嘴\", \"撅嘴\", \"翘嘴\"]}, {\"tag\": \"quadruple_amputee\", \"aliases\": [\"四肢截肢\", \"四肢缺失\", \"四肢全无\"]}, {\"tag\": \"sharingan\", \"aliases\": [\"写轮眼\"]}, {\"tag\": \"white_slippers\", \"aliases\": [\"白拖鞋\", \"白色拖鞋\"]}, {\"tag\": \"wood\", \"aliases\": [\"木头\", \"木材\", \"木料\"]}, {\"tag\": \"oar\", \"aliases\": [\"船桨\", \"木桨\"]}, {\"tag\": \"vacuum_cleaner\", \"aliases\": [\"吸尘器\"]}, {\"tag\": \"cutting\", \"aliases\": [\"切割\", \"切开\"]}, {\"tag\": \"square\", \"aliases\": [\"正方形\", \"方块\", \"方形\"]}, {\"tag\": \"dark_labia\", \"aliases\": [\"深色阴唇\", \"黑阴唇\"]}, {\"tag\": \"dungeon\", \"aliases\": [\"地牢\", \"地下城\"]}, {\"tag\": \"lotus_leaf\", \"aliases\": [\"荷叶\", \"莲叶\"]}, {\"tag\": \"arcade_cabinet\", \"aliases\": [\"街机\", \"街机柜\"]}, {\"tag\": \"broken_sword\", \"aliases\": [\"断剑\", \"折剑\"]}, {\"tag\": \"movie_theater\", \"aliases\": [\"电影院\", \"影厅\"]}, {\"tag\": \"wheelbarrow\", \"aliases\": [\"独轮车\", \"手推车\"]}, {\"tag\": \"animal_on_hand\", \"aliases\": [\"手上的动物\", \"手托动物\"]}, {\"tag\": \"armbinder\", \"aliases\": [\"手臂束缚套\", \"单手套\"]}, {\"tag\": \"midriff_sarashi\", \"aliases\": [\"裹腹布\", \"束腹布\"]}, {\"tag\": \"sabaton\", \"aliases\": [\"铁靴\", \"钢靴\", \"板甲鞋\"]}, {\"tag\": \"covered_clitoris\", \"aliases\": [\"遮挡的阴蒂\", \"被覆盖的阴蒂\"]}, {\"tag\": \"cum_on_eyewear\", \"aliases\": [\"眼镜上的精液\", \"精液沾到眼镜\"]}, {\"tag\": \"stained_sheets\", \"aliases\": [\"污渍床单\", \"弄脏的床单\"]}, {\"tag\": \"creature_on_shoulder\", \"aliases\": [\"肩上的生物\", \"肩头小生物\"]}, {\"tag\": \"holy_quintet\", \"aliases\": [\"圣五重奏\"]}]"
+}

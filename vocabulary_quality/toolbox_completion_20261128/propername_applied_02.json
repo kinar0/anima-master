@@ -1,0 +1,438 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "angel_wing_uniform": {
+      "aliases": [
+        "天使翅膀制服",
+        "天使翼制服"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "shirt_slip": {
+      "aliases": [
+        "衬衫下摆外露",
+        "衬衫外摆"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "head_spikes": {
+      "aliases": [
+        "头部尖刺发型",
+        "刺猬头",
+        "爆炸头",
+        "尖刺发"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "double_bowtie": {
+      "aliases": [
+        "双层蝴蝶结",
+        "双层蝶结"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "top_pull": {
+      "aliases": [
+        "向上拉扯上衣",
+        "上拉衣"
+      ],
+      "definition": "拉扯穿着的上衣，不限定为向上拉。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "corn_cob": {
+      "aliases": [
+        "玉米芯"
+      ],
+      "definition": "玉米穗的轴芯，也可表现为带着籽粒的棒状玉米穗。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "sticky": {
+      "aliases": [
+        "粘着拘束"
+      ],
+      "definition": "表面具有黏性、容易黏附或相互黏住的状态。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "open_cockpit": {
+      "aliases": [
+        "开放式座舱",
+        "开放座舱",
+        "敞篷座舱"
+      ],
+      "definition": "驾驶舱处于敞开、开放状态。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "detached_horns": {
+      "aliases": [
+        "分离角"
+      ],
+      "definition": "与头部不直接相连、呈分离状态的角。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "brushing": {
+      "aliases": [
+        "刷洗",
+        "刷"
+      ],
+      "definition": "用刷具梳理毛发、刷洗等动作。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "angel_wing_uniform",
+      "entry": {
+        "aliases": [
+          "天使翅膀制服",
+          "天使翼制服",
+          "银河天使Angel Wing制服",
+          "Angel Wing队服（银河天使）"
+        ],
+        "definition": "银河天使作品中的Angel Wing制服。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "shirt_slip",
+      "entry": {
+        "aliases": [
+          "衬衫滑开",
+          "衬衫移位"
+        ],
+        "definition": "衬衫滑移、走位而露出原本遮挡部位的状态。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "head_spikes",
+      "entry": {
+        "aliases": [
+          "头部尖刺",
+          "头上的尖刺"
+        ],
+        "definition": "头部的尖刺状突起，区别于把头发做成尖刺的发型。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "double_bowtie",
+      "entry": {
+        "aliases": [
+          "双层领结",
+          "叠层蝴蝶结领结"
+        ],
+        "definition": "带有双重蝴蝶结结构的领结。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "top_pull",
+      "entry": {
+        "aliases": [
+          "向上拉扯上衣",
+          "上拉衣",
+          "拉扯上衣",
+          "上衣被拉扯"
+        ],
+        "definition": "拉扯穿着的上衣，不限定为向上拉。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "corn_cob",
+      "entry": {
+        "aliases": [
+          "玉米芯",
+          "玉米穗轴",
+          "玉米棒"
+        ],
+        "definition": "玉米穗的轴芯，也可表现为带着籽粒的棒状玉米穗。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sticky",
+      "entry": {
+        "aliases": [
+          "粘着拘束",
+          "发黏",
+          "黏糊的",
+          "黏性的"
+        ],
+        "definition": "表面具有黏性、容易黏附或相互黏住的状态。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "open_cockpit",
+      "entry": {
+        "aliases": [
+          "开放式座舱",
+          "开放座舱",
+          "敞篷座舱",
+          "敞开的驾驶舱",
+          "驾驶舱敞开"
+        ],
+        "definition": "驾驶舱处于敞开、开放状态。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "detached_horns",
+      "entry": {
+        "aliases": [
+          "分离角",
+          "与头部分离的角",
+          "脱离头部的角"
+        ],
+        "definition": "与头部不直接相连、呈分离状态的角。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "brushing",
+      "entry": {
+        "aliases": [
+          "刷洗",
+          "刷",
+          "刷理",
+          "用刷具梳理"
+        ],
+        "definition": "用刷具梳理毛发、刷洗等动作。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795935049303825800-68e28db62f28.json",
+  "plan": {
+    "state": "manually_curated",
+    "requires": [
+      "nodef_definition_applied_07.json"
+    ],
+    "entries": {
+      "angel_wing_uniform": {
+        "expected_aliases": [
+          "天使翅膀制服",
+          "天使翼制服"
+        ],
+        "expected_definition": "",
+        "definition": "银河天使作品中的Angel Wing制服。",
+        "additions": [
+          "银河天使Angel Wing制服",
+          "Angel Wing队服（银河天使）"
+        ],
+        "removals": {},
+        "note": "原英文为uniform、公开文字样本均属galaxy_angel。保留Angel Wing专名与作品限定，旧天使翼译法不删除；作品归属为语境支持的本地判断，非精确Wiki。"
+      },
+      "shirt_slip": {
+        "expected_aliases": [
+          "衬衫下摆外露",
+          "衬衫外摆"
+        ],
+        "expected_definition": "",
+        "definition": "衬衫滑移、走位而露出原本遮挡部位的状态。",
+        "additions": [
+          "衬衫滑开",
+          "衬衫移位"
+        ],
+        "removals": {
+          "衬衫下摆外露": "只表示下摆可见，未表达shirt slip的衣物滑移状态，易与原站独立的untucked_shirt或hem_peeking_out混淆。",
+          "衬衫外摆": "外摆更像下摆未塞入裤内，未包含衬衫滑移、走位的动作状态。"
+        },
+        "note": "按英文slip的滑移义及公开样本中midriff/navel等语境本地判读，区别于已核对精确定义的untucked_shirt；没有找到shirt_slip精确Wiki，推断限制保留。"
+      },
+      "head_spikes": {
+        "expected_aliases": [
+          "头部尖刺发型",
+          "刺猬头",
+          "爆炸头",
+          "尖刺发"
+        ],
+        "expected_definition": "",
+        "definition": "头部的尖刺状突起，区别于把头发做成尖刺的发型。",
+        "additions": [
+          "头部尖刺",
+          "头上的尖刺"
+        ],
+        "removals": {
+          "头部尖刺发型": "原站spikes将head spikes列在身体结构，发型另有spiked_hair；本旧名误加发型限定。",
+          "刺猬头": "中文常指尖刺状发型，不能代替头部实际尖刺结构。",
+          "爆炸头": "爆炸头是蓬松发型，不表示头部长有尖刺。",
+          "尖刺发": "该说法指spiked_hair的头发造型，不能替代head spikes的身体尖刺。"
+        },
+        "note": "原站spikes的Body组明确列head spikes，另有spiked_hair精确定义为发型；保留身体突起与头发造型的差别。"
+      },
+      "double_bowtie": {
+        "expected_aliases": [
+          "双层蝴蝶结",
+          "双层蝶结"
+        ],
+        "expected_definition": "",
+        "definition": "带有双重蝴蝶结结构的领结。",
+        "additions": [
+          "双层领结",
+          "叠层蝴蝶结领结"
+        ],
+        "removals": {
+          "双层蝴蝶结": "没有bowtie的领结限定，会将头饰或背饰上的双层蝴蝶结混入。",
+          "双层蝶结": "缺少领结类别限定，容易误召回与颈部领结无关的双层装饰结。"
+        },
+        "note": "英文bowtie明确为领结；公开样本同时区分back_double_bow与double_bowtie，支持领结与其他蝴蝶结装饰分开。精确Wiki正文为空，不声称已证实所有层次构造。"
+      },
+      "top_pull": {
+        "expected_aliases": [
+          "向上拉扯上衣",
+          "上拉衣"
+        ],
+        "additions": [
+          "拉扯上衣",
+          "上衣被拉扯"
+        ],
+        "removals": {},
+        "note": "按英文top为上衣、pull为拉扯补充不限定方向的主动和被动说法；保留原有向上拉这一有效具体情形，不强制所有拉扯都朝上。"
+      },
+      "corn_cob": {
+        "expected_aliases": [
+          "玉米芯"
+        ],
+        "additions": [
+          "玉米穗轴",
+          "玉米棒"
+        ],
+        "removals": {},
+        "note": "穗轴义保留玉米芯，同时用玉米棒覆盖带粒的棒状玉米穗表达；公开文字样本与corn/food并用提供语境，本地语义判断不等同精确Wiki。"
+      },
+      "sticky": {
+        "expected_aliases": [
+          "粘着拘束"
+        ],
+        "additions": [
+          "发黏",
+          "黏糊的",
+          "黏性的"
+        ],
+        "removals": {},
+        "note": "sticky是黏性状态，公开文字语境既有黏附拘束也有唾液等；不把状态限定为拘束场景，旧具体表达仍保留。"
+      },
+      "open_cockpit": {
+        "expected_aliases": [
+          "开放式座舱",
+          "开放座舱",
+          "敞篷座舱"
+        ],
+        "additions": [
+          "敞开的驾驶舱",
+          "驾驶舱敞开"
+        ],
+        "removals": {},
+        "note": "补充open作为状态的日常说法，不把所有用法固定为永久无顶座舱。原较具体的敞篷表述继续保留。"
+      },
+      "detached_horns": {
+        "expected_aliases": [
+          "分离角"
+        ],
+        "additions": [
+          "与头部分离的角",
+          "脱离头部的角"
+        ],
+        "removals": {},
+        "note": "按英文detached关系补自然中文，不猜定为折断、剪掉或悬浮中的某一种原因。"
+      },
+      "brushing": {
+        "expected_aliases": [
+          "刷洗",
+          "刷"
+        ],
+        "additions": [
+          "刷理",
+          "用刷具梳理"
+        ],
+        "removals": {},
+        "note": "用刷具刷理、梳理的动作，公开文字语境包括brushing_hair/grooming；补自然动作说法，不指定自己或他人的毛发。"
+      }
+    },
+    "sources": [
+      {
+        "path": "nodef_pending_context_02.json",
+        "meaning": "定位制服作品、衣物滑移、身体尖刺及其他词的语境；不把共现冒充精确定义。"
+      },
+      {
+        "path": "nodef_pending_context_03.json",
+        "meaning": "领结与背部蝴蝶结在样本中分开标注，刷理语境含brushing_hair，其他状态词的有限语境支持。"
+      },
+      {
+        "path": "../toolbox_nodef_20261129_round1/wiki-15.json",
+        "meaning": "spikes身体分类、spiked_hair与untucked_shirt等精确定义支持必要近邻区别。"
+      }
+    ],
+    "limitation": "每项本地推断与精确原站证据分开说明；仅修词库，不改canonical、名词映射或解析器。删除逐项留理由，旧具体情形不因泛称补齐而自动删除。"
+  },
+  "updated": 10,
+  "manual_after": 12414,
+  "preserved_other_entries": 12404,
+  "source_files_unchanged": true
+}

@@ -1,0 +1,212 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "kami_high_school_uniform": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "ena_(species)": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "pact_holder": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "vistamp": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "homeworld_gem_uniform": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "bend": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "bending": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "broken_skin": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "kami_high_school_uniform",
+      "entry": {
+        "aliases": [
+          "Kami高中校服（胆大党）"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "ena_(species)",
+      "entry": {
+        "aliases": [
+          "ENA种族（ENA系列）"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "pact_holder",
+      "entry": {
+        "aliases": [
+          "变身器收纳套（光之美少女）",
+          "Pact收纳袋（光之美少女）"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "vistamp",
+      "entry": {
+        "aliases": [
+          "Vistamp变身印章（利维斯）",
+          "假面骑士利维斯印章道具"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "homeworld_gem_uniform",
+      "entry": {
+        "aliases": [
+          "Homeworld宝石人制服（宇宙小子）"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795931872657394000-d391b6013bad.json",
+  "plan": {
+    "additions": {
+      "kami_high_school_uniform": [
+        "Kami高中校服（胆大党）"
+      ],
+      "ena_(species)": [
+        "ENA种族（ENA系列）"
+      ],
+      "pact_holder": [
+        "变身器收纳套（光之美少女）",
+        "Pact收纳袋（光之美少女）"
+      ],
+      "vistamp": [
+        "Vistamp变身印章（利维斯）",
+        "假面骑士利维斯印章道具"
+      ],
+      "homeworld_gem_uniform": [
+        "Homeworld宝石人制服（宇宙小子）"
+      ]
+    },
+    "notes": {
+      "kami_high_school_uniform": {
+        "state": "modified",
+        "note": "原英文明确school uniform，公开标注语境均为胆大党。保留Kami英语校名加校服类别及作品限定，不虚构中文官方校名；作品限定来自语境推断，非独立精确Wiki。"
+      },
+      "ena_(species)": {
+        "state": "modified",
+        "note": "原tag明确species，原站ena_(series)正文说明主角属于更大ENA群体，样本语境一致。保留ENA专名并译出种族类别，不追加颜色或外貌限制。"
+      },
+      "pact_holder": {
+        "state": "modified",
+        "note": "原站公开标注语境为光之美少女并含pouch；万代两款Pact Carry官方说明其装入变身器并携带。结合英文holder判断收纳套义属于本地推断，不翻成契约持有者，不限定具体某一款Pact。"
+      },
+      "vistamp": {
+        "state": "modified",
+        "note": "原站公开语境为假面骑士利维斯，东映图鉴明确バイスタンプ为变身等用途的印章形道具。保留Vistamp专名与作品限定，不猜译成带扣，不虚构中文官方名称。"
+      },
+      "homeworld_gem_uniform": {
+        "state": "modified",
+        "note": "原tag明确Homeworld Gem uniform，公开标注语境为Steven Universe且原站gem_(steven_universe)定义证实宝石人种族。保留Homeworld专名并译出制服类别，作品限定来自语境推断，没有声称有精确制服Wiki。"
+      },
+      "bend": {
+        "state": "rejected",
+        "note": "原站精确Wiki明确标为歧义，指向俯身、前倾、伸展、柔韧等多个标签；拒绝本轮统一译为弯腰，保留原空数据。结案的是歧义新提案，不合并、禁用或迁移标签。"
+      },
+      "bending": {
+        "state": "rejected",
+        "note": "原站精确Wiki明确标为歧义，与bend同样可能对应多个姿态；拒绝本轮笼统弯腰译法，保留原空数据，不宣称已确定唯一中文词义。"
+      },
+      "broken_skin": {
+        "state": "rejected",
+        "note": "原站精确Wiki明确标为歧义，应分别使用cracked_skin或torn_skin。拒绝本轮未分裂纹与撕裂的新提案，保留空旧数据，不自动迁移tag。"
+      }
+    },
+    "evidence": [
+      "toolbox_nodef_20261129_round2/official_deferred_evidence_01.json",
+      "toolbox_nodef_20261129_round2/deferred_context_01.json",
+      "toolbox_nodef_20261129_round2/wiki-4.json",
+      "toolbox_nodef_20261129_round2/wiki-5.json",
+      "toolbox_nodef_20261129_round2/wiki-8.json"
+    ],
+    "limitation": "6项仍待核：whisp、carrier、structure、hanging_on、wrist_extended、calling_card。非独立精确Wiki支持的语境推断已逐项说明，不以共现等同精确定义；3个rejected仅关闭歧义新译，原库数据保持。"
+  },
+  "manual_after": 12241,
+  "preserved_other_entries": 12236,
+  "remaining_deferred": [
+    "whisp",
+    "carrier",
+    "structure",
+    "hanging_on",
+    "wrist_extended",
+    "calling_card"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"eyepatch_bikini\"}, {\"tag\": \"sailor\"}, {\"tag\": \"large_hat\"}, {\"tag\": \"burn_scar\"}, {\"tag\": \"holding_smoking_pipe\"}, {\"tag\": \"soul_gem\"}, {\"tag\": \"finger_to_cheek\"}, {\"tag\": \"mechanical_tail\"}, {\"tag\": \"cracked_skin\"}, {\"tag\": \"tiger\"}, {\"tag\": \"2022\"}, {\"tag\": \"unaligned_breasts\"}, {\"tag\": \"numbered\"}, {\"tag\": \"fur-trimmed_hood\"}, {\"tag\": \"surreal\"}, {\"tag\": \"remote_control\"}, {\"tag\": \"ribbon-trimmed_thighhighs\"}, {\"tag\": \"swimming\"}, {\"tag\": \"bar_(place)\"}, {\"tag\": \"button_badge\"}, {\"tag\": \"puffy_detached_sleeves\"}, {\"tag\": \"candy_apple\"}, {\"tag\": \"throwing\"}, {\"tag\": \"heart_tattoo\"}, {\"tag\": \"covered_face\"}]",
+  "response": "[{\"tag\": \"eyepatch_bikini\", \"aliases\": []}, {\"tag\": \"sailor\", \"aliases\": [\"水手\"]}, {\"tag\": \"large_hat\", \"aliases\": [\"大帽子\", \"大檐帽\"]}, {\"tag\": \"burn_scar\", \"aliases\": [\"烧伤疤痕\", \"烧伤疤\"]}, {\"tag\": \"holding_smoking_pipe\", \"aliases\": [\"拿着烟斗\", \"手持烟斗\"]}, {\"tag\": \"soul_gem\", \"aliases\": [\"灵魂宝石\"]}, {\"tag\": \"finger_to_cheek\", \"aliases\": [\"手指贴脸\", \"手指抵脸颊\"]}, {\"tag\": \"mechanical_tail\", \"aliases\": [\"机械尾巴\"]}, {\"tag\": \"cracked_skin\", \"aliases\": [\"龟裂皮肤\"]}, {\"tag\": \"tiger\", \"aliases\": [\"老虎\", \"虎\"]}, {\"tag\": \"2022\", \"aliases\": []}, {\"tag\": \"unaligned_breasts\", \"aliases\": []}, {\"tag\": \"numbered\", \"aliases\": [\"编号的\", \"带编号\"]}, {\"tag\": \"fur-trimmed_hood\", \"aliases\": [\"毛边兜帽\"]}, {\"tag\": \"surreal\", \"aliases\": [\"超现实\"]}, {\"tag\": \"remote_control\", \"aliases\": [\"遥控器\"]}, {\"tag\": \"ribbon-trimmed_thighhighs\", \"aliases\": [\"缎带饰边长筒袜\", \"带蝴蝶结饰边的过膝袜\"]}, {\"tag\": \"swimming\", \"aliases\": [\"游泳\"]}, {\"tag\": \"bar_(place)\", \"aliases\": [\"酒吧\"]}, {\"tag\": \"button_badge\", \"aliases\": [\"徽章\", \"别针徽章\"]}, {\"tag\": \"puffy_detached_sleeves\", \"aliases\": [\"泡泡袖套袖\", \"蓬松分离式袖套\"]}, {\"tag\": \"candy_apple\", \"aliases\": [\"糖苹果\", \"焦糖苹果\"]}, {\"tag\": \"throwing\", \"aliases\": [\"投掷\", \"扔\"]}, {\"tag\": \"heart_tattoo\", \"aliases\": [\"爱心纹身\", \"心形纹身\"]}, {\"tag\": \"covered_face\", \"aliases\": [\"遮脸\", \"脸被遮住\"]}]",
+  "elapsed_seconds": 1.724,
+  "usage": {
+    "input_other": 448,
+    "input_cached": 128,
+    "output": 519
+  },
+  "omitted_aliases": [
+    {
+      "tag": "tiger",
+      "alias": "虎",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "throwing",
+      "alias": "扔",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"eyepatch_bikini\", \"aliases\": []}, {\"tag\": \"sailor\", \"aliases\": [\"水手\"]}, {\"tag\": \"large_hat\", \"aliases\": [\"大帽子\", \"大檐帽\"]}, {\"tag\": \"burn_scar\", \"aliases\": [\"烧伤疤痕\", \"烧伤疤\"]}, {\"tag\": \"holding_smoking_pipe\", \"aliases\": [\"拿着烟斗\", \"手持烟斗\"]}, {\"tag\": \"soul_gem\", \"aliases\": [\"灵魂宝石\"]}, {\"tag\": \"finger_to_cheek\", \"aliases\": [\"手指贴脸\", \"手指抵脸颊\"]}, {\"tag\": \"mechanical_tail\", \"aliases\": [\"机械尾巴\"]}, {\"tag\": \"cracked_skin\", \"aliases\": [\"龟裂皮肤\"]}, {\"tag\": \"tiger\", \"aliases\": [\"老虎\"]}, {\"tag\": \"2022\", \"aliases\": []}, {\"tag\": \"unaligned_breasts\", \"aliases\": []}, {\"tag\": \"numbered\", \"aliases\": [\"编号的\", \"带编号\"]}, {\"tag\": \"fur-trimmed_hood\", \"aliases\": [\"毛边兜帽\"]}, {\"tag\": \"surreal\", \"aliases\": [\"超现实\"]}, {\"tag\": \"remote_control\", \"aliases\": [\"遥控器\"]}, {\"tag\": \"ribbon-trimmed_thighhighs\", \"aliases\": [\"缎带饰边长筒袜\", \"带蝴蝶结饰边的过膝袜\"]}, {\"tag\": \"swimming\", \"aliases\": [\"游泳\"]}, {\"tag\": \"bar_(place)\", \"aliases\": [\"酒吧\"]}, {\"tag\": \"button_badge\", \"aliases\": [\"徽章\", \"别针徽章\"]}, {\"tag\": \"puffy_detached_sleeves\", \"aliases\": [\"泡泡袖套袖\", \"蓬松分离式袖套\"]}, {\"tag\": \"candy_apple\", \"aliases\": [\"糖苹果\", \"焦糖苹果\"]}, {\"tag\": \"throwing\", \"aliases\": [\"投掷\"]}, {\"tag\": \"heart_tattoo\", \"aliases\": [\"爱心纹身\", \"心形纹身\"]}, {\"tag\": \"covered_face\", \"aliases\": [\"遮脸\", \"脸被遮住\"]}]"
+}

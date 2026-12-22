@@ -1,0 +1,10 @@
+{
+  "state": "applied_verified",
+  "planned": 1000,
+  "initial_translation": "已完成全部1000词，两次各500词命令均exit0；全局初译断点7725，勿重付费初译。",
+  "reviewed_through_1based": 1000,
+  "next_review": "已保存并通过finish_checkpoint；继续round7。",
+  "wiki_files": "wiki-0.json、wiki-1.json共26次精确标题查询已审读。",
+  "storage": "本批全部1000词冷读、6586条旧维护及4份原库散列核对通过。",
+  "note": "已逐词审完，原站歧义4词暂缓；nyan旧单字喵按增量规则保留，不作为新的审查提案重发。"
+}

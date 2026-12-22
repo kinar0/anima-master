@@ -1,0 +1,142 @@
+{
+  "source": {
+    "target": "toolbox",
+    "scope": "DeepSeek 初译；本地差异审核，模型复核按需使用"
+  },
+  "records": [
+    {
+      "tag": "from_above",
+      "definition": "相机从上方向下拍摄",
+      "trap": "",
+      "contrasts": [
+        [
+          "looking_down",
+          "相机方向不同于人物视线"
+        ]
+      ],
+      "categories": [
+        "镜头"
+      ],
+      "aliases": [
+        {
+          "alias": "测试词0",
+          "ambiguous": true,
+          "owners": [
+            "cowboy_shot"
+          ],
+          "language_note": "模型复核通过"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "测试词0",
+          "reason": "共享中文说法，核对语义后可保留：cowboy_shot"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "looking_down",
+      "definition": "人物视线向下",
+      "trap": "",
+      "contrasts": [
+        [
+          "from_above",
+          "人物视线不同于相机方向"
+        ]
+      ],
+      "categories": [],
+      "aliases": [
+        {
+          "alias": "测试词1",
+          "ambiguous": true,
+          "owners": [
+            "wet_clothes"
+          ],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "测试词1",
+          "reason": "共享中文说法，核对语义后可保留：wet_clothes"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "cowboy_shot",
+      "definition": "包含头部的大腿以上构图",
+      "trap": "与牛仔服饰无关",
+      "contrasts": [],
+      "categories": [
+        "镜头"
+      ],
+      "aliases": [
+        {
+          "alias": "测试词0",
+          "ambiguous": true,
+          "owners": [
+            "from_above"
+          ],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "测试词0",
+          "reason": "共享中文说法，核对语义后可保留：from_above"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    },
+    {
+      "tag": "wet_clothes",
+      "definition": "衣物被水浸湿",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "aliases": [
+        {
+          "alias": "测试词1",
+          "ambiguous": true,
+          "owners": [
+            "looking_down"
+          ],
+          "language_note": "待人工核对"
+        }
+      ],
+      "source_present": true,
+      "local_coverage": "not_checked",
+      "focus": true,
+      "issues": [
+        {
+          "alias": "测试词1",
+          "reason": "共享中文说法，核对语义后可保留：looking_down"
+        }
+      ],
+      "positive_examples": [],
+      "counterexamples": [],
+      "confirmed_context": [],
+      "prior_basis": "目标：Toolbox 词库。DeepSeek 提案与复核不是最终采纳，仍需审查。"
+    }
+  ]
+}

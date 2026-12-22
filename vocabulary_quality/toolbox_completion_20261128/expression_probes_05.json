@@ -1,0 +1,328 @@
+{
+  "cases": [
+    {
+      "target": "licking_leg",
+      "text": "腿被舔着。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "licking_leg"
+      ]
+    },
+    {
+      "target": "licking_leg",
+      "text": "他用手拍着腿。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": []
+    },
+    {
+      "target": "blood_on_shoulder",
+      "text": "肩膀上沾着血。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "blood_on_shoulder"
+      ]
+    },
+    {
+      "target": "blood_on_shoulder",
+      "text": "手掌上沾着血。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "in_palm"
+      ]
+    },
+    {
+      "target": "bug_bite",
+      "text": "她被虫子咬了。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "bug_bite"
+      ]
+    },
+    {
+      "target": "bug_bite",
+      "text": "她戴着虫子造型的发卡。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "bug",
+        "worm",
+        "hairclip",
+        "hairpin"
+      ]
+    },
+    {
+      "target": "frog_on_head",
+      "text": "头上有青蛙。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "frog_on_head"
+      ]
+    },
+    {
+      "target": "frog_on_head",
+      "text": "青蛙在地上。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "frog",
+        "on_ground"
+      ]
+    },
+    {
+      "target": "wash_cloth",
+      "text": "她拿着洗脸巾。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "holding",
+        "wash_cloth"
+      ]
+    },
+    {
+      "target": "wash_cloth",
+      "text": "她拿着擦桌子的抹布。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "holding",
+        "table",
+        "desk",
+        "cleaning_rag"
+      ]
+    },
+    {
+      "target": "drinking_blood",
+      "text": "吸血鬼正在饮用血液。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "vampire",
+        "drinking_blood"
+      ]
+    },
+    {
+      "target": "drinking_blood",
+      "text": "吸血鬼嘴角沾着血。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "vampire"
+      ]
+    },
+    {
+      "target": "snake_wrapped_around_neck",
+      "text": "脖子被蛇缠住。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "snake_wrapped_around_neck"
+      ]
+    },
+    {
+      "target": "snake_wrapped_around_neck",
+      "text": "蛇缠绕在树枝上。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "snake_bondage",
+        "on_branch"
+      ]
+    },
+    {
+      "target": "spitting_on_another",
+      "text": "他被别人吐口水。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "spitting_on_another"
+      ]
+    },
+    {
+      "target": "spitting_on_another",
+      "text": "他向地上吐口水。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "on_ground",
+        "spitting"
+      ]
+    },
+    {
+      "target": "holding_feet",
+      "text": "她用手抓住脚。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "holding_feet"
+      ]
+    },
+    {
+      "target": "holding_feet",
+      "text": "她用手抓住帽子。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "grabbing",
+        "catching",
+        "hat"
+      ]
+    },
+    {
+      "target": "holding_own_hand",
+      "text": "她自己的双手握在一起。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "holding_own_hand"
+      ]
+    },
+    {
+      "target": "holding_own_hand",
+      "text": "她握着另一个人的手。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": []
+    },
+    {
+      "target": "pinky_to_mouth",
+      "text": "小指靠近自己的嘴唇。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "pinky_to_mouth"
+      ]
+    },
+    {
+      "target": "pinky_to_mouth",
+      "text": "小指靠近别人的嘴唇。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "lips"
+      ]
+    },
+    {
+      "target": "sailor_moon_pose",
+      "text": "她摆出水手月亮变身姿势。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "sailor_moon_pose"
+      ]
+    },
+    {
+      "target": "sailor_moon_pose",
+      "text": "她摆出我要代替月亮惩罚你的登场姿势。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "moon",
+        "punishment",
+        "pose",
+        "gesture"
+      ]
+    },
+    {
+      "target": "heart_bikini",
+      "text": "她穿着心形罩杯比基尼。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "heart_bikini"
+      ]
+    },
+    {
+      "target": "heart_bikini",
+      "text": "她穿着带心形印花的比基尼。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "heart_print",
+        "bikini"
+      ]
+    },
+    {
+      "target": "giving_flower",
+      "text": "他把花递给别人。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "giving_flower"
+      ]
+    },
+    {
+      "target": "giving_flower",
+      "text": "他正在浇花。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": []
+    },
+    {
+      "target": "holding_gag",
+      "text": "她手里拿着口塞。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "holding_gag"
+      ]
+    },
+    {
+      "target": "holding_gag",
+      "text": "她嘴里戴着口塞。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "gag",
+        "gagged"
+      ]
+    },
+    {
+      "target": "headband_around_neck",
+      "text": "她脖子上套着头带。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "headband_around_neck"
+      ]
+    },
+    {
+      "target": "headband_around_neck",
+      "text": "她把头带戴在额头上。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "headband",
+        "forehead"
+      ]
+    },
+    {
+      "target": "food_on_legs",
+      "text": "腿上放着食物。",
+      "expected": true,
+      "retrieved": true,
+      "candidates": [
+        "food_on_legs"
+      ]
+    },
+    {
+      "target": "food_on_legs",
+      "text": "桌上放着食物。",
+      "expected": false,
+      "retrieved": false,
+      "candidates": [
+        "on_table",
+        "food"
+      ]
+    }
+  ],
+  "count": 34,
+  "observed_expected": 34,
+  "mismatches": [],
+  "limitation": "仅17组本地自然句及近邻反例；额外候选也留存。不是整体准确率、任意人名插入或端到端生图验证。未为了匹配用例修改解析器。"
+}

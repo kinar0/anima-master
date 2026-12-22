@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "from_above",
+    "approved_aliases": []
+  },
+  {
+    "tag": "looking_down",
+    "approved_aliases": []
+  },
+  {
+    "tag": "cowboy_shot",
+    "approved_aliases": []
+  },
+  {
+    "tag": "wet_clothes",
+    "approved_aliases": []
+  },
+  {
+    "tag": "dirty_clothes",
+    "approved_aliases": []
+  },
+  {
+    "tag": "ponytail",
+    "approved_aliases": []
+  },
+  {
+    "tag": "smile",
+    "approved_aliases": [
+      "测试笑容"
+    ]
+  }
+]

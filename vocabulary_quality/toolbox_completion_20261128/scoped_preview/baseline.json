@@ -1,0 +1,39 @@
+{
+  "scope_reason": "no_definition",
+  "preview_only": true,
+  "directory": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb",
+  "base_revision": "57a1371884b9155f75a05bd212ad606826db43e62564e18b4b61cbc00417bab7",
+  "planned_tags": [
+    "tiger_stripes",
+    "champion's_tunic_(zelda)",
+    "yurigaoka_girls_academy_school_uniform",
+    "striped_hair",
+    "kiyosumi_school_uniform",
+    "brazilian_flag",
+    "ivy",
+    "zero_gravity",
+    "fishing_line",
+    "odaiba_girls_high_school_uniform",
+    "arm_over_head",
+    "cash_register",
+    "pubic_tattoo_through_clothing",
+    "tsuwabuki_high_school_uniform",
+    "holding_baton",
+    "pleated_sleeves",
+    "table_tennis_paddle",
+    "package",
+    "herensuge_girls_academy_school_uniform",
+    "iris_(flower)",
+    "multiple_hair_clips",
+    "flower_on_chest",
+    "shorts_aside",
+    "angel_wing_uniform",
+    "patterned_legwear"
+  ],
+  "original_files_sha256": {
+    "tags_index_v2.json": "9f65b55527f4e219d8e41f41dc3f9c717774539d7c473552ffcc15250d35466f",
+    "tag_gloss.json": "77ad49e97fe04241b7d930a77c2319350a0ff278d4751331b2a793c6ac73cf87",
+    "tag_browse.json": "4f90a3608afa494025cc783510d4752c5ead52da5eb7360b1c210dfa379a46ca",
+    "tag_deprecated.json": "0a500e1f4f3e7fbb286f5851483d2c963898b2be12167aef4335664963e5578b"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "source": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\review\\transcripts\\1795880770291894700.json",
+  "reason": "WinError 5 replacing translated.json after successful reply",
+  "saved_before": 8925,
+  "saved_after": 8950,
+  "recovered_tags": [
+    "drawing_on_another's_face",
+    "flower_bed",
+    "ginkgo_tree",
+    "markings",
+    "rainbow_bikini",
+    "rape_face",
+    "sail",
+    "smelling_flower",
+    "trolling",
+    "vest_lift",
+    "bokura_wa_ima_no_naka_de",
+    "hands_on_another's_neck",
+    "lipstick_mark_on_testicles",
+    "torn_kimono",
+    "traffic",
+    "aqua_lips",
+    "aquiline_nose",
+    "bkub_(style)",
+    "cornrows",
+    "glass_writing",
+    "lace_collar",
+    "pleated_shirt",
+    "colored_condom",
+    "light_persona",
+    "mole_on_chest"
+  ],
+  "omitted_aliases": [
+    {
+      "tag": "sail",
+      "alias": "帆",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "raw_response_changed": false,
+  "new_model_calls": 0
+}

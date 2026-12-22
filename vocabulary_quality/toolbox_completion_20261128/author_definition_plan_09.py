@@ -1,0 +1,186 @@
+"""Handwritten meanings for the next bounded slice of existing tags."""
+import json
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+text='''nozomi_(blue_archive)_(cosplay)|装扮成《蔚蓝档案》的望。
+oversized_spoon|尺寸明显超出通常大小的勺子。
+palette_suit|名为Palette Suit的特定服装样式，保留专名，不指普通调色板。
+panty_gag|把内裤作为堵嘴物塞在嘴里。
+pepperoni_pizza|以意式辣香肠片为配料的披萨。
+pinky_to_mouth|小指放在自己嘴边、唇边或靠近嘴唇的位置。
+pinstripe_bow|带细线条纹图案的蝴蝶结。
+pinstripe_coat|带细线条纹图案的大衣、外套。
+polyhedral_dice|具有多个平面的多面体骰子。
+red_poncho|红色的庞丘式罩衣、雨披式披衫。
+remington_arms|雷明顿武器公司及其枪械品牌。
+sailor_moon_pose|水手月亮变身过程中或结束时的姿势，不指「我要代替月亮惩罚你」的登场动作。
+silver_nails|呈银色的指甲、美甲。
+skort|外观像裙子、内部结合短裤结构的裙裤。
+sour_(taste)|尝到类似柠檬的酸味及其表情反应。
+spoken_sound_effect|出现在对话气泡中的拟声词、音效字。
+stickam|用于直播绘画等内容的Stickam平台及相关直播作品标记。
+storage_room|用于存放物品的储藏室、储物间。
+strawberry_syrup|草莓口味的糖浆。
+tomato_(sword)|古石比兽第三套服装所配的紫色宝石刀刃武士刀Tomato。
+toy_robot|以机器人为造型的玩具。
+turks_(ff7)|《最终幻想VII》中的塔克斯组织及其成员。
+united_states_marine_corps|美国海军陆战队及其相关表现。
+urban_legend|在现代社会流传的都市传说。
+zinogre_(armor)|《怪物猎人》中以雷狼龙素材制成的防具套装。
+abhaya_mudra|以举起手掌等动作表示无畏、安抚含义的施无畏印。
+benelli_m4|伯奈利M4半自动霰弹枪。
+bougainvillea_(flower)|三角梅、九重葛的花及周围鲜艳的苞片。
+breast_sucking_through_clothes|隔着衣物吸吮乳房，衣物仍位于嘴与乳房之间。
+checkered_pants|带棋盘格、方格图案的裤子。
+chest_cannon|安装或位于胸部位置的火炮。
+coat_rack|用来悬挂衣物、帽子等的衣帽架。
+coelacanth|腔棘鱼这一类鱼。
+deadpan|脸上缺乏明显情绪变化的平淡、无表情神态。
+decorating|为人、物或空间添加装饰、进行布置的动作。
+double_gyaru_v|双手同时做辣妹V字手势。
+eating_flower|把花朵作为食物吃下或正在吃花。
+grey_scrunchie|灰色的布质蓬松发圈。
+hands_on_own_crotch|双手放在自己的裆部，而非另一个人的裆部。
+karuta_(card_game)|日式歌牌、歌留多纸牌游戏及其牌具。
+kino_makoto's_school_uniform|《美少女战士》中木野真琴转学前的校服。
+male_pregnancy|男性处于怀孕状态。
+molten_metal|经熔化呈液态的金属。
+purple_pansy|紫色的三色堇花。
+qinghua_(porcelain)|在白色瓷胎上以蓝色纹样装饰的青花瓷。
+rabbit_symbol|作为标志、符号呈现的兔子图形。
+radial_gradient_background|颜色从中心沿径向变化的渐变背景。
+reflex_sight|以反射光学方式呈现瞄准标记的瞄具，如反射式红点瞄具。
+safe_(container)|用于保管贵重物品的保险箱、保险柜。
+scottish_fold|耳朵向前折叠的苏格兰折耳猫品种。
+seeing_stars|眩晕、受击等情况下以星星表现的眼冒金星效果。
+silver_bodysuit|银色的一体式紧身衣。
+standard_manufacturing_dp-12|Standard Manufacturing公司的DP-12双管泵动霰弹枪。
+strawberry_plant|草莓的植株，而非单独的草莓果实。
+suppository|插入身体腔道后发挥作用的固体栓剂。
+suspension_bridge|以主缆和吊索悬吊桥面的悬索桥。
+the_magician_(tarot)|塔罗牌大阿卡那中的魔术师牌。
+weaponized_instrument|被制成武器或当作武器使用的乐器。
+winford_academy_uniform|Winford学院的学生制服。
+withered|植物等失去生机、水分而枯萎的状态。
+armadillo_ears|犰狳形态、犰狳特征的耳朵。
+blue_nose|呈蓝色的鼻子。
+cavalry|骑乘坐骑作战的骑兵。
+curling_iron|通过加热使头发卷曲的卷发棒。
+curly_ends|头发末端、发梢卷曲的发型特征。
+dark_rhongomyniad_(fate)|Fate中阿尔托莉雅Lancer Alter使用的被污染的伦戈米尼亚德。
+dark_type_theme_(pokemon)|采用《宝可梦》恶属性元素的主题设计。
+diagonal-striped_bikini|带斜向条纹图案的比基尼。
+frilled_sweater|带荷叶边、褶边装饰的毛衣。
+frilled_tank_top|带荷叶边、褶边装饰的无袖背心上衣。
+gradient_scarf|颜色呈渐变效果的围巾。
+gradient_text|字形颜色呈渐变效果的文字。
+grey_bridal_gauntlets|灰色的婚礼用露指长护手。
+haori_on_shoulders|羽织披搭在肩上，而非正常把双臂穿入袖中。
+heart_bikini|上装或下装本身呈心形的比基尼，不指仅有爱心印花。
+heaven|作为超自然、宗教等概念的天国、天堂场景。
+holding_planet|手持、手托星球或其缩小表现。
+holding_snake|用手拿着、托着蛇。
+jack-in-the-box|打开盒盖时玩偶会弹出的弹簧玩偶盒。
+mg34|德国MG34通用机枪。
+misplaced_genitals|性器官或乳房被其他身体部位置换，或替代其他部位的错位表现。
+modakawa_dress|由Modakawa销售并流行的露背挂脖镂空链条连衣裙样式。
+ninomae_ina'nis_(cosplay)|装扮成虚拟主播一伊那尔栖。
+nipple_stimulation_(female_on_male)|女性角色对男性角色的乳头进行刺激。
+oda_eiichirou_(style)|模仿漫画家尾田荣一郎作品的绘画风格。
+pink_frills|粉色的荷叶边、褶边装饰。
+standing_on_another's_head|双脚或脚站踏在另一个人的头上。
+tickling_nipples|轻挠乳头使其受到刺激的动作。
+tied_hoodie_strings|连帽衫的抽绳被系起、打结的状态。
+xbox_controller|Xbox系列游戏控制器、手柄。
+bell_tower|安装钟、用于报时或鸣钟的钟楼、钟塔。
+broken_door|门损坏、破裂或不能正常使用的状态。
+broken_umbrella|结构或伞面损坏的伞，不限定只为伞面撕裂。
+clamp_(circle)_(style)|模仿漫画创作团体CLAMP作品的绘画风格。
+diverdiva|《Love Live! 虹咲学园》中的DiverDiva双人组合。
+downwards_triangle_mouth|以尖端朝下的三角形表现的嘴部形状。
+feather_cape|以羽毛为主要材料或覆盖羽毛的披风。
+fur-trimmed_tube_top|边缘镶有毛皮的抹胸上衣。
+furry_and_humanization|同一角色的类人非人形态与人类化形态同框，原站有效别名指向humanoid_and_humanization。
+glass_ceiling|由玻璃构成的天花板，不指职场晋升障碍的比喻。
+holding_own_hand|一只手握着自己的另一只手。
+image_warping|对图像施加扭曲、形变的视觉效果。
+indonesian_clothes|具有印度尼西亚特色的服饰。
+kinoko_no_yama|明治蘑菇山蘑菇形巧克力饼干零食。
+le_mans_prototype|用于耐力赛车赛事的勒芒原型赛车。
+mclaren|迈凯伦汽车、赛车品牌及其车辆。
+mutsuki_face_(azur_lane)|仿照《碧蓝航线》睦月Q版立绘的特定脸部表情。
+no_tattoo|角色原本惯有的纹身未出现，而非泛指任何没有纹身的人。
+outseal|《苍翼默示录》中枣麻衣使用的长枪Outseal。
+polka_dot_pants|带圆点、波点图案的裤子。
+puffy_lips|外观丰满、厚实或鼓起的嘴唇。
+sliced|物体已经被切开、切成片的状态。
+steamroller|用重型滚筒压实路面等材料的压路机。
+strawberry_bra|带草莓造型或草莓主题装饰的胸罩。
+takenoko_no_sato|明治竹笋之里竹笋形巧克力饼干零食。
+tensa_zangetsu_(bankai)|《死神》中黑崎一护斩魄刀的卍解天锁斩月。
+thighhigh_gaiters|长度达到大腿的护腿套、鞋罩式腿套。
+united_states_medal_of_honor|美国军人荣誉勋章及其勋章外观。
+void_(guilty_crown)|《罪恶王冠》中以虚空能力具现的器物。
+wooden_bathtub|木材制成的浴缸、浴盆。
+youkai_academy_school_uniform|《十字架与吸血鬼》中妖怪学园学生穿的制服。
+afterglow_(bang_dream!)|《BanG Dream!》中的Afterglow乐队。
+audi|奥迪汽车品牌及其车辆。
+aymr_(fire_emblem)|《火焰纹章 风花雪月》中为艾黛尔贾特制造的斧型武器Aymr。
+bad_apple!!|《东方幻想乡》第三关道中曲Bad Apple!!及其知名改编、相关影像表现。
+chipped_tooth|牙齿边缘崩缺、出现缺角。
+compass_rose|表示罗盘方位的放射状方位图。
+cover_bikini_girl_(gta_vi)_(cosplay)|装扮成《侠盗猎车手VI》封面中的比基尼女孩。
+duck_hair_ornament|鸭子造型的发饰。
+fish_costume|以鱼类为整体造型的扮装服。
+food_on_legs|食物位于腿部上方、表面。
+freezer|用于低温冷冻保存物品的冰柜、冷冻柜。
+frenulum_piercing|阴茎系带处的穿孔及佩戴的饰环等。
+grey_mittens|灰色的连指手套。
+headband_around_neck|原用于头部的发带、头带套在脖子上。
+hinadan|日本女儿节摆放雏人偶的阶梯式台架。
+holding_gag|用手拿着堵嘴用具，不等于嘴里已戴着口塞。
+iguana|鬣蜥这一类蜥蜴。
+l'antica_(idolmaster)|《偶像大师 闪耀色彩》中的L'Antica组合。
+lahti-saloranta_m/26|芬兰拉赫蒂—萨洛兰塔M/26轻机枪。
+lap_pov|从角色腿上、膝上位置观察的视角。
+m134_minigun|M134多管旋转式机枪。
+mole_under_breast|乳房下方位置的痣。
+nintendo_64|任天堂64家用游戏机。
+number_four_(asl)|美式手语数字四：除拇指外的四指伸出，通常张开。
+rathalos_(armor)|《怪物猎人》中以雄火龙素材制成的防具套装。
+red_cross_tie|红色的交叉式领饰、交叉领带。
+remnant_cube_(wuthering_waves)|《鸣潮》一周年活动中模仿可玩角色外貌的方块状AI造物。
+sex_doll|用于性爱用途的人形玩偶。
+steel_type_theme_(pokemon)|采用《宝可梦》钢属性元素的主题设计。
+sternum|位于胸部前方中央、连接肋骨的胸骨。
+telepathic_sex|因与他人或物体的精神、身体联系而远程受到性刺激。
+underwear_around_one_leg|脱下或滑落的内衣裤只套在一条腿周围。
+wet_and_messy|身体被湿润、黏稠等物质覆盖的相关癖好表现。
+wrapping|用材料包住物品、进行包装的动作。
+yin_yang_earrings|带阴阳、太极图案的耳环。
+zebra_tail|斑马的尾巴或具有斑马尾巴特征的尾部。
+air_current|空气流动形成的气流及其可见表现。
+alternate_eyewear|角色佩戴了不同于原设定眼镜的眼镜。
+bandaid_on_chest|胸口贴有创可贴。
+battle_effectiveness_award|美国海军的Battle E战斗效能奖及其标志，也包括舰C萨拉托加的相关发饰。
+carcano|意大利卡尔卡诺系列步枪。
+cherub|通常表现为胖娃娃形象的小天使、基路伯；不等同于持爱之弓箭的丘比特。
+donut_hair_ornament|甜甜圈造型的发饰。
+fortress|具有防御设施的要塞、堡垒。
+fubuki_(kancolle)_(cosplay)|装扮成《舰队Collection》的吹雪。
+giving_flower|把花送给、递给他人的动作。
+glowing_heart|发光的心形、爱心图形。
+graphics_card|计算机用于图形处理与输出的显卡。
+hair_straightener|利用加热夹板等使头发拉直的直发器。
+headache|头部疼痛及其表现。
+holding_blood_bag|用手拿着、托着血袋。
+holding_feet|用手握住、抓着脚部，不限定脚属于自己还是别人。
+japanese_national_soccer_team_uniform|日本国家足球队的队服。
+king_saw|《黑岩射手》中黑金锯所用的大剑King Saw。'''
+definitions=dict(line.split('|',1) for line in text.splitlines())
+rows=json.loads((HERE/'next_definition_rows_09.json').read_text('utf-8'))
+pending={'carrier':'英文多义，原暂缓仍有效。','lifestream':'无精确Wiki，无作品限定的原tag尚需核实具体指向。','butterfly_swords':'精确Wiki缺失，需区分中国双短刀与字面的蝴蝶剑，不为数量补造。'}
+assert set(definitions)|set(pending)=={r['tag'] for r in rows}
+assert not set(definitions)&set(pending)
+plan={'state':'manually_curated','definitions':definitions,'scope':'第二批原序201—400中的空释义，既有非空释义不覆盖','method':'逐词人工编写普通词构词意义及已审专名；疑点引用原站精确Wiki、有效别名关系，未自动将模型别名转释义。','evidence':['toolbox_nodef_20261129_round2/curation.py','toolbox_nodef_20261129_round2/alias_evidence_01.json','toolbox_nodef_20261129_round2/wiki-0.json','toolbox_nodef_20261129_round2/wiki-2.json','toolbox_nodef_20261129_round2/wiki-3.json','toolbox_nodef_20261129_round2/wiki-7.json','toolbox_nodef_20261129_round2/wiki-10.json'],'pending':pending,'review_notes':{'lap_pov':'精确Wiki只规定位置，不把仰视作为必要限定。','heart_bikini':'心形结构，不等价于心形印花。','pinky_to_mouth':'原站是靠近自己嘴唇，小指未必触碰。','furry_and_humanization':'复用此前有效别名关系，不能缩为仅兽人。','no_tattoo':'保留角色原设定缺失关系。'},'limits':'普通构词释义包含人工语义判断，不声称都有精确Wiki；无图片、无生成调用，缺证项单列。'}
+dest=HERE/'nodef_definition_plan_09.json';assert not dest.exists();dest.write_text(json.dumps(plan,ensure_ascii=False,indent=2)+'\n','utf-8');print(len(definitions))

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "人工笑容"
+      ],
+      "categories": [],
+      "definition": "人工维护的笑容",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 778,
+  "keep_current": 218,
+  "deferred": [
+    "pilot_suit",
+    "pouty_lips",
+    "indian_clothes",
+    "hands_on_own_breasts"
+  ],
+  "new_aliases": 1179,
+  "removed_aliases": 151,
+  "applied": true,
+  "imported": 778,
+  "manual_after": 7364,
+  "preserved_prior_manual": 6586,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 18188,
+    "input_cached": 5120,
+    "output": 22924
+  },
+  "wiki_lookups": 85,
+  "cumulative_checkpoint_rows": 7725,
+  "remaining_default_candidates": 7798,
+  "next_tags": [
+    "gradient_halo",
+    "holding_mallet",
+    "groceries",
+    "mechanic",
+    "orange_juice",
+    "plaid_lapels",
+    "standard_bearer",
+    "transverse_flute",
+    "ass_press",
+    "green_pajamas"
+  ],
+  "pending_in_batch": 0,
+  "limitation": "逐词查看新旧差异，集中修订疑点；保留的旧别名不代表已全部重新验收。仅本地维护，非端到端生图验证。"
+}

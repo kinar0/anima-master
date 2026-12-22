@@ -1,0 +1,32 @@
+{
+  "tag": "garderobe_uniform",
+  "url": "https://danbooru.donmai.us/posts.json?tags=garderobe_uniform&limit=5&only=id%2Ctag_string_copyright%2Ctag_string_character",
+  "rows": [
+    {
+      "id": 10866408,
+      "tag_string_copyright": "my-otome",
+      "tag_string_character": "erstin_ho"
+    },
+    {
+      "id": 9573868,
+      "tag_string_copyright": "my-otome",
+      "tag_string_character": "natsuki_kruger shizuru_viola"
+    },
+    {
+      "id": 9456306,
+      "tag_string_copyright": "my-otome",
+      "tag_string_character": "haruka_armitage natsuki_kruger shizuru_viola"
+    },
+    {
+      "id": 9456297,
+      "tag_string_copyright": "my-otome",
+      "tag_string_character": "natsuki_kruger shizuru_viola"
+    },
+    {
+      "id": 4039939,
+      "tag_string_copyright": "my-otome",
+      "tag_string_character": "nina_wang"
+    }
+  ],
+  "limitation": "文字标注用于定位作品语境，不据共现推断衣服构成。精确制服名称由官方文字另证。"
+}

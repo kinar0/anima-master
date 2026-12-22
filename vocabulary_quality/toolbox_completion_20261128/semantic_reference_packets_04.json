@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "target": "armlock",
+      "text": "他从腋下扣住对方。",
+      "rendered": "- 从腋下扣住对方 => armlock — 从腋下扣住对方加以控制，类似双臂反扣但不把手放在对方颈后；不指十字固等关节技。；易误读：原站此词指从腋下扣住对方的控制姿势，不是十字固armbar、木村锁kimura_lock，也不把手放在对方颈后形成full_nelson。",
+      "diagnostics": {
+        "mode": "reference",
+        "state": "ready",
+        "queries": 2,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "armlock",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 136,
+        "added_chars_upper_bound": 736,
+        "max_chars": 1200,
+        "load_ms": 9601.48,
+        "elapsed_ms": 9638.56,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      }
+    },
+    {
+      "target": "stitching",
+      "text": "她正在用针线缝合。",
+      "rendered": "- 用针线缝合 => stitching — 使用穿了线的缝衣针进行缝纫、缝合的动作，不只是已形成的缝线。；易误读：描述使用穿线针正在缝制、缝合；只有成品上的缝线痕迹应另看stitches，不能仅凭线迹推断正在缝。",
+      "diagnostics": {
+        "mode": "reference",
+        "state": "ready",
+        "queries": 2,
+        "entries": 36893,
+        "candidates": [
+          {
+            "tag": "stitching",
+            "score": 1.0,
+            "field": "literal_alias"
+          }
+        ],
+        "rows_chars": 107,
+        "added_chars_upper_bound": 707,
+        "max_chars": 1200,
+        "load_ms": 9601.48,
+        "elapsed_ms": 3.71,
+        "clipped_searches": 0,
+        "weak_without_literal": 0
+      }
+    }
+  ],
+  "limitation": "实际reference文本验证含误读提醒，未调用模型或生图，不证明任意上下文可消歧。"
+}

@@ -1,0 +1,42 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 746,
+  "keep_current": 252,
+  "deferred": [
+    "blue_visor",
+    "yellow_visor"
+  ],
+  "new_aliases": 1123,
+  "removed_aliases": 122,
+  "applied": true,
+  "imported": 746,
+  "manual_after": 6586,
+  "preserved_prior_manual": 5840,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 18199,
+    "input_cached": 5120,
+    "output": 23515
+  },
+  "wiki_lookups": 58,
+  "cumulative_checkpoint_rows": 6725,
+  "remaining_default_candidates": 8798,
+  "next_tags": [
+    "male_underwear_peek",
+    "night_vision_device",
+    "nipple_chain",
+    "covered_penetration",
+    "half_crown_braid",
+    "last_defense_academy_school_uniform",
+    "red_scales",
+    "lap_pillow_invitation",
+    "animal_helmet",
+    "bullying"
+  ],
+  "pending_in_batch": 0,
+  "limitation": "逐词查看新旧差异，集中修订疑点；保留的旧别名不代表已全部重新验收。仅本地维护，非端到端生图验证。"
+}

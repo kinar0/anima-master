@@ -1,0 +1,27 @@
+{
+  "stages": {
+    "expression_probes.json": {
+      "positive_count": 14,
+      "positive_hits": 0,
+      "counterexample_count": 9,
+      "counterexamples_retrieving_target": 0
+    },
+    "expression_probes_after_definitions_01.json": {
+      "positive_count": 14,
+      "positive_hits": 12,
+      "counterexample_count": 9,
+      "counterexamples_retrieving_target": 0
+    },
+    "expression_probes_after_aliases_04.json": {
+      "positive_count": 14,
+      "positive_hits": 14,
+      "counterexample_count": 9,
+      "counterexamples_retrieving_target": 0
+    }
+  },
+  "data_changes": [
+    "补109条人工短释义",
+    "两个tag增加四条通用中文表达"
+  ],
+  "limitation": "14个正例和9个反例的本地参考召回记录，非全库准确率、任意语法承诺或端到端生图。未把具体人物名字做成别名。"
+}

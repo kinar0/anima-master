@@ -1,0 +1,16 @@
+{
+  "from_above": {
+    "state": "modified",
+    "aliases": [
+      "相机朝下"
+    ],
+    "note": ""
+  },
+  "smile": {
+    "state": "modified",
+    "aliases": [
+      "测试笑容"
+    ],
+    "note": ""
+  }
+}

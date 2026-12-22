@@ -1,0 +1,47 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "aliases": [
+      "剑",
+      "刀剑",
+      "宝剑",
+      "剣",
+      "大刀",
+      "刀剣",
+      "大剣",
+      "女剣士",
+      "剑类武器"
+    ],
+    "definition": "带柄和刀刃的剑类冷兵器",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/武器与防具"
+    ],
+    "disabled": false
+  },
+  "after": {
+    "aliases": [
+      "剑",
+      "刀剑",
+      "宝剑",
+      "大刀",
+      "剑类武器"
+    ],
+    "definition": "带柄和刀刃的剑类冷兵器",
+    "trap": "",
+    "contrasts": [],
+    "categories": [
+      "物件/武器与防具"
+    ],
+    "disabled": false
+  },
+  "removals": {
+    "剣": "日式字形。",
+    "刀剣": "日式字形。",
+    "大剣": "日式字形，并且特指大剑，不能代表全部sword。",
+    "女剣士": "女剑士是人物职业，不是刀剑武器，且为日式字形。"
+  },
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795882443847703700-ad4b6f76b30e.json",
+  "preserved_other_entries": 8908
+}

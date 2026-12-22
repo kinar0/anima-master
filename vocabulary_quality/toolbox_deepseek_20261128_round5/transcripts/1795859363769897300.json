@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"gold_thighlet\"}, {\"tag\": \"male_underwear_pull\"}, {\"tag\": \"minotaur\"}, {\"tag\": \"muzzle_flash\"}, {\"tag\": \"rising_sun_flag\"}, {\"tag\": \"beam_cannon\"}, {\"tag\": \"glitter\"}, {\"tag\": \"victorian\"}, {\"tag\": \"ass-to-ass\"}, {\"tag\": \"pink_track_suit\"}, {\"tag\": \"cross-laced_legwear\"}, {\"tag\": \"folder\"}, {\"tag\": \"hungry\"}, {\"tag\": \"crawling\"}, {\"tag\": \"note\"}, {\"tag\": \"veiny_hands\"}, {\"tag\": \"beer_bottle\"}, {\"tag\": \"radiation_symbol\"}, {\"tag\": \"rice_on_face\"}, {\"tag\": \"bandaged_fingers\"}, {\"tag\": \"chrysanthemum\"}, {\"tag\": \"player_2\"}, {\"tag\": \"crane_(animal)\"}, {\"tag\": \"year_of_the_rat\"}, {\"tag\": \"underwear_writing\"}]",
+  "response": "[\n  {\"tag\": \"gold_thighlet\", \"aliases\": [\"金色大腿环\", \"金色腿环\", \"金色大腿饰环\"]},\n  {\"tag\": \"male_underwear_pull\", \"aliases\": [\"拉下男士内裤\", \"扯男士内裤\", \"拉男性内裤\"]},\n  {\"tag\": \"minotaur\", \"aliases\": [\"牛头人\", \"弥诺陶洛斯\"]},\n  {\"tag\": \"muzzle_flash\", \"aliases\": [\"枪口焰\", \"枪口火光\", \"炮口焰\"]},\n  {\"tag\": \"rising_sun_flag\", \"aliases\": [\"旭日旗\", \"日本旭日旗\"]},\n  {\"tag\": \"beam_cannon\", \"aliases\": [\"光束炮\", \"光炮\", \"光束加农炮\"]},\n  {\"tag\": \"glitter\", \"aliases\": [\"闪光碎屑\", \"亮片\", \"金粉闪光\"]},\n  {\"tag\": \"victorian\", \"aliases\": [\"维多利亚风格\", \"维多利亚式\", \"维多利亚风\"]},\n  {\"tag\": \"ass-to-ass\", \"aliases\": [\"臀贴臀\", \"屁股贴屁股\", \"臀部相贴\"]},\n  {\"tag\": \"pink_track_suit\", \"aliases\": [\"粉色运动套装\", \"粉红色运动服\", \"粉色运动服\"]},\n  {\"tag\": \"cross-laced_legwear\", \"aliases\": [\"交叉系带腿部服饰\", \"交叉绑带袜\", \"交叉系带袜饰\"]},\n  {\"tag\": \"folder\", \"aliases\": [\"文件夹\"]},\n  {\"tag\": \"hungry\", \"aliases\": [\"饿了\", \"饥饿\", \"肚子饿\"]},\n  {\"tag\": \"crawling\", \"aliases\": [\"爬行\", \"匍匐爬行\", \"爬\"]},\n  {\"tag\": \"note\", \"aliases\": [\"便条\", \"纸条\", \"笔记\"]},\n  {\"tag\": \"veiny_hands\", \"aliases\": [\"青筋凸起的手\", \"血管明显的手\", \"手背青筋\"]},\n  {\"tag\": \"beer_bottle\", \"aliases\": [\"啤酒瓶\"]},\n  {\"tag\": \"radiation_symbol\", \"aliases\": [\"辐射标志\", \"辐射符号\"]},\n  {\"tag\": \"rice_on_face\", \"aliases\": [\"脸上的米饭\", \"脸上粘米粒\", \"脸上饭粒\"]},\n  {\"tag\": \"bandaged_fingers\", \"aliases\": [\"包扎的手指\", \"绷带缠指\", \"手指缠绷带\"]},\n  {\"tag\": \"chrysanthemum\", \"aliases\": [\"菊花\", \" chrysanthemum花\"]},\n  {\"tag\": \"player_2\", \"aliases\": [\"2P\", \"二号玩家\", \"玩家2\"]},\n  {\"tag\": \"crane_(animal)\", \"aliases\": [\"鹤\", \"仙鹤\"]},\n  {\"tag\": \"year_of_the_rat\", \"aliases\": [\"鼠年\"]},\n  {\"tag\": \"underwear_writing\", \"aliases\": [\"内裤上写字\", \"内衣上写字\", \"内裤文字\"]}\n]",
+  "elapsed_seconds": 2.267,
+  "usage": {
+    "input_other": 439,
+    "input_cached": 128,
+    "output": 680
+  },
+  "omitted_aliases": [
+    {
+      "tag": "crawling",
+      "alias": "爬",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "crane_(animal)",
+      "alias": "鹤",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"gold_thighlet\", \"aliases\": [\"金色大腿环\", \"金色腿环\", \"金色大腿饰环\"]}, {\"tag\": \"male_underwear_pull\", \"aliases\": [\"拉下男士内裤\", \"扯男士内裤\", \"拉男性内裤\"]}, {\"tag\": \"minotaur\", \"aliases\": [\"牛头人\", \"弥诺陶洛斯\"]}, {\"tag\": \"muzzle_flash\", \"aliases\": [\"枪口焰\", \"枪口火光\", \"炮口焰\"]}, {\"tag\": \"rising_sun_flag\", \"aliases\": [\"旭日旗\", \"日本旭日旗\"]}, {\"tag\": \"beam_cannon\", \"aliases\": [\"光束炮\", \"光炮\", \"光束加农炮\"]}, {\"tag\": \"glitter\", \"aliases\": [\"闪光碎屑\", \"亮片\", \"金粉闪光\"]}, {\"tag\": \"victorian\", \"aliases\": [\"维多利亚风格\", \"维多利亚式\", \"维多利亚风\"]}, {\"tag\": \"ass-to-ass\", \"aliases\": [\"臀贴臀\", \"屁股贴屁股\", \"臀部相贴\"]}, {\"tag\": \"pink_track_suit\", \"aliases\": [\"粉色运动套装\", \"粉红色运动服\", \"粉色运动服\"]}, {\"tag\": \"cross-laced_legwear\", \"aliases\": [\"交叉系带腿部服饰\", \"交叉绑带袜\", \"交叉系带袜饰\"]}, {\"tag\": \"folder\", \"aliases\": [\"文件夹\"]}, {\"tag\": \"hungry\", \"aliases\": [\"饿了\", \"饥饿\", \"肚子饿\"]}, {\"tag\": \"crawling\", \"aliases\": [\"爬行\", \"匍匐爬行\"]}, {\"tag\": \"note\", \"aliases\": [\"便条\", \"纸条\", \"笔记\"]}, {\"tag\": \"veiny_hands\", \"aliases\": [\"青筋凸起的手\", \"血管明显的手\", \"手背青筋\"]}, {\"tag\": \"beer_bottle\", \"aliases\": [\"啤酒瓶\"]}, {\"tag\": \"radiation_symbol\", \"aliases\": [\"辐射标志\", \"辐射符号\"]}, {\"tag\": \"rice_on_face\", \"aliases\": [\"脸上的米饭\", \"脸上粘米粒\", \"脸上饭粒\"]}, {\"tag\": \"bandaged_fingers\", \"aliases\": [\"包扎的手指\", \"绷带缠指\", \"手指缠绷带\"]}, {\"tag\": \"chrysanthemum\", \"aliases\": [\"菊花\", \" chrysanthemum花\"]}, {\"tag\": \"player_2\", \"aliases\": [\"2P\", \"二号玩家\", \"玩家2\"]}, {\"tag\": \"crane_(animal)\", \"aliases\": [\"仙鹤\"]}, {\"tag\": \"year_of_the_rat\", \"aliases\": [\"鼠年\"]}, {\"tag\": \"underwear_writing\", \"aliases\": [\"内裤上写字\", \"内衣上写字\", \"内裤文字\"]}]"
+}

@@ -1,0 +1,109 @@
+{
+  "base_revision": "5e14ba04935af853a2e084402363edcadafeaadf279b25e5f44831095a8fe2c2",
+  "before": {
+    "female_on_futa": {
+      "aliases": [
+        "女性在上位与扶她性交"
+      ],
+      "definition": "女性在与扶她的性行为中占主导、负责引导或插入，不以身体上下位置为必要条件。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "non-pubic_inmon": {
+      "aliases": [
+        "淫紋",
+        "淫纹"
+      ],
+      "definition": "位于耻骨上方通常位置之外的子宫纹样或类似淫纹。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "jojifuku": {
+      "aliases": [
+        "女児服",
+        "女儿服"
+      ],
+      "definition": "超过目标年龄的人穿可爱女童风服装的穿搭风格，不指儿童正常穿童装。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "nanyou_academy_uniform": {
+      "aliases": [
+        "南洋学园校服"
+      ],
+      "definition": "《一骑当千》中南阳学院的学生制服。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "female_on_futa",
+      "entry": {
+        "aliases": [
+          "女性主导与扶她的性行为",
+          "女性在与扶她的性行为中占主导"
+        ],
+        "definition": "女性在与扶她的性行为中占主导、负责引导或插入，不以身体上下位置为必要条件。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "non-pubic_inmon",
+      "entry": {
+        "aliases": [
+          "淫紋",
+          "淫纹",
+          "非耻部淫纹",
+          "耻部以外的淫纹"
+        ],
+        "definition": "位于耻骨上方通常位置之外的子宫纹样或类似淫纹。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "jojifuku",
+      "entry": {
+        "aliases": [
+          "女児服",
+          "女儿服",
+          "成人穿女童风服装",
+          "成年人穿女童款服饰"
+        ],
+        "definition": "超过目标年龄的人穿可爱女童风服装的穿搭风格，不指儿童正常穿童装。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "nanyou_academy_uniform",
+      "entry": {
+        "aliases": [
+          "南阳学院校服",
+          "南阳学园制服（一骑当千）"
+        ],
+        "definition": "《一骑当千》中南阳学院的学生制服。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ]
+}

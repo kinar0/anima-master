@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"road_sign\"}, {\"tag\": \"people\"}, {\"tag\": \"pouring\"}, {\"tag\": \"male_masturbation\"}, {\"tag\": \"bursting_breasts\"}, {\"tag\": \"spotlight\"}, {\"tag\": \"stick\"}, {\"tag\": \"tie_clip\"}, {\"tag\": \"cable_knit\"}, {\"tag\": \"ladle\"}, {\"tag\": \"corruption\"}, {\"tag\": \"arm_rest\"}, {\"tag\": \"twitching\"}, {\"tag\": \"snowman\"}, {\"tag\": \"holding_leash\"}, {\"tag\": \"striped_ribbon\"}, {\"tag\": \"aqua_bowtie\"}, {\"tag\": \"pillarboxed\"}, {\"tag\": \"armchair\"}, {\"tag\": \"see-through_dress\"}, {\"tag\": \"strap_pull\"}, {\"tag\": \"dimples_of_venus\"}, {\"tag\": \"arm_hair\"}, {\"tag\": \"baby\"}, {\"tag\": \"layered_clothes\"}]",
+  "response": "[\n  {\"tag\": \"road_sign\", \"aliases\": [\"路标\", \"道路标志\", \"交通标志牌\"]},\n  {\"tag\": \"people\", \"aliases\": [\"人\", \"人们\", \"人群\"]},\n  {\"tag\": \"pouring\", \"aliases\": [\"倒\", \"倾倒\", \"倒入\"]},\n  {\"tag\": \"male_masturbation\", \"aliases\": [\"男性自慰\", \"男生自慰\", \"男人自慰\"]},\n  {\"tag\": \"bursting_breasts\", \"aliases\": [\"胸部撑爆衣服\", \"爆乳撑衣\", \"胸部撑开衣物\"]},\n  {\"tag\": \"spotlight\", \"aliases\": [\"聚光灯\", \"射灯\"]},\n  {\"tag\": \"stick\", \"aliases\": [\"棍子\", \"木棍\", \"树枝\"]},\n  {\"tag\": \"tie_clip\", \"aliases\": [\"领带夹\"]},\n  {\"tag\": \"cable_knit\", \"aliases\": [\"麻花针织\", \"绞花针织\", \"麻花纹针织\"]},\n  {\"tag\": \"ladle\", \"aliases\": [\"汤勺\", \"长柄勺\", \"大勺\"]},\n  {\"tag\": \"corruption\", \"aliases\": [\"堕落\", \"腐化\", \"黑化\"]},\n  {\"tag\": \"arm_rest\", \"aliases\": [\"扶手\"]},\n  {\"tag\": \"twitching\", \"aliases\": [\"抽搐\", \"抖动\", \"抽动\"]},\n  {\"tag\": \"snowman\", \"aliases\": [\"雪人\"]},\n  {\"tag\": \"holding_leash\", \"aliases\": [\"牵着牵引绳\", \"拿着狗绳\", \"牵着狗链\"]},\n  {\"tag\": \"striped_ribbon\", \"aliases\": [\"条纹丝带\", \"条纹蝴蝶结\"]},\n  {\"tag\": \"aqua_bowtie\", \"aliases\": [\"水蓝色领结\", \"浅蓝色领结\"]},\n  {\"tag\": \"pillarboxed\", \"aliases\": [\"左右黑边\", \"两侧黑边\"]},\n  {\"tag\": \"armchair\", \"aliases\": [\"扶手椅\", \"单人沙发\"]},\n  {\"tag\": \"see-through_dress\", \"aliases\": [\"透视连衣裙\", \"透明连衣裙\", \"薄纱连衣裙\"]},\n  {\"tag\": \"strap_pull\", \"aliases\": [\"拉肩带\", \"扯带子\", \"拉吊带\"]},\n  {\"tag\": \"dimples_of_venus\", \"aliases\": [\"维纳斯酒窝\", \"腰窝\"]},\n  {\"tag\": \"arm_hair\", \"aliases\": [\"手臂汗毛\", \"胳膊汗毛\", \"手臂毛\"]},\n  {\"tag\": \"baby\", \"aliases\": [\"婴儿\", \"宝宝\", \"小宝宝\"]},\n  {\"tag\": \"layered_clothes\", \"aliases\": [\"叠穿\", \"多层穿搭\", \"层次穿搭\"]}\n]",
+  "elapsed_seconds": 2.557,
+  "usage": {
+    "input_other": 429,
+    "input_cached": 128,
+    "output": 630
+  },
+  "omitted_aliases": [
+    {
+      "tag": "people",
+      "alias": "人",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "pouring",
+      "alias": "倒",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"road_sign\", \"aliases\": [\"路标\", \"道路标志\", \"交通标志牌\"]}, {\"tag\": \"people\", \"aliases\": [\"人们\", \"人群\"]}, {\"tag\": \"pouring\", \"aliases\": [\"倾倒\", \"倒入\"]}, {\"tag\": \"male_masturbation\", \"aliases\": [\"男性自慰\", \"男生自慰\", \"男人自慰\"]}, {\"tag\": \"bursting_breasts\", \"aliases\": [\"胸部撑爆衣服\", \"爆乳撑衣\", \"胸部撑开衣物\"]}, {\"tag\": \"spotlight\", \"aliases\": [\"聚光灯\", \"射灯\"]}, {\"tag\": \"stick\", \"aliases\": [\"棍子\", \"木棍\", \"树枝\"]}, {\"tag\": \"tie_clip\", \"aliases\": [\"领带夹\"]}, {\"tag\": \"cable_knit\", \"aliases\": [\"麻花针织\", \"绞花针织\", \"麻花纹针织\"]}, {\"tag\": \"ladle\", \"aliases\": [\"汤勺\", \"长柄勺\", \"大勺\"]}, {\"tag\": \"corruption\", \"aliases\": [\"堕落\", \"腐化\", \"黑化\"]}, {\"tag\": \"arm_rest\", \"aliases\": [\"扶手\"]}, {\"tag\": \"twitching\", \"aliases\": [\"抽搐\", \"抖动\", \"抽动\"]}, {\"tag\": \"snowman\", \"aliases\": [\"雪人\"]}, {\"tag\": \"holding_leash\", \"aliases\": [\"牵着牵引绳\", \"拿着狗绳\", \"牵着狗链\"]}, {\"tag\": \"striped_ribbon\", \"aliases\": [\"条纹丝带\", \"条纹蝴蝶结\"]}, {\"tag\": \"aqua_bowtie\", \"aliases\": [\"水蓝色领结\", \"浅蓝色领结\"]}, {\"tag\": \"pillarboxed\", \"aliases\": [\"左右黑边\", \"两侧黑边\"]}, {\"tag\": \"armchair\", \"aliases\": [\"扶手椅\", \"单人沙发\"]}, {\"tag\": \"see-through_dress\", \"aliases\": [\"透视连衣裙\", \"透明连衣裙\", \"薄纱连衣裙\"]}, {\"tag\": \"strap_pull\", \"aliases\": [\"拉肩带\", \"扯带子\", \"拉吊带\"]}, {\"tag\": \"dimples_of_venus\", \"aliases\": [\"维纳斯酒窝\", \"腰窝\"]}, {\"tag\": \"arm_hair\", \"aliases\": [\"手臂汗毛\", \"胳膊汗毛\", \"手臂毛\"]}, {\"tag\": \"baby\", \"aliases\": [\"婴儿\", \"宝宝\", \"小宝宝\"]}, {\"tag\": \"layered_clothes\", \"aliases\": [\"叠穿\", \"多层穿搭\", \"层次穿搭\"]}]"
+}

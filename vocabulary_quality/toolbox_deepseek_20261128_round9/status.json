@@ -1,0 +1,39 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 768,
+  "keep_current": 232,
+  "deferred": [],
+  "new_aliases": 1223,
+  "removed_aliases": 161,
+  "applied": true,
+  "imported": 768,
+  "manual_after": 9677,
+  "preserved_prior_manual": 8909,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 18507,
+    "input_cached": 5120,
+    "output": 24189
+  },
+  "wiki_lookups": 109,
+  "cumulative_checkpoint_rows": 10725,
+  "remaining_default_candidates": 4798,
+  "next_tags": [
+    "mustard",
+    "roegadyn",
+    "tactical_surface_fighter",
+    "toque_blanche",
+    "fur-trimmed_mittens",
+    "lit_fuse",
+    "marching_band",
+    "moon_print",
+    "organic_bra",
+    "ribbed_panties"
+  ],
+  "pending_in_batch": 0,
+  "limitation": "逐词查看新旧差异，集中修订疑点；保留的旧别名不代表已全部重新验收。仅本地维护，非端到端生图验证。"
+}

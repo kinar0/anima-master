@@ -1,0 +1,20 @@
+{
+  "change": "补齐109词的空白短释义；别名及解析代码未变。",
+  "positive_cases": 14,
+  "positive_hits_before": 0,
+  "positive_hits_after": 12,
+  "counterexamples": 9,
+  "counterexamples_retrieved_target": 0,
+  "remaining_positive_misses": [
+    {
+      "tag": "eyewear_switch",
+      "sentence": "她和小明互换眼镜戴着。"
+    },
+    {
+      "tag": "alternate_tail",
+      "sentence": "角色的尾巴和原设定不同。"
+    }
+  ],
+  "cause": "_prepare要求meaning非空；此前空释义会在候选输出前被过滤。",
+  "limitation": "只是23个本地案例的实际结果，不代表通用准确率、所有候选均正确或端到端生图成功。"
+}

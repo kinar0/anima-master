@@ -1,0 +1,14 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 786,
+  "keep_current": 211,
+  "deferred": [
+    "ship_name",
+    "hand_gesture",
+    "fruit_cup"
+  ],
+  "new_aliases": 1189,
+  "removed_aliases": 139,
+  "applied": false
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "tag": "cowboy_shot",
+    "current_aliases": [
+      "牛仔构图"
+    ],
+    "proposed_aliases": [],
+    "retained_aliases": [
+      "牛仔构图"
+    ],
+    "added_aliases": [],
+    "issues": [
+      {
+        "reason": "初译为空；按英文 tag 核实含义，不追查错误旧译词源"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "dirty_clothes",
+    "current_aliases": [
+      "脏衣服"
+    ],
+    "proposed_aliases": [],
+    "retained_aliases": [
+      "脏衣服"
+    ],
+    "added_aliases": [],
+    "issues": [
+      {
+        "reason": "初译为空；按英文 tag 核实含义，不追查错误旧译词源"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "from_above",
+    "current_aliases": [
+      "俯视",
+      "从上方拍摄"
+    ],
+    "proposed_aliases": [],
+    "retained_aliases": [
+      "俯视",
+      "从上方拍摄"
+    ],
+    "added_aliases": [],
+    "issues": [
+      {
+        "reason": "初译为空；按英文 tag 核实含义，不追查错误旧译词源"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "looking_down",
+    "current_aliases": [
+      "俯视",
+      "低头"
+    ],
+    "proposed_aliases": [],
+    "retained_aliases": [
+      "俯视",
+      "低头"
+    ],
+    "added_aliases": [],
+    "issues": [
+      {
+        "reason": "初译为空；按英文 tag 核实含义，不追查错误旧译词源"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "ponytail",
+    "current_aliases": [
+      "马尾",
+      "尾",
+      "小马尾"
+    ],
+    "proposed_aliases": [],
+    "retained_aliases": [
+      "马尾",
+      "尾",
+      "小马尾"
+    ],
+    "added_aliases": [],
+    "issues": [
+      {
+        "reason": "初译为空；按英文 tag 核实含义，不追查错误旧译词源"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "wet_clothes",
+    "current_aliases": [
+      "湿衣服",
+      "湿衣"
+    ],
+    "proposed_aliases": [],
+    "retained_aliases": [
+      "湿衣服",
+      "湿衣"
+    ],
+    "added_aliases": [],
+    "issues": [
+      {
+        "reason": "初译为空；按英文 tag 核实含义，不追查错误旧译词源"
+      }
+    ],
+    "locally_modified": false
+  },
+  {
+    "tag": "smile",
+    "current_aliases": [
+      "微笑"
+    ],
+    "proposed_aliases": [
+      "测试笑容"
+    ],
+    "retained_aliases": [
+      "微笑"
+    ],
+    "added_aliases": [
+      "测试笑容"
+    ],
+    "issues": [],
+    "locally_modified": false
+  }
+]

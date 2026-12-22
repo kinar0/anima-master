@@ -1,0 +1,36 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"impossible_leotard\"}, {\"tag\": \"birdcage\"}, {\"tag\": \"black_hood\"}, {\"tag\": \"comb\"}, {\"tag\": \"samurai\"}, {\"tag\": \"baseball\"}, {\"tag\": \"trumpet\"}, {\"tag\": \"brushing_hair\"}, {\"tag\": \"covering_nipples\"}, {\"tag\": \"implied_yaoi\"}, {\"tag\": \"battery_indicator\"}, {\"tag\": \"biker_clothes\"}, {\"tag\": \"impossible_dress\"}, {\"tag\": \"bruise_on_face\"}, {\"tag\": \"dalachi_(headdress)\"}, {\"tag\": \"nape_braid\"}, {\"tag\": \"in-universe_location\"}, {\"tag\": \"basketball_(sport)\"}, {\"tag\": \"pale_color\"}, {\"tag\": \"pot\"}, {\"tag\": \"black_armband\"}, {\"tag\": \"chicken_(food)\"}, {\"tag\": \"pool_ladder\"}, {\"tag\": \"ufo\"}, {\"tag\": \"layered_kimono\"}]",
+  "response": "[{\"tag\":\"impossible_leotard\",\"aliases\":[\"不可能连体衣\"]},{\"tag\":\"birdcage\",\"aliases\":[\"鸟笼\"]},{\"tag\":\"black_hood\",\"aliases\":[\"黑色兜帽\"]},{\"tag\":\"comb\",\"aliases\":[\"梳子\"]},{\"tag\":\"samurai\",\"aliases\":[\"武士\",\"侍\"]},{\"tag\":\"baseball\",\"aliases\":[\"棒球\"]},{\"tag\":\"trumpet\",\"aliases\":[\"小号\",\"喇叭\"]},{\"tag\":\"brushing_hair\",\"aliases\":[\"梳头发\",\"梳头\",\"刷头发\"]},{\"tag\":\"covering_nipples\",\"aliases\":[\"遮挡乳头\",\"遮住乳头\",\"挡住乳头\"]},{\"tag\":\"implied_yaoi\",\"aliases\":[\"暗示男同\",\"暗示BL\",\"隐晦BL\"]},{\"tag\":\"battery_indicator\",\"aliases\":[\"电池指示\",\"电量显示\"]},{\"tag\":\"biker_clothes\",\"aliases\":[\"骑手服\",\"摩托骑手装\"]},{\"tag\":\"impossible_dress\",\"aliases\":[\"不可能连衣裙\"]},{\"tag\":\"bruise_on_face\",\"aliases\":[\"脸上淤青\",\"脸部淤伤\",\"脸瘀青\"]},{\"tag\":\"dalachi_(headdress)\",\"aliases\":[]},{\"tag\":\"nape_braid\",\"aliases\":[\"后颈辫\",\"颈后麻花辫\"]},{\"tag\":\"in-universe_location\",\"aliases\":[]},{\"tag\":\"basketball_(sport)\",\"aliases\":[\"篮球\"]},{\"tag\":\"pale_color\",\"aliases\":[\"淡色\",\"浅淡色\"]},{\"tag\":\"pot\",\"aliases\":[\"锅\",\"罐\",\"壶\"]},{\"tag\":\"black_armband\",\"aliases\":[\"黑色臂章\",\"黑袖章\"]},{\"tag\":\"chicken_(food)\",\"aliases\":[\"鸡肉\"]},{\"tag\":\"pool_ladder\",\"aliases\":[\"泳池扶梯\",\"泳池梯\"]},{\"tag\":\"ufo\",\"aliases\":[\"飞碟\",\"不明飞行物\"]},{\"tag\":\"layered_kimono\",\"aliases\":[\"层叠和服\",\"多层和服\"]}]",
+  "elapsed_seconds": 1.627,
+  "usage": {
+    "input_other": 443,
+    "input_cached": 128,
+    "output": 443
+  },
+  "omitted_aliases": [
+    {
+      "tag": "samurai",
+      "alias": "侍",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "pot",
+      "alias": "锅",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "pot",
+      "alias": "罐",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "pot",
+      "alias": "壶",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"impossible_leotard\", \"aliases\": [\"不可能连体衣\"]}, {\"tag\": \"birdcage\", \"aliases\": [\"鸟笼\"]}, {\"tag\": \"black_hood\", \"aliases\": [\"黑色兜帽\"]}, {\"tag\": \"comb\", \"aliases\": [\"梳子\"]}, {\"tag\": \"samurai\", \"aliases\": [\"武士\"]}, {\"tag\": \"baseball\", \"aliases\": [\"棒球\"]}, {\"tag\": \"trumpet\", \"aliases\": [\"小号\", \"喇叭\"]}, {\"tag\": \"brushing_hair\", \"aliases\": [\"梳头发\", \"梳头\", \"刷头发\"]}, {\"tag\": \"covering_nipples\", \"aliases\": [\"遮挡乳头\", \"遮住乳头\", \"挡住乳头\"]}, {\"tag\": \"implied_yaoi\", \"aliases\": [\"暗示男同\", \"暗示BL\", \"隐晦BL\"]}, {\"tag\": \"battery_indicator\", \"aliases\": [\"电池指示\", \"电量显示\"]}, {\"tag\": \"biker_clothes\", \"aliases\": [\"骑手服\", \"摩托骑手装\"]}, {\"tag\": \"impossible_dress\", \"aliases\": [\"不可能连衣裙\"]}, {\"tag\": \"bruise_on_face\", \"aliases\": [\"脸上淤青\", \"脸部淤伤\", \"脸瘀青\"]}, {\"tag\": \"dalachi_(headdress)\", \"aliases\": []}, {\"tag\": \"nape_braid\", \"aliases\": [\"后颈辫\", \"颈后麻花辫\"]}, {\"tag\": \"in-universe_location\", \"aliases\": []}, {\"tag\": \"basketball_(sport)\", \"aliases\": [\"篮球\"]}, {\"tag\": \"pale_color\", \"aliases\": [\"淡色\", \"浅淡色\"]}, {\"tag\": \"pot\", \"aliases\": []}, {\"tag\": \"black_armband\", \"aliases\": [\"黑色臂章\", \"黑袖章\"]}, {\"tag\": \"chicken_(food)\", \"aliases\": [\"鸡肉\"]}, {\"tag\": \"pool_ladder\", \"aliases\": [\"泳池扶梯\", \"泳池梯\"]}, {\"tag\": \"ufo\", \"aliases\": [\"飞碟\", \"不明飞行物\"]}, {\"tag\": \"layered_kimono\", \"aliases\": [\"层叠和服\", \"多层和服\"]}]"
+}

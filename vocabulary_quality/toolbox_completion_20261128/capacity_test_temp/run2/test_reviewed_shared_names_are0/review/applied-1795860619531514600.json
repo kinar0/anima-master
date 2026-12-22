@@ -1,0 +1,84 @@
+{
+  "target": "toolbox",
+  "imported": 1,
+  "aliases": 3,
+  "skipped": 0,
+  "skipped_aliases": [],
+  "existing": 0,
+  "changes": [
+    {
+      "tag": "from_above",
+      "entry": {
+        "aliases": [
+          "俯视",
+          "从上方拍摄",
+          "相机向下拍"
+        ],
+        "categories": [
+          "镜头"
+        ],
+        "definition": "相机从上方向下拍摄",
+        "trap": "",
+        "contrasts": [
+          [
+            "looking_down",
+            "相机方向不同于人物视线"
+          ]
+        ],
+        "disabled": false
+      }
+    }
+  ],
+  "scope_tags": null,
+  "revision": "0e7bd05a8302770f3e587f75df4f21baea557a64c0d89133fd65d363c3bd1ced",
+  "entries": [
+    {
+      "tag": "from_above",
+      "count": 500,
+      "aliases": [
+        "俯视",
+        "从上方拍摄",
+        "相机向下拍"
+      ],
+      "definition": "相机从上方向下拍摄",
+      "trap": "",
+      "contrasts": [
+        [
+          "looking_down",
+          "相机方向不同于人物视线"
+        ]
+      ],
+      "categories": [
+        "镜头"
+      ],
+      "disabled": false,
+      "modified": true,
+      "custom": false,
+      "deprecated": "",
+      "original": {
+        "tag": "from_above",
+        "count": 500,
+        "aliases": [
+          "俯视",
+          "从上方拍摄"
+        ],
+        "definition": "相机从上方向下拍摄",
+        "trap": "",
+        "contrasts": [
+          [
+            "looking_down",
+            "相机方向不同于人物视线"
+          ]
+        ],
+        "categories": [
+          "镜头"
+        ],
+        "disabled": false,
+        "modified": false,
+        "custom": false,
+        "deprecated": ""
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_completion_20261128\\capacity_test_temp\\run2\\test_reviewed_shared_names_are0\\source\\maintenance_history\\1795860619525958800-8e84b2514d23.json"
+}

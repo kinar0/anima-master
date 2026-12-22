@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "共同别名",
+        "共同别名加长"
+      ],
+      "categories": [],
+      "definition": "微笑",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    },
+    "looking_down": {
+      "aliases": [
+        "共同别名"
+      ],
+      "categories": [],
+      "definition": "人物视线向下",
+      "trap": "",
+      "contrasts": [
+        [
+          "from_above",
+          "人物视线不同于相机方向"
+        ]
+      ],
+      "disabled": false
+    },
+    "from_above": {
+      "aliases": [
+        "俯视",
+        "从上方拍摄"
+      ],
+      "categories": [
+        "镜头"
+      ],
+      "definition": "相机从上方向下拍摄",
+      "trap": "",
+      "contrasts": [
+        [
+          "looking_down",
+          "相机方向不同于人物视线"
+        ]
+      ],
+      "disabled": true
+    }
+  }
+}

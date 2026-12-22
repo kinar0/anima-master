@@ -1,0 +1,19 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 786,
+  "keep_current": 211,
+  "deferred": [
+    "ship_name",
+    "hand_gesture",
+    "fruit_cup"
+  ],
+  "new_aliases": 1189,
+  "removed_aliases": 139,
+  "applied": true,
+  "imported": 786,
+  "manual_after": 8903,
+  "preserved_prior_manual": 8117,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

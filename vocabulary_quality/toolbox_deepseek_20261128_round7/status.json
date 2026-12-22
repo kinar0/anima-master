@@ -1,0 +1,47 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 753,
+  "keep_current": 240,
+  "deferred": [
+    "texture",
+    "hand_on_breast",
+    "washing",
+    "gleam",
+    "arms_across_body",
+    "lifted_by_tail",
+    "hoop"
+  ],
+  "new_aliases": 1141,
+  "removed_aliases": 120,
+  "applied": true,
+  "imported": 753,
+  "manual_after": 8117,
+  "preserved_prior_manual": 7364,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 18415,
+    "input_cached": 5120,
+    "output": 23617
+  },
+  "wiki_lookups": 83,
+  "cumulative_checkpoint_rows": 8725,
+  "remaining_default_candidates": 6798,
+  "next_tags": [
+    "russian_flag",
+    "traffic_baton",
+    "bakeneko",
+    "bandaged_torso",
+    "crumpled_paper",
+    "hand_on_own_penis",
+    "liquid_clothes",
+    "violence",
+    "dinosaur_costume",
+    "kite"
+  ],
+  "pending_in_batch": 0,
+  "limitation": "逐词查看新旧差异，集中修订疑点；保留的旧别名不代表已全部重新验收。仅本地维护，非端到端生图验证。"
+}

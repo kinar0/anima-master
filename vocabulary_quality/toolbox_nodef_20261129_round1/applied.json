@@ -1,0 +1,22 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 812,
+  "keep_current": 182,
+  "deferred": [
+    "kami_high_school_uniform",
+    "hobble",
+    "whisp",
+    "ena_(species)",
+    "pact_holder",
+    "mighty_sailor"
+  ],
+  "new_aliases": 1402,
+  "removed_aliases": 58,
+  "applied": true,
+  "imported": 812,
+  "manual_after": 11273,
+  "preserved_prior_manual": 10461,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

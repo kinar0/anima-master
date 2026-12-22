@@ -1,0 +1,13 @@
+{
+  "state": "preview_and_guard_verified",
+  "scope_sample_count": 25,
+  "real_eligible_no_definition_count": 19725,
+  "preview_paid_run_refused": true,
+  "model_calls": 0,
+  "global_checkpoint_unchanged": true,
+  "transcripts_unchanged": true,
+  "uses_original_run_backend": true,
+  "prompts_unchanged": "未定义或替换任务书；继承ToolboxBatchReview.run及其原translation_prompt。",
+  "source": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_completion_20261128\\translate_scoped.py",
+  "limitation": "尚未调用真实无释义批次的模型；正式批次仍须完整快照及原写入、冷读校验。"
+}

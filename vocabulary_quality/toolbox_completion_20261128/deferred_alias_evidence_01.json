@@ -1,0 +1,92 @@
+[
+  {
+    "tag": "incoming_food",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=incoming_food&limit=5",
+    "rows": [
+      {
+        "name": "incoming_food",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "incoming_food",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=incoming_food&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "incoming_food",
+        "consequent_name": "feeding_viewer",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "incoming_food",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=incoming_food&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "feeding_viewer",
+        "consequent_name": "incoming_food",
+        "status": "deleted"
+      }
+    ]
+  },
+  {
+    "tag": "ship_name",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=ship_name&limit=5",
+    "rows": [
+      {
+        "name": "ship_name",
+        "post_count": 0,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "ship_name",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=ship_name&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "ship_name",
+        "consequent_name": "pairing_name",
+        "status": "active"
+      }
+    ]
+  },
+  {
+    "tag": "ship_name",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=ship_name&limit=5",
+    "rows": []
+  },
+  {
+    "tag": "fruit_cup",
+    "url": "https://danbooru.donmai.us/tags.json?search%5Bname%5D=fruit_cup&limit=5",
+    "rows": [
+      {
+        "name": "fruit_cup",
+        "post_count": 12,
+        "category": 0,
+        "is_deprecated": false
+      }
+    ]
+  },
+  {
+    "tag": "fruit_cup",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bantecedent_name%5D=fruit_cup&limit=5",
+    "rows": [
+      {
+        "antecedent_name": "fruit_cup",
+        "consequent_name": "fruit_as_cup",
+        "status": "deleted"
+      }
+    ]
+  },
+  {
+    "tag": "fruit_cup",
+    "url": "https://danbooru.donmai.us/tag_aliases.json?search%5Bconsequent_name%5D=fruit_cup&limit=5",
+    "rows": []
+  }
+]

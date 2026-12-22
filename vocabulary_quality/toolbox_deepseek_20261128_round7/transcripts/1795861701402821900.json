@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"pillory\"}, {\"tag\": \"tarot_card\"}, {\"tag\": \"zenra\"}, {\"tag\": \"anti-aircraft_gun\"}, {\"tag\": \"expression_chart\"}, {\"tag\": \"miracle_mallet\"}, {\"tag\": \"missing_eye\"}, {\"tag\": \"on_stairs\"}, {\"tag\": \"pussy_focus\"}, {\"tag\": \"boxing\"}, {\"tag\": \"cloth\"}, {\"tag\": \"eclipse\"}, {\"tag\": \"gradient_nails\"}, {\"tag\": \"oyakodon_(sex)\"}, {\"tag\": \"popsicle_stick\"}, {\"tag\": \"skeletal_arm\"}, {\"tag\": \"striped_hat\"}, {\"tag\": \"asymmetrical_pants\"}, {\"tag\": \"bound_thighs\"}, {\"tag\": \"error_message\"}, {\"tag\": \"halter_leotard\"}, {\"tag\": \"green_tongue\"}, {\"tag\": \"purple_hood\"}, {\"tag\": \"spread_armpit\"}, {\"tag\": \"ak-47\"}]",
+  "response": "[{\"tag\":\"pillory\",\"aliases\":[\"枷\",\"枷锁\",\"颈手枷\"]},{\"tag\":\"tarot_card\",\"aliases\":[\"塔罗牌\"]},{\"tag\":\"zenra\",\"aliases\":[\"全裸\"]},{\"tag\":\"anti-aircraft_gun\",\"aliases\":[\"高射炮\",\"防空炮\"]},{\"tag\":\"expression_chart\",\"aliases\":[\"表情表\",\"表情图表\",\"表情一览\"]},{\"tag\":\"miracle_mallet\",\"aliases\":[\"奇迹槌\",\"奇迹棒槌\",\"奇迹小槌\"]},{\"tag\":\"missing_eye\",\"aliases\":[\"独眼\",\"缺少一只眼\",\"少了一只眼\"]},{\"tag\":\"on_stairs\",\"aliases\":[\"在楼梯上\",\"站在楼梯上\"]},{\"tag\":\"pussy_focus\",\"aliases\":[]},{\"tag\":\"boxing\",\"aliases\":[\"拳击\"]},{\"tag\":\"cloth\",\"aliases\":[\"布料\",\"布\"]},{\"tag\":\"eclipse\",\"aliases\":[\"日食\",\"月食\"]},{\"tag\":\"gradient_nails\",\"aliases\":[\"渐变美甲\",\"渐变指甲\"]},{\"tag\":\"oyakodon_(sex)\",\"aliases\":[]},{\"tag\":\"popsicle_stick\",\"aliases\":[\"冰棒棍\",\"雪糕棒\"]},{\"tag\":\"skeletal_arm\",\"aliases\":[\"骷髅手臂\",\"骨感手臂\",\"骨瘦如柴的手臂\"]},{\"tag\":\"striped_hat\",\"aliases\":[\"条纹帽\",\"条纹帽子\"]},{\"tag\":\"asymmetrical_pants\",\"aliases\":[\"不对称裤\",\"不对称裤子\"]},{\"tag\":\"bound_thighs\",\"aliases\":[\"被绑的大腿\",\"大腿被绑\",\"捆绑的大腿\"]},{\"tag\":\"error_message\",\"aliases\":[\"错误信息\",\"错误提示\",\"报错信息\"]},{\"tag\":\"halter_leotard\",\"aliases\":[\"挂脖连体衣\",\"挂脖式连体紧身衣\"]},{\"tag\":\"green_tongue\",\"aliases\":[\"绿色舌头\"]},{\"tag\":\"purple_hood\",\"aliases\":[\"紫色兜帽\",\"紫色头套\"]},{\"tag\":\"spread_armpit\",\"aliases\":[\"张开的腋下\",\"展开腋下\"]},{\"tag\":\"ak-47\",\"aliases\":[\"AK-47突击步枪\",\"AK47\"]}]",
+  "elapsed_seconds": 2.307,
+  "usage": {
+    "input_other": 439,
+    "input_cached": 128,
+    "output": 477
+  },
+  "omitted_aliases": [
+    {
+      "tag": "pillory",
+      "alias": "枷",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "cloth",
+      "alias": "布",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"pillory\", \"aliases\": [\"枷锁\", \"颈手枷\"]}, {\"tag\": \"tarot_card\", \"aliases\": [\"塔罗牌\"]}, {\"tag\": \"zenra\", \"aliases\": [\"全裸\"]}, {\"tag\": \"anti-aircraft_gun\", \"aliases\": [\"高射炮\", \"防空炮\"]}, {\"tag\": \"expression_chart\", \"aliases\": [\"表情表\", \"表情图表\", \"表情一览\"]}, {\"tag\": \"miracle_mallet\", \"aliases\": [\"奇迹槌\", \"奇迹棒槌\", \"奇迹小槌\"]}, {\"tag\": \"missing_eye\", \"aliases\": [\"独眼\", \"缺少一只眼\", \"少了一只眼\"]}, {\"tag\": \"on_stairs\", \"aliases\": [\"在楼梯上\", \"站在楼梯上\"]}, {\"tag\": \"pussy_focus\", \"aliases\": []}, {\"tag\": \"boxing\", \"aliases\": [\"拳击\"]}, {\"tag\": \"cloth\", \"aliases\": [\"布料\"]}, {\"tag\": \"eclipse\", \"aliases\": [\"日食\", \"月食\"]}, {\"tag\": \"gradient_nails\", \"aliases\": [\"渐变美甲\", \"渐变指甲\"]}, {\"tag\": \"oyakodon_(sex)\", \"aliases\": []}, {\"tag\": \"popsicle_stick\", \"aliases\": [\"冰棒棍\", \"雪糕棒\"]}, {\"tag\": \"skeletal_arm\", \"aliases\": [\"骷髅手臂\", \"骨感手臂\", \"骨瘦如柴的手臂\"]}, {\"tag\": \"striped_hat\", \"aliases\": [\"条纹帽\", \"条纹帽子\"]}, {\"tag\": \"asymmetrical_pants\", \"aliases\": [\"不对称裤\", \"不对称裤子\"]}, {\"tag\": \"bound_thighs\", \"aliases\": [\"被绑的大腿\", \"大腿被绑\", \"捆绑的大腿\"]}, {\"tag\": \"error_message\", \"aliases\": [\"错误信息\", \"错误提示\", \"报错信息\"]}, {\"tag\": \"halter_leotard\", \"aliases\": [\"挂脖连体衣\", \"挂脖式连体紧身衣\"]}, {\"tag\": \"green_tongue\", \"aliases\": [\"绿色舌头\"]}, {\"tag\": \"purple_hood\", \"aliases\": [\"紫色兜帽\", \"紫色头套\"]}, {\"tag\": \"spread_armpit\", \"aliases\": [\"张开的腋下\", \"展开腋下\"]}, {\"tag\": \"ak-47\", \"aliases\": [\"AK-47突击步枪\", \"AK47\"]}]"
+}

@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"flaccid\"}, {\"tag\": \"lipstick_mark\"}, {\"tag\": \"see-through_silhouette\"}, {\"tag\": \"cropped_shoulders\"}, {\"tag\": \"spider_web\"}, {\"tag\": \"cat_cutout\"}, {\"tag\": \"fog\"}, {\"tag\": \"cat_paws\"}, {\"tag\": \"greco-roman_clothes\"}, {\"tag\": \"gourd\"}, {\"tag\": \"reindeer_antlers\"}, {\"tag\": \"circle\"}, {\"tag\": \"unbuttoned_shirt\"}, {\"tag\": \"stomach_cutout\"}, {\"tag\": \"frilled_socks\"}, {\"tag\": \"aqua_skirt\"}, {\"tag\": \"shotgun\"}, {\"tag\": \"argyle_background\"}, {\"tag\": \"blue_streaks\"}, {\"tag\": \"glitch\"}, {\"tag\": \"feather_hair\"}, {\"tag\": \"trident\"}, {\"tag\": \"towel_on_head\"}, {\"tag\": \"deepthroat\"}, {\"tag\": \"flashing\"}]",
+  "response": "[\n{\"tag\": \"flaccid\", \"aliases\": [\"疲软的\", \"松软的\", \"未勃起\"]},\n{\"tag\": \"lipstick_mark\", \"aliases\": [\"口红印\", \"唇印\"]},\n{\"tag\": \"see-through_silhouette\", \"aliases\": [\"透视剪影\", \"半透明剪影\"]},\n{\"tag\": \"cropped_shoulders\", \"aliases\": [\"露肩裁剪\", \"露肩设计\"]},\n{\"tag\": \"spider_web\", \"aliases\": [\"蜘蛛网\", \"蛛网\"]},\n{\"tag\": \"cat_cutout\", \"aliases\": [\"猫咪镂空\", \"猫形镂空\"]},\n{\"tag\": \"fog\", \"aliases\": [\"雾\", \"雾气\"]},\n{\"tag\": \"cat_paws\", \"aliases\": [\"猫爪\", \"猫掌\"]},\n{\"tag\": \"greco-roman_clothes\", \"aliases\": [\"古希腊罗马服饰\", \"希腊罗马式服装\"]},\n{\"tag\": \"gourd\", \"aliases\": [\"葫芦\", \"瓜\"]},\n{\"tag\": \"reindeer_antlers\", \"aliases\": [\"驯鹿角\", \"麋鹿角\"]},\n{\"tag\": \"circle\", \"aliases\": [\"圆形\", \"圆圈\"]},\n{\"tag\": \"unbuttoned_shirt\", \"aliases\": [\"解开纽扣的衬衫\", \"敞开的衬衫\"]},\n{\"tag\": \"stomach_cutout\", \"aliases\": [\"腹部镂空\", \"露腹镂空\"]},\n{\"tag\": \"frilled_socks\", \"aliases\": [\"花边袜\", \"荷叶边袜\"]},\n{\"tag\": \"aqua_skirt\", \"aliases\": [\"水蓝色裙子\", \"浅蓝色裙子\"]},\n{\"tag\": \"shotgun\", \"aliases\": [\"霰弹枪\", \"散弹枪\"]},\n{\"tag\": \"argyle_background\", \"aliases\": [\"菱形格纹背景\", \"菱格背景\"]},\n{\"tag\": \"blue_streaks\", \"aliases\": [\"蓝色挑染\", \"蓝发挑染\"]},\n{\"tag\": \"glitch\", \"aliases\": [\"故障\", \"画面故障\"]},\n{\"tag\": \"feather_hair\", \"aliases\": [\"羽毛状头发\", \"羽毛发型\"]},\n{\"tag\": \"trident\", \"aliases\": [\"三叉戟\"]},\n{\"tag\": \"towel_on_head\", \"aliases\": [\"头上搭毛巾\", \"头顶毛巾\"]},\n{\"tag\": \"deepthroat\", \"aliases\": [\"深喉\"]},\n{\"tag\": \"flashing\", \"aliases\": [\"露阴\", \"故意裸露\"]}\n]",
+  "elapsed_seconds": 2.033,
+  "usage": {
+    "input_other": 440,
+    "input_cached": 128,
+    "output": 570
+  },
+  "omitted_aliases": [
+    {
+      "tag": "fog",
+      "alias": "雾",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "gourd",
+      "alias": "瓜",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"flaccid\", \"aliases\": [\"疲软的\", \"松软的\", \"未勃起\"]}, {\"tag\": \"lipstick_mark\", \"aliases\": [\"口红印\", \"唇印\"]}, {\"tag\": \"see-through_silhouette\", \"aliases\": [\"透视剪影\", \"半透明剪影\"]}, {\"tag\": \"cropped_shoulders\", \"aliases\": [\"露肩裁剪\", \"露肩设计\"]}, {\"tag\": \"spider_web\", \"aliases\": [\"蜘蛛网\", \"蛛网\"]}, {\"tag\": \"cat_cutout\", \"aliases\": [\"猫咪镂空\", \"猫形镂空\"]}, {\"tag\": \"fog\", \"aliases\": [\"雾气\"]}, {\"tag\": \"cat_paws\", \"aliases\": [\"猫爪\", \"猫掌\"]}, {\"tag\": \"greco-roman_clothes\", \"aliases\": [\"古希腊罗马服饰\", \"希腊罗马式服装\"]}, {\"tag\": \"gourd\", \"aliases\": [\"葫芦\"]}, {\"tag\": \"reindeer_antlers\", \"aliases\": [\"驯鹿角\", \"麋鹿角\"]}, {\"tag\": \"circle\", \"aliases\": [\"圆形\", \"圆圈\"]}, {\"tag\": \"unbuttoned_shirt\", \"aliases\": [\"解开纽扣的衬衫\", \"敞开的衬衫\"]}, {\"tag\": \"stomach_cutout\", \"aliases\": [\"腹部镂空\", \"露腹镂空\"]}, {\"tag\": \"frilled_socks\", \"aliases\": [\"花边袜\", \"荷叶边袜\"]}, {\"tag\": \"aqua_skirt\", \"aliases\": [\"水蓝色裙子\", \"浅蓝色裙子\"]}, {\"tag\": \"shotgun\", \"aliases\": [\"霰弹枪\", \"散弹枪\"]}, {\"tag\": \"argyle_background\", \"aliases\": [\"菱形格纹背景\", \"菱格背景\"]}, {\"tag\": \"blue_streaks\", \"aliases\": [\"蓝色挑染\", \"蓝发挑染\"]}, {\"tag\": \"glitch\", \"aliases\": [\"故障\", \"画面故障\"]}, {\"tag\": \"feather_hair\", \"aliases\": [\"羽毛状头发\", \"羽毛发型\"]}, {\"tag\": \"trident\", \"aliases\": [\"三叉戟\"]}, {\"tag\": \"towel_on_head\", \"aliases\": [\"头上搭毛巾\", \"头顶毛巾\"]}, {\"tag\": \"deepthroat\", \"aliases\": [\"深喉\"]}, {\"tag\": \"flashing\", \"aliases\": [\"露阴\", \"故意裸露\"]}]"
+}

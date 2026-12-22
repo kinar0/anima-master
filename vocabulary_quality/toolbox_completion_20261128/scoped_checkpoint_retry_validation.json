@@ -1,0 +1,8 @@
+{
+  "state": "verified",
+  "simulated_sharing_failures": 2,
+  "writer_attempts": 3,
+  "saved_once_after_retry": true,
+  "model_calls": 0,
+  "scope": "仅离线CLI进程内包装原断点writer；不改运行时源码、任务书、参数或解析。"
+}

@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "微笑",
+        "测试笑容"
+      ],
+      "categories": [],
+      "definition": "微笑",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

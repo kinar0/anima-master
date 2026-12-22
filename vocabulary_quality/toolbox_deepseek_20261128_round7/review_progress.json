@@ -1,0 +1,27 @@
+{
+  "state": "applied_verified",
+  "planned": 1000,
+  "initial_translation": "1000词已初译，断点8725，两次500词命令均exit0，勿重付费。",
+  "reviewed_through_1based": 1000,
+  "next_review": "已完成finish_checkpoint；wardrobe_error补查后的定向修订由grammar_applied_01单独记录，不改写原批次证据。",
+  "query_not_executed": {
+    "tags": [
+      "cleanup_fellatio",
+      "regional_and_normal",
+      "rearing",
+      "uneven_footwear",
+      "sleeve_rolled_up",
+      "wooden_horse",
+      "single_half_glove",
+      "inward_v",
+      "wardrobe_error",
+      "over_the_knee",
+      "kittysuit",
+      "see-through_hair",
+      "ooarai_(emblem)"
+    ],
+    "reason": "require_escalated原站查询因自动审批服务使用额度不足而未执行，非安全拒绝；未通过改为无审批执行来绕过。"
+  },
+  "semantic_review": "前600按已存英文原站、tag与本地差异审核；后400结合明确英文和本地释义修订，冲突无法确定的arms_across_body、lifted_by_tail及hoop暂缓。并非所有词都查过原站。",
+  "query_retry": "当前时间已晚于先前错误给出的本地恢复时间后，经相同require_escalated审批重试成功，原13词定义已保存wiki-5.json；不是跳过审批。"
+}

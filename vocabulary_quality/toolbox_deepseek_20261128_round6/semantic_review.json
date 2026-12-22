@@ -1,0 +1,25 @@
+{
+  "scope": "逐词查看本批1000条新旧别名差异；所有新译经过本地取舍，旧别名仅逐项有理由删除。",
+  "findings": {
+    "front-to-back": "两人前胸贴后背，拒绝从前到后。",
+    "afterglow": "亲密行为后的温存和幸福余韵，拒绝晚霞。",
+    "tri_braids": "三条发辫，不是三股辫的编织方法。",
+    "ring_necklace": "项链上挂戒指，不是项链本身圆形。",
+    "toggles": "棒状扣穿绳环，与pankou盘扣区分。",
+    "spines": "动物硬刺，与单数spine脊柱区分。",
+    "covered_clitoris/covered_groin": "覆盖物下仍可辨轮廓，不是任意遮住。",
+    "tying": "系好衣物带子，不是泛指捆绑人物。",
+    "mask_lift": "向上抬起面罩，不收录拉下口罩。",
+    "covering_with_blanket": "一人为别人盖毯子，不收录给自己盖毯子；写入前查站后撤回后者新提案。",
+    "lazy_eye": "单眼看向错误方向，不是慵懒眼神。",
+    "power_connection": "能力相同角色的跨作联动，不是电源连接。",
+    "double_strap_slip": "两条肩带都滑落，不是双肩带连衣裙。",
+    "static": "屏幕无信号雪花噪点，不是静电。",
+    "lane_line": "泳道分隔绳，不是马路车道线。",
+    "canteen": "行军或露营水壶，不是食堂。",
+    "genderswap_on_genderswap": "两个性转角色的配对，不是二次性转。",
+    "pilot_suit/pouty_lips/indian_clothes/hands_on_own_breasts": "原站为分流或歧义词，暂缓而不是强行增译。"
+  },
+  "grammar": "互动词保留双手/双腕和自己/他人归属，为揪他人耳朵、握他人脚、捂他人嘴、替人盖毯等补充自然主动和被动表达。",
+  "limits": "未声称任意人名插入句式已被解析；未调用图片生成验证。保留旧别名不表示所有旧名均已证明准确。"
+}

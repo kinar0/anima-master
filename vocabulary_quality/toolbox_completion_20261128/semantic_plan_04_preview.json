@@ -1,0 +1,142 @@
+{
+  "base_revision": "71d95b11d5e6a3ee6644dae9915ea325e15176e534ed0ed168d2896454988fa2",
+  "before": {
+    "under_fire": {
+      "aliases": [
+        "遭到攻击",
+        "被火力压制"
+      ],
+      "definition": "正受到敌方枪火射击，不泛指所有类型的攻击。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "sky_surfing": {
+      "aliases": [
+        "驭器飞行",
+        "空中冲浪",
+        "天空冲浪"
+      ],
+      "definition": "踩在冲浪板或其他物体上在空中作冲浪式滑行，不泛指所有飞行。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "armlock": {
+      "aliases": [
+        "臂锁",
+        "锁臂"
+      ],
+      "definition": "从腋下扣住对方加以控制，类似双臂反扣但不把手放在对方颈后；不指十字固等关节技。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "stitching": {
+      "aliases": [
+        "缝线",
+        "缝纫",
+        "缝合"
+      ],
+      "definition": "使用穿了线的缝衣针进行缝纫、缝合的动作，不只是已形成的缝线。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "place_name": {
+      "aliases": [
+        "地名"
+      ],
+      "definition": "画面某处写有现实或虚构地点的名称。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "under_fire",
+      "entry": {
+        "aliases": [
+          "被火力压制",
+          "遭到枪火射击",
+          "被敌方开枪射击"
+        ],
+        "definition": "正受到敌方枪火射击，不泛指所有类型的攻击。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sky_surfing",
+      "entry": {
+        "aliases": [
+          "空中冲浪",
+          "天空冲浪",
+          "踩着物体在空中冲浪",
+          "空中冲浪滑行"
+        ],
+        "definition": "踩在冲浪板或其他物体上在空中作冲浪式滑行，不泛指所有飞行。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "armlock",
+      "entry": {
+        "aliases": [
+          "臂锁",
+          "锁臂",
+          "从腋下扣住对方",
+          "从腋下反扣对方双臂"
+        ],
+        "definition": "从腋下扣住对方加以控制，类似双臂反扣但不把手放在对方颈后；不指十字固等关节技。",
+        "trap": "原站此词指从腋下扣住对方的控制姿势，不是十字固armbar、木村锁kimura_lock，也不把手放在对方颈后形成full_nelson。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "stitching",
+      "entry": {
+        "aliases": [
+          "缝线",
+          "缝纫",
+          "缝合",
+          "用针线缝合",
+          "穿线缝纫"
+        ],
+        "definition": "使用穿了线的缝衣针进行缝纫、缝合的动作，不只是已形成的缝线。",
+        "trap": "描述使用穿线针正在缝制、缝合；只有成品上的缝线痕迹应另看stitches，不能仅凭线迹推断正在缝。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "place_name",
+      "entry": {
+        "aliases": [
+          "地名",
+          "画面写着地名",
+          "写有地点名称"
+        ],
+        "definition": "画面某处写有现实或虚构地点的名称。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ]
+}

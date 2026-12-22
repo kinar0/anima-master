@@ -1,0 +1,17 @@
+{
+  "failed": [
+    "tests/test_nai_workflow.py::test_nai_generation_payload_submits_adapted_graph_and_reports_actual_settings",
+    "tests/test_prompt_direct_writer.py::test_partial_planner_keeps_all_local_profiles_without_fixed_character_hints",
+    "tests/test_prompt_direct_writer.py::test_unplanned_visible_wearer_keeps_new_garment_without_default_restore",
+    "tests/test_prompt_strategy.py::test_generic_named_outfit_components_reach_writer_for_arbitrary_wearer",
+    "tests/test_prompt_strategy.py::test_prompt_matched_saved_outfit_profile_binds_to_each_wearer_plan",
+    "tests/test_prompt_strategy.py::test_unverified_named_outfit_remains_resolved_and_lets_writer_complete_it",
+    "tests/test_prompt_strategy.py::test_stage_profile_prefers_matching_cached_variant_over_default_character_row",
+    "tests/test_prompt_strategy.py::test_pre_llm_crop_hides_omitted_tags_and_filters_compound_writer_prose",
+    "tests/test_prompt_strategy.py::test_semantic_planner_runs_without_lookup_and_beats_cached_uniforms",
+    "tests/test_prompt_strategy.py::test_default_reference_survives_other_characters_explicit_wardrobe",
+    "tests/test_prompt_strategy.py::test_unspecified_default_is_fallback_not_override_of_llm2_raw_interpretation",
+    "tests/test_prompt_strategy.py::test_outfit_source_keeps_writer_completion_and_rejects_stale_uniform",
+    "tests/test_prompt_strategy.py::test_outfit_source_mutations_override_pristine_source_grounding"
+  ]
+}

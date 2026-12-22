@@ -1,0 +1,97 @@
+[
+  {
+    "tag": "incoming_food",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=incoming_food&limit=1",
+    "error": "No exact official definition found"
+  },
+  {
+    "tag": "pot",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=pot&limit=1",
+    "body": "Ambiguous tag. Use one of the following instead:\r\n\r\n* [[bowl]]\r\n* [[bottle]]\r\n* [[jar]]\r\n* [[vase]]\r\n* [[cauldron]]\r\n* [[coffee pot]]\r\n* [[cooking pot]]\r\n** [[stock pot]]\r\n* [[flower pot]]\r\n* [[honeypot]]\r\n* [[hotpot]]\r\n* [[kettle]]\r\n* [[marijuana]]\r\n* [[potted plant]]\r\n* [[rice cooker]]\r\n* [[storage pot]]\r\n* [[teapot]]\r\n\r\nh4. See also\r\n\r\n* [[Tag Group:Food Tags]]",
+    "updated_at": "2026-01-27T12:04:27.665-05:00"
+  },
+  {
+    "tag": "in-universe_location",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=in-universe_location&limit=1",
+    "body": "A recognizable location in a game, anime, or other fictional universe. \r\n\r\nIt should be recognizable either through landmarks, architecture, terrain, and if it's the [[indoors|interior]] of a house or other structure, through floor, walls, furniture, or some other notable characteristic.\r\n\r\nExamples include towns, levels, stages, dungeons, outdoor locations or hub areas in video games; the school, or the student council room in a slice-of-life anime; the tournament arena in an action manga; etc.\r\n\r\nh4. Examples\r\n\r\n* !post #8168903: Geffen, a town from [[Ragnarok Online]]\r\n* !post #3204592: Labyrinth Zone, a level from [[Sonic the Hedgehog (classic)|]]\r\n* !post #8426946: Neo Star Stage 1, from [[Kirby 64]]\r\n\r\nh4. See also\r\n\r\n* [[Real world location]]\r\n* [[Screenshot background]]\r\n* [[Scenery]]\r\n* [[Scene reference]]\r\n* [[Tag group:Locations]]",
+    "updated_at": "2026-06-04T15:04:04.434-04:00"
+  },
+  {
+    "tag": "dalachi_(headdress)",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=dalachi_%28headdress%29&limit=1",
+    "body": "Noble [[Manchu clothes|Manchurian]] women's wing-like headdress/headwear during the late [[Qing dynasty]]. Its name translates to <i>big-wing</i>.\r\n\r\nFor the smaller variant of this headdress/hairstyle from earlier in the Qing dynasty, see [[liangbatou]].\r\nFor the western variant of this headdress/hairstyle, see [[kokoshnik]].\r\n\r\nh4. Examples\r\n\r\n* !post #7675563\r\n* !post #7794117\r\n\r\nh4. See also\r\n\r\n* [[Tag Group:Attire]]\r\n\r\nh4. External links\r\n\r\n* \"Wikipedia: 大拉翅\":https://zh.wikipedia.org/zh-hans/大拉翅",
+    "updated_at": "2026-05-14T10:11:58.104-04:00"
+  },
+  {
+    "tag": "impossible_dress",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=impossible_dress&limit=1",
+    "body": "A [[dress]] that is unrealistically [[skin tight]], especially around the breasts. It clings to the body in unnatural ways that defy logic and common sense (for instance, showing a [[covered navel]]).\r\n\r\nh4.Examples\r\n\r\n* !post #6847945\r\n* !post #8012958\r\n* !post #8163763\r\n\r\nh4. See also\r\n\r\n* [[impossible clothes]]\r\n* [[impossible skirt]]\r\n* [[tight dress]]",
+    "updated_at": "2026-06-19T23:36:34.491-04:00"
+  },
+  {
+    "tag": "impossible_leotard",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=impossible_leotard&limit=1",
+    "body": "An impossibly [[skin tight]] [[leotard]] that clings to the body, often the [[breasts]] specifically, in ways that suggest [[bodypaint]] more than an actual garment.\r\n\r\nh4. Examples\r\n\r\n* !post #11501758\r\n\r\nh4. See also\r\n\r\n* [[impossible swimsuit]]\r\n* [[Tag group:Attire]]",
+    "updated_at": "2026-06-19T23:37:02.873-04:00"
+  },
+  {
+    "tag": "stole",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=stole&limit=1",
+    "body": "A band of fabric or fur draped around the neck or shoulders. Similar to a [[scarf]] but with its ends hanging down untied. There are two common types: a formal women's garment worn around the shoulders, or a religious garment worn around the neck by [[priest]]s.\r\n\r\nFor the act of stealing, see [[theft]].\r\n\r\nh4.Examples\r\n\r\n* !post #5675215\r\n* !post #9065263\r\n* !post #7668492\r\n\r\nh4. See also\r\n\r\n* [[Shawl]]\r\n* [[Hagoromo]]\r\n\r\nh4. External links\r\n\r\n* \"Wikipedia: Stole\":[https://en.wikipedia.org/wiki/Shawl#Stole]\r\n* \"Wikipedia: Stole (vestment)\":[https://en.wikipedia.org/wiki/Stole_(vestment)]",
+    "updated_at": "2026-02-26T10:26:30.469-05:00"
+  },
+  {
+    "tag": "holstered",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=holstered&limit=1",
+    "body": "When a weapon (usually a [[handgun]]) is placed on a [[holster]]. The [[weapon]] must be visible to the viewer.\r\n\r\nh1. See also\r\n* [[sheathed]]\r\n* [[holding weapon behind back]]\r\n* [[weapon on back]]",
+    "updated_at": "2025-03-26T16:38:22.027-04:00"
+  },
+  {
+    "tag": "mismatched_pubic_hair",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=mismatched_pubic_hair&limit=1",
+    "body": "[[Pubic hair]] that is a different color than the hair on the character's head.\r\n\r\nh4. See also\r\n\r\n* [[colored pubic hair]]",
+    "updated_at": "2025-08-15T23:20:27.837-04:00"
+  },
+  {
+    "tag": "you_gonna_get_raped",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=you_gonna_get_raped&limit=1",
+    "body": "A humorous situation where someone is in danger of being violated or is the subject of someone's aggressive sexual advances, often by someone with a predatory [[rape face]].\r\n\r\nThe name originates from an old internet macro image with a beardy black man with a nasty stare above the caption \"You gonna get raped\".\r\n\r\nWhen someone is literally about to get [[rape]]d (in a not particularly humorous fashion), use [[imminent rape]] instead.\r\n\r\nh4. Examples\r\n\r\n* !post #5210694\r\n* !post #10746761\r\n\r\nh4. See also\r\n\r\n* [[assertive female]]\r\n* [[mating season]]\r\n* [[rape face]]\r\n* [[where's the cat? (meme)]]\r\n* [[yandere trance]]",
+    "updated_at": "2026-05-25T11:31:16.237-04:00"
+  },
+  {
+    "tag": "fetal_position",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=fetal_position&limit=1",
+    "body": "A position in which a person [[lying|lies]] [[curled up]] [[on side|on their side]] with their arms and legs tightly pulled against their chest, much like a fetus inside the womb. \r\n\r\nIf the subject is sitting up, use [[hugging own legs]] instead. If the subject is otherwise not lying on their side, use [[knees to chest]] instead.\r\n\r\nh4. Examples\r\n\r\n* !post #8875750\r\n* !post #753451\r\n* !post #8089606\r\n\r\nh4. See also\r\n\r\n* [[Curled up]]\r\n* [[Hugging own legs]]\r\n* [[Knees to chest]]\r\n* [[Tag group:posture]]",
+    "updated_at": "2026-05-08T07:35:56.633-04:00"
+  },
+  {
+    "tag": "print_bow",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=print_bow&limit=1",
+    "body": "A [[bow]] that has any kind of stylized print designs on it.",
+    "updated_at": "2016-11-18T12:10:31.559-05:00"
+  },
+  {
+    "tag": "shading_eyes",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=shading_eyes&limit=1",
+    "body": "Covering the eyes with one's hands or an object to block the sun.\r\n\r\nWearing a cap or sunglasses does not count.\r\n\r\nNot to be confused with [[shaded face]].\r\n\r\nh4. Examples\r\n\r\n* !post #7901757\r\n* !post #7935928\r\n* !post #7553956\r\n\r\nh4. See also\r\n* [[salute]]\r\n* [[wiping forehead]]",
+    "updated_at": "2026-05-24T02:24:40.129-04:00"
+  },
+  {
+    "tag": "shoulder_carry",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=shoulder_carry&limit=1",
+    "body": "[[Carrying person]] upon another's shoulders. The person being carried rests one leg on each shoulder of the carrier, and will often steady themselves by holding on to the carrier's head. The carrier may also help support the person being carried by holding their legs or ankles.\r\n\r\nh4. Examples\r\n\r\n* !post #1096685\r\n* !post #1438016: also [[human tower]]\r\n\r\nh4. Non-examples\r\n\r\n* !post #6353913: [[Sitting on shoulder]]\r\n* !post #343665: [[Carrying over shoulder]]\r\n* !post #4967318: [[Piggyback]]\r\n* !post #10020585: [[shoulder strap]] / [[strap between breasts]] \r\n* !post #7891498: [[crossbody bag]] & [[shoulder bag]]\r\n\r\nh4. See also\r\n\r\n* [[Tag group:Shoulders]]\r\n* [[carrying person]]\r\n* [[baby carry]]\r\n* [[child carry]]\r\n* [[carrying over shoulder]]\r\n* [[sitting on shoulder]]\r\n* [[on shoulder]]\r\n* [[fireman's carry]]\r\n* [[piggyback]]\r\n* [[princess carry]]\r\n* [[human tower]]",
+    "updated_at": "2026-07-14T01:10:13.783-04:00"
+  },
+  {
+    "tag": "harem",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=harem&limit=1",
+    "body": "A character [[surrounded]] by three or more female characters displaying romantic or sexual affection towards them. The harem recipient may be male or female.\r\n\r\nSee [[male harem]] for harems composed of male characters.\r\n\r\nh4. Examples\r\n\r\n* !post #4157442: [[Yuri]] harem\r\n* !post #9766562: [[Hetero]] harem\r\n* !post #7646935: [[Clone harem]]\r\n\r\nh4. See also\r\n\r\n* [[ffm threesome]] (a threesome between [[2girls]] and [[1boy]])\r\n* [[girl sandwich]] (if there are only two girls)\r\n* [[male harem]] (a harem of males)\r\n* [[mixed harem]] (a harem of males and females)\r\n* [[clone harem]] (a harem of [[clone]]s)\r\n* [[affectionate harem]] (a harem displaying romantic affection instead of sex)\r\n* [[surrounded]]\r\n* [[polyamory]]\r\n* [[polygamy]]\r\n* [[group sex]]\r\n* [[teamwork (sexual)]]",
+    "updated_at": "2026-04-17T13:51:43.587-04:00"
+  },
+  {
+    "tag": "hiphighs",
+    "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=hiphighs&limit=1",
+    "body": "Legwear that reach all the way up to the crotch or the hips. A higher reaching version of [[thighhighs]]. Not to be confused with [[pantyhose]], which also cover the crotch area, unlike hiphighs. Commonly seen with the [[reverse bunnysuit]].\r\n\r\nh4. Examples\r\n\r\n* !post #7512906\r\n* !post #5599477\r\n\r\nh4. Non-examples\r\n\r\n* !post #5974808: [[Pantyhose]] (higher than hiphighs)\r\n* !post #7460172: [[Thighhighs]] (lower than hiphighs)\r\n\r\nh4. Related tags\r\n\r\nh6. Color\r\n\r\n* [[aqua hiphighs]]\r\n* [[black hiphighs]]\r\n* [[blue hiphighs]]\r\n* [[brown hiphighs]]\r\n* [[green hiphighs]]\r\n* [[grey hiphighs]]\r\n* [[orange hiphighs]]\r\n* [[pink hiphighs]]\r\n* [[purple hiphighs]]\r\n* [[red hiphighs]]\r\n* [[white hiphighs]]\r\n* [[yellow hiphighs]]\r\n\r\n* [[gradient hiphighs]]\r\n\r\nh6. Type\r\n\r\n* [[fishnet hiphighs]] \r\n* [[frilled hiphighs]]\r\n* [[print hiphighs]]\r\n* [[side-tie hiphighs]]\r\n* [[striped hiphighs]]\r\n** [[vertical-striped hiphighs]]\r\n* [[thighband hiphighs]]\r\n\r\nh6. States\r\n\r\n* [[single hiphigh]]\r\n* [[thighhighs over hiphighs]]\r\n* [[torn hiphighs]]\r\n* [[unworn hiphighs]]\r\n\r\nh4. See also\r\n\r\n* [[kneehighs]]\r\n* [[over-kneehighs]]\r\n* [[pantyhose]]\r\n* [[thighhighs]]\r\n* [[Tag group:Legwear]]",
+    "updated_at": "2026-10-27T13:01:25.701-04:00"
+  }
+]

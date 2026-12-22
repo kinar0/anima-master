@@ -1,0 +1,168 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "hat_bobbles": {
+      "aliases": [
+        "帽顶绒球",
+        "帽子毛球"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "alternate_uniform": {
+      "aliases": [
+        "不同于原设定的制服",
+        "角色制服改设"
+      ],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "cum_on_testicles": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "two-finger_handjob": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "hat_bobbles",
+      "entry": {
+        "aliases": [
+          "帽顶绒球",
+          "帽子毛球",
+          "帽子球形饰物",
+          "帽上的装饰球"
+        ],
+        "definition": "",
+        "trap": "原站主要指帽上常反光、可成对的装饰球；棉质等毛绒球通常另看pom_pom_(clothes)，不能把材质与帽顶位置作为必要条件。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "alternate_uniform",
+      "entry": {
+        "aliases": [
+          "不同于原设定的制服",
+          "角色制服改设",
+          "换穿同作品的别款制服",
+          "同作品内换穿其他制服"
+        ],
+        "definition": "",
+        "trap": "须是同一作品内部另一套制服；跨作品的制服换装不能仅凭此词定案。",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "cum_on_testicles",
+      "entry": {
+        "aliases": [
+          "睾丸上的精液",
+          "睾丸上沾有精液"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "two-finger_handjob",
+      "entry": {
+        "aliases": [
+          "两指手淫",
+          "用两根手指手淫"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795938022486034300-b5462c3aedde.json",
+  "plan": {
+    "state": "manually_curated",
+    "requires": [
+      "semantic_applied_04.json"
+    ],
+    "entries": {
+      "hat_bobbles": {
+        "additions": [
+          "帽子球形饰物",
+          "帽上的装饰球"
+        ],
+        "removals": {},
+        "trap": "原站主要指帽上常反光、可成对的装饰球；棉质等毛绒球通常另看pom_pom_(clothes)，不能把材质与帽顶位置作为必要条件。",
+        "note": "精确Wiki常见球形、反光、成对，毛绒球另有更合适标签；补非材质限定的表达，保留可描述具体情形的旧说法，不夸大为原站绝对禁止棉质。",
+        "expected_aliases": [
+          "帽顶绒球",
+          "帽子毛球"
+        ],
+        "expected_trap": ""
+      },
+      "alternate_uniform": {
+        "additions": [
+          "换穿同作品的别款制服",
+          "同作品内换穿其他制服"
+        ],
+        "removals": {},
+        "trap": "须是同一作品内部另一套制服；跨作品的制服换装不能仅凭此词定案。",
+        "note": "精确Wiki要求同一franchise内的不同制服，旧简称保留但通过定义和提醒补齐限定。",
+        "expected_aliases": [
+          "不同于原设定的制服",
+          "角色制服改设"
+        ],
+        "expected_trap": ""
+      },
+      "cum_on_testicles": {
+        "additions": [
+          "睾丸上的精液",
+          "睾丸上沾有精液"
+        ],
+        "removals": {},
+        "note": "原词为物质与身体部位的位置关系，人工按英文明确构词给中性临床式词典译名；原空提案的keep_current没有相反语义证据，不因空译永久遗漏。",
+        "expected_aliases": []
+      },
+      "two-finger_handjob": {
+        "additions": [
+          "两指手淫",
+          "用两根手指手淫"
+        ],
+        "removals": {},
+        "note": "按英文明确的两指数量及手淫动作人工补中性词典别名，不指定哪两指、施受者或故事；原空keep_current不证明不可翻译。非精确Wiki核实项。",
+        "expected_aliases": []
+      }
+    },
+    "sources": [
+      "toolbox_nodef_20261129_round2/wiki-13.json"
+    ],
+    "limitation": "前两项有原站精确Wiki，后两项按英文普通构词人工给中性词典译名，不声称来源验证；无删除、无生成、无图片。释义另经有界人工计划保存。"
+  },
+  "updated": 4,
+  "manual_after": 12436,
+  "preserved_other_entries": 12432,
+  "source_files_unchanged": true
+}

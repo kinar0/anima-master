@@ -1,0 +1,18 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 779,
+  "keep_current": 219,
+  "deferred": [
+    "leg_hold",
+    "holding_person"
+  ],
+  "new_aliases": 1189,
+  "removed_aliases": 143,
+  "applied": true,
+  "imported": 779,
+  "manual_after": 5840,
+  "preserved_prior_manual": 5061,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true
+}

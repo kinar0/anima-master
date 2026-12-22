@@ -1,0 +1,13 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 764,
+  "keep_current": 234,
+  "deferred": [
+    "pot",
+    "incoming_food"
+  ],
+  "new_aliases": 1035,
+  "removed_aliases": 162,
+  "applied": false
+}

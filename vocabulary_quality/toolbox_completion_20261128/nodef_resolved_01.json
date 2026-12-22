@@ -1,0 +1,60 @@
+{
+  "state": "applied_verified",
+  "before": {
+    "hobble": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "mighty_sailor": {
+      "aliases": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "hobble",
+      "entry": {
+        "aliases": [
+          "限步脚带",
+          "束脚带"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "mighty_sailor",
+      "entry": {
+        "aliases": [
+          "Mighty Sailor服装",
+          "Mighty Sailor战斗服（偶像大师）"
+        ],
+        "definition": "",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ],
+  "history_file": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\data\\toolbox\\tagdb\\maintenance_history\\1795930592661087900-71fe2d40ac65.json",
+  "evidence": "C:\\Users\\69493\\.astrbot_launcher\\instances\\1617d9a4-b150-48c1-a04e-cc719eaf7a73\\core\\data\\plugins\\astrbot_plugin_anima_master\\vocabulary_quality\\toolbox_nodef_20261129_round1\\deferred_references_02.json",
+  "notes": {
+    "hobble": "原站tag_group:sex_objects在BDSM束缚用具的cuffs子项列出hobble，结合已归档公开标注语境，取限制迈步的束脚带义；不采纳跛行、窄裙或普通脚镣泛称。分类与词义结合属于本地推断，没有独立精确Wiki。",
+    "mighty_sailor": "原站idol_heroes_(idolmaster)列出Mighty Sailors，justice_nova_(idolmaster)明确说明其为mighty sailor costume的变体；按专有服装名保留英语，不编造中文官方名称，不泛译为强大水手。"
+  },
+  "manual_after": 11275,
+  "preserved_other_entries": 11273,
+  "remaining_deferred": 4
+}

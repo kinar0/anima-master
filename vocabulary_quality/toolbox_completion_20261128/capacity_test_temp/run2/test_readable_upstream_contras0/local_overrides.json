@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "微笑"
+      ],
+      "categories": [],
+      "definition": "微笑",
+      "trap": "",
+      "contrasts": [
+        [
+          "body blush",
+          "原始资料可能使用带空格的名称"
+        ]
+      ],
+      "disabled": true
+    }
+  }
+}

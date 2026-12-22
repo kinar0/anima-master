@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"shorts_under_dress\"}, {\"tag\": \"fingering_through_clothes\"}, {\"tag\": \"holding_saucer\"}, {\"tag\": \"fourth_east_high_school_uniform\"}, {\"tag\": \"instant_cup_noodles\"}, {\"tag\": \"plume\"}, {\"tag\": \"bear_boy\"}, {\"tag\": \"crossbow\"}, {\"tag\": \"c:\"}, {\"tag\": \"kitchen_knife\"}, {\"tag\": \"stadium\"}, {\"tag\": \"bilingual_text\"}, {\"tag\": \"cactus\"}, {\"tag\": \"sunburst_background\"}, {\"tag\": \"holding_envelope\"}, {\"tag\": \"letter_hair_ornament\"}, {\"tag\": \"pocky_kiss\"}, {\"tag\": \"lotion_bottle\"}, {\"tag\": \"yuigaoka_school_uniform\"}, {\"tag\": \"weighing_scale\"}, {\"tag\": \"holding_beachball\"}, {\"tag\": \"multicolored_halo\"}, {\"tag\": \"leather_gloves\"}, {\"tag\": \"friends\"}, {\"tag\": \"arms_around_waist\"}]",
+  "response": "[{\"tag\":\"shorts_under_dress\",\"aliases\":[\"裙下短裤\",\"裙子下的短裤\",\"裙内短裤\"]},{\"tag\":\"fingering_through_clothes\",\"aliases\":[\"隔着衣服揉弄\",\"隔着衣物抚摸下体\",\"隔衣指交\"]},{\"tag\":\"holding_saucer\",\"aliases\":[\"端着茶碟\",\"拿着茶碟\"]},{\"tag\":\"fourth_east_high_school_uniform\",\"aliases\":[]},{\"tag\":\"instant_cup_noodles\",\"aliases\":[\"杯面\",\"方便面\",\"泡面\",\"速食杯面\"]},{\"tag\":\"plume\",\"aliases\":[\"羽毛\",\"一大片羽毛\",\"长羽毛\"]},{\"tag\":\"bear_boy\",\"aliases\":[\"熊男孩\",\"小熊男孩\",\"熊系男孩\"]},{\"tag\":\"crossbow\",\"aliases\":[\"弩\",\"十字弓\"]},{\"tag\":\"c:\",\"aliases\":[]},{\"tag\":\"kitchen_knife\",\"aliases\":[\"菜刀\",\"厨刀\"]},{\"tag\":\"stadium\",\"aliases\":[\"体育场\",\"运动场\",\"体育馆\"]},{\"tag\":\"bilingual_text\",\"aliases\":[\"双语文字\",\"双语文本\",\"两种语言文字\"]},{\"tag\":\"cactus\",\"aliases\":[\"仙人掌\"]},{\"tag\":\"sunburst_background\",\"aliases\":[\"放射状背景\",\"放射光芒背景\",\"旭日光芒背景\"]},{\"tag\":\"holding_envelope\",\"aliases\":[\"拿着信封\",\"手持信封\",\"握着信封\"]},{\"tag\":\"letter_hair_ornament\",\"aliases\":[\"字母发饰\",\"字母造型发饰\",\"字母发卡\"]},{\"tag\":\"pocky_kiss\",\"aliases\":[\"百奇之吻\",\"Pocky吻\",\"巧克力棒接吻\",\"百力滋吻\"]},{\"tag\":\"lotion_bottle\",\"aliases\":[\"乳液瓶\",\"润肤露瓶\",\"护肤乳液瓶\"]},{\"tag\":\"yuigaoka_school_uniform\",\"aliases\":[]},{\"tag\":\"weighing_scale\",\"aliases\":[\"秤\",\"电子秤\",\"体重秤\",\"台秤\"]},{\"tag\":\"holding_beachball\",\"aliases\":[\"抱着沙滩球\",\"拿着沙滩球\",\"抱着海滩球\"]},{\"tag\":\"multicolored_halo\",\"aliases\":[\"多彩光环\",\"多色光环\",\"彩色光环\"]},{\"tag\":\"leather_gloves\",\"aliases\":[\"皮手套\",\"皮革手套\"]},{\"tag\":\"friends\",\"aliases\":[\"朋友\",\"好友\",\"友人\"]},{\"tag\":\"arms_around_waist\",\"aliases\":[\"搂腰\",\"双手搂腰\",\"环抱腰部\"]}]",
+  "elapsed_seconds": 3.229,
+  "usage": {
+    "input_other": 456,
+    "input_cached": 128,
+    "output": 536
+  },
+  "omitted_aliases": [
+    {
+      "tag": "crossbow",
+      "alias": "弩",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "weighing_scale",
+      "alias": "秤",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"shorts_under_dress\", \"aliases\": [\"裙下短裤\", \"裙子下的短裤\", \"裙内短裤\"]}, {\"tag\": \"fingering_through_clothes\", \"aliases\": [\"隔着衣服揉弄\", \"隔着衣物抚摸下体\", \"隔衣指交\"]}, {\"tag\": \"holding_saucer\", \"aliases\": [\"端着茶碟\", \"拿着茶碟\"]}, {\"tag\": \"fourth_east_high_school_uniform\", \"aliases\": []}, {\"tag\": \"instant_cup_noodles\", \"aliases\": [\"杯面\", \"方便面\", \"泡面\", \"速食杯面\"]}, {\"tag\": \"plume\", \"aliases\": [\"羽毛\", \"一大片羽毛\", \"长羽毛\"]}, {\"tag\": \"bear_boy\", \"aliases\": [\"熊男孩\", \"小熊男孩\", \"熊系男孩\"]}, {\"tag\": \"crossbow\", \"aliases\": [\"十字弓\"]}, {\"tag\": \"c:\", \"aliases\": []}, {\"tag\": \"kitchen_knife\", \"aliases\": [\"菜刀\", \"厨刀\"]}, {\"tag\": \"stadium\", \"aliases\": [\"体育场\", \"运动场\", \"体育馆\"]}, {\"tag\": \"bilingual_text\", \"aliases\": [\"双语文字\", \"双语文本\", \"两种语言文字\"]}, {\"tag\": \"cactus\", \"aliases\": [\"仙人掌\"]}, {\"tag\": \"sunburst_background\", \"aliases\": [\"放射状背景\", \"放射光芒背景\", \"旭日光芒背景\"]}, {\"tag\": \"holding_envelope\", \"aliases\": [\"拿着信封\", \"手持信封\", \"握着信封\"]}, {\"tag\": \"letter_hair_ornament\", \"aliases\": [\"字母发饰\", \"字母造型发饰\", \"字母发卡\"]}, {\"tag\": \"pocky_kiss\", \"aliases\": [\"百奇之吻\", \"Pocky吻\", \"巧克力棒接吻\", \"百力滋吻\"]}, {\"tag\": \"lotion_bottle\", \"aliases\": [\"乳液瓶\", \"润肤露瓶\", \"护肤乳液瓶\"]}, {\"tag\": \"yuigaoka_school_uniform\", \"aliases\": []}, {\"tag\": \"weighing_scale\", \"aliases\": [\"电子秤\", \"体重秤\", \"台秤\"]}, {\"tag\": \"holding_beachball\", \"aliases\": [\"抱着沙滩球\", \"拿着沙滩球\", \"抱着海滩球\"]}, {\"tag\": \"multicolored_halo\", \"aliases\": [\"多彩光环\", \"多色光环\", \"彩色光环\"]}, {\"tag\": \"leather_gloves\", \"aliases\": [\"皮手套\", \"皮革手套\"]}, {\"tag\": \"friends\", \"aliases\": [\"朋友\", \"好友\", \"友人\"]}, {\"tag\": \"arms_around_waist\", \"aliases\": [\"搂腰\", \"双手搂腰\", \"环抱腰部\"]}]"
+}

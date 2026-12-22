@@ -1,0 +1,5899 @@
+[
+  {
+    "tag": "tiger_stripes",
+    "entry": {
+      "aliases": [
+        "虎纹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "champion's_tunic_(zelda)",
+    "entry": {
+      "aliases": [
+        "英杰之服（塞尔达）",
+        "英杰服",
+        "蓝色英杰之服（塞尔达）",
+        "林克英杰服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "yurigaoka_girls_academy_school_uniform",
+    "entry": {
+      "aliases": [
+        "百合丘女学院校服",
+        "百合丘校服",
+        "百合丘女子学园校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "fishing_line",
+    "entry": {
+      "aliases": [
+        "鱼线",
+        "钓鱼线",
+        "钓丝"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "odaiba_girls_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "御台场女学校制服",
+        "御台场校服",
+        "御台场女学校",
+        "台场女子高中校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "arm_over_head",
+    "entry": {
+      "aliases": [
+        "手臂举过头顶",
+        "举臂过头",
+        "一条手臂举到头顶上方",
+        "手臂越过头顶"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pubic_tattoo_through_clothing",
+    "entry": {
+      "aliases": [
+        "透过衣物可见的耻骨纹身",
+        "淫纹透视",
+        "淫纹",
+        "耻骨纹身透过衣服可见",
+        "衣料下透出阴部纹身"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tsuwabuki_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "石蕗高中校服",
+        "石蕗高校制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pleated_sleeves",
+    "entry": {
+      "aliases": [
+        "褶皱袖",
+        "褶裥袖",
+        "打褶的袖子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "package",
+    "entry": {
+      "aliases": [
+        "包裹",
+        "礼包",
+        "包装",
+        "快递包裹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "herensuge_girls_academy_school_uniform",
+    "entry": {
+      "aliases": [
+        "埃伦斯格女子学院校服",
+        "埃伦斯格校服",
+        "赫伦苏格女子学园校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "multiple_hair_clips",
+    "entry": {
+      "aliases": [
+        "多个发夹",
+        "多发夹",
+        "多个发卡",
+        "多个小发夹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "shorts_aside",
+    "entry": {
+      "aliases": [
+        "短裤挪开",
+        "短裤旁移",
+        "短裤被拨到一边"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "patterned_legwear",
+    "entry": {
+      "aliases": [
+        "花纹腿部服饰",
+        "花纹腿袜",
+        "带图案的腿部服饰",
+        "花纹腿装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tunnel",
+    "entry": {
+      "aliases": [
+        "隧道",
+        "地下道",
+        "坑道",
+        "隧洞",
+        "地道"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "single_unworn_glove",
+    "entry": {
+      "aliases": [
+        "未佩戴的单只手套",
+        "单只手套",
+        "单只未戴手套",
+        "一只未戴的手套"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "glowing_markings",
+    "entry": {
+      "aliases": [
+        "发光纹路",
+        "发光纹",
+        "发光标记",
+        "荧光纹身",
+        "发光纹样"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "multiple_cutouts",
+    "entry": {
+      "aliases": [
+        "多处挖空",
+        "多处镂空",
+        "多重镂空"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "chipped_horns",
+    "entry": {
+      "aliases": [
+        "破损的角",
+        "破角",
+        "缺损的角",
+        "豁口的角"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "komainu_boy",
+    "entry": {
+      "aliases": [
+        "狛犬少年",
+        "小男孩狛犬"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "low-cut",
+    "entry": {
+      "aliases": [
+        "低胸",
+        "低领",
+        "深V",
+        "低胸领口",
+        "深低领"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "jester_costume",
+    "entry": {
+      "aliases": [
+        "小丑服",
+        "弄臣服",
+        "小丑装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "grabbing_another's_hand",
+    "entry": {
+      "aliases": [
+        "抓住他人的手",
+        "抓手",
+        "抓着对方的手",
+        "自己的手被别人抓住"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "two-tone_pantyhose",
+    "entry": {
+      "aliases": [
+        "双色连裤袜",
+        "两色裤袜",
+        "双色裤袜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "on_pillow",
+    "entry": {
+      "aliases": [
+        "枕着枕头",
+        "枕枕头",
+        "在枕头上",
+        "枕上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "yotsuba_university_affiliated_junior_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "四叶大学附属初中制服",
+        "四叶附中制服",
+        "四叶大学附属中学制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ashigaya_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "芦谷高中制服",
+        "芦谷高等学校制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "camouflage_bikini",
+    "entry": {
+      "aliases": [
+        "迷彩比基尼",
+        "迷彩两件套泳装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "print_bodysuit",
+    "entry": {
+      "aliases": [
+        "印花连体衣",
+        "印花连体紧身衣",
+        "有图案的紧身连体服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gerbera",
+    "entry": {
+      "aliases": [
+        "非洲菊",
+        "扶郎花",
+        "太阳花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hat_pin",
+    "entry": {
+      "aliases": [
+        "帽针",
+        "帽子别针",
+        "帽饰针"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bikini_tug",
+    "entry": {
+      "aliases": [
+        "拉扯比基尼",
+        "扯比基尼",
+        "拽比基尼"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wolf_paws",
+    "entry": {
+      "aliases": [
+        "狼爪",
+        "狼爪子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "against_fence",
+    "entry": {
+      "aliases": [
+        "靠着栅栏",
+        "靠栅栏",
+        "倚着围栏",
+        "靠在栅栏上",
+        "贴着栅栏"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "carrying_overhead",
+    "entry": {
+      "aliases": [
+        "举过头顶",
+        "过头举起",
+        "把物品托举在头顶上方",
+        "将人举到头顶上方"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "spots",
+    "entry": {
+      "aliases": [
+        "斑点",
+        "圆点",
+        "点状图案"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ice_crystal",
+    "entry": {
+      "aliases": [
+        "冰晶",
+        "冰结晶"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "drawn_tail",
+    "entry": {
+      "aliases": [
+        "手绘尾巴",
+        "画出来的尾巴",
+        "尾巴画上去的"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "royal_robe",
+    "entry": {
+      "aliases": [
+        "王袍",
+        "皇袍",
+        "皇室长袍",
+        "皇家袍服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "archaic_set_(zelda)",
+    "entry": {
+      "aliases": [
+        "古代套装（塞尔达）",
+        "古代套装",
+        "初始空岛古老套装（塞尔达）",
+        "古老套装（王国之泪）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wrestler",
+    "entry": {
+      "aliases": [
+        "摔跤手",
+        "职业摔角手",
+        "摔跤选手"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "frilled_garter",
+    "entry": {
+      "aliases": [
+        "花边吊袜带",
+        "蕾丝吊袜带",
+        "荷叶边袜环",
+        "褶边吊袜带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "metal_wings",
+    "entry": {
+      "aliases": [
+        "金属翅膀",
+        "金属翅",
+        "金属翼"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "plaid_trim",
+    "entry": {
+      "aliases": [
+        "格纹滚边",
+        "格纹镶边",
+        "格子边饰",
+        "方格滚边"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "loose_bikini",
+    "entry": {
+      "aliases": [
+        "宽松比基尼",
+        "松垮的比基尼"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ludvico_private_girls'_academy_school_uniform",
+    "entry": {
+      "aliases": [
+        "私立鲁多维克女子学院校服",
+        "鲁多女校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "shampoo",
+    "entry": {
+      "aliases": [
+        "洗发水",
+        "洗发液",
+        "洗发露",
+        "洗发精"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sweaty_feet",
+    "entry": {
+      "aliases": [
+        "汗湿的脚",
+        "汗脚",
+        "出汗的脚",
+        "满是汗的脚"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "panties_visible_through_clothes",
+    "entry": {
+      "aliases": [
+        "透过衣物可见内裤",
+        "透内裤",
+        "内裤透出",
+        "隔着衣服看到内裤",
+        "衣服透出内裤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "electrodes",
+    "entry": {
+      "aliases": [
+        "电极",
+        "电极片"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "o-ring_slingshot_swimsuit",
+    "entry": {
+      "aliases": [
+        "O环弹弓泳装",
+        "弹弓泳装",
+        "带O形环的弹弓泳衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "slug_girl",
+    "entry": {
+      "aliases": [
+        "蛞蝓娘",
+        "鼻涕虫娘",
+        "蛞蝓女孩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wet_pantyhose",
+    "entry": {
+      "aliases": [
+        "湿连裤袜",
+        "湿丝袜",
+        "湿裤袜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "karakura_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "空座高中校服",
+        "空座校服",
+        "空座高等学校制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ko-omote_mask",
+    "entry": {
+      "aliases": [
+        "小面面具",
+        "小面",
+        "小面能面"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ability_card_(touhou)",
+    "entry": {
+      "aliases": [
+        "能力卡（东方）",
+        "能力卡",
+        "能力卡牌（东方）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "mattress",
+    "entry": {
+      "aliases": [
+        "床垫"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "finger_claws",
+    "entry": {
+      "aliases": [
+        "指爪",
+        "爪套",
+        "手指利爪"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pig_girl",
+    "entry": {
+      "aliases": [
+        "猪娘",
+        "豚娘",
+        "猪女孩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pink_clouds",
+    "entry": {
+      "aliases": [
+        "粉色云朵",
+        "粉云",
+        "粉红色云",
+        "粉色云彩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "blowing_whistle",
+    "entry": {
+      "aliases": [
+        "吹口哨",
+        "吹哨",
+        "吹哨子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "two-tone_leggings",
+    "entry": {
+      "aliases": [
+        "双色打底裤",
+        "双色裤袜",
+        "拼色打底裤",
+        "双色紧身裤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "symmetrical_hand_pose",
+    "entry": {
+      "aliases": [
+        "对称手势",
+        "对称手部姿势"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "single_arm_guard",
+    "entry": {
+      "aliases": [
+        "单臂护甲",
+        "单手臂甲",
+        "单臂护具",
+        "单只护臂"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "aqua_assault_visor",
+    "entry": {
+      "aliases": [
+        "水蓝色突击护目镜",
+        "突击护目镜",
+        "水蓝色突击面罩",
+        "水色突击护目镜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "visor_lift",
+    "entry": {
+      "aliases": [
+        "掀起遮阳板/面罩",
+        "掀面罩",
+        "掀起面罩",
+        "抬护目镜",
+        "掀开护目镜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "backless_pants",
+    "entry": {
+      "aliases": [
+        "无背裤/无裆裤",
+        "无裆裤",
+        "开裆裤",
+        "露臀长裤",
+        "后臀无布料的裤子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "eyewear_lift",
+    "entry": {
+      "aliases": [
+        "抬起眼镜",
+        "抬眼镜",
+        "把眼镜抬起来",
+        "眼镜被向上掀起"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "large_ribbon",
+    "entry": {
+      "aliases": [
+        "大蝴蝶结",
+        "大号丝带",
+        "宽大的缎带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "alternate_footwear",
+    "entry": {
+      "aliases": [
+        "替换鞋履",
+        "替换鞋",
+        "不同于原设定的鞋履",
+        "角色鞋子改设"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "grabbing_another's_leg",
+    "entry": {
+      "aliases": [
+        "抓住他人的腿",
+        "抓腿",
+        "抓着对方的腿",
+        "自己的腿被别人抓住"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pink_tattoo",
+    "entry": {
+      "aliases": [
+        "粉色纹身",
+        "粉纹身",
+        "粉色刺青"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tight_top",
+    "entry": {
+      "aliases": [
+        "紧身上衣",
+        "紧身衣",
+        "紧贴身体的上衣",
+        "紧身上装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wet_thighhighs",
+    "entry": {
+      "aliases": [
+        "湿透的过膝袜",
+        "湿过膝袜",
+        "湿透的大腿袜",
+        "湿漉漉的大腿袜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "under_umbrella",
+    "entry": {
+      "aliases": [
+        "在伞下",
+        "伞下",
+        "撑伞下"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "raira_academy_school_uniform",
+    "entry": {
+      "aliases": [
+        "莱拉学院制服",
+        "莱拉制服",
+        "来良学园制服",
+        "来良高中校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bear_paws",
+    "entry": {
+      "aliases": [
+        "熊爪",
+        "熊掌"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "multicolored_sleeves",
+    "entry": {
+      "aliases": [
+        "多色袖子",
+        "多色袖",
+        "拼色袖子",
+        "彩色袖子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "waist_bag",
+    "entry": {
+      "aliases": [
+        "腰包",
+        "腰挂包",
+        "腰带包",
+        "腰袋",
+        "斜挎腰包"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "unworn_kimono",
+    "entry": {
+      "aliases": [
+        "脱下的和服",
+        "和服脱下",
+        "和服removed",
+        "未穿着的和服",
+        "脱下来放着的和服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "chest_holster",
+    "entry": {
+      "aliases": [
+        "胸挂枪套",
+        "胸前枪套",
+        "胸挂式枪套"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "salt_middle_school_uniform",
+    "entry": {
+      "aliases": [
+        "盐中学校服",
+        "盐中校服",
+        "盐中学制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sun_glare",
+    "entry": {
+      "aliases": [
+        "阳光眩光",
+        "阳光炫光",
+        "逆光",
+        "光晕",
+        "太阳眩光",
+        "刺眼阳光",
+        "炫目阳光"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hand_on_window",
+    "entry": {
+      "aliases": [
+        "手放在窗上",
+        "手贴窗",
+        "手贴着窗户",
+        "手放在玻璃窗上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sitting_in_window",
+    "entry": {
+      "aliases": [
+        "坐在窗边",
+        "坐在窗框上",
+        "坐在窗台中间"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "star_censor",
+    "entry": {
+      "aliases": [
+        "星形遮挡",
+        "星星打码",
+        "星形打码",
+        "星星遮罩",
+        "星形马赛克"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "plum_blossom_garden_uniform_(blue_archive)",
+    "entry": {
+      "aliases": [
+        "梅园制服(蔚蓝档案)",
+        "梅园制服",
+        "梅花园制服（蔚蓝档案）",
+        "梅花园幼儿园制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "shibahama_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "芝浜高中制服",
+        "芝浜制服",
+        "芝滨高中校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wrinkled_fabric",
+    "entry": {
+      "aliases": [
+        "起皱布料",
+        "布料褶皱",
+        "褶皱面料",
+        "皱巴巴的布料"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "dress_aside",
+    "entry": {
+      "aliases": [
+        "裙子撩开",
+        "把连衣裙拨向一侧",
+        "连衣裙被撩到旁边"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "spiral_staircase",
+    "entry": {
+      "aliases": [
+        "螺旋楼梯",
+        "螺旋梯",
+        "旋转楼梯",
+        "螺旋阶梯",
+        "旋转阶梯",
+        "盘旋楼梯"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "idol_heart_incom",
+    "entry": {
+      "aliases": [
+        "偶像心形耳麦",
+        "心形偶像通讯耳机"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pokemon_on_arm",
+    "entry": {
+      "aliases": [
+        "宝可梦趴在手臂上",
+        "宝可梦趴臂",
+        "手臂上的宝可梦",
+        "胳膊上的宝可梦"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "crayon_drawing",
+    "entry": {
+      "aliases": [
+        "蜡笔画",
+        "蜡笔涂鸦"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "heart_on_cheek",
+    "entry": {
+      "aliases": [
+        "脸颊爱心",
+        "脸颊心",
+        "脸颊上的爱心",
+        "脸颊心形图案",
+        "脸上爱心"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "crystal_shards",
+    "entry": {
+      "aliases": [
+        "水晶碎片",
+        "水晶碎块"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "oni_costume",
+    "entry": {
+      "aliases": [
+        "鬼怪服装",
+        "鬼cos",
+        "鬼装扮",
+        "鬼装",
+        "鬼怪cos服",
+        "鬼造型服装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "blue_light",
+    "entry": {
+      "aliases": [
+        "蓝色光",
+        "蓝光",
+        "蓝色光线"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hebijo_academy_school_uniform",
+    "entry": {
+      "aliases": [
+        "秘立蛇女子学园制服",
+        "蛇女子学园校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "thigh_sheath",
+    "entry": {
+      "aliases": [
+        "大腿剑鞘",
+        "腿鞘",
+        "大腿刀鞘",
+        "腿部刀鞘"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cheek_tattoo",
+    "entry": {
+      "aliases": [
+        "脸颊纹身",
+        "脸侧纹身"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "flannel",
+    "entry": {
+      "aliases": [
+        "法兰绒",
+        "绒布",
+        "小绒",
+        "细绒",
+        "法兰绒面料",
+        "法兰绒布"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "grabbing_another's_stomach",
+    "entry": {
+      "aliases": [
+        "抓住他人的腹部",
+        "抓腹部",
+        "抓别人肚子",
+        "抓住他人腹部"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "kazekoshi_school_uniform",
+    "entry": {
+      "aliases": [
+        "风越学园校服",
+        "风越校服",
+        "风越女子高中校服",
+        "风越女子高校制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sitting_on_pillow",
+    "entry": {
+      "aliases": [
+        "坐在枕头上",
+        "坐枕头",
+        "坐着压住枕头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "navel_peek",
+    "entry": {
+      "aliases": [
+        "肚脐若隐若现",
+        "露脐",
+        "肚脐从衣物间微露",
+        "隐约露出的肚脐"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "celestial_being_uniform",
+    "entry": {
+      "aliases": [
+        "天上人制服",
+        "天人组织制服（高达）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "open_cloak",
+    "entry": {
+      "aliases": [
+        "敞开的斗篷",
+        "敞开斗篷",
+        "敞开披风"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bear_hat",
+    "entry": {
+      "aliases": [
+        "熊形帽子",
+        "熊帽",
+        "熊帽子",
+        "小熊帽"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cape_lift",
+    "entry": {
+      "aliases": [
+        "斗篷掀起",
+        "掀斗篷",
+        "披风被掀起来",
+        "把斗篷往上撩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "snowflake_ornament",
+    "entry": {
+      "aliases": [
+        "雪花装饰",
+        "雪花挂饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cape_hold",
+    "entry": {
+      "aliases": [
+        "撩起披风",
+        "撩披风",
+        "提着自己的披风",
+        "拿住自己披风的下摆"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "floral_print_sash",
+    "entry": {
+      "aliases": [
+        "花卉印花腰带",
+        "花纹腰带",
+        "花卉印花饰带",
+        "花朵图案腰带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "two-tone_cloak",
+    "entry": {
+      "aliases": [
+        "双色斗篷",
+        "双色披风"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "visible_ears",
+    "entry": {
+      "aliases": [
+        "耳朵可见",
+        "露耳",
+        "露出耳朵",
+        "可见耳朵"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "squishing",
+    "entry": {
+      "aliases": [
+        "挤压",
+        "捏挤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "animal_ear_earrings",
+    "entry": {
+      "aliases": [
+        "动物耳朵耳环",
+        "兽耳耳环",
+        "兽耳上的穿孔饰品",
+        "动物耳朵上戴着耳环"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "uneven_bangs",
+    "entry": {
+      "aliases": [
+        "不对称刘海",
+        "不齐刘海",
+        "长短参差不齐的刘海",
+        "剪得不齐的刘海"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "flaming_head",
+    "entry": {
+      "aliases": [
+        "火焰头部",
+        "火焰头",
+        "燃烧的头",
+        "头部燃烧",
+        "头冒火"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "demon_costume",
+    "entry": {
+      "aliases": [
+        "恶魔服装",
+        "恶魔装",
+        "魔鬼装扮",
+        "恶魔扮装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "blood_trail",
+    "entry": {
+      "aliases": [
+        "血迹痕迹",
+        "血迹",
+        "血痕",
+        "一路延伸的血迹",
+        "血迹拖出的痕迹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "matching_hairstyle",
+    "entry": {
+      "aliases": [
+        "相同发型",
+        "发型配对",
+        "同款发型"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cigarette_butt",
+    "entry": {
+      "aliases": [
+        "烟蒂",
+        "烟头",
+        "香烟头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "head_pinned_down",
+    "entry": {
+      "aliases": [
+        "头部被按住",
+        "按头",
+        "头被按住",
+        "头被压下"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_utensil",
+    "entry": {
+      "aliases": [
+        "手持餐具",
+        "拿餐具",
+        "拿着餐具"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "on_branch",
+    "entry": {
+      "aliases": [
+        "站在树枝上",
+        "枝头",
+        "在树枝上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "weapon_between_legs",
+    "entry": {
+      "aliases": [
+        "武器夹于双腿之间",
+        "腿夹武器",
+        "位于两腿之间的武器",
+        "武器夹在双腿间"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pajamas_pull",
+    "entry": {
+      "aliases": [
+        "拉扯睡衣",
+        "睡衣拉扯",
+        "拉睡衣",
+        "扯睡衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "magnolia",
+    "entry": {
+      "aliases": [
+        "木兰花",
+        "木兰",
+        "玉兰",
+        "木莲",
+        "玉兰花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "unworn_armor",
+    "entry": {
+      "aliases": [
+        "脱下的盔甲",
+        "卸甲",
+        "盔甲已脱",
+        "未穿在身上的盔甲",
+        "脱下来放着的铠甲"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gold_teeth",
+    "entry": {
+      "aliases": [
+        "金牙"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "crab_claw",
+    "entry": {
+      "aliases": [
+        "蟹钳",
+        "蟹爪"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "integrity_knight_armor",
+    "entry": {
+      "aliases": [
+        "整合骑士铠甲",
+        "整合骑士装甲",
+        "整合骑士铠甲（刀剑神域）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "two-tone_choker",
+    "entry": {
+      "aliases": [
+        "双色颈圈",
+        "双色项圈",
+        "双色颈链"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "coin_(ornament)",
+    "entry": {
+      "aliases": [
+        "硬币装饰",
+        "硬币饰品",
+        "钱币装饰",
+        "铜钱装饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "feather_coat",
+    "entry": {
+      "aliases": [
+        "羽毛外套",
+        "羽毛大衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "floral_print_sleeves",
+    "entry": {
+      "aliases": [
+        "花卉印花袖子",
+        "花纹袖",
+        "花朵图案袖子",
+        "花卉印花衣袖"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "chest_fur",
+    "entry": {
+      "aliases": [
+        "胸部毛发",
+        "胸毛",
+        "胸前的皮毛",
+        "胸口绒毛"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "kissing_head",
+    "entry": {
+      "aliases": [
+        "亲吻头部",
+        "头顶亲吻",
+        "额头吻",
+        "头吻",
+        "亲头",
+        "吻头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "giant_hand",
+    "entry": {
+      "aliases": [
+        "巨手",
+        "巨大的手"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "orange_clouds",
+    "entry": {
+      "aliases": [
+        "橙色云彩",
+        "橙云",
+        "橙色云",
+        "橙色云朵"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "jack-o'-lantern_ornament",
+    "entry": {
+      "aliases": [
+        "南瓜灯装饰品",
+        "南瓜灯饰",
+        "杰克灯饰",
+        "南瓜灯装饰",
+        "杰克灯装饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "unworn_swim_cap",
+    "entry": {
+      "aliases": [
+        "摘下的泳帽",
+        "脱泳帽",
+        "没有戴在头上的泳帽",
+        "摘下来放着的泳帽"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "alchemy",
+    "entry": {
+      "aliases": [
+        "炼金术",
+        "黄金术",
+        "炼丹术"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "broken_pillar",
+    "entry": {
+      "aliases": [
+        "断裂的柱子",
+        "断柱",
+        "折断的柱子",
+        "断裂立柱"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "orange_assault_visor",
+    "entry": {
+      "aliases": [
+        "橙色突击护目镜",
+        "橙色突击面罩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_case",
+    "entry": {
+      "aliases": [
+        "手持箱子",
+        "持箱",
+        "拿着箱子",
+        "拿着盒子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "loose_bandages",
+    "entry": {
+      "aliases": [
+        "松散的绷带",
+        "松绷带",
+        "松散绷带",
+        "松脱绷带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "red_clouds",
+    "entry": {
+      "aliases": [
+        "红色云朵",
+        "红云",
+        "红色云"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "skull_collar",
+    "entry": {
+      "aliases": [
+        "骷髅颈饰",
+        "骷髅项圈",
+        "骷髅颈圈"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "oversized_jacket",
+    "entry": {
+      "aliases": [
+        "超大号夹克",
+        "大码夹克",
+        "宽松外套",
+        "宽大外套",
+        "宽松夹克"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "eye_hair_ornament",
+    "entry": {
+      "aliases": [
+        "眼睛形发饰",
+        "眼睛发饰",
+        "眼睛造型发饰",
+        "眼球图案发饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "flower-trimmed_shorts",
+    "entry": {
+      "aliases": [
+        "镶花边短裤",
+        "花边短裤",
+        "花朵饰边短裤",
+        "裤边装饰花朵的短裤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "clockwork",
+    "entry": {
+      "aliases": [
+        "发条机械",
+        "发条",
+        "齿轮机械",
+        "发条装置"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hand_in_pants",
+    "entry": {
+      "aliases": [
+        "手伸入裤中",
+        "手入裤",
+        "手插裤腰",
+        "手放进裤子里"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "mechanical_boots",
+    "entry": {
+      "aliases": [
+        "机械靴",
+        "机械长靴"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "split-color_skin",
+    "entry": {
+      "aliases": [
+        "双色皮肤",
+        "肤色分色"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "arm_out_of_frame",
+    "entry": {
+      "aliases": [
+        "手臂超出画面",
+        "手臂出框",
+        "手臂伸出画面",
+        "手臂在画外"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sticker_on_arm",
+    "entry": {
+      "aliases": [
+        "手臂上的贴纸",
+        "手臂贴纸",
+        "胳膊贴纸"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "shinra_infantry_uniform",
+    "entry": {
+      "aliases": [
+        "神罗步兵制服",
+        "神罗军服",
+        "神罗士兵制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "zaft_uniform",
+    "entry": {
+      "aliases": [
+        "扎夫特军服（高达SEED）",
+        "扎夫特制服",
+        "ZAFT军服",
+        "ZAFT制服",
+        "扎夫特军服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "crab_on_head",
+    "entry": {
+      "aliases": [
+        "头顶螃蟹",
+        "头上的螃蟹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cleaning_brush",
+    "entry": {
+      "aliases": [
+        "清洁刷",
+        "甲板刷",
+        "地板刷",
+        "用于清洁的刷子",
+        "刷洗用刷具"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "aoshidan_school_uniform",
+    "entry": {
+      "aliases": [
+        "青师团高校制服",
+        "青师团制服",
+        "青师团校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_another's_thighs",
+    "entry": {
+      "aliases": [
+        "握住他人大腿",
+        "抱大腿",
+        "抓着对方两条大腿",
+        "自己的两条大腿被别人握住"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bandage_on_knee",
+    "entry": {
+      "aliases": [
+        "膝盖绷带",
+        "膝部绷带",
+        "膝盖上的绷带",
+        "膝盖贴绷带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bandage_on_cheek",
+    "entry": {
+      "aliases": [
+        "脸颊绷带",
+        "脸绷带",
+        "脸颊上的绷带",
+        "脸颊贴绷带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "st._michael's_school_uniform",
+    "entry": {
+      "aliases": [
+        "圣迈克尔学校制服",
+        "圣迈克尔校服",
+        "圣米迦勒学校制服",
+        "圣米迦勒校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_jug",
+    "entry": {
+      "aliases": [
+        "持壶",
+        "拿着水壶",
+        "拿着大水壶",
+        "手提有柄水罐"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "knee_to_chest",
+    "entry": {
+      "aliases": [
+        "膝盖抱胸",
+        "抱膝",
+        "膝盖抵胸",
+        "抱膝贴胸"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "mismatched_underwear",
+    "entry": {
+      "aliases": [
+        "不成套内衣",
+        "上下不搭内衣",
+        "上下不配套内衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "alternate_sleeve_length",
+    "entry": {
+      "aliases": [
+        "袖子长度变化",
+        "变化袖长",
+        "袖长不同于原设定",
+        "角色袖子长短改设"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bikini_visible_through_clothes",
+    "entry": {
+      "aliases": [
+        "比基尼透过衣物可见",
+        "透视比基尼",
+        "衣服下透出比基尼",
+        "隔着衣服看到比基尼"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "leather_strap",
+    "entry": {
+      "aliases": [
+        "皮革束带",
+        "皮带",
+        "皮革带",
+        "皮绑带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "polished_shoes",
+    "entry": {
+      "aliases": [
+        "擦亮的皮鞋",
+        "锃亮皮鞋",
+        "锃亮的鞋"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "necktie_around_wrists",
+    "entry": {
+      "aliases": [
+        "领带绕于手腕",
+        "领带绑腕",
+        "领带缠手腕",
+        "领带绑在手腕上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "unbuttoning",
+    "entry": {
+      "aliases": [
+        "解开纽扣",
+        "解扣",
+        "解纽扣",
+        "解扣子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "fake_hair_bun",
+    "entry": {
+      "aliases": [
+        "假发髻",
+        "假丸子头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "rapeseed_blossoms",
+    "entry": {
+      "aliases": [
+        "油菜花",
+        "菜花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sweaty_foot",
+    "entry": {
+      "aliases": [
+        "出汗的脚",
+        "汗脚",
+        "汗湿的脚"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "thumb_in_pocket",
+    "entry": {
+      "aliases": [
+        "拇指插入口袋",
+        "拇指插袋",
+        "拇指插在口袋里",
+        "拇指插兜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "shirt_on_shoulders",
+    "entry": {
+      "aliases": [
+        "衬衫挂肩",
+        "衬衫搭肩",
+        "衬衫披在肩上",
+        "衬衫搭在肩上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sitting_on_log",
+    "entry": {
+      "aliases": [
+        "坐在木头上",
+        "坐木头",
+        "坐在圆木上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "legwear_cutout",
+    "entry": {
+      "aliases": [
+        "腿部服饰镂空",
+        "腿部镂空",
+        "腿部衣物镂空",
+        "袜装镂空"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "green_light",
+    "entry": {
+      "aliases": [
+        "绿色光线",
+        "绿光",
+        "绿光照明"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "covering_head",
+    "entry": {
+      "aliases": [
+        "遮住头部",
+        "遮头",
+        "把头部遮住",
+        "遮挡头部"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gold_skin",
+    "entry": {
+      "aliases": [
+        "金色皮肤",
+        "金肤",
+        "金色肌肤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "knee_armor",
+    "entry": {
+      "aliases": [
+        "护膝甲",
+        "膝甲",
+        "膝部护甲"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "diamond_necklace",
+    "entry": {
+      "aliases": [
+        "钻石项链",
+        "钻饰项链"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "washing_back",
+    "entry": {
+      "aliases": [
+        "搓背",
+        "帮人洗背",
+        "洗背",
+        "擦洗背部"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "kunugigaoka_middle_school_uniform",
+    "entry": {
+      "aliases": [
+        "椚丘中学校服",
+        "椚丘校服",
+        "椚丘中学制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "lace-up_top",
+    "entry": {
+      "aliases": [
+        "系带上衣",
+        "绑带上衣",
+        "交叉绑带上衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "chest_ribbon",
+    "entry": {
+      "aliases": [
+        "胸部丝带",
+        "胸丝带",
+        "胸前蝴蝶结",
+        "胸前丝带",
+        "胸口蝴蝶结"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "mushroom_girl",
+    "entry": {
+      "aliases": [
+        "蘑菇娘",
+        "蘑菇女孩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "exposed_gusset",
+    "entry": {
+      "aliases": [
+        "内裤裆部衬布露出",
+        "看得到内裤裆布"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "theater_seating",
+    "entry": {
+      "aliases": [
+        "剧院座位",
+        "剧院座椅",
+        "剧场座椅",
+        "影院座位"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "nipples_pressed_together",
+    "entry": {
+      "aliases": [
+        "乳头相贴",
+        "乳头对贴",
+        "乳头挤在一起",
+        "乳头贴在一起"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "leather_suit",
+    "entry": {
+      "aliases": [
+        "皮革套装",
+        "皮衣",
+        "皮革西装",
+        "皮套装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "maid_(fire_emblem:_three_houses)",
+    "entry": {
+      "aliases": [
+        "女仆装",
+        "女仆服装（火焰纹章风花雪月）",
+        "风花雪月女仆装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "stapled",
+    "entry": {
+      "aliases": [
+        "订书钉固定",
+        "订书钉",
+        "用订书钉固定",
+        "订书钉钉住"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "musical_note_ornament",
+    "entry": {
+      "aliases": [
+        "音符装饰",
+        "音符饰品"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bra_over_clothes",
+    "entry": {
+      "aliases": [
+        "胸罩穿在衣服外面",
+        "外穿胸罩",
+        "衣服外穿胸罩",
+        "胸罩外穿"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "twitch_logo",
+    "entry": {
+      "aliases": [
+        "Twitch标志",
+        "Twitch logo",
+        "Twitch图标"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "glowing_hands",
+    "entry": {
+      "aliases": [
+        "发光的手",
+        "发光手",
+        "手部发光",
+        "发出光芒的手"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "minegahara_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "峰原高中校服",
+        "峰原高校制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sunflower_seed",
+    "entry": {
+      "aliases": [
+        "葵花籽",
+        "瓜子",
+        "向日葵种子",
+        "向日葵籽"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cracked_egg",
+    "entry": {
+      "aliases": [
+        "破裂的蛋",
+        "破蛋",
+        "裂开的蛋",
+        "破壳蛋",
+        "裂纹蛋"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "frog_headband",
+    "entry": {
+      "aliases": [
+        "青蛙发带",
+        "青蛙发箍",
+        "青蛙头带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "order_suit_(splatoon)",
+    "entry": {
+      "aliases": [
+        "秩序套装（斯普拉遁）",
+        "秩序套装",
+        "秩序服装（斯普拉遁）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "seven_sisters_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "七姐妹高中制服",
+        "七姐妹校服",
+        "七姐妹高中校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bandaged_ankle",
+    "entry": {
+      "aliases": [
+        "绷带缠踝",
+        "踝部绷带",
+        "脚踝缠绷带",
+        "脚踝包扎"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "peeing_together",
+    "entry": {
+      "aliases": [
+        "一起小便",
+        "连尿",
+        "结伴如厕",
+        "一起尿尿"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "glowing_pupils",
+    "entry": {
+      "aliases": [
+        "发光瞳孔",
+        "发光瞳",
+        "发光的瞳孔"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cream_on_breasts",
+    "entry": {
+      "aliases": [
+        "奶油涂胸",
+        "奶油胸",
+        "胸口奶油",
+        "胸部上的奶油"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "panty_tug",
+    "entry": {
+      "aliases": [
+        "拉扯内裤",
+        "拉内裤",
+        "拽内裤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tiktok_logo",
+    "entry": {
+      "aliases": [
+        "TikTok标志",
+        "TikTok logo",
+        "TikTok徽标"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "packet",
+    "entry": {
+      "aliases": [
+        "小包/数据包",
+        "包",
+        "小包",
+        "包装袋"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "cardigan_lift",
+    "entry": {
+      "aliases": [
+        "开衫上提",
+        "掀开衫",
+        "掀起开衫",
+        "撩起开衫"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bottle_between_breasts",
+    "entry": {
+      "aliases": [
+        "瓶子夹在胸间",
+        "胸夹瓶",
+        "瓶子夹在乳房之间",
+        "双乳间夹着瓶子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "looking_past_viewer",
+    "entry": {
+      "aliases": [
+        "视线越过观众",
+        "越过观众",
+        "目光越过画面",
+        "视线越过观看者"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "mouse_on_head",
+    "entry": {
+      "aliases": [
+        "头上有老鼠",
+        "头顶鼠",
+        "头顶的老鼠",
+        "头上的老鼠"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_ears",
+    "entry": {
+      "aliases": [
+        "捧着耳朵",
+        "捧耳",
+        "抓耳朵",
+        "捂住耳朵",
+        "提着耳朵"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hands_on_eyewear",
+    "entry": {
+      "aliases": [
+        "手触眼镜",
+        "摸眼镜",
+        "双手碰着眼镜",
+        "两只手扶在眼镜上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bicep_strap",
+    "entry": {
+      "aliases": [
+        "上臂绑带",
+        "臂带",
+        "二头肌绑带",
+        "肱二头肌位置的带子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "carrot-shaped_pillow",
+    "entry": {
+      "aliases": [
+        "胡萝卜形抱枕",
+        "胡萝卜抱枕",
+        "胡萝卜形枕头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "climbing_ladder",
+    "entry": {
+      "aliases": [
+        "爬梯子",
+        "爬梯",
+        "攀爬梯子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "single_leg_bodysuit",
+    "entry": {
+      "aliases": [
+        "单腿连体衣",
+        "单腿紧身连衣裤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "soil",
+    "entry": {
+      "aliases": [
+        "土壤",
+        "泥土",
+        "土",
+        "土地",
+        "地"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "feather_collar",
+    "entry": {
+      "aliases": [
+        "羽毛领子",
+        "羽毛领",
+        "羽毛衣领",
+        "羽毛项圈"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "arm_bow",
+    "entry": {
+      "aliases": [
+        "手臂蝴蝶结",
+        "臂蝶结",
+        "臂上蝴蝶结",
+        "臂环蝴蝶结"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "black_tears",
+    "entry": {
+      "aliases": [
+        "黑色泪水",
+        "黑泪",
+        "黑色眼泪"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "heart_cure_watch",
+    "entry": {
+      "aliases": [
+        "心形光之美少女手表",
+        "心形变身器",
+        "Heart Cure Watch",
+        "心之治愈手表",
+        "爱心治愈表"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "neck_blush",
+    "entry": {
+      "aliases": [
+        "颈部泛红",
+        "颈部红晕",
+        "脖子泛红"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "plant_on_head",
+    "entry": {
+      "aliases": [
+        "头上有植物",
+        "头顶植物",
+        "头上植物",
+        "头顶长植物"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "scraped_knee",
+    "entry": {
+      "aliases": [
+        "膝盖擦伤",
+        "蹭破膝盖",
+        "擦破的膝盖",
+        "膝盖蹭伤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bar_soap",
+    "entry": {
+      "aliases": [
+        "块状肥皂",
+        "香皂",
+        "肥皂块",
+        "香皂块"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "fiery_ears",
+    "entry": {
+      "aliases": [
+        "火焰耳朵",
+        "火耳",
+        "着火的耳朵"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "finger_to_another's_cheek",
+    "entry": {
+      "aliases": [
+        "手指碰他人脸颊",
+        "戳脸颊",
+        "手指碰别人脸颊",
+        "手指触碰他人脸颊",
+        "指戳他人脸颊"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "grumpy",
+    "entry": {
+      "aliases": [
+        "暴躁",
+        "不高兴",
+        "脾气暴躁",
+        "生气",
+        "闹脾气",
+        "臭脸"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "lace-trimmed_socks",
+    "entry": {
+      "aliases": [
+        "蕾丝边袜子",
+        "蕾丝袜",
+        "蕾丝花边袜",
+        "带蕾丝边的袜子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "crotch_strap",
+    "entry": {
+      "aliases": [
+        "裆部束带",
+        "裆带",
+        "裆部带子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "checkered_wall",
+    "entry": {
+      "aliases": [
+        "棋盘格墙壁",
+        "格纹墙",
+        "格子墙",
+        "棋盘格墙面",
+        "方格墙"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sao_survivor_school_uniform",
+    "entry": {
+      "aliases": [
+        "刀剑神域幸存者校服",
+        "SAO幸存者校服",
+        "SAO幸存者学校制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "scar_on_thigh",
+    "entry": {
+      "aliases": [
+        "大腿疤痕",
+        "腿疤",
+        "大腿上的疤",
+        "大腿伤疤"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "transforming_clothes",
+    "entry": {
+      "aliases": [
+        "变身服装",
+        "变身服",
+        "变形服装",
+        "可变形衣服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "yomiyama_north_junior_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "夜见山北中学校制服",
+        "夜见山北中制服",
+        "夜见山北中学校",
+        "夜见山北中学制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "pouring_onto_another",
+    "entry": {
+      "aliases": [
+        "向他人身上倾倒",
+        "浇在他人身上",
+        "倒到别人身上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "nen_(hunter_x_hunter)",
+    "entry": {
+      "aliases": [
+        "念（全职猎人）",
+        "念",
+        "念能力（全职猎人）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "partially_open_shirt",
+    "entry": {
+      "aliases": [
+        "半开衬衫",
+        "半解衬衫",
+        "衬衫半开",
+        "部分敞开的衬衫",
+        "半解开的衬衫"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "arc_reactor",
+    "entry": {
+      "aliases": [
+        "方舟反应堆",
+        "弧形反应堆",
+        "电磁炉（梗）",
+        "Arc反应堆",
+        "方舟反应炉",
+        "电弧反应堆"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "on_plate",
+    "entry": {
+      "aliases": [
+        "放在盘子上",
+        "盘中",
+        "位于盘子上",
+        "盘里放着"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "red_assault_visor",
+    "entry": {
+      "aliases": [
+        "红色突击面罩",
+        "红色突击护目镜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "center_cross_lace",
+    "entry": {
+      "aliases": [
+        "中央交叉系带",
+        "中央交叉带",
+        "中间十字绑带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "awakening_(sennen_sensou_aigis)",
+    "entry": {
+      "aliases": [
+        "觉醒（千年战争爱吉斯）",
+        "觉醒",
+        "觉醒（千年战争Aigis）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "no_print",
+    "entry": {
+      "aliases": [
+        "无图案",
+        "不带印花图案",
+        "没有印花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "clawed_feet",
+    "entry": {
+      "aliases": [
+        "爪形脚",
+        "爪脚",
+        "带爪的脚",
+        "利爪足部"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "panty_tag",
+    "entry": {
+      "aliases": [
+        "内裤标签",
+        "内裤上的标签",
+        "内裤商标牌"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "smother",
+    "entry": {
+      "aliases": [
+        "窒息压制",
+        "窒息",
+        "闷住",
+        "捂压"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "broken_helmet",
+    "entry": {
+      "aliases": [
+        "破损头盔",
+        "破头盔",
+        "碎裂的头盔"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_ornament",
+    "entry": {
+      "aliases": [
+        "手持装饰品",
+        "持装饰品",
+        "拿着装饰物",
+        "手持饰品"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "naked_raincoat",
+    "entry": {
+      "aliases": [
+        "裸体雨衣",
+        "裸雨衣",
+        "只穿雨衣",
+        "裸体穿雨衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "royal_guard_set_(zelda)",
+    "entry": {
+      "aliases": [
+        "近卫兵装备（塞尔达）",
+        "近卫兵装备",
+        "近卫兵套装（塞尔达）",
+        "塞尔达近卫兵装备"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "serving",
+    "entry": {
+      "aliases": [
+        "端上/服务",
+        "服务",
+        "上菜",
+        "端菜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "metal_bracelet",
+    "entry": {
+      "aliases": [
+        "金属手镯",
+        "金属手链"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "aqua_tongue",
+    "entry": {
+      "aliases": [
+        "水蓝色舌头",
+        "水蓝舌",
+        "浅蓝色舌头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gold_headband",
+    "entry": {
+      "aliases": [
+        "金色发带",
+        "金发带",
+        "金色头带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hornet_(hollow_knight)_(cosplay)",
+    "entry": {
+      "aliases": [
+        "空洞骑士黄蜂cosplay",
+        "黄蜂cosplay",
+        "大黄蜂角色扮演（空洞骑士）"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "lowered_eyelids",
+    "entry": {
+      "aliases": [
+        "垂眼",
+        "低垂眼睑",
+        "半睁眼",
+        "眼皮下垂"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gasp",
+    "entry": {
+      "aliases": [
+        "喘气",
+        "倒抽一口气",
+        "惊呼",
+        "倒吸一口气",
+        "惊讶喘息"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "lion_head_(ornament)",
+    "entry": {
+      "aliases": [
+        "狮头装饰",
+        "狮子头装饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "extra_teeth",
+    "entry": {
+      "aliases": [
+        "多余的牙齿",
+        "多余牙",
+        "多出的牙",
+        "额外牙齿"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "thigh_marking",
+    "entry": {
+      "aliases": [
+        "大腿纹路/标记",
+        "腿部纹身",
+        "大腿印记",
+        "大腿标记",
+        "大腿纹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "adjusting_headphones",
+    "entry": {
+      "aliases": [
+        "调整耳机",
+        "扶耳机"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "kisaki_(blue_archive)_(cosplay)",
+    "entry": {
+      "aliases": [
+        "妃咲角色扮演（蔚蓝档案）",
+        "妃咲cosplay"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "misato_west_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "美里西高校制服",
+        "美里西校服",
+        "美里西高校",
+        "美里西高中校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "turning_page",
+    "entry": {
+      "aliases": [
+        "翻页",
+        "翻书页"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "glowing_arm",
+    "entry": {
+      "aliases": [
+        "发光的手臂",
+        "发光手臂",
+        "手臂发光"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "shared_drink",
+    "entry": {
+      "aliases": [
+        "共饮",
+        "间接接吻饮料",
+        "共用饮料",
+        "共喝一杯",
+        "分享饮品",
+        "同饮一杯"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "grabbing_another's_shoulder",
+    "entry": {
+      "aliases": [
+        "抓住他人肩膀",
+        "抓肩",
+        "抓着对方肩膀",
+        "自己的肩膀被别人抓住"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "untied_ribbon",
+    "entry": {
+      "aliases": [
+        "未系好的丝带",
+        "松开的丝带",
+        "解开的丝带",
+        "未系丝带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "eyebrows_visible_through_hat",
+    "entry": {
+      "aliases": [
+        "眉毛透过帽子可见",
+        "帽透眉",
+        "眉毛隔着帽子可见",
+        "眉毛透过帽子显出"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "animal_earrings",
+    "entry": {
+      "aliases": [
+        "动物耳环",
+        "动物造型耳环",
+        "动物形状的耳饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bloody_wings",
+    "entry": {
+      "aliases": [
+        "血翼",
+        "染血翅膀",
+        "带血翅膀",
+        "血翅膀"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "veil_lift",
+    "entry": {
+      "aliases": [
+        "掀起面纱",
+        "掀面纱",
+        "面纱被掀起来",
+        "把头纱往上撩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "coat_lift",
+    "entry": {
+      "aliases": [
+        "掀起外套",
+        "掀外套",
+        "外套被向上掀起",
+        "把大衣往上撩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "against_rock",
+    "entry": {
+      "aliases": [
+        "靠着岩石",
+        "靠岩石",
+        "靠在岩石上",
+        "倚着岩石"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "black_tongue",
+    "entry": {
+      "aliases": [
+        "黑色舌头",
+        "黑舌",
+        "黑舌头"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "dirty_hands",
+    "entry": {
+      "aliases": [
+        "脏手",
+        "手上沾着脏污",
+        "脏兮兮的手"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "toeless_socks",
+    "entry": {
+      "aliases": [
+        "露趾袜",
+        "脚趾外露袜",
+        "无趾袜"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tsuruga_school_uniform",
+    "entry": {
+      "aliases": [
+        "敦贺学校制服",
+        "敦贺校服",
+        "敦贺学园校服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "fishnet_fabric",
+    "entry": {
+      "aliases": [
+        "网眼面料",
+        "网眼布",
+        "渔网面料",
+        "网眼布料",
+        "网纱面料"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gradient_boots",
+    "entry": {
+      "aliases": [
+        "渐变色靴子",
+        "渐变靴",
+        "颜色渐变的靴子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "petal_print",
+    "entry": {
+      "aliases": [
+        "花瓣印花",
+        "花瓣图案",
+        "花瓣纹样"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "crown_print",
+    "entry": {
+      "aliases": [
+        "皇冠印花",
+        "皇冠花纹",
+        "皇冠图案",
+        "王冠印花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "elbow_blush",
+    "entry": {
+      "aliases": [
+        "手肘泛红",
+        "肘部红晕",
+        "肘部泛红",
+        "手肘处的红晕"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "waltz_(dance)",
+    "entry": {
+      "aliases": [
+        "华尔兹舞",
+        "华尔兹",
+        "跳华尔兹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "airplane_wing",
+    "entry": {
+      "aliases": [
+        "飞机机翼",
+        "机翼",
+        "飞机翅膀"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "blood_on_dress",
+    "entry": {
+      "aliases": [
+        "裙子上沾血",
+        "血裙",
+        "血迹裙子",
+        "连衣裙上沾血",
+        "裙装上有血迹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "digital_camera",
+    "entry": {
+      "aliases": [
+        "数码相机",
+        "数字相机"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bedroll",
+    "entry": {
+      "aliases": [
+        "行军毯卷",
+        "行李卷",
+        "睡袋卷",
+        "铺盖卷",
+        "卷起来的铺盖",
+        "便携铺盖卷"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "naked_gloves",
+    "entry": {
+      "aliases": [
+        "裸体手套",
+        "仅戴手套",
+        "全裸只戴手套",
+        "除了手套外裸体"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "lounging",
+    "entry": {
+      "aliases": [
+        "慵懒躺卧",
+        "慵懒",
+        "懒散",
+        "休闲躺",
+        "懒散地待着",
+        "慵懒休息",
+        "闲散地靠卧"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "nice_nature_(umamusume)_(cosplay)",
+    "entry": {
+      "aliases": [
+        "妮丝奈秋（赛马娘）cosplay",
+        "妮丝奈秋cosplay",
+        "优秀素质cosplay（赛马娘）",
+        "Nice Nature角色扮演"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "black_assault_visor",
+    "entry": {
+      "aliases": [
+        "黑色突击护目镜",
+        "黑色突击面罩"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "finger_touching",
+    "entry": {
+      "aliases": [
+        "手指触碰",
+        "指触",
+        "手指相触",
+        "指尖相碰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sitting_on_arm",
+    "entry": {
+      "aliases": [
+        "坐在手臂上",
+        "坐臂",
+        "坐在胳膊上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "vortex",
+    "entry": {
+      "aliases": [
+        "漩涡",
+        "涡旋",
+        "旋涡"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "creepy_eyes",
+    "entry": {
+      "aliases": [
+        "诡异眼神",
+        "诡异眼",
+        "恐怖眼",
+        "瘆人的眼睛",
+        "阴森的眼睛"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "grabbing_own_stomach",
+    "entry": {
+      "aliases": [
+        "抓着自己的肚子",
+        "捂肚子",
+        "抓住自己的肚子",
+        "捂着自己的肚子",
+        "抓着自己的腹部"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "small_testicles",
+    "entry": {
+      "aliases": [
+        "小睾丸",
+        "小美玉",
+        "睾丸小"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "swirling",
+    "entry": {
+      "aliases": [
+        "旋转/漩涡效果",
+        "旋转",
+        "打旋",
+        "回旋"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "removing_pasties",
+    "entry": {
+      "aliases": [
+        "摘除乳贴",
+        "撕乳贴",
+        "撕下乳贴",
+        "揭掉乳贴",
+        "取下乳贴"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "waterpark",
+    "entry": {
+      "aliases": [
+        "水上乐园",
+        "水上公园",
+        "水上游乐园"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "egyptian_art",
+    "entry": {
+      "aliases": [
+        "古埃及艺术风格",
+        "埃及画风",
+        "古埃及艺术",
+        "埃及风格艺术"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "neon_sign",
+    "entry": {
+      "aliases": [
+        "霓虹灯招牌",
+        "霓虹灯",
+        "霓虹招牌",
+        "霓虹灯牌"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "spiked_hair_ornament",
+    "entry": {
+      "aliases": [
+        "尖刺发饰",
+        "带刺发饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wooden_pencil",
+    "entry": {
+      "aliases": [
+        "木质铅笔",
+        "铅笔",
+        "木铅笔"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "logo_print",
+    "entry": {
+      "aliases": [
+        "Logo印花",
+        "标志印花",
+        "商标印花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "rugby_uniform",
+    "entry": {
+      "aliases": [
+        "橄榄球服",
+        "橄榄球制服",
+        "橄榄球队服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "studio",
+    "entry": {
+      "aliases": [
+        "工作室",
+        "摄影棚",
+        "录音室",
+        "演播室"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "chicken_costume",
+    "entry": {
+      "aliases": [
+        "小鸡服装",
+        "鸡装",
+        "鸡cosplay",
+        "鸡玩偶服",
+        "小鸡玩偶装",
+        "鸡造型服装"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "foot_wraps",
+    "entry": {
+      "aliases": [
+        "裹脚布",
+        "缠足布",
+        "脚绷带",
+        "缠脚布"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ice_shard",
+    "entry": {
+      "aliases": [
+        "冰晶碎片",
+        "冰晶",
+        "冰碎片",
+        "冰片",
+        "碎冰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "ooarai_volleyball_uniform",
+    "entry": {
+      "aliases": [
+        "大洗排球服",
+        "大洗女子学园排球服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "red_aura",
+    "entry": {
+      "aliases": [
+        "红色光晕",
+        "红色气场",
+        "红色灵气",
+        "红色能量光晕"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "elbow_spikes",
+    "entry": {
+      "aliases": [
+        "肘部尖刺",
+        "肘刺",
+        "肘部尖钉"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "honnoji_academy_school_uniform",
+    "entry": {
+      "aliases": [
+        "本能寺学园校服",
+        "本能寺校服",
+        "本能寺学园制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "st._feles_gakuen_uniform",
+    "entry": {
+      "aliases": [
+        "圣猫学园制服",
+        "圣猫制服",
+        "圣费莱斯学园校服",
+        "圣费莱斯学园制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "colored_anus",
+    "entry": {
+      "aliases": [
+        "着色肛门",
+        "彩色肛门",
+        "不同于周围肤色的异色肛门",
+        "非自然色肛门"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tied_sweater",
+    "entry": {
+      "aliases": [
+        "绑在身上的毛衣",
+        "系腰毛衣",
+        "系在肩上的毛衣",
+        "打结毛衣",
+        "绑在腰间的毛衣"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hecatia_lapislazuli_(cosplay)",
+    "entry": {
+      "aliases": [
+        "赫卡提亚·拉碧斯拉祖利cosplay",
+        "赫卡提亚cos",
+        "赫卡提亚cosplay服装",
+        "赫卡提亚cosplay服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "senriyama_school_uniform",
+    "entry": {
+      "aliases": [
+        "千里山学园校服",
+        "千里山制服",
+        "千里山女子高校制服",
+        "千里山学园制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "two-tone_tank_top",
+    "entry": {
+      "aliases": [
+        "双色背心",
+        "拼色背心"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "wavy_ends",
+    "entry": {
+      "aliases": [
+        "波浪形发梢",
+        "波浪发尾",
+        "发梢波浪卷"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bobby_pin",
+    "entry": {
+      "aliases": [
+        "发夹",
+        "bobby pin",
+        "发卡",
+        "一字夹"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "capsule_corp",
+    "entry": {
+      "aliases": [
+        "胶囊公司",
+        "Capsule Corp"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sticker_on_leg",
+    "entry": {
+      "aliases": [
+        "腿上的贴纸",
+        "腿部贴纸",
+        "腿上贴纸"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "chinese_peony",
+    "entry": {
+      "aliases": [
+        "中国牡丹",
+        "牡丹",
+        "牡丹花"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "desire_driver",
+    "entry": {
+      "aliases": [
+        "欲望驱动器",
+        "欲望驱动"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "dots",
+    "entry": {
+      "aliases": [
+        "圆点",
+        "点状图案",
+        "小圆点"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "raccoon_hood",
+    "entry": {
+      "aliases": [
+        "浣熊头套",
+        "浣熊兜帽",
+        "浣熊连帽"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bandage_on_leg",
+    "entry": {
+      "aliases": [
+        "腿部绷带",
+        "腿上的绷带"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "broken_cup",
+    "entry": {
+      "aliases": [
+        "破碎的杯子",
+        "破杯子",
+        "破损的杯子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "straw_(stalk)",
+    "entry": {
+      "aliases": [
+        "稻草",
+        "麦秆",
+        "秸秆"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "asymmetrical_jacket",
+    "entry": {
+      "aliases": [
+        "不对称夹克",
+        "不对称外套"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "brazilian_miku_(cosplay)",
+    "entry": {
+      "aliases": [
+        "巴西Miku cosplay",
+        "巴西初音cosplay",
+        "巴西风初音cos"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "seaside",
+    "entry": {
+      "aliases": [
+        "海边",
+        "海滨",
+        "海岸",
+        "海岸边"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "title_page",
+    "entry": {
+      "aliases": [
+        "标题页",
+        "封面页",
+        "扉页"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gradient_cape",
+    "entry": {
+      "aliases": [
+        "渐变披风",
+        "渐变色斗篷"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "multiple_tattoos",
+    "entry": {
+      "aliases": [
+        "多处纹身",
+        "纹身多",
+        "多个纹身"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "spiked_cape",
+    "entry": {
+      "aliases": [
+        "带刺披风",
+        "尖刺披风"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "sun_necklace",
+    "entry": {
+      "aliases": [
+        "太阳项链",
+        "太阳吊坠项链"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "black_rabbit_(animal)",
+    "entry": {
+      "aliases": [
+        "黑色兔子（动物）",
+        "黑兔",
+        "黑色兔子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "gold_headdress",
+    "entry": {
+      "aliases": [
+        "金色头饰",
+        "金头饰",
+        "金色冠饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "tug",
+    "entry": {
+      "aliases": [
+        "拉扯",
+        "拉拽"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "single_ankle_cuff",
+    "entry": {
+      "aliases": [
+        "单只脚踝束带",
+        "单脚踝袖口",
+        "只戴一个踝铐",
+        "单侧脚踝束缚环"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "squid_hat",
+    "entry": {
+      "aliases": [
+        "鱿鱼帽",
+        "乌贼帽"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bikkuriman_(style)",
+    "entry": {
+      "aliases": [
+        "比克利曼风格",
+        "比克利曼风",
+        "比库利曼风格",
+        "惊奇曼画风"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "genius_invokation_tcg_(style)",
+    "entry": {
+      "aliases": [
+        "七圣召唤风格",
+        "七圣召唤风",
+        "Genius Invokation TCG风格",
+        "七圣召唤卡牌风格"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "head_on_knees",
+    "entry": {
+      "aliases": [
+        "头枕膝盖",
+        "头枕膝",
+        "头靠在膝盖上"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "mixing",
+    "entry": {
+      "aliases": [
+        "混合/搅拌",
+        "搅拌",
+        "调配",
+        "混合"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "squeezing_cheeks",
+    "entry": {
+      "aliases": [
+        "捏脸颊",
+        "捏脸",
+        "拧脸颊"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "bird_costume",
+    "entry": {
+      "aliases": [
+        "鸟类服装",
+        "鸟装",
+        "小鸟玩偶服",
+        "鸟类玩偶服",
+        "小鸟人偶服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "implied_tail_plug",
+    "entry": {
+      "aliases": [
+        "暗示尾巴肛塞",
+        "尾塞",
+        "暗示尾形肛塞",
+        "疑似尾巴肛塞"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "red_fire",
+    "entry": {
+      "aliases": [
+        "红色火焰",
+        "红焰",
+        "红色火"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "doll_on_head",
+    "entry": {
+      "aliases": [
+        "头顶玩偶",
+        "头顶娃娃",
+        "头顶人偶",
+        "头上顶娃娃"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "teitan_high_school_uniform",
+    "entry": {
+      "aliases": [
+        "帝丹高中校服",
+        "帝丹校服",
+        "帝丹高中制服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "animal-shaped_pillow",
+    "entry": {
+      "aliases": [
+        "动物形抱枕",
+        "动物抱枕",
+        "动物造型抱枕"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "black_coif",
+    "entry": {
+      "aliases": [
+        "黑色头巾帽",
+        "黑色圆帽",
+        "黑色包头帽",
+        "黑色紧贴头部的帽子"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "burning_clothes",
+    "entry": {
+      "aliases": [
+        "衣物燃烧",
+        "燃烧的衣服",
+        "燃烧的衣物",
+        "烧着的衣服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "charisma_guard",
+    "entry": {
+      "aliases": [
+        "魅力防御姿势",
+        "魅力防御",
+        "蕾米莉亚魅力防御姿势",
+        "东方萃梦想下段防御姿势"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "fox_costume",
+    "entry": {
+      "aliases": [
+        "狐狸装",
+        "狐狸套装",
+        "狐狸玩偶服",
+        "狐狸人偶服"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "holding_computer_mouse",
+    "entry": {
+      "aliases": [
+        "握着鼠标",
+        "握鼠标",
+        "拿着鼠标",
+        "手持鼠标"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "horseshoe_print",
+    "entry": {
+      "aliases": [
+        "马蹄铁图案",
+        "马蹄铁纹",
+        "马蹄铁图案印花",
+        "蹄铁印花纹样"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "hover_vehicle",
+    "entry": {
+      "aliases": [
+        "悬浮载具",
+        "反重力载具",
+        "悬浮车",
+        "气垫载具"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "large_earrings",
+    "entry": {
+      "aliases": [
+        "大耳环",
+        "大耳饰"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "living_weapon",
+    "entry": {
+      "aliases": [
+        "活体武器",
+        "有生命的武器"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "menpu",
+    "entry": {
+      "aliases": [
+        "面布",
+        "从额头垂下的遮脸布",
+        "日式遮面方布"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "motteke!_serafuku",
+    "entry": {
+      "aliases": [
+        "《带走吧！水手服》",
+        "水手服OP",
+        "拿去吧水手服",
+        "Motteke Serafuku"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  },
+  {
+    "tag": "novum_chaldea",
+    "entry": {
+      "aliases": [
+        "新迦勒底",
+        "Novum Chaldea"
+      ],
+      "categories": [],
+      "definition": "",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+]

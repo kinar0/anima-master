@@ -1,0 +1,43 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 786,
+  "keep_current": 211,
+  "deferred": [
+    "ship_name",
+    "hand_gesture",
+    "fruit_cup"
+  ],
+  "new_aliases": 1189,
+  "removed_aliases": 139,
+  "applied": true,
+  "imported": 786,
+  "manual_after": 8903,
+  "preserved_prior_manual": 8117,
+  "source_files_unchanged": true,
+  "cold_read_all_1000": true,
+  "model_calls": 40,
+  "model_verification_calls": 0,
+  "usage": {
+    "input_other": 18366,
+    "input_cached": 5120,
+    "output": 23633
+  },
+  "wiki_lookups": 96,
+  "cumulative_checkpoint_rows": 9725,
+  "remaining_default_candidates": 5798,
+  "next_tags": [
+    "alternate_size",
+    "biplane",
+    "bulge_to_ass",
+    "gradient_filter",
+    "holding_rocket_launcher",
+    "holding_unworn_cape",
+    "nameless_dagger_(fate)",
+    "serasuku",
+    "splatter_background",
+    "tilted_halo"
+  ],
+  "pending_in_batch": 0,
+  "limitation": "逐词查看新旧差异，集中修订疑点；保留的旧别名不代表已全部重新验收。仅本地维护，非端到端生图验证。"
+}

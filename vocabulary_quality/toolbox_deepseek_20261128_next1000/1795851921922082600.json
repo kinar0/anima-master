@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"grabbing_another's_penis\"}, {\"tag\": \"macaron\"}, {\"tag\": \"colored_pubic_hair\"}, {\"tag\": \"anal_tail\"}, {\"tag\": \"imagining\"}, {\"tag\": \"u_u\"}, {\"tag\": \"copyright_logo\"}, {\"tag\": \"mechanical_wings\"}, {\"tag\": \"imminent_vaginal\"}, {\"tag\": \"torn_skirt\"}, {\"tag\": \"holding_popsicle\"}, {\"tag\": \"breast_tattoo\"}, {\"tag\": \"white_cloak\"}, {\"tag\": \"lake\"}, {\"tag\": \"hydrangea\"}, {\"tag\": \"kyuubi\"}, {\"tag\": \"mask_pull\"}, {\"tag\": \"pentagram\"}, {\"tag\": \"chewing_gum\"}, {\"tag\": \"chaldea_master_uniform\"}, {\"tag\": \"wet_panties\"}, {\"tag\": \"clover\"}, {\"tag\": \"flip-flops\"}, {\"tag\": \"poking\"}, {\"tag\": \"flower_earrings\"}]",
+  "response": "[\n  {\"tag\": \"grabbing_another's_penis\", \"aliases\": [\"抓住他人的阴茎\", \"抓住别人的阴茎\", \"握住他人阴茎\"]},\n  {\"tag\": \"macaron\", \"aliases\": [\"马卡龙\", \"杏仁小圆饼\"]},\n  {\"tag\": \"colored_pubic_hair\", \"aliases\": [\"彩色阴毛\", \"有颜色的阴毛\"]},\n  {\"tag\": \"anal_tail\", \"aliases\": [\"肛门尾巴\", \"肛塞尾巴\", \"插入肛门的尾巴\"]},\n  {\"tag\": \"imagining\", \"aliases\": [\"想象\", \"幻想\", \"在脑中想象\"]},\n  {\"tag\": \"u_u\", \"aliases\": []},\n  {\"tag\": \"copyright_logo\", \"aliases\": [\"版权标志\", \"版权标识\"]},\n  {\"tag\": \"mechanical_wings\", \"aliases\": [\"机械翅膀\", \"机械翼\"]},\n  {\"tag\": \"imminent_vaginal\", \"aliases\": [\"即将插入阴道\", \"即将进入阴道\"]},\n  {\"tag\": \"torn_skirt\", \"aliases\": [\"破损的裙子\", \"撕破的裙子\", \"破裙子\"]},\n  {\"tag\": \"holding_popsicle\", \"aliases\": [\"拿着冰棍\", \"手持冰棒\", \"拿着雪糕\"]},\n  {\"tag\": \"breast_tattoo\", \"aliases\": [\"胸部纹身\", \"乳房纹身\"]},\n  {\"tag\": \"white_cloak\", \"aliases\": [\"白色斗篷\", \"白色披风\"]},\n  {\"tag\": \"lake\", \"aliases\": [\"湖\", \"湖泊\"]},\n  {\"tag\": \"hydrangea\", \"aliases\": [\"绣球花\", \"紫阳花\"]},\n  {\"tag\": \"kyuubi\", \"aliases\": [\"九尾\", \"九尾狐\"]},\n  {\"tag\": \"mask_pull\", \"aliases\": [\"拉下口罩\", \"扯下口罩\", \"拉下口罩动作\"]},\n  {\"tag\": \"pentagram\", \"aliases\": [\"五角星\", \"五芒星\"]},\n  {\"tag\": \"chewing_gum\", \"aliases\": [\"嚼口香糖\", \"咀嚼口香糖\"]},\n  {\"tag\": \"chaldea_master_uniform\", \"aliases\": [\"迦勒底御主制服\", \"迦勒底御主服装\"]},\n  {\"tag\": \"wet_panties\", \"aliases\": [\"湿内裤\", \"湿掉的内裤\"]},\n  {\"tag\": \"clover\", \"aliases\": [\"三叶草\", \"四叶草\", \"苜蓿\"]},\n  {\"tag\": \"flip-flops\", \"aliases\": [\"人字拖\", \"夹趾拖鞋\"]},\n  {\"tag\": \"poking\", \"aliases\": [\"戳\", \"戳一下\", \"捅一下\"]},\n  {\"tag\": \"flower_earrings\", \"aliases\": [\"花朵耳环\", \"花形耳环\"]}\n]",
+  "elapsed_seconds": 2.464,
+  "usage": {
+    "input_other": 441,
+    "input_cached": 128,
+    "output": 647
+  },
+  "omitted_aliases": [
+    {
+      "tag": "lake",
+      "alias": "湖",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "poking",
+      "alias": "戳",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"grabbing_another's_penis\", \"aliases\": [\"抓住他人的阴茎\", \"抓住别人的阴茎\", \"握住他人阴茎\"]}, {\"tag\": \"macaron\", \"aliases\": [\"马卡龙\", \"杏仁小圆饼\"]}, {\"tag\": \"colored_pubic_hair\", \"aliases\": [\"彩色阴毛\", \"有颜色的阴毛\"]}, {\"tag\": \"anal_tail\", \"aliases\": [\"肛门尾巴\", \"肛塞尾巴\", \"插入肛门的尾巴\"]}, {\"tag\": \"imagining\", \"aliases\": [\"想象\", \"幻想\", \"在脑中想象\"]}, {\"tag\": \"u_u\", \"aliases\": []}, {\"tag\": \"copyright_logo\", \"aliases\": [\"版权标志\", \"版权标识\"]}, {\"tag\": \"mechanical_wings\", \"aliases\": [\"机械翅膀\", \"机械翼\"]}, {\"tag\": \"imminent_vaginal\", \"aliases\": [\"即将插入阴道\", \"即将进入阴道\"]}, {\"tag\": \"torn_skirt\", \"aliases\": [\"破损的裙子\", \"撕破的裙子\", \"破裙子\"]}, {\"tag\": \"holding_popsicle\", \"aliases\": [\"拿着冰棍\", \"手持冰棒\", \"拿着雪糕\"]}, {\"tag\": \"breast_tattoo\", \"aliases\": [\"胸部纹身\", \"乳房纹身\"]}, {\"tag\": \"white_cloak\", \"aliases\": [\"白色斗篷\", \"白色披风\"]}, {\"tag\": \"lake\", \"aliases\": [\"湖泊\"]}, {\"tag\": \"hydrangea\", \"aliases\": [\"绣球花\", \"紫阳花\"]}, {\"tag\": \"kyuubi\", \"aliases\": [\"九尾\", \"九尾狐\"]}, {\"tag\": \"mask_pull\", \"aliases\": [\"拉下口罩\", \"扯下口罩\", \"拉下口罩动作\"]}, {\"tag\": \"pentagram\", \"aliases\": [\"五角星\", \"五芒星\"]}, {\"tag\": \"chewing_gum\", \"aliases\": [\"嚼口香糖\", \"咀嚼口香糖\"]}, {\"tag\": \"chaldea_master_uniform\", \"aliases\": [\"迦勒底御主制服\", \"迦勒底御主服装\"]}, {\"tag\": \"wet_panties\", \"aliases\": [\"湿内裤\", \"湿掉的内裤\"]}, {\"tag\": \"clover\", \"aliases\": [\"三叶草\", \"四叶草\", \"苜蓿\"]}, {\"tag\": \"flip-flops\", \"aliases\": [\"人字拖\", \"夹趾拖鞋\"]}, {\"tag\": \"poking\", \"aliases\": [\"戳一下\", \"捅一下\"]}, {\"tag\": \"flower_earrings\", \"aliases\": [\"花朵耳环\", \"花形耳环\"]}]"
+}

@@ -1,0 +1,418 @@
+{
+  "258n": {
+    "method": "exact_generation_hash",
+    "filename": "8fd38db10a5ace03add6f4465e49339b1e9b7e1e71f6a911b99c9165d384c5e6.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235212_00001_.png",
+    "matching_files": [
+      "8fd38db10a5ace03add6f4465e49339b1e9b7e1e71f6a911b99c9165d384c5e6.png"
+    ]
+  },
+  "anima1": {
+    "method": "exact_generation_hash",
+    "filename": "f2f2c75c7a8b9d9b087e5603f890f0d46c07d9573efb9bce6da3dbae9df9b54b.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235228_00001_.png",
+    "matching_files": [
+      "f2f2c75c7a8b9d9b087e5603f890f0d46c07d9573efb9bce6da3dbae9df9b54b.png"
+    ]
+  },
+  "channel": {
+    "method": "exact_generation_hash",
+    "filename": "3431ca043c01263b69176af199f77b9cd83be466c9da3b581deb3f2d70258ffd.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235244_00001_.png",
+    "matching_files": [
+      "3431ca043c01263b69176af199f77b9cd83be466c9da3b581deb3f2d70258ffd.png"
+    ]
+  },
+  "hanee": {
+    "method": "exact_generation_hash",
+    "filename": "e1755996f480925cb3d1fdd4473389ccbdf68431c7155fc11cff3fafeea3c2a2.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235305_00001_.png",
+    "matching_files": [
+      "e1755996f480925cb3d1fdd4473389ccbdf68431c7155fc11cff3fafeea3c2a2.png"
+    ]
+  },
+  "houkisei": {
+    "method": "exact_generation_hash",
+    "filename": "fd1c9ec9d765cafa29e11c7f7d5f8a6dac0440b2c4a8e237d76d47a3abe3b077.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235326_00001_.png",
+    "matching_files": [
+      "fd1c9ec9d765cafa29e11c7f7d5f8a6dac0440b2c4a8e237d76d47a3abe3b077.png"
+    ]
+  },
+  "imazawa": {
+    "method": "exact_generation_hash",
+    "filename": "d08240911ff1c14dc2d156809282d8ba70cf4022a9ed9592f241096a487bf74a.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235342_00001_.png",
+    "matching_files": [
+      "d08240911ff1c14dc2d156809282d8ba70cf4022a9ed9592f241096a487bf74a.png"
+    ]
+  },
+  "kanzarin": {
+    "method": "exact_generation_hash",
+    "filename": "f3b7b74244feea97d3f3587d32fcaff64e0f1a9a98d88fc8cd46f13636bc533b.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235359_00001_.png",
+    "matching_files": [
+      "f3b7b74244feea97d3f3587d32fcaff64e0f1a9a98d88fc8cd46f13636bc533b.png"
+    ]
+  },
+  "kunizaki": {
+    "method": "exact_generation_hash",
+    "filename": "c9646e046396bcad101308e7a5990cdfd05183a19876f59702e80e2f693e136c.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235420_00001_.png",
+    "matching_files": [
+      "c9646e046396bcad101308e7a5990cdfd05183a19876f59702e80e2f693e136c.png"
+    ]
+  },
+  "nai3d": {
+    "method": "exact_generation_hash",
+    "filename": "bc6319858939b4ae41b1c2d2cd181553d9dd3d81f53da8727ef7c3aed4a282e7.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235436_00001_.png",
+    "matching_files": [
+      "bc6319858939b4ae41b1c2d2cd181553d9dd3d81f53da8727ef7c3aed4a282e7.png"
+    ]
+  },
+  "naiclear": {
+    "method": "exact_generation_hash",
+    "filename": "3fbe141d25c617173e70686b5960b576bf8cfce1931b36682719bb15b4284dec.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235457_00001_.png",
+    "matching_files": [
+      "3fbe141d25c617173e70686b5960b576bf8cfce1931b36682719bb15b4284dec.png"
+    ]
+  },
+  "naicute": {
+    "method": "exact_generation_hash",
+    "filename": "f2c3c069f5cb9e0a454ad4385a4fb7a8a5fb4714c935758fab3bd8c0fa7cf232.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235518_00001_.png",
+    "matching_files": [
+      "f2c3c069f5cb9e0a454ad4385a4fb7a8a5fb4714c935758fab3bd8c0fa7cf232.png"
+    ]
+  },
+  "naifat": {
+    "method": "exact_generation_hash",
+    "filename": "ff3cb41114fa18b20e8176e738964521ecf69db03d50c1fc4534186d04ad7af2.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235539_00001_.png",
+    "matching_files": [
+      "ff3cb41114fa18b20e8176e738964521ecf69db03d50c1fc4534186d04ad7af2.png"
+    ]
+  },
+  "naifat2": {
+    "method": "exact_generation_hash",
+    "filename": "a11e31e7c83a6af1e775e04c7a5122b8796a6a7be5c9482a22bef47861b45457.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235556_00001_.png",
+    "matching_files": [
+      "a11e31e7c83a6af1e775e04c7a5122b8796a6a7be5c9482a22bef47861b45457.png"
+    ]
+  },
+  "naifat3": {
+    "method": "exact_generation_hash",
+    "filename": "084e497e85e99045456a36206aa65efa0f9b0e9b9c3e121ca82aa3e2401fd013.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235617_00001_.png",
+    "matching_files": [
+      "084e497e85e99045456a36206aa65efa0f9b0e9b9c3e121ca82aa3e2401fd013.png"
+    ]
+  },
+  "naiflat": {
+    "method": "exact_generation_hash",
+    "filename": "5bf4c076081657840141a9d2b6dfb0ff1227163b9955ced2b0a01e59aaea22be.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235638_00001_.png",
+    "matching_files": [
+      "5bf4c076081657840141a9d2b6dfb0ff1227163b9955ced2b0a01e59aaea22be.png"
+    ]
+  },
+  "nailoli": {
+    "method": "exact_generation_hash",
+    "filename": "046b173785809ad4541b951197ffd3aea187b06cb106290900519ef857351081.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235659_00001_.png",
+    "matching_files": [
+      "046b173785809ad4541b951197ffd3aea187b06cb106290900519ef857351081.png"
+    ]
+  },
+  "naipaint": {
+    "method": "exact_generation_hash",
+    "filename": "c1dc7679eb75da18d9299fef1d55820c45f8dcdd77460cbc464a01c480454701.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235720_00001_.png",
+    "matching_files": [
+      "c1dc7679eb75da18d9299fef1d55820c45f8dcdd77460cbc464a01c480454701.png"
+    ]
+  },
+  "naisoft": {
+    "method": "exact_generation_hash",
+    "filename": "37ee462d98a9042706f809a1474e8b0f8714d690bbef09d0fb8a76766703fbac.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235741_00001_.png",
+    "matching_files": [
+      "37ee462d98a9042706f809a1474e8b0f8714d690bbef09d0fb8a76766703fbac.png"
+    ]
+  },
+  "naisoft2": {
+    "method": "exact_generation_hash",
+    "filename": "3f6b36b3ffa343af8b8dc71bbc1007a1ff123ff97cf37b05d0c182c3df958f15.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235802_00001_.png",
+    "matching_files": [
+      "3f6b36b3ffa343af8b8dc71bbc1007a1ff123ff97cf37b05d0c182c3df958f15.png"
+    ]
+  },
+  "naithick": {
+    "method": "exact_generation_hash",
+    "filename": "f7df127039f9c3c7d922c9fd6d9d42026c4e4af49a1d8b3b59d3a1bd48fcd2eb.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235823_00001_.png",
+    "matching_files": [
+      "f7df127039f9c3c7d922c9fd6d9d42026c4e4af49a1d8b3b59d3a1bd48fcd2eb.png"
+    ]
+  },
+  "oldpokemon": {
+    "method": "exact_generation_hash",
+    "filename": "dbbf66d4b994461159d7436b8d453bc805d716101283fad6fff9598702f4bbbe.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235839_00001_.png",
+    "matching_files": [
+      "dbbf66d4b994461159d7436b8d453bc805d716101283fad6fff9598702f4bbbe.png"
+    ]
+  },
+  "rurudo": {
+    "method": "exact_generation_hash",
+    "filename": "d227bb5f490b3ccccc98dd041d9f402de9322c795709bfb21138b639df58829b.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235855_00001_.png",
+    "matching_files": [
+      "d227bb5f490b3ccccc98dd041d9f402de9322c795709bfb21138b639df58829b.png"
+    ]
+  },
+  "test1": {
+    "method": "exact_generation_hash",
+    "filename": "25449673d296a827d36b7a702e24cf358a3670262df289ba9b32c9b4b12e98e5.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235917_00001_.png",
+    "matching_files": [
+      "25449673d296a827d36b7a702e24cf358a3670262df289ba9b32c9b4b12e98e5.png"
+    ]
+  },
+  "test10": {
+    "method": "exact_generation_hash",
+    "filename": "06839484be158ca31555346168e6de4afd42a9f6660dff4b3810571bc47b2a14.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235933_00001_.png",
+    "matching_files": [
+      "06839484be158ca31555346168e6de4afd42a9f6660dff4b3810571bc47b2a14.png"
+    ]
+  },
+  "test11": {
+    "method": "exact_generation_hash",
+    "filename": "07a0d57b40c871f9991881db104c86a88665a067a931bebcc5bee319eabd260a.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-06\\unknown\\1206235954_00001_.png",
+    "matching_files": [
+      "07a0d57b40c871f9991881db104c86a88665a067a931bebcc5bee319eabd260a.png"
+    ]
+  },
+  "test12": {
+    "method": "exact_generation_hash",
+    "filename": "167a26311f8bac8fef0cb1785ca1dcc22ec6385e64c5b84b3f5f4d686c947d55.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000015_00001_.png",
+    "matching_files": [
+      "167a26311f8bac8fef0cb1785ca1dcc22ec6385e64c5b84b3f5f4d686c947d55.png"
+    ]
+  },
+  "test13": {
+    "method": "exact_generation_hash",
+    "filename": "2cf303f4b73e1ddb8846f3b695b8001717a1ef7e7e5c07940b517d9cd8a8baf5.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000036_00001_.png",
+    "matching_files": [
+      "2cf303f4b73e1ddb8846f3b695b8001717a1ef7e7e5c07940b517d9cd8a8baf5.png"
+    ]
+  },
+  "test14": {
+    "method": "exact_generation_hash",
+    "filename": "3e697ece2b83cf00a966ad6c81afed0ec3ef80dcd8b86f3c7f38b71305e676ed.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000057_00001_.png",
+    "matching_files": [
+      "3e697ece2b83cf00a966ad6c81afed0ec3ef80dcd8b86f3c7f38b71305e676ed.png"
+    ]
+  },
+  "test15": {
+    "method": "exact_generation_hash",
+    "filename": "2526cf86ff1da51fc542be394462043422531626e573d45ce6a6d0cb94ba68e9.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000118_00001_.png",
+    "matching_files": [
+      "2526cf86ff1da51fc542be394462043422531626e573d45ce6a6d0cb94ba68e9.png"
+    ]
+  },
+  "test16": {
+    "method": "exact_generation_hash",
+    "filename": "f8d26a9371b04b4f433a8f81adf171fde64c6ae23fb932eb80564e09df4c8d89.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000139_00001_.png",
+    "matching_files": [
+      "f8d26a9371b04b4f433a8f81adf171fde64c6ae23fb932eb80564e09df4c8d89.png"
+    ]
+  },
+  "test2": {
+    "method": "exact_generation_hash",
+    "filename": "85f531cc7b4bf0522b0149f0d59eeb017479047874aba53d3db5a3d9ab267132.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000200_00001_.png",
+    "matching_files": [
+      "85f531cc7b4bf0522b0149f0d59eeb017479047874aba53d3db5a3d9ab267132.png"
+    ]
+  },
+  "test3": {
+    "method": "exact_generation_hash",
+    "filename": "0a67e815a047cebcfbf8bfef5575ea66f1499d14749824d296a298cbdd2f0c88.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000216_00001_.png",
+    "matching_files": [
+      "0a67e815a047cebcfbf8bfef5575ea66f1499d14749824d296a298cbdd2f0c88.png"
+    ]
+  },
+  "test4": {
+    "method": "exact_generation_hash",
+    "filename": "749dc6c42656200da346c212b3f125d24b0e7946fec7ca929ffac276f39f18cd.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000237_00001_.png",
+    "matching_files": [
+      "749dc6c42656200da346c212b3f125d24b0e7946fec7ca929ffac276f39f18cd.png"
+    ]
+  },
+  "test5": {
+    "method": "exact_generation_hash",
+    "filename": "c633700b68484aa0470b097d47472ada956471d2125aa525a3f250245f88bcfc.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000254_00001_.png",
+    "matching_files": [
+      "c633700b68484aa0470b097d47472ada956471d2125aa525a3f250245f88bcfc.png"
+    ]
+  },
+  "test6": {
+    "method": "exact_generation_hash",
+    "filename": "b2c7d74a789abcf7cb3cbaa715ce2a8b15413b87dd09b64d3749581d30d91c7e.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000315_00001_.png",
+    "matching_files": [
+      "b2c7d74a789abcf7cb3cbaa715ce2a8b15413b87dd09b64d3749581d30d91c7e.png"
+    ]
+  },
+  "test8": {
+    "method": "exact_generation_hash",
+    "filename": "a07056fd4b7498841f3239d4f83b33658bdfcabd4e8561c2060a85ad48f9e024.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000331_00001_.png",
+    "matching_files": [
+      "a07056fd4b7498841f3239d4f83b33658bdfcabd4e8561c2060a85ad48f9e024.png"
+    ]
+  },
+  "test9": {
+    "method": "exact_generation_hash",
+    "filename": "67f4338862c7d0aca10e95d7e00bfa53455b870870f5598cfc3f2420c4782252.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000347_00001_.png",
+    "matching_files": [
+      "67f4338862c7d0aca10e95d7e00bfa53455b870870f5598cfc3f2420c4782252.png"
+    ]
+  },
+  "加濑大辉": {
+    "method": "exact_generation_hash",
+    "filename": "2e6acd233665d5b95b67e83bff70eec462ef3cb97b240c9e480c0a833226a0f5.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000408_00001_.png",
+    "matching_files": [
+      "2e6acd233665d5b95b67e83bff70eec462ef3cb97b240c9e480c0a833226a0f5.png"
+    ]
+  },
+  "大嘘": {
+    "method": "exact_generation_hash",
+    "filename": "0e223addd194989e5ea02517c8224f1ab7bd775878650ddf7a97961da6ebd3e2.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000430_00001_.png",
+    "matching_files": [
+      "0e223addd194989e5ea02517c8224f1ab7bd775878650ddf7a97961da6ebd3e2.png"
+    ]
+  },
+  "无": {
+    "method": "exact_generation_hash",
+    "filename": "78908ee1ebb8325498a156bf9ab1b1c8987465ef2f7f1609b83ba113175e5a5e.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000451_00001_.png",
+    "matching_files": [
+      "78908ee1ebb8325498a156bf9ab1b1c8987465ef2f7f1609b83ba113175e5a5e.png"
+    ]
+  },
+  "画师组1": {
+    "method": "exact_generation_hash",
+    "filename": "c3e982368d824e29fc25cbb3b5adaa2fcbbddd5defe8309ee8aac840d624e643.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000507_00001_.png",
+    "matching_files": [
+      "c3e982368d824e29fc25cbb3b5adaa2fcbbddd5defe8309ee8aac840d624e643.png"
+    ]
+  },
+  "画师组10": {
+    "method": "exact_generation_hash",
+    "filename": "369c0410789fd5ee0d15118bcf0ae0da5899cfc651b10749fa8dc27ddf9ded80.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000528_00001_.png",
+    "matching_files": [
+      "369c0410789fd5ee0d15118bcf0ae0da5899cfc651b10749fa8dc27ddf9ded80.png"
+    ]
+  },
+  "画师组11": {
+    "method": "exact_generation_hash",
+    "filename": "1bda04ab21566def4310939cace74589e817c21838ce911d964152fff013d95a.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000544_00001_.png",
+    "matching_files": [
+      "1bda04ab21566def4310939cace74589e817c21838ce911d964152fff013d95a.png"
+    ]
+  },
+  "画师组2": {
+    "method": "exact_generation_hash",
+    "filename": "a959f1ff10adb3ea8037838f8a84181093099529f288d48e7e1da8a80f0532c0.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000606_00001_.png",
+    "matching_files": [
+      "a959f1ff10adb3ea8037838f8a84181093099529f288d48e7e1da8a80f0532c0.png"
+    ]
+  },
+  "画师组3": {
+    "method": "exact_generation_hash",
+    "filename": "4d2d585c5322460369a0a4d3fe22314d11b3c0f0e4b747f77487b67358222504.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000627_00001_.png",
+    "matching_files": [
+      "4d2d585c5322460369a0a4d3fe22314d11b3c0f0e4b747f77487b67358222504.png"
+    ]
+  },
+  "画师组4": {
+    "method": "exact_generation_hash",
+    "filename": "8536aef0178cbeb24001f605d6abc1a728f5b905a92b3d2a25277fe74774c6c1.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000648_00001_.png",
+    "matching_files": [
+      "8536aef0178cbeb24001f605d6abc1a728f5b905a92b3d2a25277fe74774c6c1.png"
+    ]
+  },
+  "画师组7": {
+    "method": "exact_generation_hash",
+    "filename": "6d6e255cf3e06fd1848c39b7990c053a5a2f1dba65ed70f209dac69f2e1248db.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000704_00001_.png",
+    "matching_files": [
+      "6d6e255cf3e06fd1848c39b7990c053a5a2f1dba65ed70f209dac69f2e1248db.png"
+    ]
+  },
+  "画师组9": {
+    "method": "exact_generation_hash",
+    "filename": "8f6b98a6e9cf9b475edc6cb6b02263f6ee8ca9862ba12a12ec21e301e4081ba2.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000725_00001_.png",
+    "matching_files": [
+      "8f6b98a6e9cf9b475edc6cb6b02263f6ee8ca9862ba12a12ec21e301e4081ba2.png"
+    ]
+  },
+  "红烧2": {
+    "method": "exact_generation_hash",
+    "filename": "e4c11f1b68bdf4cbd4ad0a01c3782172589e0f6ff5a3f2324cbeebc4850d9b4e.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000746_00001_.png",
+    "matching_files": [
+      "e4c11f1b68bdf4cbd4ad0a01c3782172589e0f6ff5a3f2324cbeebc4850d9b4e.png"
+    ]
+  },
+  "test17": {
+    "method": "exact_generation_hash",
+    "filename": "848f3a87f0529bad483ff3bcf4a1068c074921088cf55627ff5b822db55205fd.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000802_00001_.png",
+    "matching_files": [
+      "848f3a87f0529bad483ff3bcf4a1068c074921088cf55627ff5b822db55205fd.png"
+    ]
+  },
+  "test18": {
+    "method": "exact_generation_hash",
+    "filename": "39275ee534f6fa000b140a6e3fb0afee7cb12ebe7e490b59d921927c731597f1.png",
+    "original": "D:\\Users\\69493\\Desktop\\ComfyUI-aki-v1.4\\output\\astrbot\\2026-12-07\\unknown\\1207000818_00001_.png",
+    "matching_files": [
+      "39275ee534f6fa000b140a6e3fb0afee7cb12ebe7e490b59d921927c731597f1.png"
+    ]
+  },
+  "korea1": {
+    "method": "existing_binding",
+    "filename": "1e265ab97c46fc9d8db783d6c0e6961fa7e7ba0b3f8dc2859ee2317609a6ea4b.png"
+  },
+  "korea2": {
+    "method": "existing_binding",
+    "filename": "3168aada1ac319eeb3fa89f22179def328bf387d29cf39cd0f47fd83d72038bd.png"
+  }
+}

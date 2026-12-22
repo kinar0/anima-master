@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "entries": {
+    "smile": {
+      "aliases": [
+        "测试笑容"
+      ],
+      "categories": [],
+      "definition": "测试的笑容",
+      "trap": "",
+      "contrasts": [],
+      "disabled": false
+    }
+  }
+}

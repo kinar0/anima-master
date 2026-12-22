@@ -1,0 +1,26 @@
+{
+  "provider": "deepseek/deepseek-v4-flash",
+  "model": "deepseek-v4-flash",
+  "system": "你是谨慎的 Danbooru 标签中文词典编纂员。只输出指定 JSON。",
+  "prompt": "校对本地 Danbooru 通用词典的中文别名。第一目标是自然的日常中文和常用口语，第二目标是避免重复。输入仅提供英文 tag，不提供旧别名、旧释义或易混词。每个 tag 给出完整的建议中文别名集合，使用真正等价的日常说法，避免错译、生硬机翻、冷僻外语直搬及不等价的泛称。不同说法放在同一 tag 内，不重复造词条。中文使用者常用的英文缩写和专有名词可以保留，不为凑汉字而硬译。不要把日语汉字词、日式字形或生造简称当作中文口语；保留数量与构图限定，泛指对象不等于指定数量或镜头。每词最多 8 个，不凑数；只有一个好说法就给一个。颜色、衣物类型、部位、对象、动作和程度不能丢。例如 black_pantyhose 可用黑色连裤袜、黑色裤袜、黑丝裤袜，但不要用无法区分过膝袜的黑丝；dress 不用泛称裙子，headpat 可用摸头、摸摸头，不能把拍打头部当作同义词。无法仅凭英文 tag 确定词义或只有歧义泛称时 aliases 留空。不要生成画面、色情叙述或完整提示词，只编纂词典。只返回与输入完全同序、同数量的 JSON 数组，每项仅含 tag 和 aliases。tag 必须原样，别名每个 2–30 字符，不含换行或 =|。不要 Markdown。\n[{\"tag\": \"kinomoto_sakura_(cosplay)\"}, {\"tag\": \"kooribata\"}, {\"tag\": \"mercury_(element)\"}, {\"tag\": \"playing_bass_guitar\"}, {\"tag\": \"salt\"}, {\"tag\": \"sit-up\"}, {\"tag\": \"sketching\"}, {\"tag\": \"tooth_gap\"}, {\"tag\": \"typewriter\"}, {\"tag\": \"bust_measuring\"}, {\"tag\": \"heroes'_gallery\"}, {\"tag\": \"horse_dildo\"}, {\"tag\": \"mash_kyrielight_(cosplay)\"}, {\"tag\": \"mooncake\"}, {\"tag\": \"on_flower\"}, {\"tag\": \"piercing_through_clothes\"}, {\"tag\": \"silver_bikini\"}, {\"tag\": \"template\"}, {\"tag\": \"undone_bikini\"}, {\"tag\": \"adjusting_shoe\"}, {\"tag\": \"black_bloomers\"}, {\"tag\": \"camellia_print\"}, {\"tag\": \"diamond_clan_outfit\"}, {\"tag\": \"dobermann\"}, {\"tag\": \"elemental_(creature)\"}]",
+  "response": "[{\"tag\": \"kinomoto_sakura_(cosplay)\", \"aliases\": [\"木之本樱cos\", \"小樱cosplay\", \"木之本樱cosplay\"]}, {\"tag\": \"kooribata\", \"aliases\": []}, {\"tag\": \"mercury_(element)\", \"aliases\": [\"汞\", \"水银\"]}, {\"tag\": \"playing_bass_guitar\", \"aliases\": [\"弹贝斯\", \"演奏贝斯\", \"弹低音吉他\"]}, {\"tag\": \"salt\", \"aliases\": [\"盐\", \"食盐\"]}, {\"tag\": \"sit-up\", \"aliases\": [\"仰卧起坐\", \"做仰卧起坐\"]}, {\"tag\": \"sketching\", \"aliases\": [\"画速写\", \"速写\", \"打草稿\"]}, {\"tag\": \"tooth_gap\", \"aliases\": [\"牙缝\", \"齿缝\", \"门牙缝\"]}, {\"tag\": \"typewriter\", \"aliases\": [\"打字机\"]}, {\"tag\": \"bust_measuring\", \"aliases\": [\"量胸围\", \"测量胸围\"]}, {\"tag\": \"heroes'_gallery\", \"aliases\": []}, {\"tag\": \"horse_dildo\", \"aliases\": []}, {\"tag\": \"mash_kyrielight_(cosplay)\", \"aliases\": [\"玛修cos\", \"玛修cosplay\", \"玛修·基列莱特cosplay\"]}, {\"tag\": \"mooncake\", \"aliases\": [\"月饼\"]}, {\"tag\": \"on_flower\", \"aliases\": [\"在花上\", \"停在花上\"]}, {\"tag\": \"piercing_through_clothes\", \"aliases\": []}, {\"tag\": \"silver_bikini\", \"aliases\": [\"银色比基尼\", \"银色三点式\"]}, {\"tag\": \"template\", \"aliases\": [\"模板\"]}, {\"tag\": \"undone_bikini\", \"aliases\": [\"解开的比基尼\", \"松开的比基尼\"]}, {\"tag\": \"adjusting_shoe\", \"aliases\": [\"整理鞋子\", \"调整鞋子\", \"弄鞋子\"]}, {\"tag\": \"black_bloomers\", \"aliases\": [\"黑色灯笼裤\", \"黑色布鲁马\"]}, {\"tag\": \"camellia_print\", \"aliases\": [\"山茶花图案\", \"茶花纹\", \"山茶花纹\"]}, {\"tag\": \"diamond_clan_outfit\", \"aliases\": [\"钻石家族服装\", \"钻石家族装\"]}, {\"tag\": \"dobermann\", \"aliases\": [\"杜宾犬\", \"杜宾\"]}, {\"tag\": \"elemental_(creature)\", \"aliases\": [\"元素生物\", \"元素精灵\"]}]",
+  "elapsed_seconds": 2.716,
+  "usage": {
+    "input_other": 460,
+    "input_cached": 128,
+    "output": 592
+  },
+  "omitted_aliases": [
+    {
+      "tag": "mercury_(element)",
+      "alias": "汞",
+      "reason": "不符合别名长度或分隔符约束"
+    },
+    {
+      "tag": "salt",
+      "alias": "盐",
+      "reason": "不符合别名长度或分隔符约束"
+    }
+  ],
+  "effective_response": "[{\"tag\": \"kinomoto_sakura_(cosplay)\", \"aliases\": [\"木之本樱cos\", \"小樱cosplay\", \"木之本樱cosplay\"]}, {\"tag\": \"kooribata\", \"aliases\": []}, {\"tag\": \"mercury_(element)\", \"aliases\": [\"水银\"]}, {\"tag\": \"playing_bass_guitar\", \"aliases\": [\"弹贝斯\", \"演奏贝斯\", \"弹低音吉他\"]}, {\"tag\": \"salt\", \"aliases\": [\"食盐\"]}, {\"tag\": \"sit-up\", \"aliases\": [\"仰卧起坐\", \"做仰卧起坐\"]}, {\"tag\": \"sketching\", \"aliases\": [\"画速写\", \"速写\", \"打草稿\"]}, {\"tag\": \"tooth_gap\", \"aliases\": [\"牙缝\", \"齿缝\", \"门牙缝\"]}, {\"tag\": \"typewriter\", \"aliases\": [\"打字机\"]}, {\"tag\": \"bust_measuring\", \"aliases\": [\"量胸围\", \"测量胸围\"]}, {\"tag\": \"heroes'_gallery\", \"aliases\": []}, {\"tag\": \"horse_dildo\", \"aliases\": []}, {\"tag\": \"mash_kyrielight_(cosplay)\", \"aliases\": [\"玛修cos\", \"玛修cosplay\", \"玛修·基列莱特cosplay\"]}, {\"tag\": \"mooncake\", \"aliases\": [\"月饼\"]}, {\"tag\": \"on_flower\", \"aliases\": [\"在花上\", \"停在花上\"]}, {\"tag\": \"piercing_through_clothes\", \"aliases\": []}, {\"tag\": \"silver_bikini\", \"aliases\": [\"银色比基尼\", \"银色三点式\"]}, {\"tag\": \"template\", \"aliases\": [\"模板\"]}, {\"tag\": \"undone_bikini\", \"aliases\": [\"解开的比基尼\", \"松开的比基尼\"]}, {\"tag\": \"adjusting_shoe\", \"aliases\": [\"整理鞋子\", \"调整鞋子\", \"弄鞋子\"]}, {\"tag\": \"black_bloomers\", \"aliases\": [\"黑色灯笼裤\", \"黑色布鲁马\"]}, {\"tag\": \"camellia_print\", \"aliases\": [\"山茶花图案\", \"茶花纹\", \"山茶花纹\"]}, {\"tag\": \"diamond_clan_outfit\", \"aliases\": [\"钻石家族服装\", \"钻石家族装\"]}, {\"tag\": \"dobermann\", \"aliases\": [\"杜宾犬\", \"杜宾\"]}, {\"tag\": \"elemental_(creature)\", \"aliases\": [\"元素生物\", \"元素精灵\"]}]"
+}

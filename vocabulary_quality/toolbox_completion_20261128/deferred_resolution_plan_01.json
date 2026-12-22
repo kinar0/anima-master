@@ -1,0 +1,708 @@
+{
+  "changes": [
+    {
+      "tag": "shoes",
+      "entry": {
+        "aliases": [
+          "鞋子",
+          "鞋",
+          "包脚低帮鞋",
+          "闭口低帮鞋"
+        ],
+        "definition": "鞋子，低于脚踝的闭合鞋类",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "服装/衣物-鞋履"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sword",
+      "entry": {
+        "aliases": [
+          "剑",
+          "刀剑",
+          "宝剑",
+          "剣",
+          "大刀",
+          "刀剣",
+          "大剣",
+          "女剣士",
+          "剑类武器"
+        ],
+        "definition": "带柄和刀刃的剑类冷兵器",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "物件/武器与防具"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "frown",
+      "entry": {
+        "aliases": [
+          "皱眉",
+          "不高兴表情",
+          "面露不悦",
+          "不悦的表情"
+        ],
+        "definition": "皱眉，表示不悦、不满的表情",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/面部与表情"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "lifted_by_tail",
+      "entry": {
+        "aliases": [
+          "尾巴掀裙",
+          "尾巴撩裙子",
+          "尾巴顶起裙摆",
+          "尾巴把衣服掀起来",
+          "裙摆被尾巴顶起",
+          "衣服被尾巴撩起"
+        ],
+        "definition": "用尾巴掀起裙子或衣物",
+        "trap": "",
+        "contrasts": [
+          [
+            "tail raised",
+            "强调尾巴掀衣，非仅尾巴竖起"
+          ]
+        ],
+        "categories": [
+          "其他/动作（动词）"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "arms_across_body",
+      "entry": {
+        "aliases": [
+          "双臂向相反侧横伸且不交叉"
+        ],
+        "definition": "双臂分别横过身体向相反侧伸展，但彼此不交叉；通常近似平行，可位于头顶、胸前或腰前等高度。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "身体/手势与动作"
+        ],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "mating_press",
+      "entry": {
+        "aliases": [
+          "种付位",
+          "种马压制"
+        ],
+        "definition": "屈曲位性交，上位者身体几乎遮住下位者",
+        "trap": "",
+        "contrasts": [],
+        "categories": [
+          "性相关/体位"
+        ],
+        "disabled": false
+      }
+    }
+  ],
+  "reject_new_proposals": [
+    "skirt_hold",
+    "presenting",
+    "fur",
+    "grinding",
+    "pot",
+    "spirit",
+    "visor",
+    "leg_hold",
+    "holding_person",
+    "blue_visor",
+    "yellow_visor",
+    "pilot_suit",
+    "pouty_lips",
+    "indian_clothes",
+    "hands_on_own_breasts",
+    "texture",
+    "hand_on_breast",
+    "washing",
+    "gleam",
+    "hoop",
+    "hand_gesture"
+  ],
+  "evidence": {
+    "fur": {
+      "tag": "fur",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=fur&limit=1",
+      "body": "Ambiguous tag, do not use.\r\n\r\n* for clothing made of animal fur, see [[fur (clothing)]].\r\n* for clothing trimmed with fur, see [[fur trim]] and its subtags.\r\n* for fur covering a character's body, see [[body fur]].\r\n* for furry characters, see [[furry]].\r\n* for especially furry animals, see [[fluffy]].",
+      "updated_at": "2023-02-04T09:15:53.957-05:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_next1000\\wiki-1.json"
+    },
+    "grinding": {
+      "tag": "grinding",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=grinding&limit=1",
+      "body": "Ambiguous tag. See:\r\n\r\n* [[Crotch rub]]\r\n* [[Dry humping]] \r\n* [[Frottage]]\r\n* [[Pussyjob]]",
+      "updated_at": "2026-08-26T08:57:35.957-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_next1000\\wiki-2.json"
+    },
+    "pot": {
+      "tag": "pot",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=pot&limit=1",
+      "body": "Ambiguous tag. Use one of the following instead:\r\n\r\n* [[bowl]]\r\n* [[bottle]]\r\n* [[jar]]\r\n* [[vase]]\r\n* [[cauldron]]\r\n* [[coffee pot]]\r\n* [[cooking pot]]\r\n** [[stock pot]]\r\n* [[flower pot]]\r\n* [[honeypot]]\r\n* [[hotpot]]\r\n* [[kettle]]\r\n* [[marijuana]]\r\n* [[potted plant]]\r\n* [[rice cooker]]\r\n* [[storage pot]]\r\n* [[teapot]]\r\n\r\nh4. See also\r\n\r\n* [[Tag Group:Food Tags]]",
+      "updated_at": "2026-01-27T12:04:27.665-05:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round2\\wiki-1.json"
+    },
+    "spirit": {
+      "tag": "spirit",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=spirit&limit=1",
+      "body": "Ambiguous tag. Consider the following alternatives instead:\r\n* [[apparition]] \r\n* [[aura]]\r\n* [[elemental (creature)|]] \r\n* [[energy]]\r\n* [[ghost]]\r\n* [[giving up the ghost]]\r\n* [[hitodama]]\r\n* [[magic]]\r\n* [[traditional youkai]]\r\n* [[will-o'-the-wisp (mythology)|]] \r\n\r\nh4. See also\r\n* [[Tag Group:Legendary Creatures]]",
+      "updated_at": "2026-09-22T09:11:07.106-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "visor": {
+      "tag": "visor",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=visor&limit=1",
+      "body": "Ambiguous tag.\r\n\r\n* for the armored part of a [[helm]] that can be lifted, see [[visor (armor)]].\r\n* for sun visors or capless hats that only consist of an eyeshade and a strap around the head, see [[visor cap]]\r\n* for the type of cyberpunk-ish visors that are worn like glasses, see [[head-mounted display]]\r\n* for the type of glass/plastic visors incorporated in helmets seen in [[mecha]] or worn by sci-fi characters such as [[Samus Aran]]'s and [[Master Chief]]'s, see [[assault visor]]\r\n* for bulky eyewear, see [[goggles]]\r\n* for PPE that covers the entire face, see [[face shield]] \r\n* for single-lens eyepiece, see [[scouter]]\r\n\r\n* !post #2453893: Left to right: [[assault visor]], [[goggles]], [[head-mounted display]]",
+      "updated_at": "2025-11-26T01:16:29.395-05:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round3\\wiki-2.json"
+    },
+    "blue_visor": {
+      "tag": "blue_visor",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=blue_visor&limit=1",
+      "body": "Ambiguous tag. Do not use. See [[visor]] for alternatives",
+      "updated_at": "2026-06-27T17:48:46.014-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round5\\wiki-3.json"
+    },
+    "yellow_visor": {
+      "tag": "yellow_visor",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=yellow_visor&limit=1",
+      "body": "Ambiguous tag. Do not use. See [[visor]] for alternatives",
+      "updated_at": "2026-06-27T17:49:46.572-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round5\\wiki-3.json"
+    },
+    "pilot_suit": {
+      "tag": "pilot_suit",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=pilot_suit&limit=1",
+      "body": "See [[mecha pilot suit]] for mecha pilots, [[flight suit]] for Air Force pilots, and [[pilot uniform]] for commercial pilots.",
+      "updated_at": "2024-10-28T06:11:15.490-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round6\\wiki-1.json"
+    },
+    "pouty_lips": {
+      "tag": "pouty_lips",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=pouty_lips&limit=1",
+      "body": "Ambiguous tag. Use one of the more descriptive tags below instead:\r\n\r\n* [[thick lips]]\r\n* [[puckered lips]]\r\n* [[pout]]\r\n* [[:T]]\r\n* [[:I]]\r\n* [[lips]]",
+      "updated_at": "2026-10-10T13:45:02.834-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round6\\wiki-2.json"
+    },
+    "indian_clothes": {
+      "tag": "indian_clothes",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=indian_clothes&limit=1",
+      "body": "See [[asian indian clothes]] or [[native american clothes]].",
+      "updated_at": "2026-03-15T12:30:36.350-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round6\\wiki-4.json"
+    },
+    "hands_on_own_breasts": {
+      "tag": "hands_on_own_breasts",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=hands_on_own_breasts&limit=1",
+      "body": "Ambiguous tag, use one of the following instead:\r\n* [[grabbing own breast]]\r\n* [[breasts squeezed together]]\r\n* [[hand on own chest]] / [[hands on own chest]]\r\n* [[breast suppress]]\r\n* [[covering breasts]] / [[covering one breast]]\r\n* [[covering nipples]] / [[covering one nipple]]",
+      "updated_at": "2025-04-13T19:23:40.685-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round6\\wiki-5.json"
+    },
+    "texture": {
+      "tag": "texture",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=texture&limit=1",
+      "body": "Ambiguous tag. When it comes to describe certain texture that is present in an image, use the following tags instead:\r\n* [[canvas texture]]\r\n* [[halftone]]\r\n* [[hatching (texture)]]\r\n* [[newsprint texture]]\r\n* [[paper texture]]\r\n* [[stippling (texture)]]\r\n* [[patterned hair]]\r\n* [[impasto]]\r\n* [[dithering]]",
+      "updated_at": "2025-01-08T12:00:25.628-05:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round7\\wiki-1.json"
+    },
+    "hand_on_breast": {
+      "tag": "hand_on_breast",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=hand_on_breast&limit=1",
+      "body": "Ambiguous tag, do not use. (like [[hand_on_breasts]])\r\n\r\nh4. See also\r\n\r\n* [[breast suppress]]\r\n* [[covering breasts]]\r\n* [[grabbing another's breast]]\r\n* [[grabbing own breast]]\r\n* [[hand on another's chest]]\r\n* [[hand on own chest]]",
+      "updated_at": "2024-07-15T00:52:31.091-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round7\\wiki-2.json"
+    },
+    "washing": {
+      "tag": "washing",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=washing&limit=1",
+      "body": "Ambiguous tag.\r\n\r\nh4. See also\r\n\r\n* [[bathing]]\r\n* [[showering]]\r\n* [[cleaning]]\r\n* [[wiping]]\r\n* [[dishwashing]]\r\n* [[washing another]]\r\n* [[washing back]]\r\n* [[washing clothes]]\r\n* [[washing hair]]\r\n* [[washing hands]]\r\n* [[washing vehicle]]",
+      "updated_at": "2025-11-27T11:38:18.338-05:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round7\\wiki-3.json"
+    },
+    "gleam": {
+      "tag": "gleam",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=gleam&limit=1",
+      "body": "See:\r\n\r\n* [[Bloom]] - visual effect in which the edges of bright objects appear blurred.\r\n* [[Glint]] - a singular flash emitted when a solid object reflects light.\r\n* [[Light particles]] - small orbs of light that appear to be suspended in the air.\r\n* [[Sparkle]] - a momentary flash of light.",
+      "updated_at": "2025-09-10T21:11:25.351-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round7\\wiki-4.json"
+    },
+    "hand_gesture": {
+      "tag": "hand_gesture",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=hand_gesture&limit=1",
+      "body": "Ambiguous tag. Do not use.\r\n\r\nIf at all possible, use a more specific tag listed in [[Tag group:Gestures]].\r\n\r\nh4. See also\r\n\r\n* [[Tag group:Gestures]]\r\n* [[Tag group:Hands]]",
+      "updated_at": "2019-04-03T16:10:33.433-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "shoes": {
+      "tag": "shoes",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=shoes&limit=1",
+      "body": "A covering for the foot, typically with a sturdy sole and a soft upper half, with the cuff not reaching above the ankle.\r\n\r\nThis tag generally includes any type of closed shoe less than ankle-height, including [[sneakers]], [[loafers]], [[Mary Janes]], [[high heels]], etc. It does [i]not[/i] include other types of footwear, such as [[boots]], [[sandals]], [[slippers]], etc, that either go past the ankle, don't cover the whole foot, or aren't made of sturdy material.\r\n\r\nh4. Types\r\n\r\nh6. Dress shoes\r\n\r\n* !post #8408438: [[Mary Janes]]\r\n* !post #5183266: [[Monk shoes]] (left) [br] Shoes with straps and buckles\r\n* !post #8021732: [[Oxfords]]\r\n* !post #7985213: [[Saddle shoes]] [br] Another type of oxford\r\n\r\nh6. Loafers\r\n\r\n* !post #5400843: [[Loafers]]\r\n* !post #3255899: [[Kiltie loafers]] [br] Loafers with a [[fringe trim]]\r\n* !post #7223277: [[Penny loafers]] [br] Loafers with a slit that can hold a [[coin]]\r\n* !post #5400843: [[Tassel loafers]] [br] Loafers with a [[tassel]]\r\n\r\nh6. High heels\r\n\r\n* !post #8819495: [[Block heels]]\r\n* !asset #24478216: [[D'Orsay heels]]\r\n* !post #4298016: [[High heel sneakers]]\r\n* !post #7326896: [[Kitten heels]]\r\n* !post #8408608: [[Low block heels]]\r\n* !post #6785064: [[Platform heels]]\r\n* !post #4229961: [[Pumps]]\r\n* !post #5495731: [[Stiletto heels]]\r\n* !post #5974809: [[Strappy heels]]\r\n* !post #6548854: [[Trapeze heels]]\r\n* !post #6785068: [[Wedge heels]]\r\n\r\nh6. Flats\r\n\r\n* !post #9852750: [[Flats]]\r\n* !post #3340073: [[Gomusin]] [br] Rubber Korean shoes\r\n* !post #8483379: [[Yuntouxie]] [br] Traditional Chinese shoes\r\n* !post #1536420: [[Uwabaki]] [br] Japanese indoor shoes\r\n\r\nh6. Sneakers\r\n\r\n* !post #8068084: [[Adidas]]\r\n* !post #7534923: [[Air Jordan]]\r\n* !post #6340190: [[Asics]]\r\n* !post #8021729: [[Converse]]\r\n* !post #4322888: [[New Balance]]\r\n* !post #4247312: [[Reebok]]\r\n* !post #5499475: [[Reebok pumps]]\r\n* !post #4117939: [[Nike (company)|]]\r\n* !post #4298016: [[High heel sneakers]]\r\n* !post #5910768: [[High tops]]\r\n* !post #5955995: [[Puma_(brand)|]]\r\n* !post #5149358: [[Yeezy (brand)|]]\r\n\r\nh6. Clogs\r\n\r\n* !post #8068977: [[Clogs]]\r\n* !post #8196327: [[Crocs]] [br] Brand of foam clogs\r\n\r\nh6. Others\r\n\r\n* [[Cross-laced shoes]]\r\n* [[Dress shoes]]\r\n* [[Large shoes]]\r\n* [[Paw shoes]]\r\n* [[Platform shoes]]\r\n* [[Pointy shoes]]\r\n* [[Roller shoes]]\r\n* [[Rudder footwear]]\r\n* [[Shoe soles]]\r\n* [[Spiked shoes]]\r\n* [[Winged shoes]]\r\n* [[Hull shoes]]\r\n* [[Mizugumo]] (wide, flat, wooden shoes for walking on water)\r\n* [[Moccasins]]\r\n\r\nh6. Colors\r\n\r\n* [[Aqua shoes]]\r\n* [[Black shoes]]\r\n* [[Blue shoes]]\r\n* [[Brown shoes]]\r\n* [[Green shoes]]\r\n* [[Grey shoes]]\r\n* [[Orange shoes]]\r\n* [[Pink shoes]]\r\n* [[Purple shoes]]\r\n* [[Red shoes]]\r\n* [[White shoes]]\r\n* [[Yellow shoes]]\r\n* [[Silver shoes]]\r\n* [[Gold shoes]]\r\n* [[Colored shoe interior]]\r\n* [[Colored shoe soles]]\r\n\r\nh6. Patterns\r\n\r\n* [[Plaid footwear]]\r\n* [[Polka dot footwear]]\r\n\r\nh6. Actions\r\n\r\n* [[Footjob with shoes]]\r\n* [[Holding unworn shoes]]\r\n* [[Putting on footwear]]\r\n* [[Shoe dangle]]\r\n* [[Tying footwear]]\r\n\r\nh6. State\r\n\r\n* [[Mismatched shoes]]\r\n* [[No shoes]]\r\n* [[Single shoe]]\r\n* [[Unworn shoes]]\r\n* [[Untied shoelaces]]\r\n\r\nh4. See also\r\n\r\n* [[Boots]]\r\n* [[Sandals]]\r\n* [[Slippers]]\r\n* [[Tag group:Attire]]\r\n\r\nh4. External links\r\n\r\n* \"Wikipedia: Shoe\":https://en.wikipedia.org/wiki/Shoe",
+      "updated_at": "2026-10-09T14:12:57.023-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "sword": {
+      "tag": "sword",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=sword&limit=1",
+      "body": "A bladed [[weapon]] designed for cutting or thrusting. They are typically composed of a hilt and a blade with one or two edges that can be straight or curved; most, but not all, swords have a pointed tip. The hilt, in turn, consists of a guard, a grip, and in most designs a pommel. The guard can be a crossguard like in a typical knight's sword, a disc like the [[tsuba (guard)|]] of a [[katana]], or some more complex design.\r\n\r\nIt is a weapon strongly associated with elite warriors such as [[knight]]s and [[samurai]].\r\n\r\nh4. Examples\r\n\r\n* !post #6453581\r\n\r\nh4. Related tags\r\n\r\nh6. Actions / Poses\r\n\r\n* [[attack trail]]\r\n* [[blade grab]]\r\n* [[blade catching]]\r\n* [[blade to throat]]\r\n* [[crossed swords]]\r\n* [[drawing sword]]\r\n** [[human scabbard]]\r\n* [[dual wielding]]\r\n** [[asymmetrical dual wielding]]\r\n* [[drawing sword]]\r\n* [[field of blades]]\r\n* [[half-swording]]\r\n* [[hand on blade]]\r\n* [[hand on hilt]]\r\n* [[hands on hilt]]\r\n* [[holding blade]]\r\n* [[holding sword]]\r\n* [[iaidou]]\r\n* [[licking blade]]\r\n* [[multiple swords]]\r\n* [[ox guard]]\r\n* [[parrying]]\r\n* [[planted sword]]\r\n* [[pointing sword]]\r\n* [[ready to draw]]\r\n** [[battoujutsu stance]]\r\n* [[sheathed]]\r\n* [[sheathed cut]]\r\n* [[stab]]\r\n** [[impaled]]\r\n* [[sword clash]]\r\n* [[sword fight]]\r\n* [[sword between breasts]]\r\n* [[sword on back]]\r\n* [[sword over shoulder]]\r\n* [[sword in front of face]]\r\n* [[unsheathed]]\r\n* [[unsheathing]]\r\n\r\nh6. Parts\r\n\r\n* [[sword tassel]]\r\n* [[tsuba (guard)|]]\r\n\r\nh6. Western/European swords\r\n\r\n* [[cutlass]]\r\n* [[epee]]\r\n* [[estoc (weapon)|]]\r\n* [[executioner's sword]]\r\n* [[flamberge]]\r\n* [[falchion (weapon)|]]\r\n* [[falcata]]\r\n* [[foil (fencing)|]]\r\n* [[greatsword]]\r\n** [[claymore (sword)|]]\r\n** [[zweihander]]\r\n* [[katzbalger]]\r\n* [[kriegsmesser]]\r\n* [[long sword]]\r\n* [[rapier]]\r\n* [[saber (weapon)|]]\r\n* [[short sword]]\r\n** [[cinquedea]]\r\n** [[gladius]]\r\n** [[xiphos (sword)]]\r\n* [[swordstaff]]\r\n\r\nh6. Japanese swords\r\n\r\n* [[bokken]]\r\n* [[chokutou]]\r\n* [[katana]]\r\n* [[nagamaki]]\r\n* [[ootachi]] (nodachi)\r\n* [[shinai]]\r\n* [[short sword]]\r\n** [[kodachi]]\r\n** [[ninjatou]]\r\n** [[tantou]]\r\n* [[tachi (weapon)|]]\r\n* [[wakizashi]]\r\n\r\nh6. Other swords\r\n\r\n* [[dao]]\r\n* [[jian (weapon)|]]\r\n* [[khopesh]]\r\n* [[scimitar]]\r\n* [[shotel]]\r\n* [[wooden sword]]\r\n\r\nh6. Fantasy swords\r\n\r\n* [[crystal sword]]\r\n* [[double blade]]\r\n* [[energy sword]]\r\n** [[lightsaber]]\r\n* [[flaming sword]]\r\n* [[floating sword]]\r\n* [[gunblade]]\r\n* [[huge weapon]]\r\n\r\nh6. Named swords\r\n\r\n* [[Answer Hanamaru Sword]]\r\n* [[Armed Saber]] \r\n* [[Blay Rouzer]]\r\n* [[Buster Sword]]\r\n** [[Buster Sword R5]]\r\n* [[Caliburn (fate)|]]\r\n* [[Daidai Maru]] \r\n* [[Dark Repulser]]\r\n* [[Dogouken Gekido]] \r\n* [[Dragonslayer (sword)|]]\r\n* [[DragSaber]] \r\n* [[Ea (fate)|]]\r\n* [[Elucidator]]\r\n* [[Excalibur (mythology)]]\r\n** [[Excalibur (Fate/stay night)]]\r\n** [[Excalibur (Fate/prototype)]]\r\n* [[Faiz Edge]] \r\n* [[Flame Saber (kamen rider)|]] \r\n* [[Handle-Ken]] \r\n* [[Kaenken Rekka]] \r\n* [[Luck and Pluck]]\r\n* [[Master Sword]]\r\n** [[Decayed Master Sword]]\r\n* [[Medajaribur]] \r\n* [[Minecraft sword]]\r\n* [[Moonlight Greatsword]] \r\n* [[Onigari-no-Ryuuou]]\r\n* [[Raimeiken Ikazuchi]] \r\n* [[Rekka Daizantou]] \r\n* [[Suiseiken Nagare]] \r\n* [[Sword of Dios]]\r\n* [[Szczerbiec]]\r\n* [[Tessaiga]]\r\n* [[Titan Sword]] \r\n* [[Yamato (sword)|]]\r\n* [[Zangetsu (shikai)|]]\r\n\r\nh4. See also\r\n\r\n* [[dagger]]\r\n* [[knife]]\r\n* [[toy sword]]\r\n* [[sword writing]]\r\n* [[List of weapons]]",
+      "updated_at": "2026-09-17T16:08:37.182-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "frown": {
+      "tag": "frown",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=frown&limit=1",
+      "body": "A facial expression used to indicate a variety of negative emotions, including displeasure, disapproval, annoyance, or general unhappiness. \r\n\r\nUsually with [[furrowed brow]].\r\n\r\nh4. Examples\r\n\r\n* !post #7368938\r\n* !post #7470808\r\n* !post #9234965: [[:c]]\r\n* !post #5534492: [[;(]]\r\n* !post #7979221\r\n\r\nh4. Related tags\r\n\r\n* [[angry]]\r\n* [[annoyed]]\r\n* [[glaring]]\r\n* [[grimace]]\r\n* [[pout]]\r\n* [[sad]]\r\n* [[scowl]]\r\n* [[skeptical]]\r\n* [[:c]]\r\n* [[:<]]\r\n* [[;(]]\r\n\r\nh4. See also\r\n\r\n* [[smile]]\r\n* [[light frown]]\r\n* [[Tag group:Face tags]]",
+      "updated_at": "2026-09-14T09:54:25.806-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "leg_hold": {
+      "tag": "leg_hold",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=leg_hold&limit=1",
+      "body": "Ambiguous tag. Use one of the following instead.\r\n\r\nh4. Related tags\r\n\r\nh5. [[Holding own leg]]\r\n\r\n* [[grabbing own thigh]] \r\n\r\n* [[hand on own leg]]\r\n** [[hand on own ankle]]\r\n** [[hand on own calf]] \r\n** [[hand on own knee]]\r\n** [[hand on own thigh]]\r\n*** [[hand on own opposite thigh]]\r\n\r\n* [[hands on own leg]]\r\n** [[hands on own knee]]\r\n** [[hands on own thigh]]\r\n\r\n* [[holding own ankle]]\r\n\r\n* [[hugging own leg]]\r\n\r\nh5. Holding own legs\r\n\r\n* [[hands on own legs]]\r\n** [[hands on own knees]]\r\n** [[hands on own thighs]]\r\n\r\n* [[holding own ankles]]\r\n* [[holding own legs back]]\r\n\r\n* [[hugging own legs]]\r\n\r\nh5. [[Holding another's leg]]\r\n\r\n* [[hand on another's leg]]\r\n** [[hand on another's calf]] \r\n** [[hand on another's knee]]\r\n** [[hand on another's thigh]]\r\n\r\n* [[hands on another's leg]]\r\n** [[hands on another's thigh]]\r\n\r\n* [[holding another's ankle]]\r\n\r\n* [[hugging another's leg]]\r\n\r\nh5. [[Holding another's legs]]\r\n\r\n* [[grabbing another's thighs]]\r\n\r\n* [[hands on another's legs]]\r\n** [[hands on another's knees]]\r\n** [[hands on another's thighs]]\r\n\r\n* [[holding another's ankles]]\r\n\r\nh4. See also\r\n\r\n* [[folded]]\r\n* [[leg lift]]\r\n* [[reverse suspended congress]]\r\n* [[suspended congress]]",
+      "updated_at": "2026-05-08T13:45:00.861-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "holding_person": {
+      "tag": "holding_person",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=holding_person&limit=1",
+      "body": "Ambiguous tag.\r\n\r\nPlease choose a specific category below if applicable.\r\n\r\n* [[carrying]]\r\n** [[carrying person]]\r\n** [[carrying over shoulder]]\r\n** [[carrying under arm]]\r\n** [[fireman's carry]]\r\n** [[piggyback]]\r\n** [[princess carry]]\r\n** [[baby carry]]\r\n** [[child carry]]\r\n* [[hug from behind]]\r\n* [[lifting person]]\r\n* [[holding mini person]] \r\n** [[hand wrapped around waist]]\r\n** [[in palm]]\r\n* [[picking up]]\r\n\r\nh4. See also\r\n\r\n* [[Tag Group:Posture]]",
+      "updated_at": "2026-10-14T19:06:59.506-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "lifted_by_tail": {
+      "tag": "lifted_by_tail",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=lifted_by_tail&limit=1",
+      "body": "A [[tail]] lifting a [[skirt]], [[dress]], or other article of clothing. Not to be confused with [[tail raised]].\r\n\r\nh4. Examples\r\n\r\n* !post #5913313\r\n\r\nh4. See also\r\n\r\n* [[lifting own clothes]]",
+      "updated_at": "2026-06-04T17:38:36.970-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "arms_across_body": {
+      "tag": "arms_across_body",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=arms_across_body&limit=1",
+      "body": "When both arms are extended to opposite sides of the body, but the arms are not [[crossed arms|crossed]].\r\nThe two arms are usually parallel to each other, and each arm is in one of the following postures.\r\n* [[arm above head]]\r\n* [[arm on own head]]\r\n* [[arm across neck]]\r\n* [[arm across chest]]\r\n* [[arm under breasts]]\r\n* [[arm across waist]]\r\n\r\nh4. Examples\r\n\r\n* !post #7494120: [[Steins;gate]] pose\r\n* !post #3335130: One of [[z-move trainer pose]]\r\n* !post #5148187: [[Kamen Rider OOO]][br][[Henshin pose]] \r\n* !post #1105564: With [[dual wielding]] or [[holding over opposite shoulder]]\r\n* !post #10161855: [[Arms under breasts]]\r\n* !post #4245963: [[Hugging object]]\r\n\r\nh4. See also\r\n\r\n* [[crossed arms]]\r\n* [[crossed wrists]]\r\n* [[arms under breasts]]\r\n* [[hands on own arms]]\r\n* [[hands on own shoulders]]\r\n* [[outstretched crossed arms]] \r\n* [[self hug]]\r\n* [[senjougahara hitagi arm up pose]]\r\n* [[Tag group:Posture]]",
+      "updated_at": "2026-07-04T23:50:02.878-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "hoop": {
+      "tag": "hoop",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=hoop&limit=1",
+      "body": "Ambiguous tag. Use a more specific one, such as:\r\n\r\n* [[hula hoop]]\r\n* [[aerial hoop]]\r\n* [[ring toss]] (for the game with throwable hoops)\r\n* [[basketball hoop]] \r\n* [[hoop earrings]] \r\n* [[chakram]]\r\n* [[o-ring]]",
+      "updated_at": "2026-04-29T13:45:47.084-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-7.json"
+    },
+    "skirt_hold": {
+      "tag": "skirt_hold",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=skirt_hold&limit=1",
+      "body": "Ambiguous. Use [[holding own skirt]] or [[holding own dress]].",
+      "updated_at": "2026-03-17T14:04:51.037-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-8.json"
+    },
+    "presenting": {
+      "tag": "presenting",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=presenting&limit=1",
+      "body": "Ambiguous. See: \r\n\r\n* [[presenting own body]] \r\n* [[presenting another's body]]\r\n* [[presenting removed panties]]",
+      "updated_at": "2026-07-21T19:42:15.102-04:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-8.json"
+    },
+    "mating_press": {
+      "tag": "mating_press",
+      "url": "https://danbooru.donmai.us/wiki_pages.json?search%5Btitle%5D=mating_press&limit=1",
+      "body": "A [[sex]] position similar to [[missionary]] position, but where the top person's body (usually a [[size difference|much larger]] male) obscures most if not all of the bottom's body, leaving only their legs and lower body visible, if that.\r\n\r\nThe position's name alleged that this is the most \"optimal\" position for reproduction purposes, and as such is often associated with primal instincts. The female equivalent is [[amazon position]].\r\n\r\nThis position may be juxtaposed against a completely innocuous image of a character for comical or erotic reasons, typically in [[instant loss]] images.\r\n\r\nh4. See also \r\n\r\n* [[folded]]\r\n* [[instant loss]]\r\n* [[mating press (meme)]]\r\n* [[Tag Group:Sexual Positions]]",
+      "updated_at": "2025-11-23T07:54:09.776-05:00",
+      "record": "vocabulary_quality\\toolbox_deepseek_20261128_round8\\wiki-8.json"
+    }
+  },
+  "before": {
+    "holding_person": {
+      "aliases": [
+        "抱持人物（歧义标签）",
+        "抱人"
+      ],
+      "definition": "抱着或抓着某人（含义模糊的标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "washing": {
+      "aliases": [
+        "清洗/洗涤（模糊标签）",
+        "洗涤"
+      ],
+      "definition": "清洗、洗涤（含义模糊的标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "blue_visor": {
+      "aliases": [
+        "蓝色遮阳帽檐",
+        "蓝色遮阳帽"
+      ],
+      "definition": "蓝色遮阳帽檐/护目遮光板",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "mating_press": {
+      "aliases": [
+        "种付位",
+        "种马压制",
+        "种付けプレス"
+      ],
+      "definition": "屈曲位性交，上位者身体几乎遮住下位者",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/体位"
+      ],
+      "disabled": false
+    },
+    "pouty_lips": {
+      "aliases": [
+        "噘嘴唇（模糊标签）",
+        "噘嘴"
+      ],
+      "definition": "噘嘴唇（模糊标签，建议用更具体标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/面部与表情"
+      ],
+      "disabled": false
+    },
+    "grinding": {
+      "aliases": [
+        "素股",
+        "股交",
+        "夹茎"
+      ],
+      "definition": "女方以裸露或穿衣的阴部摩擦对方阴茎，不插入",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "性相关/模拟性行为"
+      ],
+      "disabled": false
+    },
+    "visor": {
+      "aliases": [],
+      "definition": "帽檐或护目遮阳板（含义模糊）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "sword": {
+      "aliases": [
+        "剑",
+        "刀剑",
+        "宝剑",
+        "剣",
+        "大刀",
+        "刀剣",
+        "大剣",
+        "女剣士"
+      ],
+      "definition": "带柄和刀刃的剑类冷兵器",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/武器与防具"
+      ],
+      "disabled": false
+    },
+    "lifted_by_tail": {
+      "aliases": [
+        "尾巴掀裙",
+        "尾巴撩裙子",
+        "尾巴顶起裙摆"
+      ],
+      "definition": "用尾巴掀起裙子或衣物",
+      "trap": "",
+      "contrasts": [
+        [
+          "tail raised",
+          "强调尾巴掀衣，非仅尾巴竖起"
+        ]
+      ],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "shoes": {
+      "aliases": [
+        "鞋子",
+        "鞋"
+      ],
+      "definition": "鞋子，低于脚踝的闭合鞋类",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-鞋履"
+      ],
+      "disabled": false
+    },
+    "fur": {
+      "aliases": [
+        "（歧义标签，请勿使用）"
+      ],
+      "definition": "含义模糊的标签，请勿使用",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "leg_hold": {
+      "aliases": [
+        "腿部持握（歧义标签）",
+        "持腿"
+      ],
+      "definition": "抱腿或夹腿的动作，含义模糊需细分",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "pot": {
+      "aliases": [
+        "壶/罐（模糊标签）",
+        "壶罐"
+      ],
+      "definition": "歧义标签，请改用更具体的标签",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/容器与餐具"
+      ],
+      "disabled": false
+    },
+    "hands_on_own_breasts": {
+      "aliases": [
+        "手放在自己胸部（歧义标签）"
+      ],
+      "definition": "双手放在自己胸部（模糊标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "hand_gesture": {
+      "aliases": [
+        "手势（模糊标签）",
+        "手势"
+      ],
+      "definition": "手势（含糊标签，应改用更具体的标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "arms_across_body": {
+      "aliases": [
+        "双臂展开（向两侧伸展）",
+        "双臂展开"
+      ],
+      "definition": "双臂伸向身体两侧且互相平行，但不交叉",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "gleam": {
+      "aliases": [
+        "光效（消歧义）",
+        "光效"
+      ],
+      "definition": "闪光、发亮的光泽效果",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/光影"
+      ],
+      "disabled": false
+    },
+    "hand_on_breast": {
+      "aliases": [
+        "手放在胸部（模糊标签，勿用）"
+      ],
+      "definition": "歧义标签，勿用，应用hand_on_breasts",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "indian_clothes": {
+      "aliases": [
+        "印度服饰",
+        "印度服"
+      ],
+      "definition": "来自印度（南亚国家）的服饰",
+      "trap": "非「美洲原住民服饰」",
+      "contrasts": [],
+      "categories": [
+        "服装/服装风格"
+      ],
+      "disabled": false
+    },
+    "spirit": {
+      "aliases": [
+        "灵魂/精灵（歧义标签）"
+      ],
+      "definition": "含义模糊的标签，建议改用更明确的替代标签",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "其他/动作（动词）"
+      ],
+      "disabled": false
+    },
+    "pilot_suit": {
+      "aliases": [
+        "飞行员服装（参见子标签）"
+      ],
+      "definition": "飞行员服装的统称",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/衣物-制服与戏服"
+      ],
+      "disabled": false
+    },
+    "hoop": {
+      "aliases": [],
+      "definition": "环状物（含糊标签，需用更具体标签）",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "物件/其他物件"
+      ],
+      "disabled": false
+    },
+    "frown": {
+      "aliases": [
+        "皱眉",
+        "不高兴表情"
+      ],
+      "definition": "皱眉，表示不悦、不满的表情",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/面部与表情"
+      ],
+      "disabled": false
+    },
+    "skirt_hold": {
+      "aliases": [
+        "提裙",
+        "撩裙"
+      ],
+      "definition": "轻提裙摆但不露内的动作，避免裙子触地",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "身体/手势与动作"
+      ],
+      "disabled": false
+    },
+    "texture": {
+      "aliases": [
+        "纹理（歧义标签）",
+        "纹理"
+      ],
+      "definition": "表示画面材质纹理的模糊标签",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "画面构成/图案"
+      ],
+      "disabled": false
+    },
+    "yellow_visor": {
+      "aliases": [
+        "黄色遮阳帽檐",
+        "黄色遮阳板"
+      ],
+      "definition": "黄色的遮阳帽檐",
+      "trap": "",
+      "contrasts": [],
+      "categories": [
+        "服装/头饰"
+      ],
+      "disabled": false
+    },
+    "presenting": {
+      "aliases": [
+        "展示邀交姿势",
+        "邀交展示",
+        "主动献身",
+        "展示"
+      ],
+      "definition": "摆出邀请性交的姿势",
+      "trap": "非「展示/呈现」物品",
+      "contrasts": [],
+      "categories": [
+        "身体/姿势"
+      ],
+      "disabled": false
+    }
+  },
+  "removals": {
+    "arms_across_body": {
+      "双臂展开（向两侧伸展）": "原站指双臂横过身体、向相反侧伸展而不交叉，不是普通向外张开双臂。",
+      "双臂展开": "普通张开双臂没有双臂横过身体的姿势限定。"
+    },
+    "mating_press": {
+      "种付けプレス": "日文混写，保留已有中文名称。"
+    }
+  },
+  "rationale": {
+    "shoes": "原站限定闭口、不到脚踝的鞋；新增说法保留范围，不使用靴子、拖鞋、凉鞋泛称。",
+    "sword": "原站包括直或弯、单或双刃的剑类兵器，列出katana、saber和dao；不是仅西式长剑，也不是厨刀。",
+    "frown": "原站定义是不悦、不赞同、烦恼等负面表情，通常伴皱眉，但不等于仅有眉头皱起。",
+    "lifted_by_tail": "原站明确是尾巴掀起裙子或其他衣物，受事是衣物；拒绝拎尾巴提人的新译。",
+    "arms_across_body": "原站要求双臂分别横过身体、向相反侧伸展且不交叉；常近似平行，可处于头顶、胸前、腰前等高度。",
+    "mating_press": "仅按原站体位类别保留既有中文术语，删除日文混写，不新增场景或提示词。"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 742,
+  "keep_current": 253,
+  "deferred": [
+    "oppai_loli",
+    "kodomo_doushi",
+    "fur",
+    "mating_press",
+    "grinding"
+  ],
+  "new_aliases": 979,
+  "removed_aliases": 241,
+  "applied": false
+}

@@ -1,0 +1,553 @@
+{
+  "base_revision": "50d2931d36fb9185eee7efbd2fd8eb0dd3db1b8fc3c0a694da32381bd848fcc2",
+  "before": {
+    "licking_leg": {
+      "aliases": [
+        "舔腿",
+        "腿被舔"
+      ],
+      "definition": "用舌头舔腿部，不限定腿属于自己还是别人。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "blood_on_shoulder": {
+      "aliases": [
+        "肩膀上的血",
+        "肩部的血"
+      ],
+      "definition": "肩膀上有血液或血迹。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "bug_bite": {
+      "aliases": [
+        "虫咬",
+        "被虫叮咬"
+      ],
+      "definition": "被昆虫叮咬或留下虫咬痕迹。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "frog_on_head": {
+      "aliases": [
+        "头上的青蛙",
+        "头顶青蛙"
+      ],
+      "definition": "青蛙位于头上。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "wash_cloth": {
+      "aliases": [
+        "洗澡巾",
+        "搓澡巾",
+        "沐浴巾"
+      ],
+      "definition": "用于清洗脸部、身体的布巾，不指擦物品的抹布。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "drinking_blood": {
+      "aliases": [
+        "饮血",
+        "喝血"
+      ],
+      "definition": "饮用血液的动作。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "snake_wrapped_around_neck": {
+      "aliases": [
+        "蛇缠脖子",
+        "脖子上缠蛇"
+      ],
+      "definition": "蛇缠绕在脖子上。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "spitting_on_another": {
+      "aliases": [
+        "朝别人吐口水",
+        "向他人吐唾沫"
+      ],
+      "definition": "向另一个人吐口水、唾沫。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "holding_feet": {
+      "aliases": [
+        "握住脚",
+        "抓着脚"
+      ],
+      "definition": "用手握住、抓着脚部，不限定脚属于自己还是别人。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "holding_own_hand": {
+      "aliases": [
+        "握住自己的手",
+        "牵自己的手",
+        "自握双手"
+      ],
+      "definition": "一只手握着自己的另一只手。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "pinky_to_mouth": {
+      "aliases": [
+        "小指贴嘴",
+        "小指碰唇"
+      ],
+      "definition": "小指放在自己嘴边、唇边或靠近嘴唇的位置。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "sailor_moon_pose": {
+      "aliases": [
+        "美少女战士姿势",
+        "水手月亮姿势"
+      ],
+      "definition": "水手月亮变身过程中或结束时的姿势，不指「我要代替月亮惩罚你」的登场动作。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "heart_bikini": {
+      "aliases": [
+        "爱心比基尼",
+        "心形比基尼"
+      ],
+      "definition": "上装或下装本身呈心形的比基尼，不指仅有爱心印花。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "breast_sucking_through_clothes": {
+      "aliases": [
+        "隔着衣物吸吮乳房",
+        "乳房隔着衣服被吸吮"
+      ],
+      "definition": "隔着衣物吸吮乳房，衣物仍位于嘴与乳房之间。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "hands_on_own_crotch": {
+      "aliases": [
+        "双手放在自己的裆部",
+        "自己裆部放着双手"
+      ],
+      "definition": "双手放在自己的裆部，而非另一个人的裆部。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "standing_on_another's_head": {
+      "aliases": [
+        "站在别人头上",
+        "踩在别人头上",
+        "脚踏他人头部"
+      ],
+      "definition": "双脚或脚站踏在另一个人的头上。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "giving_flower": {
+      "aliases": [
+        "送花",
+        "递花"
+      ],
+      "definition": "把花送给、递给他人的动作。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "holding_gag": {
+      "aliases": [
+        "拿着口塞",
+        "手持堵嘴用具"
+      ],
+      "definition": "用手拿着堵嘴用具，不等于嘴里已戴着口塞。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "headband_around_neck": {
+      "aliases": [
+        "脖子上套发带",
+        "颈间发带"
+      ],
+      "definition": "原用于头部的发带、头带套在脖子上。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    },
+    "food_on_legs": {
+      "aliases": [
+        "腿上放食物",
+        "腿部食物"
+      ],
+      "definition": "食物位于腿部上方、表面。",
+      "trap": "",
+      "contrasts": [],
+      "categories": [],
+      "disabled": false
+    }
+  },
+  "changes": [
+    {
+      "tag": "licking_leg",
+      "entry": {
+        "aliases": [
+          "舔腿",
+          "腿被舔",
+          "舔着腿",
+          "腿被舔着"
+        ],
+        "definition": "用舌头舔腿部，不限定腿属于自己还是别人。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "blood_on_shoulder",
+      "entry": {
+        "aliases": [
+          "肩膀上的血",
+          "肩部的血",
+          "肩膀上沾着血",
+          "肩部有血迹"
+        ],
+        "definition": "肩膀上有血液或血迹。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "bug_bite",
+      "entry": {
+        "aliases": [
+          "虫咬",
+          "被虫叮咬",
+          "被虫子咬了",
+          "虫子叮咬"
+        ],
+        "definition": "被昆虫叮咬或留下虫咬痕迹。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "frog_on_head",
+      "entry": {
+        "aliases": [
+          "头上的青蛙",
+          "头顶青蛙",
+          "头上有青蛙",
+          "青蛙在头上"
+        ],
+        "definition": "青蛙位于头上。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "wash_cloth",
+      "entry": {
+        "aliases": [
+          "洗澡巾",
+          "搓澡巾",
+          "沐浴巾",
+          "洗脸巾",
+          "擦身巾"
+        ],
+        "definition": "用于清洗脸部、身体的布巾，不指擦物品的抹布。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "drinking_blood",
+      "entry": {
+        "aliases": [
+          "饮血",
+          "喝血",
+          "喝着血",
+          "饮用血液"
+        ],
+        "definition": "饮用血液的动作。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "snake_wrapped_around_neck",
+      "entry": {
+        "aliases": [
+          "蛇缠脖子",
+          "脖子上缠蛇",
+          "脖子被蛇缠住",
+          "蛇缠绕在脖子上"
+        ],
+        "definition": "蛇缠绕在脖子上。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "spitting_on_another",
+      "entry": {
+        "aliases": [
+          "朝别人吐口水",
+          "向他人吐唾沫",
+          "朝别人吐唾沫",
+          "被别人吐口水"
+        ],
+        "definition": "向另一个人吐口水、唾沫。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_feet",
+      "entry": {
+        "aliases": [
+          "握住脚",
+          "抓着脚",
+          "用手抓住脚",
+          "脚被手握住"
+        ],
+        "definition": "用手握住、抓着脚部，不限定脚属于自己还是别人。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_own_hand",
+      "entry": {
+        "aliases": [
+          "握住自己的手",
+          "牵自己的手",
+          "自握双手",
+          "自己的双手握在一起",
+          "自己握着自己的手"
+        ],
+        "definition": "一只手握着自己的另一只手。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "pinky_to_mouth",
+      "entry": {
+        "aliases": [
+          "小指贴嘴",
+          "小指碰唇",
+          "小指靠近自己的嘴唇",
+          "把小指放到自己嘴边"
+        ],
+        "definition": "小指放在自己嘴边、唇边或靠近嘴唇的位置。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "sailor_moon_pose",
+      "entry": {
+        "aliases": [
+          "美少女战士姿势",
+          "水手月亮姿势",
+          "水手月亮变身姿势",
+          "美少女战士月亮变身动作"
+        ],
+        "definition": "水手月亮变身过程中或结束时的姿势，不指「我要代替月亮惩罚你」的登场动作。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "heart_bikini",
+      "entry": {
+        "aliases": [
+          "爱心比基尼",
+          "心形比基尼",
+          "心形结构比基尼",
+          "心形罩杯比基尼"
+        ],
+        "definition": "上装或下装本身呈心形的比基尼，不指仅有爱心印花。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "breast_sucking_through_clothes",
+      "entry": {
+        "aliases": [
+          "隔着衣物吸吮乳房",
+          "乳房隔着衣服被吸吮",
+          "隔着衣服吸吮乳房",
+          "乳房隔着衣物被吸吮"
+        ],
+        "definition": "隔着衣物吸吮乳房，衣物仍位于嘴与乳房之间。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "hands_on_own_crotch",
+      "entry": {
+        "aliases": [
+          "双手放在自己的裆部",
+          "自己裆部放着双手",
+          "把双手放在自己的裆部",
+          "自己的裆部放着双手"
+        ],
+        "definition": "双手放在自己的裆部，而非另一个人的裆部。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "standing_on_another's_head",
+      "entry": {
+        "aliases": [
+          "站在别人头上",
+          "踩在别人头上",
+          "脚踏他人头部",
+          "在另一个人的头上站着",
+          "别人的头上站着人"
+        ],
+        "definition": "双脚或脚站踏在另一个人的头上。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "giving_flower",
+      "entry": {
+        "aliases": [
+          "送花",
+          "递花",
+          "把花递给别人",
+          "向他人送花"
+        ],
+        "definition": "把花送给、递给他人的动作。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "holding_gag",
+      "entry": {
+        "aliases": [
+          "拿着口塞",
+          "手持堵嘴用具",
+          "手里拿着口塞",
+          "拿着堵嘴用具"
+        ],
+        "definition": "用手拿着堵嘴用具，不等于嘴里已戴着口塞。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "headband_around_neck",
+      "entry": {
+        "aliases": [
+          "脖子上套发带",
+          "颈间发带",
+          "把发带套在脖子上",
+          "脖子上套着头带"
+        ],
+        "definition": "原用于头部的发带、头带套在脖子上。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    },
+    {
+      "tag": "food_on_legs",
+      "entry": {
+        "aliases": [
+          "腿上放食物",
+          "腿部食物",
+          "腿上放着食物",
+          "食物放在腿上"
+        ],
+        "definition": "食物位于腿部上方、表面。",
+        "trap": "",
+        "contrasts": [],
+        "categories": [],
+        "disabled": false
+      }
+    }
+  ]
+}

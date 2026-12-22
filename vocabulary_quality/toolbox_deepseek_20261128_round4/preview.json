@@ -1,0 +1,13 @@
+{
+  "target": "toolbox",
+  "reviewed": 1000,
+  "planned_changes": 779,
+  "keep_current": 219,
+  "deferred": [
+    "leg_hold",
+    "holding_person"
+  ],
+  "new_aliases": 1189,
+  "removed_aliases": 143,
+  "applied": false
+}
