@@ -59,6 +59,36 @@ def test_unknown_action_returns_error():
     assert result == "未知 Anima 指令。"
 
 
+def test_reverse_missing_image_does_not_call_vision():
+    from unittest.mock import AsyncMock
+    from types import SimpleNamespace
+    handler = _handler()
+    handler._event_image_input = AsyncMock(return_value=None)
+    reverse = AsyncMock()
+    handler._reference_context = SimpleNamespace(reverse_image_tags=reverse)
+    assert "未能取得图片" in asyncio.run(handler.reverse(object()))
+    reverse.assert_not_awaited()
+
+
+def test_reverse_displays_distinct_failures_without_exception_body():
+    from unittest.mock import AsyncMock
+    from types import SimpleNamespace
+    handler = _handler()
+    handler._event_image_input = AsyncMock(return_value="image.png")
+    for error, expected in [
+        ("no_image_provider", "未找到可用模型"),
+        ("empty_image_response", "返回空内容"),
+        ("image_provider_failed", "TimeoutError"),
+    ]:
+        handler._reference_context = SimpleNamespace(
+            reverse_image_tags=AsyncMock(return_value=""),
+            last_reverse_summary={"error": error, "provider_id": "vision/model", "error_type": "TimeoutError"},
+        )
+        result = asyncio.run(handler.reverse(object()))
+        assert expected in result
+        assert "图片反推模型" in result
+
+
 def test_create_artist_preset_preserves_nai_numeric_emphasis() -> None:
     config = {"quality_prefix": "test"}
     handler = _handler(config)
@@ -70,7 +100,7 @@ def test_create_artist_preset_preserves_nai_numeric_emphasis() -> None:
     assert "已保存并启用" in response
     assert config["artist_presets"] == [
         "naipaint=1.2::artist:banpai akira ::, "
-        "0.6::artist:chen_bin ::, -0.5:: lips::,"
+        "0.6::artist:chen_bin ::, -0.5:: lips::"
     ]
 
 
@@ -82,8 +112,20 @@ def test_create_and_append_artist_group_preserves_nai_scope():
     handler.create_artist_preset(f"nai={artists}, {style}")
     handler.append_artist_tags("nai=orange themed, 2::flat color, orange themed::")
     assert config["artist_presets"] == [
-        f"nai={artists}, {style}, orange themed, 2::flat color, orange themed::,"
+        f"nai={artists}, {style}, orange themed, 2::flat color, orange themed::"
     ]
+
+
+def test_artist_commands_preserve_unpaired_colons_whitespace_and_repeated_weights():
+    config = {"quality_prefix": "test"}
+    handler = _handler(config)
+    original = "::,artist:alpha_(scope),  (artist:alpha:0.7),\n(artist:alpha:1.3),::,"
+    handler.create_artist_preset("verbatim=" + original)
+    assert config["artist_presets"] == ["verbatim=" + original]
+    handler.append_artist_tags("verbatim=" + original)
+    assert config["artist_presets"] == ["verbatim=" + original + " " + original]
+    handler.set_artist_tags(original)
+    assert config["default_artist_tags"] == original
 
 
 def test_edit_blocks_combination_before_comfyui_readiness() -> None:

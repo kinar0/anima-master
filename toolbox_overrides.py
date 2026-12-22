@@ -6,6 +6,10 @@ from pathlib import Path
 import re
 
 OVERLAY_FILE = "local_overrides.json"
+# A complete local general vocabulary can exceed 36,000 maintained entries.
+# Readers and writers must accept the same bounded maintenance document.
+MAX_OVERLAY_ENTRIES = 50_000
+MAX_OVERLAY_BYTES = 32_000_000
 TAG = re.compile(r"[a-z0-9][a-z0-9_():!'.\-/+]*\Z")
 
 
@@ -54,11 +58,11 @@ def validate_entry(value):
 def read_overlay(directory: Path):
     path = directory / OVERLAY_FILE
     raw = path.read_bytes() if path.exists() else b'{"version":1,"entries":{}}'
-    if len(raw) > 4_000_000:
+    if len(raw) > MAX_OVERLAY_BYTES:
         raise ValueError("本地维护记录过大")
     data = json.loads(raw)
     if (not isinstance(data, dict) or data.get("version") != 1
-            or not isinstance(data.get("entries"), dict) or len(data["entries"]) > 10000):
+            or not isinstance(data.get("entries"), dict) or len(data["entries"]) > MAX_OVERLAY_ENTRIES):
         raise ValueError("本地维护记录格式无效")
     entries = {}
     for tag, row in data["entries"].items():

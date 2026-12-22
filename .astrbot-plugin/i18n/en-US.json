@@ -1,5 +1,9 @@
 {
   "pages": {
+    "wardrobe_studio": {
+      "title": "Anon & Sakiko Studio",
+      "description": "Position characters, set date outfits, edit prompts and compare renders."
+    },
     "wardrobe_artists": {
       "title": "Artist Groups",
       "description": "Edit artist presets and preview locally cached samples."

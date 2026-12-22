@@ -16,6 +16,9 @@ class CapabilityEntry:
 CAPABILITY_ENTRIES: tuple[CapabilityEntry, ...] = (
     CapabilityEntry("status", "status", "status", "comfyui_status"),
     CapabilityEntry("generate", "generate", "generate", "comfyui_generate"),
+    CapabilityEntry(
+        "generate_optimized", "generate", "generate_optimized", "comfyui_generate_optimized"
+    ),
     CapabilityEntry("edit", "edit", "edit", "comfyui_edit"),
     CapabilityEntry("upscale", "disabled_upscale", "upscale", None),
     CapabilityEntry(

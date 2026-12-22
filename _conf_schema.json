@@ -342,6 +342,12 @@
           "prompt_optimize_enabled": true
         }
       },
+      "reverse_provider_id": {
+        "description": "图片反推模型",
+        "type": "string",
+        "default": "",
+        "hint": "用于 /anm 反推和参考图视觉理解，填写已配置且支持识图的模型 provider ID。留空优先使用 AstrBot 全局图片理解模型，再使用当前会话模型；与自然语言优化开关独立。"
+      },
       "danbooru_semantic_system_prompt": {
         "description": "LLM1 系统提示词",
         "type": "string",
@@ -691,6 +697,63 @@
         "items": {
           "type": "string"
         }
+      },
+      "artist_cfg": {
+        "description": "画师组统一 CFG",
+        "type": "float",
+        "default": -1.0,
+        "hint": "-1 保持原采样参数；0–30 为所有画师组（含默认）提供统一 CFG，单组设置优先。NAI 与非 NAI 均生效，仅覆盖 CFG。"
+      },
+      "artist_cfg_scales": {
+        "description": "画师组单独 CFG",
+        "type": "list",
+        "default": [],
+        "hint": "每行：画师组名称=CFG，例如 柔光=5.5。范围 0–30；未设置继承统一 CFG，统一值为 -1 时沿用原工作流。支持会话选组和 -sN。",
+        "items": {
+          "type": "string"
+        }
+      },
+      "artist_cfg_apply_all": {
+        "description": "一键统一全部画师组 CFG",
+        "type": "bool",
+        "default": false,
+        "hint": "先填写画师组统一 CFG（0–30；-1 恢复原采样参数），开启并保存重载后清除全部单组 CFG 覆盖，所有组统一继承该值；执行后自动关闭。"
+      },
+      "artist_sampler": {
+        "description": "画师组统一采样器",
+        "type": "string",
+        "default": "",
+        "hint": "留空保留原参数；单组设置优先。示例：k_euler_ancestral。NAI 和非 NAI 使用独立参数覆盖，不影响步数和尺寸。"
+      },
+      "artist_samplers": {
+        "description": "画师组单独采样器",
+        "type": "list",
+        "default": [],
+        "hint": "每行：画师组名称=k_euler_ancestral，未列出的组继承统一值。k_euler_ancestral 在非 NAI 自动使用 euler_ancestral。",
+        "items": {
+          "type": "string"
+        }
+      },
+      "artist_scheduler": {
+        "description": "画师组统一调度器",
+        "type": "string",
+        "default": "",
+        "hint": "留空保留原参数；单组设置优先。示例：karras。NAI 和非 NAI 使用独立参数覆盖，不影响步数和尺寸。"
+      },
+      "artist_schedulers": {
+        "description": "画师组单独调度器",
+        "type": "list",
+        "default": [],
+        "hint": "每行：画师组名称=karras，未列出的组继承统一值。k_euler_ancestral 在非 NAI 自动使用 euler_ancestral。",
+        "items": {
+          "type": "string"
+        }
+      },
+      "artist_sampling_apply_all": {
+        "description": "一键统一全部组的采样器和调度器",
+        "type": "bool",
+        "default": false,
+        "hint": "保存重载后清除单组采样器和调度器覆盖，全部继承上方统一值；开关自动关闭。CFG 设置独立保留。"
       },
       "artist_sample_prompt": {
         "description": "画师组示例共用提示词",

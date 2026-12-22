@@ -16,6 +16,9 @@ try:
     )
     from .config_defaults import persist_flat_config_key
     from .deployment_diagnostics import compact_status_text, diagnostic_text
+    from .generation_task import split_manual_prompt_suffix
+    from .nai_character_mode import resolve_nai_canvas, strip_nai_character_switch
+    from .nai_text import split_nai_text_tail
     from .prompt_block_rules import blocked_prompt_message
     from .prompt_presets import (
         active_artist_preset_name,
@@ -24,8 +27,8 @@ try:
         extract_artist_preset_switch,
         fixed_character_tags,
         merge_tag_text,
+        strip_raw_prefix,
     )
-    from .tag_cleaner import canonical_tag_text, join_prompt_parts, split_tags
 except ImportError:  # pragma: no cover - fallback for direct script-style imports.
     from artist_session_settings import artist_session_key
     from agent_tools.comfyui_sizes import allowed_sizes
@@ -37,6 +40,9 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
     )
     from config_defaults import persist_flat_config_key
     from deployment_diagnostics import compact_status_text, diagnostic_text
+    from generation_task import split_manual_prompt_suffix
+    from nai_character_mode import resolve_nai_canvas, strip_nai_character_switch
+    from nai_text import split_nai_text_tail
     from prompt_block_rules import blocked_prompt_message
     from prompt_presets import (
         active_artist_preset_name,
@@ -45,8 +51,8 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
         extract_artist_preset_switch,
         fixed_character_tags,
         merge_tag_text,
+        strip_raw_prefix,
     )
-    from tag_cleaner import canonical_tag_text, join_prompt_parts, split_tags
 
 
 SCHEMA_PATH = Path(__file__).with_name("_conf_schema.json")
@@ -114,6 +120,119 @@ class CommandActionHandler:
         self.generate_artist_samples = None
         self._generation_usage_text = generation_usage_text
 
+    def generation_modes(self) -> dict[str, Any]:
+        """Report configured prompt modes without contacting ComfyUI or NAI."""
+        optimize = self._bool("prompt_optimize_enabled", True)
+        config = apply_config_preset(dict(self.config))
+        canvas = resolve_nai_canvas(config, (1024, 1024))
+        model = str(canvas.get("model") or "")
+        limit = int(canvas.get("character_limit") or 0) if model else 0
+        if not optimize:
+            reason = "提示词优化已关闭，NAI -r 需要开启提示词优化。"
+        elif not bool(config.get("custom_workflow_enabled", False)):
+            reason = "当前未启用包含 NovelAIGenerator 的 NAI 自定义工作流。"
+        elif not model:
+            reason = "当前工作流未能读取唯一有效的 NovelAIGenerator 及其模型。"
+        elif not limit:
+            reason = "当前 NAI 模型不支持 -r；需要 V4、V4.5 或 V5。"
+        else:
+            reason = "当前配置支持 NAI -r；此信息不检查服务在线状态或账户额度。"
+        return {
+            "prompt_optimize_enabled": optimize,
+            "nai_r_available": bool(optimize and model and limit),
+            "nai_r_reason": reason,
+            "nai_model": model,
+            "nai_character_limit": limit,
+        }
+
+    def _prepare_generation_request(
+        self,
+        prompt: str,
+        *,
+        width: int | None = None,
+        height: int | None = None,
+        protect_manual_suffix: bool = False,
+    ) -> tuple[str, tuple[int, int] | None, str | None]:
+        """Share artist and size parsing with the ordinary chat entry point."""
+        if not prompt:
+            return "", None, "请在后面写完整 prompt 或 tags。"
+        if (width is None) != (height is None):
+            return prompt, None, "宽和高必须同时提供，或同时省略。"
+        if width is not None and (
+            type(width) is not int or type(height) is not int
+        ):
+            return prompt, None, "宽和高必须是整数，不能使用小数或布尔值。"
+        source = str(prompt).strip()
+        parse_source, preserved_tail = source, ""
+        if protect_manual_suffix:
+            visual, _ = split_nai_text_tail(source)
+            parse_source, _ = split_manual_prompt_suffix(visual)
+            # Keep manual tags and native text byte-for-byte beyond the part
+            # that the ordinary size parser may consume.
+            preserved_tail = source[len(parse_source):]
+        _, _, preset_error = extract_artist_preset_switch(
+            parse_source, apply_config_preset(dict(self.config))
+        )
+        if preset_error:
+            return source, None, preset_error
+        sizes = allowed_sizes(self.config, DEFAULT_GENERATION_SIZES)
+        cleaned, described_size, size_error = parse_generation_size(parse_source, sizes)
+        if size_error:
+            return source, None, size_error
+        if not cleaned:
+            return source, None, "请在尺寸后面写完整 prompt 或 tags。"
+        explicit_size = None
+        if width is not None and height is not None:
+            _, explicit_size, size_error = parse_generation_size(
+                f"{width}x{height} request", sizes
+            )
+            if size_error or explicit_size is None:
+                return source, None, size_error or "指定的宽高不可用。"
+            if described_size is not None and described_size != explicit_size:
+                return source, None, "宽高参数与描述中的尺寸冲突，请只保留一个尺寸或使用相同尺寸。"
+        return cleaned + preserved_tail, explicit_size or described_size, None
+
+    async def generate_optimized(
+        self,
+        event: Any,
+        prompt: str,
+        width: int | None = None,
+        height: int | None = None,
+        nai_r: bool = False,
+    ) -> str:
+        """Run a natural-language tool request through the ordinary prompt pipeline."""
+        if not self._is_allowed(event):
+            return "ComfyUI 助手已关闭，或当前用户没有使用权限。"
+        if type(nai_r) is not bool:
+            return "nai_r 必须是布尔值 true 或 false。"
+        if not self._bool("prompt_optimize_enabled", True):
+            return "提示词优化已关闭；自然语言优化工具需要先开启提示词优化。"
+        prepared, size, error = self._prepare_generation_request(
+            prompt, width=width, height=height, protect_manual_suffix=True
+        )
+        if error:
+            return error
+        main_prompt, _ = split_manual_prompt_suffix(prepared)
+        visual, _ = split_nai_text_tail(main_prompt)
+        embedded_r, without_r = strip_nai_character_switch(visual)
+        _, without_controls, _ = extract_artist_preset_switch(
+            without_r, apply_config_preset(dict(self.config))
+        )
+        if strip_raw_prefix(without_controls)[0]:
+            return "自然语言优化工具不能使用 raw/原样/无优化模式；请移除原样前缀。"
+        if nai_r or embedded_r:
+            modes = self.generation_modes()
+            if not modes["nai_r_available"]:
+                return f"NAI -r 不可用：{modes['nai_r_reason']} 不会自动降级生成。"
+            if not embedded_r:
+                prepared = f"-r {prepared}"
+        return await self._generate(
+            event,
+            prepared,
+            width=size[0] if size else None,
+            height=size[1] if size else None,
+        )
+
     def _active_artist(self, event: Any = None) -> str:
         settings = self.artist_session_settings
         session = artist_session_key(event)
@@ -142,13 +261,8 @@ class CommandActionHandler:
         if callable(save_config):
             save_config()
 
-    def _normalize_tag_text(self, text: str) -> str:
-        tags = [canonical_tag_text(tag) for tag in split_tags(text)]
-        normalized = join_prompt_parts([", ".join(tags)])
-        return normalized + ("," if normalized else "")
-
     def _parse_name_tags(self, text: str) -> tuple[str, str] | None:
-        raw = str(text or "").strip()
+        raw = str(text or "")
         candidates: list[tuple[int, str]] = []
         for separator in ("=", "＝", "：", ":"):
             index = raw.find(separator)
@@ -156,10 +270,9 @@ class CommandActionHandler:
                 candidates.append((index, separator))
         for index, separator in sorted(candidates):
             name = raw[:index].strip()
-            tags = raw[index + len(separator) :].strip()
+            tags = raw[index + len(separator) :]
             if not self._is_name_tags_separator(name, tags):
                 continue
-            tags = self._normalize_tag_text(tags)
             if name and tags:
                 return name, tags
         return None
@@ -204,8 +317,8 @@ class CommandActionHandler:
             name, tags = parsed
             return self._save_artist_preset(name, tags, event)
 
-        tags = self._normalize_tag_text(prompt)
-        if not tags:
+        tags = str(prompt or "")
+        if not tags.strip():
             return "请写画师 tags，或使用“名称=tags”。例：/anm 创建画师组 千代=@artist_a, @artist_b,"
         self._persist_config_key("default_artist_tags", tags)
         self._select_artist(event, "")
@@ -222,8 +335,8 @@ class CommandActionHandler:
             self._select_artist(event, name)
             return f"已追加并启用画师组“{name}”：\n" + self._shorten(merged, 800)
 
-        addition = self._normalize_tag_text(prompt)
-        if not addition:
+        addition = str(prompt or "")
+        if not addition.strip():
             return "请写要追加的画师 tags，或使用“名称=tags”。例：/anm 追加画师组 千代=@artist_a,"
         active = self._active_artist(event)
         if active:
@@ -245,7 +358,7 @@ class CommandActionHandler:
             return "已切回默认画师 tags。"
         presets = artist_presets(self.config)
         if name not in presets:
-            return f"没有找到画师组“{name}”。可用画师组：{', '.join(sorted(presets)) if presets else '无'}"
+            return f"没有找到画师组“{name}”。可用画师组：{', '.join(presets) if presets else '无'}"
         self._select_artist(event, name)
         return f"已启用画师组“{name}”：\n" + self._shorten(presets[name], 800)
 
@@ -260,7 +373,7 @@ class CommandActionHandler:
         if not presets:
             lines.append("- 已保存的画师组：无")
         else:
-            for name in sorted(presets):
+            for name in presets:
                 marker = "（当前）" if name == active else ""
                 lines.append(f"- {name}{marker}")
         lines.extend(
@@ -282,11 +395,39 @@ class CommandActionHandler:
         if name not in presets:
             return f"没有找到画师组“{name}”。"
         presets.pop(name, None)
+        negatives = artist_presets(
+            {"artist_presets": self.config.get("artist_negative_prompts")}
+        )
         active = self._active_artist(event)
         global_active = active_artist_preset_name(self.config)
         self._persist_artist_presets(
             presets, active="" if global_active == name else global_active
         )
+        if name in negatives:
+            negatives.pop(name, None)
+            self._persist_config_key(
+                "artist_negative_prompts",
+                [f"{key}={value}" for key, value in negatives.items()],
+            )
+        try:
+            from .artist_cfg import cfg_overrides
+        except ImportError:
+            from artist_cfg import cfg_overrides
+        scales = cfg_overrides(self.config)
+        if name in scales:
+            scales.pop(name)
+            self._persist_config_key(
+                "artist_cfg_scales", [f"{key}={value:g}" for key, value in scales.items()]
+            )
+        try:
+            from .artist_cfg import sampling_overrides
+        except ImportError:
+            from artist_cfg import sampling_overrides
+        for field in ("sampler", "scheduler"):
+            values = sampling_overrides(self.config, field)
+            if name in values:
+                values.pop(name)
+                self._persist_config_key(f"artist_{field}s", [f"{key}={value}" for key, value in values.items()])
         if self.artist_session_settings:
             self.artist_session_settings.remove_preset(name)
         return f"已删除画师组“{name}”。" + (
@@ -372,9 +513,20 @@ class CommandActionHandler:
         if not self._is_allowed(event):
             return "ComfyUI 助手已关闭，或当前用户没有使用权限。"
         image_input = await self._event_image_input(event)
+        if not image_input:
+            return "图片反推失败：未能取得图片。请在本次消息中附图，或引用一条包含图片的消息；若已附图，请检查平台图片下载日志。"
         tags = await self._reference_context.reverse_image_tags(event, image_input)
-        if not tags:
-            return "图片反推失败：没有可用图片或视觉模型调用失败。"
+        if not tags.strip():
+            summary = self._reference_context.last_reverse_summary
+            error = summary.get("error")
+            settings_hint = "可在插件配置「自然语言优化 → 图片反推模型」指定支持识图的 provider ID。"
+            if error == "no_image_provider":
+                return "图片反推失败：未找到可用模型。" + settings_hint
+            provider = summary.get("provider_id") or "未知"
+            if error == "empty_image_response":
+                return f"图片反推失败：模型 {provider} 返回空内容。请检查模型输出预算与服务状态。" + settings_hint
+            error_type = summary.get("error_type") or "未知错误"
+            return f"图片反推失败：模型 {provider} 调用异常（{error_type}）。请检查模型识图能力、认证及连接状态。" + settings_hint
         return "图片反推 tags：\n" + self._shorten(tags, 2200)
 
     async def upscale(self, event: Any) -> str:
@@ -441,21 +593,9 @@ class CommandActionHandler:
         if action == "add_fixed_character":
             return self.add_fixed_character(prompt)
         if action in {"generate", "nairef"}:
-            if not prompt:
-                return "请在后面写完整 prompt 或 tags。"
-            _, _, preset_error = extract_artist_preset_switch(
-                prompt, apply_config_preset(dict(self.config))
-            )
-            if preset_error:
-                return preset_error
-            prompt, size, size_error = parse_generation_size(
-                prompt,
-                allowed_sizes(self.config, DEFAULT_GENERATION_SIZES),
-            )
+            prompt, size, size_error = self._prepare_generation_request(prompt)
             if size_error:
                 return size_error
-            if not prompt:
-                return "请在尺寸后面写完整 prompt 或 tags。"
             reference_kwargs = {}
             if action == "nairef":
                 if not self._is_allowed(event):

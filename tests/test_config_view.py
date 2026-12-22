@@ -46,6 +46,11 @@ def test_config_debug_lines_show_core_user_state(tmp_path: Path):
 
 
 def test_config_field_groups_cover_debug_and_comfyui_sections():
+    from config_defaults import flatten_config, group_config, schema_defaults
+    schema = PLUGIN_DIR / "_conf_schema.json"
+    assert flatten_config(schema_defaults(schema))["reverse_provider_id"] == ""
+    assert flatten_config(group_config({"reverse_provider_id": "vision/model"}, schema))["reverse_provider_id"] == "vision/model"
+    assert "reverse_provider_id" in CONFIG_FIELD_GROUPS["prompt"]
     assert "comfyui_base_url" in CONFIG_FIELD_GROUPS["comfyui"]
     assert "workflow" in CONFIG_FIELD_GROUPS["comfyui"]
     assert "enable_verify" in CONFIG_FIELD_GROUPS["verify_debug"]

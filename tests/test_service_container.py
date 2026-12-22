@@ -98,6 +98,8 @@ def test_build_services_returns_key_service_handles(monkeypatch, tmp_path: Path)
     class FakeActionHandler:
         def __init__(self, **kwargs):
             self.kwargs = kwargs
+            self.generate_optimized = object()
+            self.generation_modes = object()
 
     class FakeBridge:
         def __init__(self, **kwargs):
@@ -144,3 +146,9 @@ def test_build_services_returns_key_service_handles(monkeypatch, tmp_path: Path)
     assert isinstance(services.generation_verifier, FakeGenerationVerifier)
     assert isinstance(services.action_handler, FakeActionHandler)
     assert isinstance(services.llm_tool_bridge, FakeBridge)
+    assert services.llm_tool_bridge.kwargs["generate_optimized"] is (
+        services.action_handler.generate_optimized
+    )
+    assert services.llm_tool_bridge.kwargs["generation_modes"] is (
+        services.action_handler.generation_modes
+    )

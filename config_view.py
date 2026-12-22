@@ -40,6 +40,7 @@ CONFIG_FIELD_GROUPS: dict[str, tuple[str, ...]] = {
     "prompt": (
         "prompt_builder_template",
         "prompt_builder_provider_id",
+        "reverse_provider_id",
         "prompt_builder_web_search_enabled",
         "prompt_builder_deep_thinking_enabled",
         "prompt_builder_reasoning_effort",
@@ -52,6 +53,14 @@ CONFIG_FIELD_GROUPS: dict[str, tuple[str, ...]] = {
         "fixed_characters",
         "artist_presets",
         "artist_negative_prompts",
+        "artist_cfg",
+        "artist_cfg_scales",
+        "artist_cfg_apply_all",
+        "artist_sampler",
+        "artist_samplers",
+        "artist_scheduler",
+        "artist_schedulers",
+        "artist_sampling_apply_all",
         "active_artist_preset",
         "default_artist_tags",
     ),
@@ -132,7 +141,7 @@ def build_config_debug_lines(
     config = apply_config_preset(dict(config or {}))
     prompt_config = config
     characters = sorted(fixed_character_tags(prompt_config).keys())
-    presets = sorted(artist_presets(prompt_config).keys())
+    presets = list(artist_presets(prompt_config).keys())
     active_artist = active_artist_preset_name(prompt_config)
     prompt_template = _str(config, "prompt_builder_template", "").strip()
     artist_tags = active_artist_tags(prompt_config).strip()

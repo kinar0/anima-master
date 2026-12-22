@@ -206,6 +206,7 @@ def build_services(
         logger=logger,
         get_bool=get_bool,
         get_int=get_int,
+        get_str=get_str,
         shorten=shorten,
     )
     message_context = MessageContextBuilder(
@@ -293,6 +294,8 @@ def build_services(
     llm_tool_bridge = LLMToolBridge(
         run_tool=runtime.run_tool,
         generate=generate,
+        generate_optimized=action_handler.generate_optimized,
+        generation_modes=action_handler.generation_modes,
         edit=edit,
         remove_bg=remove_bg,
         spell=spell,

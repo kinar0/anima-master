@@ -1,5 +1,9 @@
 {
   "pages": {
+    "wardrobe_studio": {
+      "title": "爱祥取景台",
+      "description": "拖动爱音和祥子，切换约会装，编辑分镜描述并对比出图。"
+    },
     "wardrobe_artists": {
       "title": "画师组管理",
       "description": "编辑正负面 tags、切换插件默认组并预览本地示例图。"

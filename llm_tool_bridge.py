@@ -16,12 +16,16 @@ class LLMToolBridge:
         remove_bg: Callable[[Any], Any],
         spell: Callable[[Any], Any],
         reverse: Callable[[Any], Any],
+        generate_optimized: Callable[..., Any] | None = None,
+        generation_modes: Callable[[], dict[str, Any]] | None = None,
     ):
         """Store callbacks used by decorated LLM tool entry points.
 
         Args:
             run_tool: Main ComfyUI helper runner.
             generate: Text-to-image generation callback.
+            generate_optimized: Natural-language generation through chat command parsing.
+            generation_modes: Current configured optimization and NAI capabilities.
             edit: Image edit callback.
             remove_bg: Background removal callback.
             spell: Embedded generation metadata extraction callback.
@@ -33,12 +37,15 @@ class LLMToolBridge:
         self._remove_bg = remove_bg
         self._spell = spell
         self._reverse = reverse
+        self._generate_optimized = generate_optimized
+        self._generation_modes = generation_modes
 
     def capability_names(self) -> set[str]:
         """Return the stable capability names implemented by this bridge."""
         return {
             "status",
             "generate",
+            "generate_optimized",
             "edit",
             "upscale",
             "remove_bg",
@@ -56,8 +63,9 @@ class LLMToolBridge:
             Compact English status text for the model.
         """
         payload = await self._run_tool(["status"])
+        modes_text = self._generation_modes_text()
         if not payload.get("ok"):
-            return f"ComfyUI 状态检查失败：{payload.get('error')}"
+            return f"ComfyUI 状态检查失败：{payload.get('error')}{modes_text}"
         return (
             "ComfyUI 状态："
             f"地址={payload.get('base_url')}，"
@@ -70,6 +78,36 @@ class LLMToolBridge:
             f"UNET 可用={payload.get('unet_available')}，"
             f"CLIP 可用={payload.get('clip_available')}，"
             f"VAE 可用={payload.get('vae_available')}"
+            f"{modes_text}"
+        )
+
+    def _generation_modes_text(self) -> str:
+        if self._generation_modes is None:
+            return ""
+        modes = self._generation_modes()
+        return (
+            "\n自然语言生图工具=comfyui_generate_optimized，"
+            f"提示词优化已开启={modes.get('prompt_optimize_enabled', False)}，"
+            f"NAI -r 配置可用={modes.get('nai_r_available', False)}，"
+            f"说明={modes.get('nai_r_reason', '')}。"
+            "配置可用不代表 API 当前在线或有可用额度。"
+            "指定宽高时建议总像素不超过1024×1024；"
+            "常用1024×1024、832×1216或1216×832。"
+        )
+
+    async def generate_optimized(
+        self,
+        event: Any,
+        prompt: str,
+        width: int | None = None,
+        height: int | None = None,
+        nai_r: bool = False,
+    ) -> str:
+        """Run the human natural-language optimization entry for a chat model."""
+        if self._generate_optimized is None:
+            return "自然语言优化生图入口尚未初始化，请重载插件。"
+        return await self._generate_optimized(
+            event, prompt, width=width, height=height, nai_r=nai_r
         )
 
     async def generate(

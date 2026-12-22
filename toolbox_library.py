@@ -11,10 +11,10 @@ import time
 import uuid
 
 try:
-    from .toolbox_overrides import OVERLAY_FILE, TAG, read_overlay, validate_entry
+    from .toolbox_overrides import MAX_OVERLAY_BYTES, MAX_OVERLAY_ENTRIES, OVERLAY_FILE, TAG, read_overlay, validate_entry
     from .toolbox_vocabulary import _FIELDS, has_cjk, normalize
 except ImportError:
-    from toolbox_overrides import OVERLAY_FILE, TAG, read_overlay, validate_entry
+    from toolbox_overrides import MAX_OVERLAY_BYTES, MAX_OVERLAY_ENTRIES, OVERLAY_FILE, TAG, read_overlay, validate_entry
     from toolbox_vocabulary import _FIELDS, has_cjk, normalize
 
 
@@ -200,9 +200,9 @@ class ToolboxLibrary:
                     if tag not in data['base'] and (not edit['definition'] or not edit['aliases']):
                         raise ValueError("新词条需要中文别名和释义")
                     edits[tag]=edit
-            if len(edits)>10000:raise ValueError("本地维护词条已达上限")
+            if len(edits)>MAX_OVERLAY_ENTRIES:raise ValueError("本地维护词条已达上限")
             encoded=(json.dumps({'version':1,'entries':edits},ensure_ascii=False,indent=2)+'\n').encode()
-            if len(encoded)>4_000_000:raise ValueError("本地维护记录过大")
+            if len(encoded)>MAX_OVERLAY_BYTES:raise ValueError("本地维护记录过大")
             history=path/'maintenance_history'; history.mkdir(exist_ok=True)
             history_file=history/(str(time.time_ns())+'-'+hashlib.sha256(raw).hexdigest()[:12]+'.json')
             history_file.write_bytes(raw)
