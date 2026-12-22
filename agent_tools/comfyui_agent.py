@@ -13,15 +13,8 @@ if str(PLUGIN_ROOT) not in sys.path:
 
 from comfyui_command_runner import run_cli_action
 from comfyui_inputs import ComfyUIImageResolver
-from comfyui_operations import (
-    edit_payload,
-    generate_payload,
-    remove_bg_payload,
-    upscale_payload,
-)
 from comfyui_sizes import allowed_sizes
 from comfyui_status import build_status_payload
-from PIL import Image
 
 from prompt_presets import apply_config_preset  # noqa: E402
 
@@ -150,10 +143,15 @@ def status(args) -> None:
         f"{width}x{height}"
         for width, height in allowed_sizes(config, DEFAULT_CONFIG["allowed_sizes"])
     ]
-    result(build_status_payload(config, size_options, include_capabilities=not args.quick))
+    result(build_status_payload(
+        config, size_options, include_capabilities=not args.quick,
+        include_diagnostics=not args.readiness,
+    ))
 
 
 def recent(args) -> None:
+    from PIL import Image
+
     images = _recent_images(args.limit)
     payload = {"ok": True, "count": len(images), "images": []}
     for path in images:
@@ -177,6 +175,8 @@ def recent(args) -> None:
 
 
 def generate(args) -> None:
+    from comfyui_operations import generate_payload
+
     config = load_config()
     prompt = str(args.prompt or "").strip()
     if not prompt:
@@ -194,6 +194,8 @@ def generate(args) -> None:
 
 
 def edit(args) -> None:
+    from comfyui_operations import edit_payload
+
     config = load_config()
     prompt = str(args.prompt or "").strip()
     if not prompt:
@@ -208,6 +210,8 @@ def edit(args) -> None:
 
 
 def upscale(args) -> None:
+    from comfyui_operations import upscale_payload
+
     config = load_config()
 
     result(
@@ -218,6 +222,8 @@ def upscale(args) -> None:
 
 
 def remove_bg(args) -> None:
+    from comfyui_operations import remove_bg_payload
+
     config = load_config()
 
     result(
@@ -238,6 +244,11 @@ def main() -> None:
         help="只检查 ComfyUI API 存活，不读取完整节点和模型列表",
     )
     p.set_defaults(func=status)
+    p.add_argument(
+        "--readiness",
+        action="store_true",
+        help="检查 API 和模型，不查询 GPU 统计或外部 DNS",
+    )
 
     p = sub.add_parser("recent")
     p.add_argument("--limit", type=int, default=5)
@@ -250,10 +261,14 @@ def main() -> None:
     p.add_argument("--override-size", action="store_true")
     p.add_argument("--steps", type=int)
     p.add_argument("--cfg", type=float)
+    p.add_argument("--override-cfg", action="store_true")
+    p.add_argument("--artist-sampler", default="")
+    p.add_argument("--artist-scheduler", default="")
     p.add_argument("--seed", type=int)
     p.add_argument("--negative-prompt")
     p.add_argument("--sample-output", type=Path, help=argparse.SUPPRESS)
     p.add_argument("--nai-characters")
+    p.add_argument("--studio-free", action="store_true", help=argparse.SUPPRESS)
     p.add_argument("--nai-reference", help="本次 NAI 角色参考图的已解析本地路径")
     p.add_argument("--user-id", default="")
     p.set_defaults(func=generate)
@@ -263,6 +278,9 @@ def main() -> None:
     p.add_argument("--input", default="latest")
     p.add_argument("--steps", type=int)
     p.add_argument("--cfg", type=float)
+    p.add_argument("--override-cfg", action="store_true")
+    p.add_argument("--artist-sampler", default="")
+    p.add_argument("--artist-scheduler", default="")
     p.add_argument("--denoise", type=float)
     p.add_argument("--seed", type=int)
     p.set_defaults(func=edit)

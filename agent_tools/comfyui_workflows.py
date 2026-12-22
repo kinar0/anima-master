@@ -202,6 +202,13 @@ def remove_bg_workflow(config: dict[str, Any], image_name: str) -> dict[str, Any
     }
 
 
+def _artist_sampling(config, *, nai):
+    from artist_cfg import workflow_sampling_names
+    return workflow_sampling_names(
+        config.get("_artist_sampler", ""), config.get("_artist_scheduler", ""), nai=nai,
+    )
+
+
 def workflow(
     config: dict[str, Any],
     prompt: str,
@@ -253,6 +260,12 @@ def workflow(
     workflow_name = str(config.get("workflow") or "anima_t2i")
     if workflow_name != "anima_t2i":
         raise SystemExit(f"unsupported workflow: {workflow_name}")
+    sampler, scheduler = _artist_sampling(config, nai=False)
+    config = dict(config)
+    if sampler:
+        config["sampler_name"] = sampler
+    if scheduler:
+        config["scheduler"] = scheduler
     return anima_t2i_workflow(
         config, prompt, negative_prompt, width, height, steps, cfg, seed,
         user_id=user_id,
@@ -419,6 +432,10 @@ def _apply_custom_workflow_inputs(
                 if not 1 <= steps <= 50 or not 0 <= cfg <= 30:
                     raise SystemExit("nai_sampling_parameters_out_of_range")
                 inputs.update(steps=steps, cfg_scale=cfg)
+            if config.get("_override_cfg"):
+                if not 0 <= cfg <= 30:
+                    raise SystemExit("nai_sampling_parameters_out_of_range")
+                inputs["cfg_scale"] = cfg
             # NAI sampler/scheduler names are a separate API vocabulary. Keep
             # the exported values instead of injecting Anima's er_sde/normal.
         if (override_parameters or override_size) and class_type == "EmptyLatentImage":
@@ -437,6 +454,15 @@ def _apply_custom_workflow_inputs(
                 configured = str(config.get(input_name) or "").strip()
                 if configured and input_name in inputs:
                     inputs[input_name] = configured
+        if config.get("_override_cfg") and class_type in {"KSampler", "KSamplerAdvanced"}:
+            if "cfg" in inputs:
+                inputs["cfg"] = cfg
+        if class_type in {"NovelAIGenerator", "KSampler", "KSamplerAdvanced"}:
+            sampler, scheduler = _artist_sampling(config, nai=class_type == "NovelAIGenerator")
+            if sampler:
+                inputs["sampler" if class_type == "NovelAIGenerator" else "sampler_name"] = sampler
+            if scheduler:
+                inputs["scheduler"] = scheduler
         if "seed" in inputs:
             inputs["seed"] = seed
         if "noise_seed" in inputs:
@@ -478,7 +504,7 @@ def _apply_nai_character_prompts(
         item = characters[index - 1] if index <= len(characters) else None
         if index > 1:
             selector_inputs[f"character{index}_enable"] = item is not None
-        selector_inputs[f"character{index}_uc"] = ""
+        selector_inputs[f"character{index}_uc"] = str(item.get("negative_prompt") or "") if item else ""
         selector_inputs[f"character{index}_x"] = float(item["x"]) if item else 0.5
         selector_inputs[f"character{index}_y"] = float(item["y"]) if item else 0.5
         if not item:

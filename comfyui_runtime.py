@@ -93,7 +93,7 @@ class ComfyUIRuntime:
             get_bool=self._bool,
             get_int=self._int,
             get_str=self._str,
-            run_status=lambda: self.run_tool(["status"]),
+            run_status=lambda: self.run_tool(["status", "--readiness"]),
             run_health=lambda: self.run_tool(["status", "--quick"]),
         )
 
@@ -169,6 +169,10 @@ class ComfyUIRuntime:
             return "NAI 提示词连线无法识别；支持直接文本、Textbox 和 ComfyUIToNovelAIV4"
         if detail == "nai_size_requires_multiple_of_64":
             return "NAI 工作流的宽和高必须是 64 的倍数，请使用 832x1216 或 1024x1536 等尺寸"
+        if detail in {"artist_sampler_not_supported_by_nai", "artist_scheduler_not_supported_by_nai"}:
+            return "当前画师组的采样器或调度器不支持 NAI，请使用 NAI 节点支持的名称（例如 k_euler_ancestral / karras）"
+        if detail in {"artist_sampler_not_supported_by_comfyui", "artist_scheduler_not_supported_by_comfyui"}:
+            return "当前画师组使用了无法对应普通 KSampler 的 NAI 专用参数，请修改该组采样设置"
         if detail == "nai_sampling_parameters_out_of_range":
             return "NAI 节点要求步数为 1–50，CFG 为 0–30"
         if detail == "nai_reference_node_not_supported":
@@ -183,6 +187,20 @@ class ComfyUIRuntime:
             return "要画的文字超过模型上限：V4/V4.5 118、V5 Curated 374、V5 Full 750 字符（含空白和换行），请缩短原文"
         if detail == "nai_text_empty":
             return "Text: 后需要填写实际要画出的文字"
+        if detail == "scene_mode_conflict":
+            return "-T/-t 与 -r/-R 不能同时使用，请只保留其中一种模式。"
+        if detail == "scene_direct_syntax":
+            return "请用 /anm -T（或 -t）约会装 爱音@33,58 祥子@69,45 海边散步，坐标与描述间留空格，不混用 -r/-R 或参考图。"
+        if detail == "studio_opus_limits":
+            return "取景台限 1 MP 以内、每次 1 张、最多 28 步，未提交。"
+        if detail == "studio_requires_nai_txt2img":
+            return "取景台需要 NAI V5 单张纯文生图工作流。"
+        if detail == "scene_outfit_missing_name":
+            return "约会装需要写明爱音或祥子，例如 /anm -r 约会装 爱音左 祥子右 海边散步"
+        if detail == "scene_position_invalid":
+            return "请用 爱音左下 或 爱音@30,65 指定位置，数字为 0 到 100，后面留空格"
+        if detail == "scene_position_ambiguous":
+            return "无法唯一确定站位人物。请让每人只出现一次、只标一次位置，多格画面请用自然语言说明。"
         if detail == "nai_text_parse_failed":
             return "无法可靠提取要画的文字；请用双引号明确原文，或在末尾使用 Text: 原文"
         if detail == "nai_text_plan_failed":
@@ -233,6 +251,14 @@ class ComfyUIRuntime:
             return "图片已生成，但漫画台词排字失败；原图未发送"
         if detail == "multi_person_verification_failed":
             return "多人图片在重试后仍未通过人物数量、统一场景或角色一致性检查，失败图片未发送"
+        if detail == "comfyui_busy":
+            return "ComfyUI API 暂时无响应，可能正在忙于加载模型或处理任务；请稍后重试，无需重复启动"
+        if detail == "comfyui_configuration_invalid":
+            return "ComfyUI 可以连接，但配置的 UNet、CLIP 或 VAE 不可用；请检查模型配置或发送 /anm 诊断"
+        if detail == "comfyui_check_failed":
+            status = payload.get("status") or {}
+            cause = str(status.get("error") or "unknown_error") if isinstance(status, dict) else "unknown_error"
+            return f"ComfyUI 检查程序或接口检查失败（{cause}）；请查看任务记录或发送 /anm 诊断"
         if detail == "comfyui_offline":
             status = payload.get("status")
             if isinstance(status, dict):

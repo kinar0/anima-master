@@ -62,7 +62,12 @@ def generate_payload(
         }
     width, height = generation_size(config, defaults["allowed_sizes"], width, height)
     steps = int(args.steps or config.get("steps", defaults["steps"]))
-    cfg = float(args.cfg or config.get("cfg", defaults["cfg"]))
+    cfg = float(args.cfg if args.cfg is not None else config.get("cfg", defaults["cfg"]))
+    if getattr(args, "override_cfg", False):
+        config = dict(config, _override_cfg=True)
+    if getattr(args, "artist_sampler", "") or getattr(args, "artist_scheduler", ""):
+        config = dict(config, _artist_sampler=getattr(args, "artist_sampler", "") or "",
+                      _artist_scheduler=getattr(args, "artist_scheduler", "") or "")
     seed = int(args.seed if args.seed is not None else random.randint(1, 2**32 - 1))
     negative_prompt = str(
         args.negative_prompt
@@ -95,6 +100,25 @@ def generate_payload(
         and node.get("class_type") == "NovelAIGenerator"
         and isinstance(node.get("inputs"), dict)
     ]
+    if getattr(args, "studio_free", False):
+        if len(nai_inputs) != 1 or reference_image is not None:
+            raise ValueError("studio_requires_nai_txt2img")
+        node = nai_inputs[0]
+        if (not str(node.get("model", "")).startswith("NAI Diffusion V5 ")
+                or any(node.get(k) is not None for k in ("reference_image", "image", "mask"))
+                or any(n.get("class_type", "").startswith("LoadImage") for n in prompt_body.values())):
+            raise ValueError("studio_requires_nai_txt2img")
+        width, height, steps = (node.get(k) for k in ("width", "height", "steps"))
+        # Local build_common_parameters fixes n_samples=1. Validate the final graph,
+        # not the size/steps originally requested by the UI.
+        samples = node.get("n_samples", 1)
+        if not (all(type(v) is int and v > 0 for v in (width, height, steps, samples))
+                and width * height <= 1024 * 1024 and steps <= 28 and samples == 1):
+            raise ValueError("studio_opus_limits")
+        assert width * height <= 1024 * 1024 and steps <= 28 and samples == 1
+        # Match the project's V5 workflow after local validation. Its optional
+        # subscription lookup can fail before submission even for a valid size.
+        node["limit_opus_free"] = False
     if reference_image is not None:
         if len(nai_inputs) != 1:
             raise ValueError("nai_reference_requires_one_generator")

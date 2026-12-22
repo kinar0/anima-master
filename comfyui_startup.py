@@ -112,6 +112,24 @@ class ComfyUIStartupManager:
     def _is_transient_api_timeout(status: dict[str, Any]) -> bool:
         return str(status.get("connection_issue") or "") == "api_read_timeout"
 
+    @classmethod
+    def _not_ready_error(cls, status: dict[str, Any]) -> str:
+        """Keep a busy API or a failed local checker distinct from offline."""
+        if cls._is_transient_api_timeout(status):
+            return "comfyui_busy"
+        if status.get("comfyui_api_reachable"):
+            return (
+                "comfyui_configuration_invalid"
+                if status.get("capabilities_checked")
+                else "comfyui_check_failed"
+            )
+        if status.get("connection_issue") in {
+            "connection_refused", "connection_failed", "remote_connection_failed",
+            "local_connect_timeout", "remote_connect_timeout",
+        }:
+            return "comfyui_offline"
+        return "comfyui_check_failed"
+
     async def _check_ready(self) -> tuple[bool, dict[str, Any]]:
         """Check readiness, retrying a busy API before using a recent validation."""
         cached = self._cached_ready_status()
@@ -235,8 +253,11 @@ class ComfyUIStartupManager:
         ready, status = await self._check_ready()
         if ready:
             return {"ok": True, "status": status}
+        error = self._not_ready_error(status)
+        if error != "comfyui_offline":
+            return {"ok": False, "error": error, "status": status}
         if not self._bool("auto_start", False):
-            return {"ok": False, "error": "comfyui_offline", "status": status}
+            return {"ok": False, "error": error, "status": status}
         if event is None or not self.is_auto_start_allowed(event):
             return {"ok": False, "error": "auto_start_not_permitted", "status": status}
 
@@ -244,6 +265,9 @@ class ComfyUIStartupManager:
             ready, status = await self._check_ready()
             if ready:
                 return {"ok": True, "status": status}
+            error = self._not_ready_error(status)
+            if error != "comfyui_offline":
+                return {"ok": False, "error": error, "status": status}
 
             launched = await self.start_comfyui_process()
             if not launched.get("ok"):

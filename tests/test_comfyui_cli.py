@@ -8,16 +8,22 @@ import threading
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+import pytest
+
 
 HELPER = Path(__file__).resolve().parents[1] / "agent_tools" / "comfyui_agent.py"
 
 
-def _run_helper(cwd: Path, *args: str) -> subprocess.CompletedProcess[str]:
+def _run_helper(
+    cwd: Path, *args: str, python_path: Path | None = None
+) -> subprocess.CompletedProcess[str]:
     env = os.environ.copy()
     # Tests import plugin modules in-process. The real helper gets no such path.
     env.pop("PYTHONPATH", None)
     env.pop("PYTHONSAFEPATH", None)
     env["PYTHONIOENCODING"] = "utf-8"
+    if python_path is not None:
+        env["PYTHONPATH"] = str(python_path)
     return subprocess.run(
         [sys.executable, str(HELPER), *args],
         cwd=cwd,
@@ -38,15 +44,35 @@ def test_cli_bootstraps_plugin_imports_outside_plugin_directory(tmp_path: Path):
     assert "generate" in result.stdout
 
 
-def test_cli_status_reads_runtime_config_and_reaches_api(tmp_path: Path):
+@pytest.mark.parametrize("block_image_imports", [False, True])
+def test_cli_status_reads_runtime_config_and_reaches_api(
+    tmp_path: Path, block_image_imports: bool
+):
     requested_paths: list[str] = []
+    guard_dir = None
+    if block_image_imports:
+        guard_dir = tmp_path / "import_guard"
+        guard_dir.mkdir()
+        (guard_dir / "sitecustomize.py").write_text(
+            "import sys\n"
+            "from pathlib import Path\n"
+            "class RejectImageImports:\n"
+            "    def find_spec(self, fullname, path=None, target=None):\n"
+            "        if fullname == 'PIL' or fullname.startswith('PIL.'):\n"
+            "            raise ImportError('image DLLs intentionally unavailable')\n"
+            "sys.meta_path.insert(0, RejectImageImports())\n"
+            "Path(__file__).with_suffix('.loaded').write_text('loaded', encoding='utf-8')\n",
+            encoding="utf-8",
+        )
 
     class Handler(BaseHTTPRequestHandler):
         def do_GET(self):
             requested_paths.append(self.path)
-            if self.path == "/system_stats":
+            if self.path == "/queue":
+                payload = {"queue_running": [], "queue_pending": []}
+            elif self.path == "/system_stats":
                 payload = {"system": {"comfyui_version": "test"}, "devices": []}
-            elif self.path == "/object_info":
+            elif self.path == "/object_info" or self.path.startswith("/object_info/"):
                 payload = {
                     node: {"input": {"required": {field: [[model]]}}}
                     for node, field, model in (
@@ -55,6 +81,12 @@ def test_cli_status_reads_runtime_config_and_reaches_api(tmp_path: Path):
                         ("VAELoader", "vae_name", "test-vae"),
                     )
                 }
+                if self.path != "/object_info":
+                    node = self.path.rsplit("/", 1)[-1]
+                    if node not in payload:
+                        self.send_error(404)
+                        return
+                    payload = {node: payload[node]}
             else:
                 self.send_error(404)
                 return
@@ -89,15 +121,33 @@ def test_cli_status_reads_runtime_config_and_reaches_api(tmp_path: Path):
         thread = threading.Thread(target=server.serve_forever, daemon=True)
         thread.start()
         try:
-            quick = _run_helper(tmp_path, "status", "--quick")
+            quick = _run_helper(
+                tmp_path, "status", "--quick", python_path=guard_dir
+            )
             assert quick.returncode == 0, quick.stderr
             quick_status = json.loads(quick.stdout)
             assert quick_status["ok"] is True
             assert quick_status["comfyui_api_reachable"] is True
             assert quick_status["capabilities_checked"] is False
-            assert requested_paths == ["/system_stats"]
+            assert requested_paths == ["/queue"]
 
-            full = _run_helper(tmp_path, "status")
+            readiness = _run_helper(
+                tmp_path, "status", "--readiness", python_path=guard_dir
+            )
+            assert readiness.returncode == 0, readiness.stderr
+            readiness_status = json.loads(readiness.stdout)
+            assert readiness_status["ok"] is True
+            assert readiness_status["comfyui_api_reachable"] is True
+            assert readiness_status["capabilities_checked"] is True
+            assert requested_paths == [
+                "/queue",
+                "/queue",
+                "/object_info/UNETLoader",
+                "/object_info/CLIPLoader",
+                "/object_info/VAELoader",
+            ]
+
+            full = _run_helper(tmp_path, "status", python_path=guard_dir)
             assert full.returncode == 0, full.stderr
             full_status = json.loads(full.stdout)
             assert full_status["base_url"] == base_url
@@ -105,7 +155,20 @@ def test_cli_status_reads_runtime_config_and_reaches_api(tmp_path: Path):
             assert all(full_status[key] for key in (
                 "unet_available", "clip_available", "vae_available"
             ))
-            assert requested_paths == ["/system_stats", "/system_stats", "/object_info"]
+            assert requested_paths == [
+                "/queue",
+                "/queue",
+                "/object_info/UNETLoader",
+                "/object_info/CLIPLoader",
+                "/object_info/VAELoader",
+                "/queue",
+                "/object_info",
+                "/system_stats",
+            ]
+            if guard_dir is not None:
+                assert (guard_dir / "sitecustomize.loaded").read_text(
+                    encoding="utf-8"
+                ) == "loaded"
         finally:
             server.shutdown()
             thread.join(timeout=5)

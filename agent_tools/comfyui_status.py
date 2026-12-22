@@ -56,7 +56,8 @@ def _connection_issue(error: Exception, mode: str) -> tuple[str, str]:
 
 
 def build_status_payload(
-    config: dict[str, Any], allowed_sizes: list[str], *, include_capabilities: bool = True
+    config: dict[str, Any], allowed_sizes: list[str], *,
+    include_capabilities: bool = True, include_diagnostics: bool = True,
 ) -> dict[str, Any]:
     """Return the JSON payload for the ComfyUI helper status command."""
     base_url = str(config.get("comfyui_base_url") or "").strip()
@@ -64,13 +65,6 @@ def build_status_payload(
     comfyui_host = parsed_base_url.hostname or ""
     local_hosts = {"", "127.0.0.1", "localhost", "::1", "0.0.0.0"}
     connection_mode = "same-machine" if comfyui_host in local_hosts else "remote"
-    dns_checks: dict[str, bool] = {}
-    for host in ("api.deepseek.com", "api.siliconflow.cn", "gchat.qpic.cn"):
-        try:
-            socket.getaddrinfo(host, 443)
-            dns_checks[host] = True
-        except Exception:
-            dns_checks[host] = False
     payload: dict[str, Any] = {
         "ok": True,
         "base_url": base_url,
@@ -81,28 +75,32 @@ def build_status_payload(
         "comfyui_api_reachable": False,
         "connection_issue": "",
         "connection_hint": "",
-        "dns_checks": dns_checks,
+        "dns_checks": {},
+        "capabilities_checked": False,
     }
     try:
         client = ComfyUIHttpClient(config)
-        stats = client.get_json("/system_stats", timeout=10)
-        devices = stats.get("devices", []) if isinstance(stats, dict) else []
-        device = devices[0] if devices else {}
-        payload.update(
-            {
-                "comfyui_version": (stats.get("system") or {}).get("comfyui_version"),
-                "gpu": device.get("name"),
-                "vram_total_mb": int(device.get("vram_total", 0) / 1024 / 1024),
-                "vram_free_mb": int(device.get("vram_free", 0) / 1024 / 1024),
-                "comfyui_api_reachable": True,
-            }
-        )
+        # GPU memory queries in /system_stats can stall during model loading.
+        # The queue endpoint establishes API liveness without querying CUDA.
+        queue = client.get_json("/queue", timeout=10)
+        if not isinstance(queue, dict) or not all(
+            isinstance(queue.get(key), list)
+            for key in ("queue_running", "queue_pending")
+        ):
+            raise ValueError("invalid_comfyui_queue_response")
+        payload["comfyui_api_reachable"] = True
+        payload["health_endpoint"] = "/queue"
         if not include_capabilities:
-            payload["capabilities_checked"] = False
             return payload
-        # This response can be several MB with many custom nodes. It is a
-        # configuration validation, not a per-generation health probe.
-        object_info = client.get_json("/object_info", timeout=60)
+        # Enumerating every installed node invokes unrelated extensions and
+        # can stall even while the queue API and required loaders work.
+        if include_diagnostics:
+            object_info = client.get_json("/object_info", timeout=60)
+        else:
+            object_info = {}
+            for node in ("UNETLoader", "CLIPLoader", "VAELoader"):
+                node_info = client.get_json(f"/object_info/{node}", timeout=60)
+                object_info[node] = node_info.get(node, {})
         payload.update(
             {
                 "capabilities_checked": True,
@@ -112,6 +110,12 @@ def build_status_payload(
                 in _available_models(object_info, "CLIPLoader", "clip_name"),
                 "vae_available": config.get("vae_name")
                 in _available_models(object_info, "VAELoader", "vae_name"),
+            }
+        )
+        if not include_diagnostics:
+            return payload
+        payload.update(
+            {
                 "img2img_available": all(
                     name in object_info
                     for name in ["LoadImage", "VAEEncode", "ImageScale"]
@@ -120,15 +124,35 @@ def build_status_payload(
                 "remove_bg_available": "BiRefNetRMBG" in object_info,
             }
         )
+        # Statistics are diagnostic only. A missing or slow GPU statistic must
+        # not invalidate a working API and a validated model inventory.
+        try:
+            stats = client.get_json("/system_stats", timeout=10)
+            devices = stats.get("devices", [])
+            device = devices[0] if devices else {}
+            payload.update(
+                {
+                    "comfyui_version": (stats.get("system") or {}).get("comfyui_version"),
+                    "gpu": device.get("name"),
+                    "vram_total_mb": int(device.get("vram_total", 0) / 1024 / 1024),
+                    "vram_free_mb": int(device.get("vram_free", 0) / 1024 / 1024),
+                }
+            )
+        except Exception as exc:
+            payload["system_stats_error"] = f"{type(exc).__name__}: {exc}"
+        for host in ("api.deepseek.com", "api.siliconflow.cn", "gchat.qpic.cn"):
+            try:
+                socket.getaddrinfo(host, 443)
+                payload["dns_checks"][host] = True
+            except Exception:
+                payload["dns_checks"][host] = False
     except Exception as exc:
         issue, hint = _connection_issue(exc, connection_mode)
         payload.update(
             {
                 "ok": False,
                 "error": f"{type(exc).__name__}: {exc}",
-                # /system_stats may already have succeeded. Preserve that
-                # distinction so a slow /object_info is not reported as a
-                # stopped ComfyUI process.
+                # Preserve a successful queue probe if the inventory fails.
                 "comfyui_api_reachable": bool(payload["comfyui_api_reachable"]),
                 "connection_issue": issue,
                 "connection_hint": hint,
