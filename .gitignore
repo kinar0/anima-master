@@ -24,3 +24,8 @@ diagnostics/hitori-learning-2026-10-24/cold-cache-learning/*/profiles.json
 
 # Download the censor model from Hugging Face; do not commit model weights.
 打码功能/*.pt
+
+# Temporary pytest scratch directories.
+/pytest-of-*/
+/*-pytest-*/
+vocabulary_quality/**/capacity_test_temp/run1/
