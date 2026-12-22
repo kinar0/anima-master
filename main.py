@@ -18,6 +18,8 @@ from astrbot.core.star.filter.command import GreedyStr
 from astrbot.core.utils.astrbot_path import get_astrbot_plugin_data_path
 
 try:
+    from .scene_studio import SceneStudio
+    from .scene_direct import has_direct_flag
     from .toolbox_library import ToolboxLibrary
     from .toolbox_batch_review import ToolboxBatchReview
     from .vocabulary_review import VocabularyReview
@@ -38,8 +40,11 @@ try:
     )
     from .prompt_presets import (
         apply_config_preset,
+        artist_presets,
+        freeze_legacy_sorted_artist_presets_once,
         maybe_materialize_chiyo_preset,
         resolve_chiyo_profile,
+        write_artist_presets_order_marker,
     )
     from .service_container import build_services
     from .danbooru_resolver import WardrobeValidationError
@@ -52,6 +57,8 @@ try:
     )
     from .prompt_block_rules import blocked_prompt_message
 except ImportError:  # pragma: no cover - fallback for direct script-style imports.
+    from scene_studio import SceneStudio
+    from scene_direct import has_direct_flag
     from toolbox_library import ToolboxLibrary
     from toolbox_batch_review import ToolboxBatchReview
     from vocabulary_review import VocabularyReview
@@ -72,8 +79,11 @@ except ImportError:  # pragma: no cover - fallback for direct script-style impor
     )
     from prompt_presets import (
         apply_config_preset,
+        artist_presets,
+        freeze_legacy_sorted_artist_presets_once,
         maybe_materialize_chiyo_preset,
         resolve_chiyo_profile,
+        write_artist_presets_order_marker,
     )
     from service_container import build_services
     from danbooru_resolver import WardrobeValidationError
@@ -113,10 +123,31 @@ class ComfyUIAgentPlugin(Star):
             base_config=raw_or_reset,
             snapshot_path=chiyo_snapshot_path,
         )
+        try:
+            from .artist_cfg import apply_all_cfg
+        except ImportError:
+            from artist_cfg import apply_all_cfg
+        raw_config = apply_all_cfg(raw_config)
+        artist_order_marker_path = (
+            plugin_data_path / "artist_presets_order_frozen.json"
+        )
+        should_mark_artist_order = False
+        if config is not None and callable(getattr(config, "save_config", None)):
+            raw_config, should_mark_artist_order = (
+                freeze_legacy_sorted_artist_presets_once(
+                    raw_config,
+                    marker_path=artist_order_marker_path,
+                )
+            )
         if config is not None and group_config(raw_config, schema_path) != dict(
             config or {}
         ):
             config.save_config(replace_config=group_config(raw_config, schema_path))
+        if should_mark_artist_order:
+            write_artist_presets_order_marker(
+                artist_order_marker_path,
+                len(artist_presets(raw_config)),
+            )
         self.config = apply_config_preset(raw_config)
         self._config_store = config
         self._schema_path = schema_path
@@ -189,6 +220,7 @@ class ComfyUIAgentPlugin(Star):
         self._toolbox_batch = ToolboxBatchReview(self._toolbox_library, Path(__file__).parent / 'data/toolbox/review')
         self._prompt_pipeline.artist_session_settings = self._artist_session_settings
         self._generation_task = self._services.generation_task
+        self._scene_studio = SceneStudio(self)
         self._action_handler = self._services.action_handler
         self._action_handler.artist_session_settings = self._artist_session_settings
         self._action_handler.show_artist_gallery = self._show_artist_gallery
@@ -211,6 +243,9 @@ class ComfyUIAgentPlugin(Star):
             "保存 Anima 服装词库",
         )
         for path, handler, methods, label in (
+            ("scene/options", self.scene_options, ["GET"], "取景台画师组"),
+            ("scene/render", self.scene_render, ["POST"], "取景台单张生图"),
+            ("scene/status", self.scene_status, ["GET"], "取景台生成进度"),
             ("artist-groups", self.get_artist_groups, ["GET"], "查看画师组"),
             ("artist-groups/save", self.save_artist_groups, ["POST"], "维护画师组"),
             ("artist-groups/preview", self.get_artist_group_preview, ["GET"], "查看画师组示例图"),
@@ -244,6 +279,17 @@ class ComfyUIAgentPlugin(Star):
             "保存会话图片打码设置",
         )
 
+    async def scene_options(self):
+        return await self._dashboard_library_api(self._scene_studio.options)
+
+    async def scene_render(self):
+        async def start():
+            return self._scene_studio.start(await request.json(default={}))
+        return await self._dashboard_library_api(start)
+
+    async def scene_status(self):
+        return await self._dashboard_library_api(self._scene_studio.status)
+
     def _artist_group_dashboard_snapshot(self):
         return {
             **artist_group_snapshot(self.config),
@@ -260,6 +306,7 @@ class ComfyUIAgentPlugin(Star):
         async def operation():
             payload = await request.json(default={})
             updates, removed = edit_artist_groups(self.config, payload)
+            self._artist_gallery.available_previews(self.config)
             if self._config_store is not None:
                 stored = deepcopy(dict(self._config_store))
                 for key, value in updates.items():
@@ -468,6 +515,7 @@ class ComfyUIAgentPlugin(Star):
         )
 
     async def terminate(self):
+        await self._scene_studio.close()
         task = self._artist_web_task
         if task is not None and not task.done():
             task.cancel()
@@ -612,6 +660,7 @@ class ComfyUIAgentPlugin(Star):
         canvas_size: tuple[int, int] | None = None,
         canvas_size_explicit: bool = False,
         nai_reference: bool = False,
+        studio_actors: list[dict[str, Any]] | None = None,
     ) -> str:
         result = await self._prompt_pipeline.build(
             event,
@@ -622,6 +671,7 @@ class ComfyUIAgentPlugin(Star):
             canvas_size=canvas_size,
             canvas_size_explicit=canvas_size_explicit,
             **({"nai_reference": True} if nai_reference else {}),
+            **({"studio_actors": studio_actors} if studio_actors is not None else {}),
         )
         self._last_prompt_summary.set(dict(result.summary))
         return result.final_prompt
@@ -661,6 +711,9 @@ class ComfyUIAgentPlugin(Star):
             prepared_prompt_summary=prepared_prompt_summary,
             **({"nai_reference_image": nai_reference_image} if nai_reference_image else {}),
         )
+        if has_direct_flag(prompt.strip()):
+            # The author, not the optional model reviewer, chooses whether to reroll.
+            return payload
         verified = await self._services.generation_verifier.verify_and_maybe_retry(
             event,
             payload,
@@ -1460,6 +1513,39 @@ class ComfyUIAgentPlugin(Star):
         """
         return await self._llm_tool_bridge.status(event)
 
+    @filter.llm_tool(name="comfyui_generate_optimized")
+    async def comfyui_generate_optimized(
+        self,
+        event: AstrMessageEvent,
+        prompt: str,
+        width: int | None = None,
+        height: int | None = None,
+        nai_r: bool = False,
+    ) -> str:
+        """根据自然语言描述生成图片，复用人类 /anm 的提示词优化入口。普通聊天画图优先用此工具。
+
+        用用户原语言写清画面，不必自行翻译英文 tags、编写七字段或 NAI JSON/坐标。
+        保留用户的身份、人数、衣物及修改、表情、姿势、道具和构图要求；不要自行替换明确要求。
+        多人逐一写明谁穿什么、谁对谁做什么，借衣来源和实际出场人物分清；共享要求写明适用哪些人。
+        同名角色跨格出现时，分别说明每格的动作、衣服和位置。台词保留原文、说话人及所属画格。
+        未指定的细节交给内部优化器，不为凑提示词擅加外貌、服装、背景、画师或质量词。
+        例如：千早爱音穿白色婚纱站在左边，丰川祥子穿黑色西装站在右边，两人在花园牵手，全身合影。
+        默认 nai_r=false，走普通自然语言优化；需要独立角色/多格实例提示词时，可在 comfyui_status
+        报告 NAI -r 配置可用后设 nai_r=true，复用 /anm -r。配置支持不保证 API 在线或额度充足。
+        无须附 /anm，不要添加原样/无优化前缀。优化关闭或 -r 不可用会说明原因，不静默切换模式。
+        通常省略宽高以使用默认尺寸；指定时宽高成对，总像素建议不超过1024×1024（1048576）。
+        可选1024×1024、832×1216或1216×832；非白名单指定尺寸上限为1MP，NAI宽高须为64的倍数。
+
+        Args:
+            prompt(string): 用户原语言的完整画面描述，保留逐人服装、动作关系、分格和原文台词；可使用人类入口的 -sN 和尺寸写法。
+            width(number): 可选宽度，须与height一起填写；512–1756且为4的倍数，NAI为64的倍数，宽乘高建议不超过1048576。
+            height(number): 可选高度，须与width一起填写；512–1756且为4的倍数，NAI为64的倍数，宽乘高建议不超过1048576。
+            nai_r(boolean): 默认false；仅在当前NAI工作流支持且优化开启时设true，启用与/anm -r相同的逐角色/逐实例优化。
+        """
+        return await self._llm_tool_bridge.generate_optimized(
+            event, prompt, width=width, height=height, nai_r=nai_r
+        )
+
     @filter.llm_tool(name="comfyui_generate")
     async def comfyui_generate(
         self,
@@ -1471,12 +1557,18 @@ class ComfyUIAgentPlugin(Star):
         cfg: float | None = None,
         negative_prompt: str | None = None,
     ) -> str:
-        """Generate an image with local ComfyUI from the provided prompt/tags.
+        """Generate an image with local ComfyUI with optional sampling overrides.
+
+        Prefer comfyui_generate_optimized for natural-language image requests.
+        This entry follows the current plugin prompt-mode settings. Preserve the
+        user's requested mode; only use a raw prefix when literal tags are wanted.
+        Supply width and height together, normally with width*height <= 1024*1024.
+        Common sizes: 1024x1024, 832x1216, 1216x832. NAI sides must be multiples of 64.
 
         Args:
-            prompt(string): Complete prompt or tags to send to ComfyUI unchanged.
-            width(number): Optional width from 512 to 1756, divisible by 4.
-            height(number): Optional height from 512 to 1756, divisible by 4.
+            prompt(string): Complete prompt or tags, processed under the current plugin prompt-mode settings.
+            width(number): Optional width from 512 to 1756, divisible by 4; pair with height and normally keep total pixels <=1048576.
+            height(number): Optional height from 512 to 1756, divisible by 4; pair with width and normally keep total pixels <=1048576.
             steps(number): Optional sampling steps.
             cfg(number): Optional CFG scale.
             negative_prompt(string): Optional negative prompt to use for this generation.

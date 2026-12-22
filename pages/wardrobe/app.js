@@ -170,7 +170,7 @@ function addEntry() {
   card?.querySelector("input, textarea")?.focus();
 }
 
-for (const link of [$("#toolbox-entry"), $("#artists-entry")]) {
+for (const link of [$("#toolbox-entry"), $("#artists-entry"), $("#studio-entry")]) {
   link.addEventListener("click", (event) => {
     const leave = new Event("anima:before-page-leave", { cancelable: true });
     window.dispatchEvent(leave);

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>取景台 · Anima</title><link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header><div class="brand"><i></i>取景台 <span>ANIMA</span></div><div class="header-right"><div id="connection">本地预览</div></div></header>
+<main>
+<div class="workspace">
+<section class="board">
+<div class="row"><h2>人物站位</h2><div class="row tools"><button id="addActor" type="button">＋ 添加角色</button><button id="swap" type="button">⇄ 互换</button><button id="reset" type="button">复位</button><label><input type="checkbox" checked id="grid"> 辅助线</label></div></div>
+<div class="stage"><div id="frame">
+<svg id="land" viewBox="0 0 900 600" preserveAspectRatio="none" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#cadce8"/><stop offset=".69" stop-color="#f9f6f1"/><stop offset="1" stop-color="#b5c9d4"/></linearGradient>
+<linearGradient id="bay" x2="0" y2="1"><stop stop-color="#a2bbca"/><stop offset="1" stop-color="#dce6ea"/></linearGradient>
+</defs>
+<path fill="url(#sky)" d="M0 0H900V600H0Z"/>
+<path fill="#fff" opacity=".42" d="M0 107L480 122 130 128 360 137 0 136M900 231L610 238 819 244 470 253 900 252"/>
+<path fill="#c1d2dc" d="M0 406V346H33V371H56V302H80V363H104V351H139V393H201V378H256V395H288V403H600V371H636V383H672V350H693V358H705V332H728V374H749V308H778V275H792V309H807V354H840V342H855V292H876V312H900V410Z"/>
+<g fill="none" stroke="#849eae" opacity=".86">
+<path d="M-10 367Q140 359 279 249Q430 433 585 249Q743 393 920 378" stroke-width="3"/>
+<path d="M0 386Q431 344 900 390" stroke-width="9"/>
+<path d="M274 417V242H285V417 M580 417V242H591V417 M110 377V412M764 376V412" stroke-width="4"/>
+<path d="M275 267H284M580 267H591M275 307H284M580 307H591M275 354H284M580 354H591" stroke-width="5"/>
+<path d="M60 358V380M95 346V375M130 331V373M165 316V372M200 299V368M235 280V367M310 282V364M341 307V364M372 326V364M403 337V364M434 341V364M465 337V364M496 326V364M527 307V364M558 279V364M620 276V365M655 299V370M690 319V371M725 335V373M760 351V376M795 362V378M830 371V381"/>
+</g>
+<path fill="url(#bay)" d="M0 405H900V600H0Z"/>
+<path fill="#f8fcff" opacity=".65" d="M0 415L355 418 0 420M900 442L588 444 900 446M226 492L560 486 340 491 630 494M0 542L390 546 0 547M900 567L470 577 900 571M80 449L385 453 180 454"/>
+</svg>
+<img id="underlay" alt="" hidden>
+<div id="guides"></div>
+<div id="label">构图参考</div><div id="dims"></div>
+<div id="markersLayer"></div>
+</div></div>
+<div id="positions"></div>
+<div class="row note"><span>拖动圆点设定人物中心，方向键微调；可切换服装词库中的任意角色与服装</span><button id="clear" hidden>移除底图</button></div>
+</section>
+<section class="form">
+<div class="row"><h2>镜头描述</h2><label class="small"><input id="manual" type="checkbox" checked> 手动站位 · -T/-t</label></div>
+<div id="modeHint" class="small"></div>
+<textarea id="prompt" rows="4" aria-label="镜头描述" placeholder="写下你想看的动作、神态和场景…">阴天的台场海滨，祥子牵着爱音向右跑。爱音刚要开口，风就把祥子的蓝发吹到她眼前。侧面中景，左上方留白。</textarea>
+<div id="details"></div>
+<div class="row" id="styles">
+  <label>画师组<select id="artist"><option value="">沿用插件设置</option></select></label>
+  <label>画幅（≤1024×1024）<select id="sizePreset"></select></label>
+</div>
+<div class="row size-custom">
+  <label class="small">自定义宽高</label>
+  <input type="number" id="customW" min="512" max="1756" step="64" value="1216" aria-label="宽度">
+  <span>×</span>
+  <input type="number" id="customH" min="512" max="1756" step="64" value="832" aria-label="高度">
+  <span id="pixelBadge" class="pixel-badge"></span>
+</div>
+<div class="row"><label for="seed">种子</label><input type="number" id="seed" placeholder="随机" min="0" max="4294967295"><button id="random" type="button">随机</button></div>
+<details><summary>查看 QQ 指令</summary><textarea readonly id="command" rows="4"></textarea></details>
+<div class="buttons"><button id="copy" type="button">复制 QQ 指令</button><button id="run" type="button" class="primary">生成一张 ↗</button></div>
+<div id="status" role="status"></div>
+</section></div>
+<section class="results">
+<div class="row"><h2>出图对比</h2><div class="row tools"><button id="import" type="button">＋ 导入图片</button><input hidden id="file" type="file" multiple accept="image/png,image/jpeg,image/webp"><button id="move" type="button">B 移到 A</button></div></div>
+<div id="compare"></div>
+<div id="history"></div>
+<div class="note">导入的图片仅在本页显示，不会作为参考图提交。关闭页面前请保存需要的图片。</div>
+</section>
+</main>
+<dialog id="viewer"><button id="close" type="button">关闭 ×</button><img id="full" alt="大图"></dialog>
+<script defer src="./app.js"></script>
+</body></html>

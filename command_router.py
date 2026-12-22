@@ -82,7 +82,7 @@ def parse_generation_size(
     for pattern in (
         rf"(?<!\S)--(?:尺寸|分辨率)\s*(?:=|＝|:|：)?\s*{_SIZE_VALUE_PATTERN}",
         rf"(?:尺寸|分辨率)\s*(?:为|是|=|＝|:|：)?\s*{_SIZE_VALUE_PATTERN}",
-        rf"^\s*(?:(?:-r|-s\d+)\s+)*(?P<bare_size>{_SIZE_VALUE_PATTERN}\s*[：:,，]?)",
+        rf"^\s*(?:(?:-[rRtT]|-[sS]\d+)\s+)*(?P<bare_size>{_SIZE_VALUE_PATTERN}\s*[：:,，]?)",
     ):
         size_match = re.search(pattern, prompt, flags=re.IGNORECASE)
         if size_match:
@@ -98,7 +98,7 @@ def parse_generation_size(
         for pattern in (
             rf"(?<!\S)--(?:尺寸|分辨率)\s*(?:=|＝|:|：)?\s*(?P<alias>{aliases})(?=$|\s|[：:,，])",
             rf"(?:尺寸|分辨率)\s*(?:为|是|=|＝|:|：)?\s*(?P<alias>{aliases})(?=$|\s|[：:,，])",
-            rf"^\s*(?:(?:-r|-s\d+)\s+)*(?P<bare_size>(?P<alias>{aliases})(?=$|\s|[：:,，])\s*[：:,，]?)",
+            rf"^\s*(?:(?:-[rRtT]|-[sS]\d+)\s+)*(?P<bare_size>(?P<alias>{aliases})(?=$|\s|[：:,，])\s*[：:,，]?)",
         ):
             size_match = re.search(pattern, prompt, flags=re.IGNORECASE)
             if size_match:

@@ -8,11 +8,13 @@ from typing import Any
 
 try:
     from .comic_dialogue import ComicDialogueError, extract_comic_dialogue
+    from .scene_direct import has_direct_flag, has_mode_conflict
     from .nai_text import split_nai_text_tail, join_nai_text_tail
     from .multi_person_prompt import MULTI_PERSON_NEGATIVE_TAGS
     from .tag_cleaner import join_prompt_parts
 except ImportError:  # pragma: no cover - direct module tests.
     from comic_dialogue import ComicDialogueError, extract_comic_dialogue
+    from scene_direct import has_direct_flag, has_mode_conflict
     from nai_text import split_nai_text_tail, join_nai_text_tail
     from multi_person_prompt import MULTI_PERSON_NEGATIVE_TAGS
     from tag_cleaner import join_prompt_parts
@@ -46,7 +48,7 @@ def split_manual_prompt_suffix(user_prompt: str) -> tuple[str, str]:
 def insert_manual_prompt_suffix(final_prompt: str, manual_suffix: str) -> str:
     """Insert a user-supplied suffix after tags and immediately before Nltags."""
     prompt = str(final_prompt or "").strip()
-    suffix = str(manual_suffix or "").strip().strip(",")
+    suffix = str(manual_suffix or "")
     if not prompt or not suffix:
         return prompt
     visual, text = split_nai_text_tail(prompt)
@@ -54,9 +56,9 @@ def insert_manual_prompt_suffix(final_prompt: str, manual_suffix: str) -> str:
         return join_nai_text_tail(insert_manual_prompt_suffix(visual, suffix), text)
     nltags_match = re.search(r",\s*Nltags\s*:", prompt, flags=re.IGNORECASE)
     if nltags_match is None:
-        return f"{prompt.rstrip(' ,')}, {suffix}"
-    tag_text = prompt[: nltags_match.start()].rstrip(" ,")
-    return f"{tag_text}, {suffix}{prompt[nltags_match.start():]}"
+        return join_prompt_parts([prompt, suffix])
+    tag_text = prompt[: nltags_match.start()]
+    return join_prompt_parts([tag_text, suffix]) + prompt[nltags_match.start():]
 
 
 class GenerationTaskRunner:
@@ -135,6 +137,8 @@ class GenerationTaskRunner:
         prepared_prompt: str | None = None,
         prepared_prompt_summary: dict[str, Any] | None = None,
         nai_reference_image: str | None = None,
+        studio_seed: int | None = None,
+        studio_actors: list[dict[str, Any]] | None = None,
     ) -> dict[str, Any]:
         """Run one generation request and persist a task summary.
 
@@ -156,10 +160,19 @@ class GenerationTaskRunner:
         """
         started_at = datetime.now()
         original_prompt = str(prompt or "").strip()
-        prompt_before_suffix, manual_suffix = split_manual_prompt_suffix(
-            original_prompt
+        if has_mode_conflict(original_prompt):
+            return {"ok": False, "error": "scene_mode_conflict"}
+        direct = has_direct_flag(original_prompt)
+        prompt_before_suffix, manual_suffix = (
+            (original_prompt, "") if direct else split_manual_prompt_suffix(original_prompt)
         )
-        reference_requested = bool(nai_reference_image) or self._wants_reference_image(prompt_before_suffix)
+        reference_requested = bool(nai_reference_image) or (
+            not direct and self._wants_reference_image(prompt_before_suffix)
+        )
+        if direct and (nai_reference_image or multi_person or prepared_prompt is not None):
+            return {"ok": False, "error": "scene_direct_syntax"}
+        if direct and width is None and height is None:
+            width, height = 1216, 832
         explicit_size = width is not None or height is not None
         requested_width = width if width is not None else self._int("width", 1024)
         requested_height = height if height is not None else self._int("height", 1536)
@@ -172,7 +185,7 @@ class GenerationTaskRunner:
             height=requested_height,
             explicit_size=explicit_size,
             steps=steps or self._int("steps", 30),
-            cfg=cfg or self._float("cfg", 5.0),
+            cfg=cfg if cfg is not None else self._float("cfg", 5.0),
             workflow="nai_reference_api.json" if nai_reference_image else self._str("workflow", "anima_t2i"),
             shorten=self._shorten,
         )
@@ -188,7 +201,7 @@ class GenerationTaskRunner:
             self._persist_task(task)
             return payload
         comic_lines = ()
-        if self._bool("comic_dialogue_enabled", False):
+        if not direct and self._bool("comic_dialogue_enabled", False):
             try:
                 comic_lines = extract_comic_dialogue(prompt_before_suffix)
             except ComicDialogueError as exc:
@@ -217,6 +230,14 @@ class GenerationTaskRunner:
                         "connection_issue",
                         "connection_hint",
                         "error",
+                        "stderr",
+                        "returncode",
+                        "capabilities_checked",
+                        "health_endpoint",
+                        "system_stats_error",
+                        "unet_available",
+                        "clip_available",
+                        "vae_available",
                     )
                     if status.get(key) not in (None, "")
                 }
@@ -240,7 +261,7 @@ class GenerationTaskRunner:
             prompt_summary = dict(prepared_prompt_summary or {})
             prompt_summary["multi_person_prepared_retry"] = True
         else:
-            if not nai_reference_image:
+            if not nai_reference_image and not direct:
                 prompt = await self._augment_reference_image(event, prompt)
             if prompt is None:
                 image_input_summary = dict(self._image_inputs.last_summary)
@@ -262,7 +283,7 @@ class GenerationTaskRunner:
                     ),
                     applied=prompt != original_prompt,
                 )
-            if not nai_reference_image:
+            if not nai_reference_image and not direct:
                 prompt = self._augment_quoted_spell(event, prompt)
             build_kwargs: dict[str, Any] = {
                 "multi_person": multi_person,
@@ -272,6 +293,8 @@ class GenerationTaskRunner:
             }
             if nai_reference_image:
                 build_kwargs["nai_reference"] = True
+            if studio_actors is not None:
+                build_kwargs["studio_actors"] = studio_actors
             prompt = await self._build_prompt(event, prompt, **build_kwargs)
             prompt_summary = dict(self._prompt_summary())
             prompt = insert_manual_prompt_suffix(prompt, manual_suffix)
@@ -316,6 +339,10 @@ class GenerationTaskRunner:
             self._task_recorder.mark_failure(task, payload["error"])
             self._persist_task(task)
             return payload
+        if direct and not (prompt_summary.get("nai_direct_mode") and prompt_summary.get("nai_characters")):
+            self._task_recorder.mark_failure(task, "scene_direct_syntax")
+            self._persist_task(task)
+            return {"ok": False, "error": "scene_direct_syntax", "task_id": task["task_id"]}
         if (prompt_summary.get("nai_r_mode") and not prompt_summary.get("nai_characters")
             and not prompt_summary.get("nai_text_layout_mode")):
             payload = {
@@ -329,11 +356,15 @@ class GenerationTaskRunner:
             self._persist_task(task)
             return payload
         args = ["generate", "--prompt", prompt]
+        if studio_seed is not None:
+            args.extend(["--seed", str(studio_seed)])
+        if direct or studio_seed is not None or prompt_summary.get("scene_outfits") or prompt_summary.get("scene_positions"):
+            args.append("--studio-free")
         if nai_reference_image:
             args.extend(["--nai-reference", nai_reference_image])
         sender_id = getattr(event, "get_sender_id", lambda: "")()
         args.extend(["--user-id", str(sender_id or "")])
-        if prompt_summary.get("nai_r_mode") and (prompt_summary.get("nai_characters") or prompt_summary.get("nai_text_layout_mode")):
+        if direct or (prompt_summary.get("nai_r_mode") and (prompt_summary.get("nai_characters") or prompt_summary.get("nai_text_layout_mode"))):
             args.extend(
                 [
                     "--nai-characters",
@@ -348,8 +379,16 @@ class GenerationTaskRunner:
             args.append("--override-size")
         if steps:
             args.extend(["--steps", str(int(steps))])
-        if cfg:
-            args.extend(["--cfg", str(float(cfg))])
+        if cfg is None:
+            cfg = prompt_summary.get("artist_cfg")
+        if cfg is not None:
+            task["cfg"] = float(cfg)
+            task.setdefault("parameters", {})["cfg"] = float(cfg)
+            args.extend(["--cfg", str(float(cfg)), "--override-cfg"])
+        for field, value in (prompt_summary.get("artist_sampling") or {}).items():
+            if field in {"sampler", "scheduler"} and value:
+                args.extend([f"--artist-{field}", str(value)])
+                task.setdefault("parameters", {})[field] = value
         if negative_prompt is None:
             negative_prompt = prompt_summary.get("negative_prompt")
             if multi_person and negative_prompt is not None:
