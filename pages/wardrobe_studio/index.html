@@ -38,7 +38,11 @@
 <div class="row note"><span>拖动圆点设定人物中心，方向键微调；可切换服装词库中的任意角色与服装</span><button id="clear" hidden>移除底图</button></div>
 </section>
 <section class="form">
-<div class="row"><h2>镜头描述</h2><label class="small"><input id="manual" type="checkbox" checked> 手动站位 · -T/-t</label></div>
+<div class="row"><h2>镜头描述</h2><div class="row tools"><button id="toggleImport" type="button">↙ 导入指令</button><label class="small"><input id="manual" type="checkbox" checked> 手动站位 · -T/-t</label></div></div>
+<div id="importBox" class="import-box" hidden>
+  <textarea id="importInput" rows="2" placeholder="粘贴 /anm -T ... 或 -r ... 指令，一键回填画布坐标、角色服装与描述"></textarea>
+  <div class="row tools"><span class="small">支持 -T/-t、-r/-R、分辨率、-s画师、角色@x,y、| 角色：动作</span><button id="applyImport" type="button" class="primary">回填画布</button></div>
+</div>
 <div id="modeHint" class="small"></div>
 <textarea id="prompt" rows="4" aria-label="镜头描述" placeholder="写下你想看的动作、神态和场景…">阴天的台场海滨，祥子牵着爱音向右跑。爱音刚要开口，风就把祥子的蓝发吹到她眼前。侧面中景，左上方留白。</textarea>
 <div id="details"></div>

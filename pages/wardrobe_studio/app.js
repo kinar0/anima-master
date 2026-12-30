@@ -43,6 +43,222 @@ let actors = [
 ];
 let busy = false, nextSlot = 0, slots = [null, null], album = [], number = 0, ready = false;
 
+const POS_WORDS = {
+  '左上': [25, 30], '左下': [25, 72], '右上': [75, 30], '右下': [75, 72],
+  '左': [30, 50], '右': [70, 50], '上': [50, 30], '下': [50, 72], '中': [50, 50],
+};
+
+function normName(v) {
+  return String(v || '').trim().toLowerCase().replace(/[\s_-]+/g, '');
+}
+
+function findCharByToken(token) {
+  const key = normName(token);
+  if (!key) return null;
+  for (const c of characterCatalog) {
+    const names = [c.id, c.name, c.shortName, c.tagName].filter(Boolean);
+    if (names.some(n => normName(n) === key)) return c;
+  }
+  return null;
+}
+
+function parseCommandToState(raw) {
+  let text = String(raw || '').trim();
+  if (!text) throw new Error('请先粘贴一条指令。');
+  text = text.replace(/^\/anm(?=\s|$)/i, '').trim();
+
+  // Parse controls only in the scene description. Character text can itself
+  // contain switches, dimensions and paragraphs copied from a comic.
+  const segments = text.split(/[|｜]/);
+  text = segments.shift().trim();
+  const tailStart = text.search(/(?:^|[\s,;])Text:/);
+  const lettering = tailStart < 0 ? '' : text.slice(tailStart);
+  if (tailStart >= 0) text = text.slice(0, tailStart);
+
+  // Mode flags (-T/-t vs -r/-R)
+  const hasDirect = /(?:^|\s)-[tT](?=$|[\s,，;；])/.test(text);
+  const hasAuto = /(?:^|\s)-[rR](?=$|[\s,，;；])/.test(text);
+  if (hasDirect && hasAuto) {
+    throw new Error('-T/-t 与 -r/-R 不能同时使用，请只保留其中一种模式。');
+  }
+  const manual = hasAuto ? false : (hasDirect ? true : $('manual').checked);
+  text = text.replace(/(?:^|\s)-[tTrR](?=$|[\s,，;；])/g, ' ').trim();
+
+  // Size token anywhere (e.g. 1216x832 or 1216×832)
+  let parsedSize = null;
+  text = text.replace(/(?:^|\s)(\d{3,4})\s*[xX×]\s*(\d{3,4})(?=$|[\s,，;；])/, (_, w, h) => {
+    parsedSize = { w: Number(w), h: Number(h) };
+    return ' ';
+  }).trim();
+
+  // Artist switch (-sN or -sName)
+  let artistVal = null;
+  text = text.replace(/(?:^|\s)-[sS]([^\s,，;；]+)(?=$|[\s,，;；])/, (_, tok) => {
+    artistVal = tok;
+    return ' ';
+  }).trim();
+
+  // Split per-character detail segments: | 角色：动作
+  const detailMap = new Map();
+  let mainText = text.trim();
+  for (const seg of segments) {
+    const m = seg.trim().match(/^([^:：\r\n]+)\s*[:：]\s*([\s\S]*)$/);
+    if (!m) {
+      mainText = [mainText, seg.trim()].filter(Boolean).join(' ');
+      continue;
+    }
+    const whoKey = normName(m[1]);
+    detailMap.set(whoKey, m[2].trim());
+  }
+
+  // Wardrobe shortcuts: 约会装 / <角色>约会装
+  let allDate = false;
+  const dateWho = new Set();
+  mainText = mainText.replace(/(?:^|\s)([^\s@＠,，;；]*?)约会装(?=$|[\s,，;；])/g, (_, prefix) => {
+    const p = String(prefix || '').trim();
+    if (!p) {
+      allDate = true;
+    } else {
+      const c = findCharByToken(p);
+      dateWho.add(c ? c.id : normName(p));
+    }
+    return ' ';
+  }).trim();
+
+  // Extract character pins and mentions
+  const foundActors = [];
+  const seenKeys = new Set();
+  const addParsedActor = (token, x, y, hasCoords) => {
+    const c = findCharByToken(token);
+    const key = c ? c.id : normName(token);
+    if (!key) return;
+    if (seenKeys.has(key)) {
+      const prev = foundActors.find(item => item.key === key);
+      if (prev && hasCoords) { prev.x = x; prev.y = y; }
+      return;
+    }
+    seenKeys.add(key);
+    foundActors.push({ key, char: c, rawName: token.trim(), x, y });
+  };
+
+  // 1) Explicit @ coordinates: 角色@33,58 or 角色@左
+  const pinRe = /(?:^|\s)([^\s@＠|｜,，;；]+)[@＠](?:(\d+(?:\.\d+)?)\s*[,，]\s*(\d+(?:\.\d+)?)|(左上|左下|右上|右下|左|右|上|下|中))(?=$|[\s,，;；])/g;
+  mainText = mainText.replace(pinRe, (_, name, xs, ys, word) => {
+    if (word) {
+      const [wx, wy] = POS_WORDS[word];
+      addParsedActor(name, wx, wy, true);
+    } else {
+      addParsedActor(name, clamp(Number(xs)), clamp(Number(ys)), true);
+    }
+    return ' ';
+  }).trim();
+
+  // 2) Catalog character name + direction word (e.g. 爱音左 祥子右) or standalone leading token
+  const catalogNames = [];
+  for (const c of characterCatalog) {
+    for (const n of [c.name, c.shortName, c.tagName]) {
+      if (n && !catalogNames.includes(n)) catalogNames.push(n);
+    }
+  }
+  catalogNames.sort((a, b) => b.length - a.length);
+  if (catalogNames.length) {
+    const escaped = catalogNames.map(n => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+    const dirRe = new RegExp(`(?:^|\\s)(${escaped})(左上|左下|右上|右下|左|右|上|下|中)(?=$|[\\s,，;；])`, 'g');
+    mainText = mainText.replace(dirRe, (_, name, word) => {
+      const [wx, wy] = POS_WORDS[word];
+      addParsedActor(name, wx, wy, true);
+      return ' ';
+    }).trim();
+
+    // Standalone character tokens at the front (e.g. -r 约会装 爱音 祥子 海边散步)
+    const leadRe = new RegExp(`^(${escaped})(?=$|[\\s,，;；])`);
+    while (true) {
+      const m = mainText.match(leadRe);
+      if (!m) break;
+      const idx = foundActors.length;
+      const defaults = [[33, 58], [69, 45], [20, 60], [80, 50]][idx] || [50, 50];
+      addParsedActor(m[1], defaults[0], defaults[1], false);
+      mainText = mainText.slice(m[0].length).replace(/^[\s,，;；]+/, '').trim();
+    }
+  }
+
+  // Also ensure any character mentioned in | 角色：动作 exists
+  for (const [whoKey] of detailMap.entries()) {
+    if (!seenKeys.has(whoKey)) {
+      const c = findCharByToken(whoKey);
+      const key = c ? c.id : whoKey;
+      if (!seenKeys.has(key)) {
+        const idx = foundActors.length;
+        const defaults = [[33, 58], [69, 45], [20, 60], [80, 50]][idx] || [50, 50];
+        addParsedActor(c ? c.shortName : whoKey, defaults[0], defaults[1], false);
+      }
+    }
+  }
+
+  // Build next actors list if any were parsed
+  let nextActors = null;
+  if (foundActors.length) {
+    nextActors = foundActors.map((item, i) => {
+      const c = item.char;
+      const useDate = allDate || dateWho.has(item.key) || dateWho.has(normName(item.rawName));
+      let outfitId = 'none';
+      if (useDate && c) {
+        const dateOutfit = (c.outfits || []).find(o => o.builtinDate);
+        if (dateOutfit) outfitId = dateOutfit.id;
+      } else if (c && c.outfits && c.outfits.length) {
+        outfitId = 'none';
+      }
+      const actor = makeActor(c ? c.id : 'custom', item.x, item.y, outfitId);
+      if (!c) actor.name = item.rawName;
+      actor.outfitId = outfitId;
+      const dKeyCandidates = [normName(actor.name), normName(actor.tagName), normName(item.rawName), item.key];
+      for (const dk of dKeyCandidates) {
+        if (detailMap.has(dk)) {
+          actor.detail = detailMap.get(dk);
+          break;
+        }
+      }
+      if (!actor.color) actor.color = COLORS[i % COLORS.length];
+      return actor;
+    });
+  }
+
+  return {
+    manual,
+    parsedSize,
+    artistVal,
+    prompt: (mainText + lettering).trim(),
+    actors: nextActors,
+  };
+}
+
+function applyImportedCommand(raw) {
+  const parsed = parseCommandToState(raw);
+  $('manual').checked = parsed.manual;
+  if (parsed.parsedSize) {
+    $('customW').value = parsed.parsedSize.w;
+    $('customH').value = parsed.parsedSize.h;
+    const sz = `${parsed.parsedSize.w}x${parsed.parsedSize.h}`;
+    const match = [...$('sizePreset').options].some(o => o.value === sz);
+    $('sizePreset').value = match ? sz : 'custom';
+  }
+  if (parsed.artistVal !== null) {
+    const sel = $('artist');
+    const byVal = [...sel.options].find(o => o.value === parsed.artistVal);
+    const byName = [...sel.options].find(o => o.textContent.toLowerCase() === parsed.artistVal.toLowerCase());
+    if (byVal) sel.value = byVal.value;
+    else if (byName) sel.value = byName.value;
+  }
+  if (parsed.actors && parsed.actors.length) {
+    actors = parsed.actors;
+  }
+  $('prompt').value = parsed.prompt;
+  renderActorsPanel();
+  update();
+  const whoSummary = actors.filter(a => a.on).map(a => `${a.name}@${a.x},${a.y}`).join('、');
+  status(`已回填画布：${parsed.manual ? '-T 直出' : '-r 自动'} · ${currentSizeInfo().size}${whoSummary ? ' · ' + whoSummary : ''}`);
+}
+
 function makeActor(charId, x = 50, y = 50, outfitId = '') {
   const c = findChar(charId);
   const idx = (nextUid - 1) % COLORS.length;
@@ -349,8 +565,9 @@ function renderDetailsPanel(s) {
     label.className = a.color;
     const b = document.createElement('b');
     b.textContent = a.name || '角色';
-    const input = document.createElement('input');
-    input.placeholder = '专属动作或 tags，可留空';
+    const input = document.createElement('textarea');
+    input.rows = 2;
+    input.placeholder = '专属动作或 tags，可留空。Text: 后用空行分段';
     input.value = a.detail || '';
     input.disabled = !a.on;
     input.setAttribute('aria-label', (a.name || '角色') + '专属提示词');
@@ -437,6 +654,19 @@ for (const id of ['prompt', 'manual', 'grid', 'artist', 'seed']) {
   $(id).addEventListener('input', () => update(id === 'manual'));
 }
 $('random').onclick = () => { $('seed').value = ''; syncDynamicUI(); };
+$('toggleImport').onclick = () => {
+  const box = $('importBox');
+  box.hidden = !box.hidden;
+  if (!box.hidden) $('importInput').focus();
+};
+$('applyImport').onclick = () => {
+  try {
+    applyImportedCommand($('importInput').value);
+    $('importBox').hidden = true;
+  } catch (e) {
+    status(e.message || '指令解析失败。', true);
+  }
+};
 $('copy').onclick = async () => {
   try { await navigator.clipboard.writeText($('command').value); }
   catch {

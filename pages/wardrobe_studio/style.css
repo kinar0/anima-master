@@ -49,9 +49,12 @@ h2{font-size:17px;letter-spacing:.4px}.tools{gap:8px;flex-wrap:wrap}.tools butto
 .coords input::-webkit-inner-spin-button{display:none}
 .custom-fields{display:grid;gap:5px}.custom-fields input{width:100%;padding:5px 8px;font-size:12px}
 .note{margin-top:12px}.form{display:flex;flex-direction:column;gap:14px}
+.import-box{display:flex;flex-direction:column;gap:8px;background:#f4f8fc;border:1px solid #d5e2ee;border-radius:10px;padding:10px}
+.import-box textarea{width:100%;resize:vertical;font-size:13px;padding:8px 10px;background:#fff}
+.import-box .tools{justify-content:space-between}
 #prompt{resize:vertical;line-height:1.8;width:100%;min-height:120px;flex:1;padding:12px 14px;background:#fcfdff;font-size:14px}
 #modeHint{color:#455e76;background:#eef4fb;border-radius:7px;padding:6px 10px;font-size:12px}
-#details{display:grid;gap:7px}#details label{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:13px}#details input{flex:1;color:var(--ink)}
+#details{display:grid;gap:7px}#details label{display:flex;align-items:center;gap:8px;color:var(--accent);font-size:13px}#details textarea{flex:1;color:var(--ink);resize:vertical}
 #styles label{min-width:0;flex:1}#styles select{display:block;width:100%;margin-top:5px;padding:8px}
 .size-custom{gap:6px;justify-content:flex-start;flex-wrap:wrap}
 .size-custom input{width:76px;padding:5px 7px;text-align:center;font:13px Consolas,monospace}
