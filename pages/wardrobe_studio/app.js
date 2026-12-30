@@ -587,6 +587,34 @@ function syncDynamicUI() {
   badge.textContent = `${sz.pixels.toLocaleString()} / ${maxPixels.toLocaleString()} px`;
   badge.classList.toggle('bad', !sz.ok);
   $('guides').hidden = !$('grid').checked;
+  const safe = $('safe169');
+  if (safe) {
+    const showSafe = $('grid').checked && sz.w > 0 && sz.h > 0;
+    const targetRatio = 16 / 9;
+    const curRatio = sz.w / sz.h;
+    if (showSafe && Math.abs(curRatio - targetRatio) > 0.02) {
+      safe.hidden = false;
+      if (curRatio < targetRatio) {
+        const cropY = ((1 - curRatio / targetRatio) / 2) * 100;
+        safe.style.top = cropY.toFixed(2) + '%';
+        safe.style.bottom = cropY.toFixed(2) + '%';
+        safe.style.left = '0%';
+        safe.style.right = '0%';
+        safe.style.width = 'auto';
+        safe.style.height = 'auto';
+      } else {
+        const cropX = ((1 - targetRatio / curRatio) / 2) * 100;
+        safe.style.left = cropX.toFixed(2) + '%';
+        safe.style.right = cropX.toFixed(2) + '%';
+        safe.style.top = '0%';
+        safe.style.bottom = '0%';
+        safe.style.width = 'auto';
+        safe.style.height = 'auto';
+      }
+    } else {
+      safe.hidden = true;
+    }
+  }
   $('modeHint').textContent = s.manual
     ? '直出 · -T/-t 坐标与角色服装锁定，描述原样交给 NAI，不调用 DeepSeek。'
     : '自动 · -r/-R 由 DeepSeek 编写提示词并决定人物位置（不可与 -T/-t 混用）。';
