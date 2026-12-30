@@ -1,6 +1,27 @@
 # P站批量打码
 
-日常拖图请用桌面「P站批量打码（拖放）」。可以把多张图片或文件夹拖到快捷方式上，或双击后拖进窗口。原「P站批量打码」快捷方式会请求管理员权限，普通资源管理器向提权窗口拖放可能受限，此时用「添加图片」或「添加文件夹」。两个入口指向同一个程序，共用当前账户的设置。
+这是一个独立的 Windows 桌面工具，可把图片或文件夹拖进窗口批量检测、手动修正并另存 PNG。它与[聊天发送前打码](../docs/configuration.md#按会话发送前打码)分开运行。只用 AstrBot 生图时可以跳过整个目录。
+
+## 首次安装
+
+1. 准备 Windows、PowerShell 和带 WPF、64 位 C# 编译器的 .NET Framework。构建脚本使用 `%WINDIR%\Microsoft.NET\Framework64\v4.0.30319\csc.exe`。仓库提供源码，需自行编译 `Mosaic.exe`。
+2. 准备本地 ComfyUI 整合包，根目录下需有 `python\python.exe` 与 `models\ultralytics\`。该 Python 环境需可导入 Pillow、NumPy、OpenCV 和 Ultralytics，并能运行对应的 PyTorch 模型。工具不会启动 ComfyUI 服务。
+3. 按需准备可信的本地权重。快速框选使用 [bbox 模型下载与改名说明](放在models-ultralytics-bbox.txt)中的 `models/ultralytics/bbox/censor_detect_v1.0_s.pt`。贴合轮廓使用 `models/ultralytics/segm/nsfw-anime-medium-x1280.pt`。仓库不含这两个文件。
+4. 在本目录打开 PowerShell，将示例路径改成自己的整合包根目录后执行以下命令。
+
+```powershell
+$env:PIXIV_COMFY_HOME = 'D:\ComfyUI-aki'
+& "$env:PIXIV_COMFY_HOME\python\python.exe" -c "import PIL, numpy, cv2, ultralytics, torch"
+& "$env:PIXIV_COMFY_HOME\python\python.exe" .\check_mosaic.py
+.\build.ps1
+.\Mosaic.exe
+```
+
+`check_mosaic.py` 用合成图片检查遮罩和文件保护。还需用自己的样图确认模型能加载、输出目录可写。上述环境变量只在当前 PowerShell 会话及其子进程生效。要从资源管理器双击启动，请在 Windows 用户环境变量中保存同名路径，再从新会话启动。未设置时程序会尝试维护者电脑上的默认路径。
+
+## 日常操作
+
+建议以普通用户身份运行，可自行给 `Mosaic.exe` 创建快捷方式。若以管理员身份启动后无法拖入文件，请使用「添加图片」或「添加文件夹」。
 
 支持静态 PNG、JPG、JPEG、WebP 和 BMP。首次加载模型需要几秒，保持窗口打开可复用模型。无需启动 Photoshop、AstrBot 或 ComfyUI 服务。
 
@@ -20,8 +41,6 @@
 
 当前默认阈值 0.20，漏检可降低或换模式，误判多可提高。外扩默认 15 像素，对合并的遮罩执行一次圆角外扩，不叠加原图节点的额外膨胀与羽化。若覆盖太多可选择贴合轮廓并调低外扩。颗粒按整图长边的 1.2% 向上取整，最小 4 像素，覆盖区域内用不透明度 100% 的像素化结果代替高斯模糊。自动选框和外扩有可能覆盖相邻内容。原聊天工作流和会话设置保持不变。
 
-## 本机运行
+## 文件位置
 
-程序使用 Windows .NET Framework 和本机已有的 ComfyUI 整合包。默认路径为 D:\Users\69493\Desktop\ComfyUI-aki-v1.4，可通过 PIXIV_COMFY_HOME 指向其他含 python\python.exe 和 models\ultralytics 的可信整合包根目录。仅加载可信本地权重。程序不上传图片，也不调用生图接口。
-
-在本目录运行 PowerShell 脚本 .\build.ps1 编译 Mosaic.exe。仅移动快捷方式，保留程序、mosaic.py 和上一级的 autofilter2.json 的相对位置。以整合包的 Python 运行 check_mosaic.py 可复测合成图上的类别筛选、遮罩和文件保护。
+保留 `Mosaic.exe`、`mosaic.py` 和上一级 [autofilter2.json](../autofilter2.json) 的相对位置。可移动快捷方式。程序在本地处理图片，不调用生图接口。
