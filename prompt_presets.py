@@ -6,8 +6,10 @@ from pathlib import Path
 from typing import Any
 
 try:
+    from .nai_text import split_nai_text_tail
     from .tag_cleaner import join_prompt_parts
 except ImportError:  # pragma: no cover - direct script-style imports.
+    from nai_text import split_nai_text_tail
     from tag_cleaner import join_prompt_parts
 
 DEFAULT_QUALITY_TAGS = "masterpiece, best quality, score_7, safe,"
@@ -635,7 +637,8 @@ def extract_artist_preset_switch(
         Tuple of (1-based preset index, cleaned prompt, user-facing error).
     """
     text = str(prompt or "").strip()
-    match = _ARTIST_PRESET_SWITCH_RE.search(text)
+    visual, _ = split_nai_text_tail(text)
+    match = _ARTIST_PRESET_SWITCH_RE.search(visual)
     if not match:
         return None, text, None
     raw_index = match.group("index")

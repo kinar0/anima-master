@@ -377,7 +377,8 @@ def extract_nai_text_request(value: str, *, include_dialogue: bool = True) -> tu
     """Extract only explicit literal requests; quoted outfits/metaphors stay visual."""
     visual, payload = split_nai_text_tail(value)
     if payload is not None:
-        return visual, NaiTextRequest(tuple(payload.split("\n\n")), payload, source=value)
+        passages = re.split(r"\r?\n\r?\n", payload)
+        return visual, NaiTextRequest(tuple(passages), payload, source=value)
     spans = []
     for match in _LITERAL_RE.finditer(value):
         prefix = re.split(r"[。！？；;\n，,]", value[:match.start()])[-1]

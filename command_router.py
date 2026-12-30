@@ -2,6 +2,7 @@ import re
 
 try:
     from .command_catalog import build_help_text
+    from .nai_text import split_nai_text_tail
     from .agent_tools.comfyui_sizes import (
         GENERATION_SIDE_MULTIPLE,
         MAX_GENERATION_SIDE,
@@ -10,6 +11,7 @@ try:
     )
 except ImportError:  # pragma: no cover - direct script-style import.
     from command_catalog import build_help_text
+    from nai_text import split_nai_text_tail
     from agent_tools.comfyui_sizes import (
         GENERATION_SIDE_MULTIPLE,
         MAX_GENERATION_SIDE,
@@ -18,7 +20,7 @@ except ImportError:  # pragma: no cover - direct script-style import.
     )
 
 _ROUTE_PREFIX_RE = re.compile(r"^\s*/?", re.IGNORECASE)
-_SPACES_RE = re.compile(r"\s+")
+_COMMAND_SEPARATOR_RE = re.compile(r"^[\s，,：:]+")
 # Chinese descriptions may directly follow a leading size without a space.
 # Keep a boundary after the height so longer numbers and filenames do not match.
 _SIZE_VALUE_END = r"(?=$|\s|[：:,，;；。!！?？（(\u3400-\u9fff])"
@@ -78,13 +80,16 @@ def parse_generation_size(
         Cleaned prompt, selected size, and an optional user-facing error.
     """
     prompt = str(text or "").strip()
+    # Search only before native lettering. Match offsets still point into
+    # the original prompt, including any untouched character blocks.
+    visual, _ = split_nai_text_tail(prompt)
     size_match = None
     for pattern in (
         rf"(?<!\S)--(?:尺寸|分辨率)\s*(?:=|＝|:|：)?\s*{_SIZE_VALUE_PATTERN}",
         rf"(?:尺寸|分辨率)\s*(?:为|是|=|＝|:|：)?\s*{_SIZE_VALUE_PATTERN}",
         rf"^\s*(?:(?:-[rRtT]|-[sS]\d+)\s+)*(?P<bare_size>{_SIZE_VALUE_PATTERN}\s*[：:,，]?)",
     ):
-        size_match = re.search(pattern, prompt, flags=re.IGNORECASE)
+        size_match = re.search(pattern, visual, flags=re.IGNORECASE)
         if size_match:
             break
 
@@ -100,7 +105,7 @@ def parse_generation_size(
             rf"(?:尺寸|分辨率)\s*(?:为|是|=|＝|:|：)?\s*(?P<alias>{aliases})(?=$|\s|[：:,，])",
             rf"^\s*(?:(?:-[rRtT]|-[sS]\d+)\s+)*(?P<bare_size>(?P<alias>{aliases})(?=$|\s|[：:,，])\s*[：:,，]?)",
         ):
-            size_match = re.search(pattern, prompt, flags=re.IGNORECASE)
+            size_match = re.search(pattern, visual, flags=re.IGNORECASE)
             if size_match:
                 break
         valid_candidates = [
@@ -124,10 +129,19 @@ def parse_generation_size(
         if "bare_size" in size_match.re.groupindex
         else size_match.span()
     )
-    cleaned = (prompt[: size_span[0]] + " " + prompt[size_span[1] :]).strip()
-    cleaned = re.sub(r"^[\s,，;；:：]+|[\s,，;；:：]+$", "", cleaned)
-    cleaned = re.sub(r"([,，;；])\s*[,，;；]+", r"\1", cleaned)
-    cleaned = _SPACES_RE.sub(" ", cleaned)
+    # Only tidy the gap left by the switch. Blank lines delimit NAI text
+    # passages and single line breaks separate dialogue script entries.
+    left = prompt[:size_span[0]].rstrip(" \t")
+    right = prompt[size_span[1]:].lstrip(" \t")
+    if not left:
+        cleaned = re.sub(r"^[\s,，;；:：]+", "", right)
+    elif not right:
+        cleaned = left.rstrip(" \t\r\n,，;；")
+    elif left.endswith((",", "，", ";", "；")) and right.startswith((",", "，", ";", "；")):
+        cleaned = left + right.lstrip(",，;；")
+    else:
+        separator = "" if left[-1].isspace() or right[0].isspace() else " "
+        cleaned = left + separator + right
     if selected and not is_valid_generation_size(*selected):
         return (
             cleaned,
@@ -148,10 +162,9 @@ def normalize_route_text(text: str) -> str:
         text: Raw chat text.
 
     Returns:
-        Text with the optional leading slash and repeated spaces removed.
+        Text without the optional leading slash, preserving prompt whitespace.
     """
-    text = _ROUTE_PREFIX_RE.sub("", str(text or "")).strip()
-    return _SPACES_RE.sub(" ", text)
+    return _ROUTE_PREFIX_RE.sub("", str(text or "")).strip()
 
 
 def parse_hard_route(text: str) -> tuple[str, str] | None:
@@ -171,7 +184,7 @@ def parse_hard_route(text: str) -> tuple[str, str] | None:
     for prefix in prefixes:
         if not lowered.startswith(prefix.lower()):
             continue
-        rest = normalized[len(prefix) :].strip(" ，,：:")
+        rest = _COMMAND_SEPARATOR_RE.sub("", normalized[len(prefix):])
         if not rest:
             return "help", ""
         rest_lower = rest.lower()
@@ -199,7 +212,7 @@ def parse_hard_route(text: str) -> tuple[str, str] | None:
             remainder = rest[len(keyword):]
             if remainder and remainder[0] not in " \t\r\n，,：:":
                 continue
-            return action, remainder.strip(" ，,：:")
+            return action, _COMMAND_SEPARATOR_RE.sub("", remainder).rstrip(" ，,：:")
         action_map = [
             ("help", "help"),
             ("帮助", "help"),
@@ -302,7 +315,7 @@ def parse_hard_route(text: str) -> tuple[str, str] | None:
                 and remainder[0] not in " \t\r\n，,：:"
             ):
                 continue
-            prompt = rest[len(keyword) :].strip(" ，,：:")
+            prompt = _COMMAND_SEPARATOR_RE.sub("", remainder)
             return action, prompt
         if prefix.lower() != "anm":
             return None
@@ -315,12 +328,12 @@ def parse_hard_route(text: str) -> tuple[str, str] | None:
         r"(帮助|指令表|指令|菜单|help|状态|status|诊断|部署诊断|diagnose|diagnosis|调试状态|调试|debug_status|debug|画一张|画个|画|生图|生成|改图|重绘|风格化|放大|高清修复|高清|抠图|去背景|去除背景|解析法术|法术解析|读取法术|提取提示词|读取提示词|反推提示词|图片反推|反推)"
         r"\s*(.*)$",
         normalized,
-        flags=re.IGNORECASE,
+        flags=re.IGNORECASE | re.DOTALL,
     )
     if not natural:
         return None
     verb = natural.group(1)
-    prompt = natural.group(2).strip(" ，,：:")
+    prompt = _COMMAND_SEPARATOR_RE.sub("", natural.group(2))
     if verb.lower() == "help" or verb in {"帮助", "指令表", "指令", "菜单"}:
         return "help", prompt
     if verb.lower() == "status" or verb == "状态":

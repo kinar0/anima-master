@@ -9,8 +9,10 @@ import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from agent_tools.comfyui_workflows import custom_t2i_workflow
+from command_router import parse_generation_size, parse_hard_route
 from generation_task import insert_manual_prompt_suffix, split_manual_prompt_suffix
 from nai_text import NaiTextRequest, extract_nai_text_request, split_nai_text_tail
+from scene_direct import direct_plan
 from test_prompt_direct_writer import run, semantic_character, plan
 from test_prompt_strategy import _pipeline
 
@@ -37,6 +39,45 @@ def test_existing_post_lettering_switch_avoids_duplicate_native_dialogue():
     assert extract_nai_text_request('甲说：“你好”', include_dialogue=False)[1].texts == ()
     assert extract_nai_text_request('漫画台词：甲：“你好”', include_dialogue=False)[1].texts == ()
     assert extract_nai_text_request('招牌写着“你好”', include_dialogue=False)[1].texts == ('你好',)
+
+
+@pytest.mark.parametrize("command", ["/anm", "/anima generate", "/comfyui 生图", "用 anm帮我生成"])
+def test_chat_preserves_native_paragraphs_and_script_lines(command):
+    body = "无优化 comic Text: A  B\n下一行\n\n第二段\n\nC#："
+    assert parse_hard_route(f"{command}\n{body}") == ("generate", body)
+    script = "漫画台词：甲：你好\n乙：再见\n正向提示词：两人站立"
+    action, prompt = parse_hard_route(f"{command} {script}")
+    assert action == "generate" and prompt == script
+    assert extract_nai_text_request(prompt)[1].texts == ("你好", "再见")
+
+
+@pytest.mark.parametrize("newline", ["\n", "\r\n"])
+def test_size_and_scoped_text_keep_multiline_passages(newline):
+    parts = ["第一行" + newline + "第二行", "看  这里", "尺寸 1024x1024", "C#，"]
+    payload = (newline * 2).join(parts)
+    body = "-r 漫画 Text: " + payload
+    assert parse_generation_size(body, []) == (body, None, None)
+    assert parse_generation_size("-r 832x1216 漫画 Text: " + payload, []) == (
+        body, (832, 1216), None)
+    _, request = extract_nai_text_request(body)
+    assert request.payload == payload
+    assert request.texts == tuple(parts)
+
+
+def test_direct_chat_keeps_separate_character_tails_through_workflow():
+    payload = "早上好\n\n今晚有惊喜~\n\n我要表白！\n\n风纪委员"
+    body = f"-T 祥子@50,50 爱音@80,50 comic | 祥子：speech bubble Text: {payload} | 爱音：Text: 嗯？\n\n-s99"
+    _, prompt = parse_hard_route("/anm 832x1216 " + body)
+    prompt, size, error = parse_generation_size(prompt, [])
+    assert not error and size == (832, 1216)
+    base, summary = direct_plan(prompt, {})
+    rows = json.loads(json.dumps(summary["nai_characters"], ensure_ascii=False))
+    graph = custom_t2i_workflow({"custom_workflow_path": "nai_api.json"}, base,
+                                "", *size, 28, 6, 1, nai_characters=rows)
+    selector = next(n["inputs"] for n in graph.values() if n["class_type"] == "CharacterPromptSelect")
+    for name, expected in (("character1", payload), ("character2", "嗯？\n\n-s99")):
+        value = graph[selector[name][0]]["inputs"]["comfyui_prompt"]
+        assert split_nai_text_tail(value)[1] == expected
 
 
 def test_tail_is_opaque_to_suffix_and_literal_hash_is_not_a_manual_switch():
