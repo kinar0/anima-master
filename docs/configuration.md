@@ -13,19 +13,20 @@
 
 ## 最低启动清单
 
-能发起生图前，至少确认这些配置：
+新安装先按[快速开始](quickstart.md)选择工作流。下列字段适用于内置 Anima，文件名示例来自 [配置定义](../_conf_schema.json)。
 
 ```text
-comfyui_base_url = AstrBot 能访问到的 ComfyUI 地址
-workflow = 插件支持的工作流预设
-unet_name = ComfyUI 中的模型文件名
-clip_name = ComfyUI 中的文本编码器文件名
-vae_name = ComfyUI 中的 VAE 文件名
+comfyui_base_url = http://127.0.0.1:8188
+workflow = anima_t2i
+custom_workflow_enabled = false
+unet_name = anima_baseV10.safetensors
+clip_name = qwen_3_06b_base.safetensors
+vae_name = qwen_image_vae.safetensors
 ```
 
-多数用户可以先用绘世启动器、ComfyUI portable 或自己的脚本手动启动 ComfyUI。如果开启 `auto_start`，还必须填写 `startup_command`。不开 `auto_start` 时，不需要填写启动命令。
+内置工作流还需要 ComfyUI-Easy-Use 的 `easy cleanGpuUsed` 节点。三项名称以 ComfyUI 对应加载器列出的选项为准。**启用自定义工作流后，生成前仍检查三项名称**，包括 NAI。若模型字段已隐藏，先关闭自定义工作流，填好后保存，再开启自定义工作流。
 
-这些项目主要分布在“ComfyUI 连接”和“出图参数”两个配置组里。
+在「ComfyUI 连接」和「出图参数」里核对设置。首次可手动启动 ComfyUI，只有开启 `auto_start` 才需要填写 `startup_command`。要使用中文优化，另在 AstrBot 配好会话主模型或填写 `prompt_builder_provider_id`。
 
 ## 预设
 
@@ -74,11 +75,11 @@ vae_name = ComfyUI 中的 VAE 文件名
 
 ### NovelAI（NAI）工作流
 
-2026-10-15 原生文字补充：带明确文字的优化请求自动复用逐实例 writer，即使未写 `-r` 也按画格/角色实例分配台词。对白各进所属实例 `Text:` 尾段，旁白等无主文字保留画格与位置说明后进入 base；不是将全篇台词集中到 base。没有文字需求时仍按下文普通/`-r` 边界处理。raw/关闭优化只保留显式原生尾段，不自动绑定；已有发送前排字开关保持独立。详见 [NAI 原生文字生成](NAI原生文字生成.md)。
+普通优化请求保留整体提示词，遇到对白或牌子上的文字也不会自动切换到 `-r`。显式 `-r` 由写词模型按角色实例分配文字，`-T` / `-t` 则由用户直接填写坐标和各自的提示词。两种模式互斥。原样模式可直接填写 `Text:` 尾段。见 [NAI 原生文字生成](NAI原生文字生成.md)和[取景台](爱祥取景台.md)。
 
 支持通过 ComfyUI 的 `ComfyUI_RS_NAI_API_Request` 中的 `NovelAIGenerator`
 调用 NAI。账户认证仍由该 ComfyUI 扩展管理；AstrBot 继续连接 ComfyUI 地址。
-无需在 AstrBot 中另外填写 NAI 密钥，也不使用本地 Anima 模型加载器。
+NAI 工作流本身不加载本地 Anima 权重。请先通过上面的通用就绪检查，并确认示例的 `Textbox` 节点已安装，详见[节点清单](quickstart.md#路线-b-novelai)。
 
 本仓库的 `nai.json` 是可视化编辑格式；配套的 `nai_api.json` 是供插件提交的
 API 格式，保留已连接的生成链和采样设置，以中性占位词替换示例提示词。
@@ -129,9 +130,9 @@ NAI 提示词支持生成节点上的直接字符串，以及经 `Textbox`、
 正负共用输入会在提交前报错。该接入不是 NAI 专用提示词优化器；生成质量仍需
 结合 NAI 模型调整质量词、画师词等配置。
 
-`-r` 模式会在提交的 API 图中连接 `CharacterPromptSelect`，为每个实例提供
+`-r` 和 `-T` 模式会在提交的 API 图中连接 `CharacterPromptSelect`，为每个实例提供
 独立的 `ComfyUIToNovelAIV4` 角色提示词与 0–1 坐标。仓库内的
-`nai_api.json` 无需预先保留示例角色输入；不带 `-r` 时不增加角色节点。
+`nai_api.json` 无需预先保留示例角色输入。普通整体提示词模式不增加角色节点。
 布局模型从完整原文判断是否存在可见人物之间的明确动作，不依赖固定动作词组；有明确动作时，主动方的角色框使用
 `source#hug`，被拥抱方使用 `target#hug`；若双方相互拥抱，则两边各用
 `mutual#hug`。`#` 后只能是一项 Danbooru 动作 tag，不能接逗号分隔的多个
