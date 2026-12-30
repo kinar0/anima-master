@@ -457,7 +457,14 @@ def build_semantic_plan_prompt(user_prompt: str) -> str:
         "都不能使用 omit。operation=replace 表示新值替代旧值；"
         "operation=additive 表示新旧值都保持可见。紧贴姓名之前的特征只属于该人"
         "（扶她千早爱音只表示千早爱音是 futanari）；futanari 不属于 chest_size。"
-        "both/all/双方/两人/都 等共享范围词的要求必须复制到每个受影响角色。\n\n"
+        "both/all/双方/两人/都 等共享范围词的要求必须复制到每个受影响角色。\n"
+        "逐人复核 appearance_changes：直接描述本图外貌也属于明确要求，无须出现“改成”或“变为”。"
+        "提取姓名后，逐项检查姓名前连续的修饰语和后文对该人的描述，不能随姓名截短而丢掉特征。"
+        "例如“两位成年演员，银色短发绿眼的林岚和陈溪合影”，林岚须分别记录 hair_color、"
+        "hair_length、eye_color 三项 replace，source_text 可共用“银色短发绿眼的林岚”，"
+        "陈溪没有这些要求。仅要求短发时只记录 hair_length，不推断发色、发型或瞳色。"
+        "明确共存和不可见仍分别用 additive 和 omit。不要把否定掉的造型、台词里的词、"
+        "其他人的特征或背景图案当成本人的外貌。没有明确外貌要求才填 []。\n\n"
         f"用户请求：{user_prompt}"
     )
 

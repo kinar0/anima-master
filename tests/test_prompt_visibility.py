@@ -62,6 +62,77 @@ def test_nai_camera_and_room_corner_are_not_profile_horns():
     assert filter_character_appearance_prose(text, ("horns",), frozenset(), preserve_matching=True) == text
 
 
+def test_direct_appearance_instructions_survive_planner_repair():
+    from danbooru_semantic import build_semantic_plan_prompt, build_semantic_plan_repair_prompt
+
+    request = "两位成年演员，蓝色短发红眼的角色甲和角色乙合影"
+    initial = build_semantic_plan_prompt(request)
+    repair = build_semantic_plan_repair_prompt(request, "{}", ("缺少角色",))
+    assert repair.startswith(initial)
+    assert "直接描述本图外貌也属于明确要求" in initial
+    assert "姓名前连续的修饰语" in initial
+    assert "仅要求短发时只记录 hair_length" in initial
+    assert "陈溪没有这些要求" in initial
+
+
+@pytest.mark.parametrize("reported", [(), ("hair_length",), ("hair_length", "eye_color")])
+def test_nai_profile_corrections_follow_instance_and_planned_dimensions(reported):
+    from dataclasses import replace
+    from agent_tools.comfyui_workflows import custom_t2i_workflow
+    from test_prompt_direct_writer import Resolver
+
+    class Profiles(Resolver):
+        def cached_outfit_profiles_for_prompt(self, prompt):
+            result = super().cached_outfit_profiles_for_prompt(prompt)
+            return replace(result, character_appearance_profiles=tuple(
+                (names, tag, (*facts, "long_hair"))
+                for names, tag, facts in result.character_appearance_profiles
+            ))
+
+    phrase = "短发红眼的角色甲"
+    changes = [dict(dimension=key, operation="replace", source_text=phrase) for key in reported]
+    writer = plan([
+        ("character_b", "girl, blue_hair, long_hair, yellow_eyes", .25),
+        ("character_a", "girl, pink_hair, short_hair, red_eyes, 短发红眼的成年演员微笑。", .75),
+    ])
+    result, calls = run(
+        f"-r 两位成年演员，{phrase}和角色乙合影",
+        {"characters": [semantic_character("角色甲", changes=changes), semantic_character("角色乙")]},
+        writer, resolver=Profiles(),
+    )
+    assert len(calls) == 2
+    assert "姓名前连续的修饰语" in calls[0]["prompt"]
+    b, a = result.summary["nai_characters"]
+    assert "long_hair" in b["prompt"] and "yellow_eyes" in b["prompt"]
+    assert "pink_hair" in a["prompt"] and "微笑" in a["prompt"]
+    corrections = result.summary.get("nai_appearance_profile_corrections", [])
+    expected = set()
+    for key, new, old in (("hair_length", "short_hair", "long_hair"),
+                          ("eye_color", "red_eyes", "grey_eyes")):
+        assert (new in a["prompt"]) == (key in reported)
+        assert (old in a["prompt"]) == (key not in reported)
+        if key not in reported:
+            expected.add(old)
+    if expected:
+        correction, = corrections
+        assert correction["character_index"] == 1
+        assert correction["anchor_id"] == "target_1"
+        assert correction["name"] == "character_a"
+        assert correction["opened_dimensions"] == sorted(reported)
+        assert set(correction["restored_tags"]) == expected
+        assert "red_eyes" in correction["removed_spans"]
+        assert ("short_hair" in correction["removed_spans"]) == ("hair_length" not in reported)
+    else:
+        assert not corrections
+        assert "短发红眼" in a["prompt"]
+        graph = custom_t2i_workflow(
+            {"custom_workflow_path": "nai_api.json"}, result.final_prompt, "blurry",
+            1024, 1536, 28, 6, 123, nai_characters=result.summary["nai_characters"],
+        )
+        selector = graph[graph["1"]["inputs"]["characterPrompts"][0]]["inputs"]
+        assert graph[selector["character2"][0]]["inputs"]["comfyui_prompt"] == a["prompt"]
+
+
 def test_nai_matching_weighted_profile_tag_is_not_doubled_or_damaged():
     result, _ = run(
         "-r 角色甲站立", {"characters": [semantic_character("角色甲")]},

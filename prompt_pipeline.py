@@ -1659,6 +1659,7 @@ def filter_character_appearance_prose(
     appearance_tags: tuple[str, ...],
     override_dimensions: frozenset[str],
     *, preserve_matching: bool = False,
+    removed_spans: list[str] | None = None,
 ) -> str:
     """Filter locked appearance, optionally retaining facts that match the profile.
 
@@ -1667,6 +1668,7 @@ def filter_character_appearance_prose(
         appearance_tags: The wearer's saved appearance facts.
         override_dimensions: Dimensions opened by grounded user changes.
         preserve_matching: Keep supported English/Chinese wording for NAI prose.
+        removed_spans: Optional trace of the exact profile-filtered fragments.
 
     Returns:
         Text with conflicting locked appearance removed.
@@ -1688,10 +1690,14 @@ def filter_character_appearance_prose(
         matched_dimensions = appearance_dimensions(match.group()) & locked_dimensions
         # A compound span such as "short pink hair" must satisfy both facts,
         # not just the colour while silently preserving an incorrect length.
-        return match.group() if preserve_matching and matched_dimensions and all(
+        if preserve_matching and matched_dimensions and all(
             any(stable <= facts for stable in stable_by_dimension[dimension])
             for dimension in matched_dimensions
-        ) else ""
+        ):
+            return match.group()
+        if removed_spans is not None:
+            removed_spans.append(match.group())
+        return ""
 
     result = str(text or "")
     for dimension in _APPEARANCE_DIMENSION_PATTERNS:
@@ -6248,11 +6254,14 @@ class PromptPipeline:
                     saved = tuple(tag for tag in wearer.appearance_tags
                                   if appearance_dimension(tag) not in omitted)
                     expressed_dimensions = appearance_dimensions(character["prompt"])
+                    removed_spans: list[str] = []
                     # Remove only the profile-controlled appearance spans, keeping
                     # the surrounding actions, clothing and natural language intact.
                     text = ", ".join(
                         part if part == character["name"] or re.match(r"^(?:source|target|mutual)#", part, re.I)
-                        else filter_character_appearance_prose(part, saved, opened, preserve_matching=True)
+                        else filter_character_appearance_prose(
+                            part, saved, opened, preserve_matching=True, removed_spans=removed_spans,
+                        )
                         for part in split_tags(character["prompt"])
                     )
                     text = _without_omitted_appearance(text, omitted)
@@ -6260,9 +6269,17 @@ class PromptPipeline:
                                    if appearance_dimension(tag) in expressed_dimensions
                                    and appearance_dimension(tag) not in replacement)
                     written_tags = {normalize_tag_key(part) for part in split_tags(text)}
-                    text = ", ".join(part for part in (
-                        text, ", ".join(tag for tag in stable if normalize_tag_key(tag) not in written_tags)
-                    ) if part)
+                    restored = [tag for tag in stable if normalize_tag_key(tag) not in written_tags]
+                    text = ", ".join(part for part in (text, ", ".join(restored)) if part)
+                    if removed_spans:
+                        summary.setdefault("nai_appearance_profile_corrections", []).append({
+                            "character_index": instance_index,
+                            "name": character["name"],
+                            "anchor_id": wearer.target_anchor_id,
+                            "opened_dimensions": sorted(opened),
+                            "removed_spans": list(dict.fromkeys(removed_spans)),
+                            "restored_tags": restored,
+                        })
                     # A removal for one wearer must not become a stale tag or
                     # forbidden slot for another wearer in the same image.
                     scoped = build_wardrobe_authority(
