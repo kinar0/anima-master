@@ -2,9 +2,12 @@
 import asyncio
 import base64
 import inspect
+import json
 import logging
 import re
 import secrets
+import shutil
+from datetime import datetime
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -43,6 +46,17 @@ STUDIO_PRESET_SIZES = [
 ]
 _R_SWITCH_RE = re.compile(r"(?<!\S)-[rR](?=$|[\s,，;；])")
 _COLOR_PALETTE = ("pink", "blue", "gold", "sage", "violet", "coral")
+DEFAULT_COLLECT_DIR = Path(r"D:\works\大四\角色设计\dream_video_pilot\04_不需要做梦_分镜\取景台选图")
+_DATA_IMAGE_RE = re.compile(r"^data:image/(png|jpeg|jpg|webp);base64,(.+)$", re.IGNORECASE | re.DOTALL)
+_ALLOWED_IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
+
+
+def _safe_filename_token(value: str, fallback: str = "未分组", max_len: int = 40) -> str:
+    cleaned = re.sub(r'[<>:"/\\|?*\x00-\x1f]+', "_", str(value or "").strip())
+    cleaned = re.sub(r"\s+", "_", cleaned).strip("._")
+    if not cleaned:
+        return fallback
+    return cleaned[:max_len]
 
 
 def _validate_studio_size(value: object) -> tuple[int, int]:
@@ -180,6 +194,10 @@ class SceneStudio:
         self.task = None
         self.job = {"state": "idle"}
 
+    def _collect_dir(self) -> Path:
+        configured = str((getattr(self.plugin, "config", None) or {}).get("studio_collect_dir") or "").strip()
+        return Path(configured) if configured else DEFAULT_COLLECT_DIR
+
     async def options(self):
         entries = artist_preset_list(apply_config_preset(dict(self.plugin.config)))
         characters, outfit_sets = _build_character_catalog(self.plugin)
@@ -189,6 +207,116 @@ class SceneStudio:
             "outfitSets": outfit_sets,
             "sizes": STUDIO_PRESET_SIZES,
             "maxPixels": MAX_STUDIO_PIXELS,
+            "collectDir": str(self._collect_dir()),
+        }
+
+    def collect(self, data: dict) -> dict:
+        if not isinstance(data, dict):
+            raise ValueError("收藏数据格式无效。")
+        tag_raw = str(data.get("tag") or "").strip()
+        note_raw = str(data.get("note") or "").strip()
+        command_raw = str(data.get("command") or "").strip()
+        size_raw = str(data.get("size") or "").strip()
+        artist_raw = str(data.get("artist") or "").strip()
+        prompt_raw = str(data.get("prompt") or "").strip()
+        seed_raw = str(data.get("seed") if data.get("seed") is not None else "").strip()
+        manual = data.get("manual")
+        actors = data.get("actors") if isinstance(data.get("actors"), list) else []
+
+        source_path_raw = str(data.get("sourcePath") or "").strip()
+        image_data_url = str(data.get("image") or "").strip()
+
+        src_file: Path | None = None
+        if source_path_raw:
+            candidate = Path(source_path_raw)
+            if candidate.is_file() and candidate.suffix.lower() in _ALLOWED_IMAGE_EXTS:
+                src_file = candidate
+
+        decoded_bytes: bytes | None = None
+        ext = ""
+        if src_file is not None:
+            ext = src_file.suffix.lower()
+            if ext == ".jpeg":
+                ext = ".jpg"
+        else:
+            match = _DATA_IMAGE_RE.match(image_data_url)
+            if not match:
+                raise ValueError("缺少可保存的图片数据。")
+            fmt = match.group(1).lower()
+            ext = ".jpg" if fmt in ("jpeg", "jpg") else f".{fmt}"
+            try:
+                decoded_bytes = base64.b64decode(match.group(2), validate=True)
+            except Exception as exc:
+                raise ValueError("图片数据编码无效。") from exc
+            if not decoded_bytes:
+                raise ValueError("图片内容为空。")
+
+        collect_dir = self._collect_dir()
+        collect_dir.mkdir(parents=True, exist_ok=True)
+        now = datetime.now()
+        stamp = now.strftime("%Y%m%d_%H%M%S")
+        safe_tag = _safe_filename_token(tag_raw, fallback="未分组")
+        seed_token = _safe_filename_token(seed_raw, fallback=secrets.token_hex(3), max_len=16)
+        filename = f"{stamp}_{safe_tag}_{seed_token}{ext}"
+        dest = collect_dir / filename
+        if dest.exists():
+            filename = f"{stamp}_{safe_tag}_{seed_token}_{secrets.token_hex(2)}{ext}"
+            dest = collect_dir / filename
+
+        if src_file is not None:
+            shutil.copy2(src_file, dest)
+        else:
+            dest.write_bytes(decoded_bytes or b"")
+
+        record = {
+            "time": now.strftime("%Y-%m-%d %H:%M:%S"),
+            "file": filename,
+            "path": str(dest),
+            "tag": tag_raw or "未分组",
+            "note": note_raw,
+            "command": command_raw,
+            "size": size_raw,
+            "seed": seed_raw,
+            "artist": artist_raw,
+            "manual": manual,
+            "prompt": prompt_raw,
+            "actors": actors,
+        }
+        jsonl_path = collect_dir / "inbox.jsonl"
+        with jsonl_path.open("a", encoding="utf-8") as fh:
+            fh.write(json.dumps(record, ensure_ascii=False) + "\n")
+
+        md_path = collect_dir / "选图记录.md"
+        if not md_path.exists():
+            md_path.write_text(
+                "# 取景台选图收件箱\n\n"
+                "> 从 AstrBot 取景台「收藏到项目」一键送入的原图与直觉备注，供 Gemini 与作者直接看图接戏。\n\n",
+                encoding="utf-8",
+            )
+        meta_bits = [bit for bit in (size_raw, f"seed {seed_raw}" if seed_raw else "", f"画师 {artist_raw}" if artist_raw else "") if bit]
+        meta_line = " · ".join(meta_bits)
+        md_lines = [
+            f"## [{record['tag']}] {filename}（{record['time']}）",
+            f"- 图片：[{filename}](./{filename})",
+        ]
+        if note_raw:
+            md_lines.append(f"- 备注：{note_raw}")
+        if meta_line:
+            md_lines.append(f"- 参数：{meta_line}")
+        if command_raw:
+            md_lines.append(f"- 指令：`{command_raw}`")
+        md_lines.append("")
+        with md_path.open("a", encoding="utf-8") as fh:
+            fh.write("\n".join(md_lines) + "\n")
+
+        return {
+            "ok": True,
+            "file": filename,
+            "path": str(dest),
+            "index": str(md_path),
+            "jsonl": str(jsonl_path),
+            "dir": str(collect_dir),
+            "tag": record["tag"],
         }
 
     async def status(self):
@@ -276,6 +404,7 @@ class SceneStudio:
             image = await asyncio.to_thread(path.read_bytes)
             self.job = {
                 **self.job, "state": "done", "seed": result.get("seed", seed),
+                "outputPath": str(path),
                 "image": f"data:image/{mime};base64," + base64.b64encode(image).decode("ascii"),
             }
         except Exception as exc:

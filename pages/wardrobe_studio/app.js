@@ -42,6 +42,7 @@ let actors = [
   makeActor('togawa_sakiko', 69, 45, 'builtin_date_togawa_sakiko'),
 ];
 let busy = false, nextSlot = 0, slots = [null, null], album = [], number = 0, ready = false;
+let collectDirPath = '', lastCollectTag = '', activeCollectItem = null;
 
 const POS_WORDS = {
   '左上': [25, 30], '左下': [25, 72], '右上': [75, 30], '右下': [75, 72],
@@ -747,12 +748,18 @@ function draw() {
     const img = new Image(); img.src = item.image; img.alt = item.name; box.append(img);
     box.onclick = () => { $('full').src = item.image; $('viewer').showModal(); };
     const actions = document.createElement('div'); actions.className = 'actions';
+    if (ready) {
+      const collectBtn = action(item.collectedTag ? `✓ 已收藏(${item.collectedTag})` : '★ 收藏到项目', () => openCollectDialog(item));
+      collectBtn.className = 'collect-btn' + (item.collectedTag ? ' saved' : '');
+      actions.append(collectBtn);
+    }
     if (item.settings) actions.append(action('恢复参数', () => restore(item)));
     actions.append(action('铺到底图', () => underlay(item)), action('保存图片', () => {
       const a = document.createElement('a'); a.href = item.image; a.download = item.name; a.click();
     }), action('换图', () => pick(i)));
     const info = document.createElement('div'); info.className = 'info';
-    info.textContent = item.settings ? '种子 ' + item.seed + ' · ' + item.settings.size + '\n' + spell(item.settings) : item.name;
+    const baseInfo = item.settings ? '种子 ' + item.seed + ' · ' + item.settings.size + '\n' + spell(item.settings) : item.name;
+    info.textContent = item.collectedFile ? `已收藏 [${item.collectedTag}] ${item.collectedFile}\n` + baseInfo : baseInfo;
     slot.append(actions, info);
   });
   album.forEach(item => {
@@ -763,6 +770,61 @@ function draw() {
 }
 function put(item, i) { album.unshift(item); album = album.slice(0, 16); slots[i] = item; draw(); }
 $('close').onclick = () => $('viewer').close();
+function openCollectDialog(item) {
+  if (!ready) return status('请先在已连接的 AstrBot 插件页使用「收藏到项目」。', true);
+  activeCollectItem = item;
+  $('collectThumb').src = item.image;
+  $('collectTag').value = item.collectedTag || lastCollectTag || '';
+  $('collectNote').value = item.collectedNote || '';
+  const meta = item.settings
+    ? `${item.settings.size} · seed ${item.seed ?? ''}${collectDirPath ? '\n目标：' + collectDirPath : ''}`
+    : `${item.name}${collectDirPath ? '\n目标：' + collectDirPath : ''}`;
+  $('collectMeta').textContent = meta;
+  $('collectDialog').showModal();
+  $('collectTag').focus();
+}
+$('collectClose').onclick = () => $('collectDialog').close();
+$('collectCancel').onclick = () => $('collectDialog').close();
+$('collectForm').onsubmit = async e => {
+  e.preventDefault();
+  if (!activeCollectItem || !bridge) return;
+  const item = activeCollectItem;
+  const tag = $('collectTag').value.trim();
+  const note = $('collectNote').value.trim();
+  const btn = $('collectSubmit');
+  btn.disabled = true;
+  btn.textContent = '保存中…';
+  try {
+    const s = item.settings;
+    const artistOpt = s?.artist ? [...$('artist').options].find(o => o.value === s.artist) : null;
+    const payload = {
+      tag,
+      note,
+      sourcePath: item.outputPath || '',
+      image: item.image,
+      command: s ? `/anm ${s.size} ${spell(s)}` : '',
+      size: s ? s.size : '',
+      seed: item.seed ?? '',
+      artist: artistOpt ? artistOpt.textContent : '',
+      manual: s ? s.manual : null,
+      prompt: s ? s.prompt : '',
+      actors: s ? buildPayloadActors(s) : [],
+    };
+    const res = await bridge.apiPost('scene/collect', payload);
+    lastCollectTag = tag || lastCollectTag;
+    item.collectedTag = res.tag || tag || '未分组';
+    item.collectedNote = note;
+    item.collectedFile = res.file;
+    $('collectDialog').close();
+    draw();
+    status(`已收藏到项目：${res.file}（可直接在 Gemini 中查看选图记录）`);
+  } catch (err) {
+    status(err.message || '收藏失败，请检查插件日志。', true);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = '确认收藏到项目';
+  }
+};
 $('move').onclick = () => { slots[0] = slots[1]; slots[1] = null; draw(); };
 function pick(i) { nextSlot = i; $('file').click(); }
 $('import').onclick = () => pick(slots[0] ? 1 : 0);
@@ -797,7 +859,7 @@ async function generate() {
     }
     if (job.state !== 'done' || !job.image) throw Error(job.message || '没有取得图片');
     const ext = job.image.split(';')[0].split('/')[1];
-    put({ name: 'anima-' + job.seed + '-' + (++number) + '.' + ext, image: job.image, seed: job.seed, settings: s }, slots[0] ? 1 : 0);
+    put({ name: 'anima-' + job.seed + '-' + (++number) + '.' + ext, image: job.image, seed: job.seed, outputPath: job.outputPath || '', settings: s }, slots[0] ? 1 : 0);
     status('出图完成，已加入下方对比。');
   } catch (e) { status(e.message || '未取得结果，请先核对最近任务。', true); }
   finally { busy = false; $('run').textContent = '生成一张 ↗'; syncDynamicUI(); }
@@ -821,6 +883,7 @@ async function init() {
     if (Array.isArray(data.outfitSets)) outfitSets = data.outfitSets;
     if (Number.isInteger(data.maxPixels) && data.maxPixels > 0) maxPixels = data.maxPixels;
     if (Array.isArray(data.sizes) && data.sizes.length) fillSizePresets(data.sizes);
+    if (typeof data.collectDir === 'string') collectDirPath = data.collectDir;
     // Re-sync default actors against loaded catalog.
     actors = actors.map(a => {
       const c = findChar(a.charId);

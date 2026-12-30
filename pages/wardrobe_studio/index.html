@@ -71,5 +71,19 @@
 </section>
 </main>
 <dialog id="viewer"><button id="close" type="button">关闭 ×</button><img id="full" alt="大图"></dialog>
+<dialog id="collectDialog" class="collect-dialog">
+  <form id="collectForm" method="dialog">
+    <div class="row"><h2>收藏到项目</h2><button id="collectClose" type="button">×</button></div>
+    <div class="collect-body">
+      <img id="collectThumb" alt="预览">
+      <div class="collect-fields">
+        <label>段号 / 标签<input id="collectTag" type="text" placeholder="如 P261、P262_急刹"></label>
+        <label>一句话直觉备注<textarea id="collectNote" rows="3" placeholder="比如：蓝发糊脸感觉对，但爱音太笑了"></textarea></label>
+        <div id="collectMeta" class="small"></div>
+      </div>
+    </div>
+    <div class="buttons"><button id="collectCancel" type="button">取消</button><button id="collectSubmit" type="submit" class="primary">确认收藏到项目</button></div>
+  </form>
+</dialog>
 <script defer src="./app.js"></script>
 </body></html>

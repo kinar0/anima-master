@@ -246,6 +246,7 @@ class ComfyUIAgentPlugin(Star):
             ("scene/options", self.scene_options, ["GET"], "取景台画师组"),
             ("scene/render", self.scene_render, ["POST"], "取景台单张生图"),
             ("scene/status", self.scene_status, ["GET"], "取景台生成进度"),
+            ("scene/collect", self.scene_collect, ["POST"], "收藏取景台图片到项目"),
             ("artist-groups", self.get_artist_groups, ["GET"], "查看画师组"),
             ("artist-groups/save", self.save_artist_groups, ["POST"], "维护画师组"),
             ("artist-groups/preview", self.get_artist_group_preview, ["GET"], "查看画师组示例图"),
@@ -289,6 +290,11 @@ class ComfyUIAgentPlugin(Star):
 
     async def scene_status(self):
         return await self._dashboard_library_api(self._scene_studio.status)
+
+    async def scene_collect(self):
+        async def save():
+            return self._scene_studio.collect(await request.json(default={}))
+        return await self._dashboard_library_api(save)
 
     def _artist_group_dashboard_snapshot(self):
         return {

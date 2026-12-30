@@ -349,3 +349,58 @@ def test_direct_plan_accepts_arbitrary_studio_actors():
     assert "1girl, 1boy" in mixed_res.final_prompt
     assert "2girls" not in mixed_res.final_prompt
     assert mixed_res.summary["nai_characters"][1]["prompt"].startswith("boy,")
+
+
+def test_studio_collect_to_project_inbox(tmp_path):
+    import base64
+
+    collect_dir = tmp_path / "inbox"
+    src_img = tmp_path / "gen_001.png"
+    src_img.write_bytes(b"\x89PNG\r\n\x1a\nmock-src")
+    host = SimpleNamespace(config={"studio_collect_dir": str(collect_dir)})
+    studio = SceneStudio(host)
+
+    opts = asyncio.run(studio.options())
+    assert opts["collectDir"] == str(collect_dir)
+
+    res1 = studio.collect({
+        "tag": "P261/蓝发:糊脸",
+        "note": "蓝发糊脸感觉对，但爱音太笑了",
+        "sourcePath": str(src_img),
+        "command": "/anm 1216x832 -T 约会装 爱音@33,58 祥子@69,45 海边",
+        "size": "1216x832",
+        "seed": "42",
+        "artist": "naiflat",
+        "manual": True,
+        "prompt": "海边",
+        "actors": [{"name": "爱音", "x": 33, "y": 58}],
+    })
+    assert res1["ok"] is True
+    saved1 = Path(res1["path"])
+    assert saved1.is_file() and saved1.read_bytes() == src_img.read_bytes()
+    assert "/" not in saved1.name and ":" not in saved1.name
+
+    b64 = base64.b64encode(b"mock-webp-bytes").decode("ascii")
+    res2 = studio.collect({
+        "tag": "P262",
+        "note": "导入对照图",
+        "image": f"data:image/webp;base64,{b64}",
+    })
+    saved2 = Path(res2["path"])
+    assert saved2.is_file() and saved2.suffix == ".webp"
+    assert saved2.read_bytes() == b"mock-webp-bytes"
+
+    jsonl_lines = (collect_dir / "inbox.jsonl").read_text(encoding="utf-8").strip().splitlines()
+    assert len(jsonl_lines) == 2
+    rec1 = json.loads(jsonl_lines[0])
+    assert rec1["tag"] == "P261/蓝发:糊脸"
+    assert rec1["note"] == "蓝发糊脸感觉对，但爱音太笑了"
+    assert rec1["seed"] == "42"
+
+    md_text = (collect_dir / "选图记录.md").read_text(encoding="utf-8")
+    assert "取景台选图收件箱" in md_text
+    assert saved1.name in md_text and saved2.name in md_text
+    assert "蓝发糊脸感觉对，但爱音太笑了" in md_text
+
+    with pytest.raises(ValueError, match="缺少可保存的图片数据"):
+        studio.collect({"tag": "P263"})
